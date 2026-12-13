@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "radiation_field_urea_hand_foot_care_card_papercut_v1",
+  "title": "放疗照射野画线区温和保湿禁撕胶布护盾与靶向药手足综合征厚涂尿素霜软袜减摩双联卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "oncology_screening",
+    "dermatology"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "放疗照射野画线区温和保湿禁撕胶布护盾与靶向药手足综合征厚涂尿素霜软袜减摩双联卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "dermatology"
+    ],
+    "aliases": [
+      "放疗定位画线皮肤温和保湿禁贴胶布",
+      "靶向化疗手足综合征尿素霜减摩护理",
+      "放射性皮炎防摩擦禁酒精搓洗护盾",
+      "手掌脚底红肿脱皮厚涂保湿霜棉袜组",
+      "肿瘤放疗与靶向药皮肤副反应双联板",
+      "照射野保护与手足压力点缓冲护理卡"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    489
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      501
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      489
+    ],
+    "transparent_ratio": 0.2074,
+    "opaque_ratio": 0.784,
+    "translucent_ratio": 0.0079,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 643,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N31-A 专科立体剪纸（替换原代用 ceramide_emollient_pump_tub（湿疹通用润肤大罐缺放疗精密定位十字框免搓洗禁胶布与手掌足底受压区减摩特征）），用于 03_radiation_dermatitis_and_hand_foot_syndrome, 01_scheduled_antiemetics_before_nausea_starts。",
+  "asset": {
+    "asset_id": "radiation_field_urea_hand_foot_care_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      489
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fce8d2f6840cdf0a27b2344777ac437211390abf3620e7cb37e42144c2d05472",
+      "bytes": 404772
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "34821d4c982c4ac8422e734d216e5d759642c19e690b7e27c1cd422eb3041440",
+      "bytes": 69260
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5597a0a93e8376a257025822ae9952e24286c9e350b0857798837e0c1bf488dd",
+      "bytes": 1412
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7bee6c78aa5e5cc2ee6278a1f6fd8b2e5ba1007945e85fc4c2542803dd5c97df",
+      "bytes": 797
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:radiation_field_urea_hand_foot_care_card_papercut_v1@94910decba7a1550892d",
+    "source_record_sha256": "99f9920305aa113858f682036d5fc56e7b244ce0c11b9a123bdca5105a1a2bd3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "568157c2cc25342134033ec2ea6668e4092f40c1cea92b056252dd70993b272e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 501,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c6d402a8f588e6583bec"
+}

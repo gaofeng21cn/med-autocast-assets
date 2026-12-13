@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "amh_egg_basket_vs_age_chromosome_card_papercut_v1",
+  "title": "AMH篮子鸡蛋剩余库存数量对比年龄决定单颗卵子内在质量配男方精液无创先行双窗评估卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "obgyn_breast",
+    "endocrine_metabolic",
+    "renal_urology"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "AMH篮子鸡蛋剩余库存数量对比年龄决定单颗卵子内在质量配男方精液无创先行双窗评估卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic",
+      "renal_urology"
+    ],
+    "aliases": [
+      "AMH卵巢库存数量不等于卵子质量对照卡",
+      "篮子鸡蛋个数对比单颗鸡蛋品质双窗板",
+      "科学备孕夫妻同查男方精液先行评估卡",
+      "低AMH年轻女性高卵子质量信心图解",
+      "生殖中心卵巢储备与精液初筛双联板",
+      "破除AMH低就绝望误区库存质量分离卡"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    637
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      649
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      637
+    ],
+    "transparent_ratio": 0.1719,
+    "opaque_ratio": 0.8213,
+    "translucent_ratio": 0.0065,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 620,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N33-A 专科立体剪纸（替换原代用 lab_tubes + magnifier（普通抽血管与放大镜无法传达AMH仅代表卵泡剩余数量而年龄决定单颗卵子染色体质量的核心医学隐喻）），用于 02_amh_egg_reserve_vs_quality_and_tubal_hsg_truth, 01_infertility_timeline_check_male_semen_first, 05_recurrent_pregnancy_loss_workup_and_fertility_kit。",
+  "asset": {
+    "asset_id": "amh_egg_basket_vs_age_chromosome_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      637
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3a25bfd6161a791689a3c0570c9fbca3c8c2b7d055e91747cb5133bf1d0b439d",
+      "bytes": 561556
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "cd10b4c1ebe1b7156c892d27d0d05ae9e5a3bad1fe8abf6ef55e086f94ff3ef0",
+      "bytes": 79916
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "29acea4cdadb1baf1e657ec1c0b8b2779075ae044868ed07d3d78885f89a8813",
+      "bytes": 1431
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "679cc6a47f5552a3cc43e2849fef116a19ae0957d46048c5b1751b47176ceb38",
+      "bytes": 873
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:amh_egg_basket_vs_age_chromosome_card_papercut_v1@c72eec87611408b09df8",
+    "source_record_sha256": "70d47b6da5268ae4922869bffab68cc23be80a855e8e4a8295a4f68883ed2797",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "44a20eb74437b595e280512aa10e4c2c5f7cd12953f12c739b4cc8aa5c0c7145",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 649,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d8b6994064af59ce8694"
+}

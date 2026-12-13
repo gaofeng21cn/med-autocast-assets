@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "indwelling_catheter_below_bladder_bed_papercut_v1",
+  "title": "留置导尿管集尿袋稳挂床框低于膀胱水平且悬空不触地防尿液逆流感染床旁立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "renal_urology"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "留置导尿管集尿袋稳挂床框低于膀胱水平且悬空不触地防尿液逆流感染床旁立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "aliases": [
+      "留置尿管集尿袋低于膀胱高度悬挂",
+      "防尿液倒流逆行感染床边挂袋规范",
+      "集尿袋不高于耻骨且排尿口不贴地",
+      "居家留置导尿管畅通引流免常规夹管",
+      "出院带尿管护理高度对照床架组件",
+      "尿袋单向低位重力引流护肾道具"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    556
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      568
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      556
+    ],
+    "transparent_ratio": 0.3808,
+    "opaque_ratio": 0.6053,
+    "translucent_ratio": 0.0122,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2170,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N31-B 专科立体剪纸（替换原代用 graduated_urine_pitcher（排尿日记量尿壶无导尿管路与床框膀胱高低位抗反流悬挂结构）），用于 02_indwelling_catheter_below_bladder_no_clamp_myth, 00_tube_dislodgement_aspiration_and_urosepsis_flags。",
+  "asset": {
+    "asset_id": "indwelling_catheter_below_bladder_bed_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      556
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "aed77a1b60d66359e585569e20152cb56a72bc72c9dbd474b2f17398827aed60",
+      "bytes": 382332
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "50e4b561b64ea454a3a7efe64b7b5aaf3bbab89d67029beb5277a31f9c4aa50b",
+      "bytes": 66907
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6e5f20e49de81d099cac6c5e72717cb8243238401265223fa6bb58ce915556e8",
+      "bytes": 1444
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b21f84874509bbde8073de097318275d5fdea1ca624ecf5ff4151ecbf880241e",
+      "bytes": 758
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:indwelling_catheter_below_bladder_bed_papercut_v1@6662399998a323408388",
+    "source_record_sha256": "baf07997e93d0276bb0989852d8db80d5b3e0a46edc11a6b563e7950607c09d6",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b848292232236bf1d71974432811f979680a629fb17e246c5a34ab0146395d9f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 568,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0c572187a63887f841ca"
+}

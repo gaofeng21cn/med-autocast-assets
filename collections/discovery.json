@@ -28005,6 +28005,681 @@
       "medium": [
         "cutout"
       ]
+    },
+    "marrow_hematopoiesis_normal_wbc_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "健康红骨髓三系造血充盈伴中性粒细胞完整免疫护盾基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "oncology_screening",
+        "hematology"
+      ],
+      "aliases": [
+        "正常红骨髓造血充盈基线",
+        "中性粒细胞充足免疫防线",
+        "化疗前正常白细胞骨髓腔剖面",
+        "升白针动员骨髓造血稳态",
+        "完整中性粒细胞护盾微血管",
+        "三系血细胞饱满健康骨髓"
+      ],
+      "pair_group_id": "bone_marrow_nadir_neutropenia_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "marrow_chemo_nadir_neutropenia_fever_papercut_v1": {
+      "category": "pathology",
+      "display_title": "化疗后第7至14天骨髓抑制波谷期中性粒细胞骤空伴细菌突破粒缺发热急症病理立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "oncology_screening",
+        "hematology"
+      ],
+      "aliases": [
+        "化疗骨髓抑制粒缺波谷病理",
+        "中性粒细胞缺乏伴发热急症",
+        "化疗第7到14天白细胞跌入谷底",
+        "粒缺免疫防线空虚细菌入侵",
+        "骨髓造血低谷急诊抗生素窗",
+        "白细胞骤降免疫缺口警示剖面"
+      ],
+      "pair_group_id": "bone_marrow_nadir_neutropenia_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "sacral_30deg_wedge_perfused_skin_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "30度斜坡减压枕悬空骶尾骨突伴真皮毛细血管红润通畅防压疮基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "dermatology",
+        "ortho_rheum",
+        "primary_nutrition"
+      ],
+      "aliases": [
+        "30度侧卧双枕悬空骨突防压疮",
+        "骶尾部毛细血管供血通畅基线",
+        "两小时翻身减压枕正确角度",
+        "骨突悬空免受挤压健康皮肤剖面",
+        "指压变白正常微循环皮肤层",
+        "卧床30度斜坡承托防褥疮基线"
+      ],
+      "pair_group_id": "sacral_stage1_pressure_injury_wedge_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "sacral_90deg_stage1_nonblanchable_erythema_papercut_v1": {
+      "category": "pathology",
+      "display_title": "骨突直压致真皮缺血I期压疮透明指压不变白红斑伴严禁揉搓微血管破裂病理立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology",
+        "ortho_rheum",
+        "primary_nutrition"
+      ],
+      "aliases": [
+        "I期压疮指压不变白持续红斑",
+        "骨突硬压毛细血管闭塞缺血",
+        "一期褥疮红斑严禁用力揉搓警示",
+        "透明压片按压不退色压疮早筛",
+        "90度直压大转子骶尾骨红斑病理",
+        "深层软组织受压微血管淤血破损"
+      ],
+      "pair_group_id": "sacral_stage1_pressure_injury_wedge_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "neck_post_thyroidectomy_flat_airway_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "甲状腺术后颈前平坦精细缝合切口伴圆畅气管与四枚甲状旁腺完好基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "ent_eye_dental"
+      ],
+      "aliases": [
+        "甲状腺术后颈部平坦气道通畅基线",
+        "甲术后正常切口与圆畅气管横纵剖",
+        "甲状旁腺血供完好无血肿压迫",
+        "甲状腺切除术后平稳恢复颈部模型",
+        "术后颈前无肿胀呼吸顺畅基线",
+        "甲状腺手术床位恢复安全气道"
+      ],
+      "pair_group_id": "post_thyroidectomy_neck_hematoma_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "neck_acute_hematoma_tracheal_compression_papercut_v1": {
+      "category": "pathology",
+      "display_title": "甲状腺术后24至48小时急性切口下张力性血肿鼓胀压扁气管窒息急症病理立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "ent_eye_dental"
+      ],
+      "aliases": [
+        "甲状腺术后颈部急性血肿压迫气管",
+        "甲术后脖子迅速鼓包憋气窒息红旗",
+        "切口内张力性出血挤扁气道急症",
+        "甲状腺术后48小时呼吸困难血肿剖面",
+        "颈部术后急速肿胀气管狭窄警示",
+        "甲术后床旁拆线减压抢救红旗图"
+      ],
+      "pair_group_id": "post_thyroidectomy_neck_hematoma_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "ovary_single_dominant_follicle_calm_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "促排监测期大小适中卵巢卵泡与干爽清亮盆腹腔稳态基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "obgyn_breast",
+        "endocrine_metabolic"
+      ],
+      "aliases": [
+        "正常大小卵巢与干爽盆腹腔基线",
+        "温和促排安全卵泡发育剖面",
+        "取卵后无腹水卵巢平稳恢复图",
+        "生殖科正常子宫卵巢与清亮腹膜腔",
+        "血管通透性正常无渗漏卵巢基线",
+        "健康卵泡发育盆腔稳态剪纸"
+      ],
+      "pair_group_id": "ovary_controlled_follicle_vs_severe_ohss_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "ovary_severe_ohss_cystic_ascites_papercut_v1": {
+      "category": "pathology",
+      "display_title": "取卵后重度卵巢过度刺激综合征多黄体巨囊肿大伴盆腹腔大量渗出腹水与高凝急症立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "obgyn_breast",
+        "endocrine_metabolic"
+      ],
+      "aliases": [
+        "重度卵巢过度刺激综合征OHSS腹水",
+        "取卵后卵巢巨囊肿大肚子骤胀尿少",
+        "毛细血管渗漏腹腔积液与血液浓缩",
+        "试管促排后重度OHSS胸闷血栓红旗",
+        "双侧多囊黄体巨型肿大伴盆腔积液",
+        "辅助生殖取卵后急诊腹水警示剖面"
+      ],
+      "pair_group_id": "ovary_controlled_follicle_vs_severe_ohss_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "cornea_laser_subtraction_smile_lasik_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "角膜基质层做减法：全飞秒微切口透镜取出与保留安全剩余角膜床厚度眼前节纵剖立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "aliases": [
+        "角膜激光近视手术做减法剖面",
+        "全飞秒SMILE微切口基质透镜取出",
+        "半飞秒与全飞秒角膜安全剩余厚度",
+        "保留天然晶状体的角膜屈光消融层",
+        "近视激光切削角膜曲率重塑图",
+        "角膜厚度充足激光摘镜解剖基线"
+      ],
+      "pair_group_id": "cornea_smile_lenticule_vs_icl_vault_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "posterior_chamber_icl_addition_vault_papercut_v1": {
+      "category": "pathology",
+      "display_title": "眼内后房做加法：完整保留薄角膜并将超薄可逆ICL晶体精准植入虹膜后天然晶状体前安全拱高剖面立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "aliases": [
+        "ICL晶体植入眼内做加法解剖位置",
+        "虹膜后天然晶状体前可逆ICL拱高",
+        "薄角膜高度近视免削角膜ICL术式",
+        "保留天然晶状体与完整角膜的ICL层",
+        "眼内接触镜后房安全间隙纵剖图",
+        "角膜减法对比眼内ICL加法双态切面"
+      ],
+      "pair_group_id": "cornea_smile_lenticule_vs_icl_vault_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "lung_pure_ground_glass_nodule_indolent_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "薄层CT放大窗：半透明薄纱云雾状纯磨玻璃肺结节（pGGN）伴内部血管自然穿行惰性基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "respiratory_allergy",
+        "oncology_screening"
+      ],
+      "aliases": [
+        "纯磨玻璃肺结节薄纱云雾状剖面",
+        "无实性成分惰性pGGN安心随访窗",
+        "肺泡壁轻度增厚透亮磨玻璃影",
+        "边缘柔和无毛刺纯磨玻璃小结节",
+        "体检首诊纯磨玻璃结节立体放大镜",
+        "血管自然穿行无胸膜牵拉纯磨玻璃影"
+      ],
+      "pair_group_id": "pulmonary_ggn_vs_part_solid_spiculated_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "lung_mixed_part_solid_spiculated_nodule_papercut_v1": {
+      "category": "pathology",
+      "display_title": "薄层CT放大窗：混杂磨玻璃肺结节中央致密实性核心增大伴边缘放射毛刺分叶与胸膜凹陷牵拉高危病理立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy",
+        "oncology_screening"
+      ],
+      "aliases": [
+        "混杂磨玻璃肺结节实性核心增大",
+        "部分实性结节分叶毛刺与胸膜牵拉",
+        "肺结节随访实性成分加密高危红旗",
+        "血管集束征与放射状毛刺肺结节窗",
+        "需胸外科MDT评估的高危混杂结节",
+        "纯磨玻璃演变为带核实性毛刺对照"
+      ],
+      "pair_group_id": "pulmonary_ggn_vs_part_solid_spiculated_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "coronary_expanded_mesh_stent_med_shield_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "冠脉纵剖金属网状支架精准撑开最窄处恢复红润血流并由他汀抗板护盾加固全血管斑块基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "aliases": [
+        "冠脉支架撑开狭窄恢复畅通血流",
+        "心脏支架局部疏通加药物守护全冠脉",
+        "金属网状支架贴壁与厚纤维帽稳斑",
+        "冠心病支架术后双抗他汀协同护航",
+        "冠状动脉纵剖支架扩张通畅基线",
+        "支架解决局部卡点药物稳定全树斑块"
+      ],
+      "pair_group_id": "coronary_plaque_rupture_vs_stent_scaffold_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "coronary_plaque_rupture_acute_thrombus_papercut_v1": {
+      "category": "pathology",
+      "display_title": "急性冠脉综合征薄纤维帽脂质斑块突然破裂诱发血小板纤维蛋白血栓瞬间封死冠脉心梗急症立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "aliases": [
+        "急性心梗冠脉斑块破裂血栓堵死",
+        "薄皮软斑块裂开瞬间凝血封堵血管",
+        "急性冠脉综合征ACS与稳定心绞痛区别",
+        "冠脉管腔急性闭塞心肌缺血坏死红旗",
+        "停他汀或抗板致斑块破裂急性血栓",
+        "静息剧烈胸痛冠脉急性血栓阻塞剖面"
+      ],
+      "pair_group_id": "coronary_plaque_rupture_vs_stent_scaffold_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "brain_artery_clot_ischemic_penumbra_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "缺血性脑卒中（脑梗死）：大脑中动脉血栓栓塞致小核心缺血与外围大片待溶栓挽救缺血半暗带冠状立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "缺血性脑梗塞血管堵死与缺血半暗带",
+        "脑动脉栓塞黄金4.5小时溶栓抢救窗",
+        "占八成脑卒中的脑血管堵塞半暗带图",
+        "头颅CT排除出血后争分夺秒开通血管",
+        "核心梗死区与外围可挽救脑组织对照",
+        "TIA小中风与急性脑梗缺血血管剖面"
+      ],
+      "pair_group_id": "cerebral_ischemic_occlusion_vs_hemorrhage_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "brain_artery_rupture_intracerebral_hematoma_papercut_v1": {
+      "category": "pathology",
+      "display_title": "出血性脑卒中（脑出血）：深部穿支脑动脉高压破裂喷涌形成脑实质高张力血肿压迫中线移位急症立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "脑出血深部血管破裂实质血肿压迫",
+        "脑梗堵血管对比脑出血爆血管双态图",
+        "未做CT前严禁院前乱喂阿司匹林警示",
+        "高血压脑出血血肿占位与中线移位",
+        "占两成脑卒中的脑血管破裂急症剖面",
+        "急诊平扫CT一秒区分脑梗与脑出血"
+      ],
+      "pair_group_id": "cerebral_ischemic_occlusion_vs_hemorrhage_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "nasogastric_tube_40deg_feeding_flush_papercut_v1": {
+      "category": "care",
+      "display_title": "卧床鼻胃管抬高床头40度半卧位鼻饲与喂食前后温开水脉冲冲管防反流误吸照护立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "respiratory_allergy",
+        "primary_nutrition"
+      ],
+      "aliases": [
+        "鼻胃管40度半卧位鼻饲防误吸",
+        "居家胃管喂食前后温开水脉冲冲管",
+        "严禁平躺鼻饲防吸入性肺炎床位图",
+        "鼻饲后保持半卧30分钟抗反流姿势",
+        "出院带胃管居家注射器安全推注道具",
+        "鼻胃管固定刻度检查与温水冲管组"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "indwelling_catheter_below_bladder_bed_papercut_v1": {
+      "category": "care",
+      "display_title": "留置导尿管集尿袋稳挂床框低于膀胱水平且悬空不触地防尿液逆流感染床旁立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "renal_urology"
+      ],
+      "aliases": [
+        "留置尿管集尿袋低于膀胱高度悬挂",
+        "防尿液倒流逆行感染床边挂袋规范",
+        "集尿袋不高于耻骨且排尿口不贴地",
+        "居家留置导尿管畅通引流免常规夹管",
+        "出院带尿管护理高度对照床架组件",
+        "尿袋单向低位重力引流护肾道具"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "picc_waterproof_sleeve_and_chest_port_papercut_v1": {
+      "category": "care",
+      "display_title": "上臂PICC导管透明淋浴防水护套配前胸皮下植入式输液港底座双窗居家维护立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "oncology_screening",
+        "hematology",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "手臂PICC导管淋浴透明防水套护理",
+        "前胸植入式静脉输液港Port双窗卡",
+        "PICC置管侧禁测血压禁提重物保护",
+        "肿瘤化疗深静脉通道PICC与输液港",
+        "透明敷贴干燥固定与定期冲封管维护",
+        "带PICC安全淋浴禁盆浴泡水道具"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "closed_suction_drain_bulb_three_color_card_papercut_v1": {
+      "category": "care",
+      "display_title": "外科负压引流球捏瘪蓄压状态配暗红转淡粉至清亮淡黄三阶正常转归比色卡立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "oncology_screening",
+        "gi_hepatobiliary",
+        "obgyn_breast"
+      ],
+      "aliases": [
+        "外科负压引流球捏瘪保持吸力操作",
+        "术后引流液红转粉转淡黄三色比色卡",
+        "JP手雷球排空记量再捏扁扣塞规范",
+        "出院带引流管居家观察鲜血脓液红旗",
+        "乳腺甲状腺胃肠术后负压引流球道具",
+        "闭合式负压吸引球与三阶颜色转归板"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "radiation_field_urea_hand_foot_care_card_papercut_v1": {
+      "category": "care",
+      "display_title": "放疗照射野画线区温和保湿禁撕胶布护盾与靶向药手足综合征厚涂尿素霜软袜减摩双联卡立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "oncology_screening",
+        "dermatology"
+      ],
+      "aliases": [
+        "放疗定位画线皮肤温和保湿禁贴胶布",
+        "靶向化疗手足综合征尿素霜减摩护理",
+        "放射性皮炎防摩擦禁酒精搓洗护盾",
+        "手掌脚底红肿脱皮厚涂保湿霜棉袜组",
+        "肿瘤放疗与靶向药皮肤副反应双联板",
+        "照射野保护与手足压力点缓冲护理卡"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "parkinson_freezing_floor_visual_cue_strips_papercut_v1": {
+      "category": "care",
+      "display_title": "帕金森病冻结步态居家门框地面高对比亮色跨步引导横条配节拍器声波起步防扑倒组件立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "ortho_rheum"
+      ],
+      "aliases": [
+        "帕金森冻结步态地板贴亮色横条跨步",
+        "门口脚粘地迈不开步视觉引导线改造",
+        "节拍器节奏口令辅助帕金森起步道具",
+        "防老人转身窄门框原地急转扑倒横线",
+        "帕金森居家防跌倒地面平行斑马引导贴",
+        "视觉横条与稳步包跟鞋跨步康复组件"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "levothyroxine_4h_calcium_iron_gap_clock_papercut_v1": {
+      "category": "care",
+      "display_title": "左甲状腺素晨起空腹白开水吞服与早餐隔半小时、与豆浆牛奶钙铁胃药严隔4小时双环时间盘立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "endocrine_metabolic"
+      ],
+      "aliases": [
+        "优甲乐晨起空腹白水与钙铁豆奶隔4小时盘",
+        "左甲状腺素防食物药物抢吸收时间转盘",
+        "早起吞药隔半小时吃早饭双扇区时钟",
+        "豆浆牛奶钙片铁剂间隔四小时服药规矩",
+        "甲减终身稳态服药黄金时间轴圆盘",
+        "甲状腺激素片空腹吸收避干扰图板"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "amh_egg_basket_vs_age_chromosome_card_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "AMH篮子鸡蛋剩余库存数量对比年龄决定单颗卵子内在质量配男方精液无创先行双窗评估卡立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "obgyn_breast",
+        "endocrine_metabolic",
+        "renal_urology"
+      ],
+      "aliases": [
+        "AMH卵巢库存数量不等于卵子质量对照卡",
+        "篮子鸡蛋个数对比单颗鸡蛋品质双窗板",
+        "科学备孕夫妻同查男方精液先行评估卡",
+        "低AMH年轻女性高卵子质量信心图解",
+        "生殖中心卵巢储备与精液初筛双联板",
+        "破除AMH低就绝望误区库存质量分离卡"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "tirads_ultrasound_fna_vs_stage_tri_folder_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "甲状腺超声TI-RADS纵横比微钙化形态卡、细针穿刺细胞学采样针与癌症分期互不相等三联报告板立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "oncology_screening"
+      ],
+      "aliases": [
+        "甲状腺TI-RADS超声分级不等于癌症分期板",
+        "宽大于高良性横椭球对比纵横比大于1微钙化",
+        "超声形态分级与细针穿刺FNA各司其职三联卡",
+        "破除4A结节就是晚期四期癌症恐慌图板",
+        "甲状腺结节超声特征与穿刺指征对照夹",
+        "三份独立报告夹讲透超声细胞学与临床分期"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "levodopa_amino_acid_carrier_competition_symbol_papercut_v1": {
+      "category": "mechanism",
+      "display_title": "左旋多巴药片与高蛋白肉蛋奶氨基酸抢占肠道及血脑屏障同一转运窄门错峰通行机制微件立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "primary_nutrition"
+      ],
+      "aliases": [
+        "美多芭与高蛋白餐氨基酸抢通道机制微件",
+        "左旋多巴餐前1小时避开肉蛋奶吸收闸门",
+        "肠道与血脑屏障中性氨基酸转运体竞争图",
+        "帕金森药效打折与错峰分配蛋白质原理解析",
+        "药片优先过闸与肉蛋奶错时进餐微件",
+        "左旋多巴开关现象吸收通道阻塞对照符号"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "seizure_recovery_side_lying_5min_no_spoon_map_papercut_v1": {
+      "category": "triage_maps",
+      "display_title": "癫痫发作标准侧卧复原位护头5分钟计时急救图配严禁塞铁勺塞毛巾掐人中强按四肢红叉警示板立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "neuro_sleep_mental"
+      ],
+      "aliases": [
+        "癫痫发作侧卧垫软枕护头看表计时急救图",
+        "严禁往抽搐患者嘴里塞勺子塞毛巾红叉板",
+        "癫痫持续超过5分钟立即拨打120分诊卡",
+        "防唾液呕吐物窒息复原侧卧位标准姿势",
+        "拒绝掐人中撬牙齿强按四肢骨折急救误区板",
+        "居家与公共场所癫痫大发作三做三不做图板"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "stroke_befast_five_signs_and_dysphagia_spoon_map_papercut_v1": {
+      "category": "triage_maps",
+      "display_title": "脑卒中BE-FAST失衡视物模糊面歪臂垂语含糊五维闪电识别图配出院吞咽筛查增稠流质防呛咳板立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "中风BE-FAST五秒急诊识别图标分诊板",
+        "脸歪手垂说话含糊走路偏斜立刻打120图",
+        "卒中出院吞咽安全筛查与增稠勺防误吸卡",
+        "严禁中风院前喂水喂药扎手指放血警示板",
+        "脑卒中黄金时间窗识别与居家防呛咳双联图",
+        "端坐微收下颌小勺喂增稠食物护肺康复板"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"

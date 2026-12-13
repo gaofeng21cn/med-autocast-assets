@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "levodopa_amino_acid_carrier_competition_symbol_papercut_v1",
+  "title": "左旋多巴药片与高蛋白肉蛋奶氨基酸抢占肠道及血脑屏障同一转运窄门错峰通行机制微件立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism",
+    "neuro_sleep_mental",
+    "primary_nutrition"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "左旋多巴药片与高蛋白肉蛋奶氨基酸抢占肠道及血脑屏障同一转运窄门错峰通行机制微件立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "美多芭与高蛋白餐氨基酸抢通道机制微件",
+      "左旋多巴餐前1小时避开肉蛋奶吸收闸门",
+      "肠道与血脑屏障中性氨基酸转运体竞争图",
+      "帕金森药效打折与错峰分配蛋白质原理解析",
+      "药片优先过闸与肉蛋奶错时进餐微件",
+      "左旋多巴开关现象吸收通道阻塞对照符号"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    512
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      524
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      512
+    ],
+    "transparent_ratio": 0.384,
+    "opaque_ratio": 0.5968,
+    "translucent_ratio": 0.0172,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 283,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N32-A 专科立体剪纸（替换原代用 micro_polypharmacy_cascade_domino（多米诺药物相互作用微件无法展示左旋多巴与食物蛋白质氨基酸挤同一血脑屏障转运窄门）），用于 03_levodopa_protein_meal_timing_and_wearing_off, 00_status_epilepticus_5min_and_parkinson_stop_flags。",
+  "asset": {
+    "asset_id": "levodopa_amino_acid_carrier_competition_symbol_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      512
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "edd483944913ceb1261439fd4513ed2d4ee3bcca5675a01d335482c15899476f",
+      "bytes": 370734
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "66558bfdb478470e5cf71bafb51dcf41a2240bef4062b3608f48c6fd5b2620d5",
+      "bytes": 71411
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7ddc757c75f8aecae55dff410ece9b2e1b83a6fcc6c1556a5459d343deb1b988",
+      "bytes": 1473
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ee910dc45f10865fa791f2d3610e0599b210904732d5a32c762656ed8628fbbb",
+      "bytes": 819
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:levodopa_amino_acid_carrier_competition_symbol_papercut_v1@1f298435ad3840c29333",
+    "source_record_sha256": "460f7307d137049d0e5634203ef73ef0e5dd5665e27847c72f43d991d4520014",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1fb76ee07fc12111dea6546eba4ac6600638e10d36a5dfec1689fd15386c6c90",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 524,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e08b571bedb7d7bbe5fb"
+}

@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "picc_waterproof_sleeve_and_chest_port_papercut_v1",
+  "title": "上臂PICC导管透明淋浴防水护套配前胸皮下植入式输液港底座双窗居家维护立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "oncology_screening",
+    "hematology",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "上臂PICC导管透明淋浴防水护套配前胸皮下植入式输液港底座双窗居家维护立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "hematology",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "手臂PICC导管淋浴透明防水套护理",
+      "前胸植入式静脉输液港Port双窗卡",
+      "PICC置管侧禁测血压禁提重物保护",
+      "肿瘤化疗深静脉通道PICC与输液港",
+      "透明敷贴干燥固定与定期冲封管维护",
+      "带PICC安全淋浴禁盆浴泡水道具"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    617
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      629
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      617
+    ],
+    "transparent_ratio": 0.0643,
+    "opaque_ratio": 0.9357,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N31-B 专科立体剪纸（替换原代用 sterile_gauze_pad + vaccine_syringe（普通擦伤纱布与疫苗针管无法识别上臂PICC外露接头防水护套与胸壁皮下输液港港体）），用于 04_picc_and_port_waterproof_flush_and_weight_limit, 00_tube_dislodgement_aspiration_and_urosepsis_flags。",
+  "asset": {
+    "asset_id": "picc_waterproof_sleeve_and_chest_port_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      617
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1cee031338db463b8ad8aa2c01aba63998cd0aedb190cc4831364ee8a0d28b0e",
+      "bytes": 586498
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "36a14fc1cd78ab94ff304671e1b60797d6b7f443462a7293c5090b3bb7044e7a",
+      "bytes": 75556
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "93e6aaf4ea495b485c2bd0b320488d67be1b8ca17c7cbd1ebef54e6a6e415297",
+      "bytes": 1434
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d478ee9bddb683fbcb0d900adec41e301f33ee0443901abc596ceceb48b0d4f2",
+      "bytes": 796
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:picc_waterproof_sleeve_and_chest_port_papercut_v1@6013712af6d11f9ab0e1",
+    "source_record_sha256": "61daecf176aaf50fc5c271bf0b7cdabd0cf815f9f42afb2b25b38fcd98a3dd5f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9aeedc47047ec5a3395e0b85910472460ce7485513f5981723c24c1728b8345d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 629,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f8ba3a3f666967b40aa1"
+}

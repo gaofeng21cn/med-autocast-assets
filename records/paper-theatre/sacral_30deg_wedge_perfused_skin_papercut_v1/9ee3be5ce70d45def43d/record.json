@@ -1,0 +1,156 @@
+{
+  "schema": "animation_element/v1",
+  "id": "sacral_30deg_wedge_perfused_skin_papercut_v1",
+  "title": "30度斜坡减压枕悬空骶尾骨突伴真皮毛细血管红润通畅防压疮基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "dermatology",
+    "ortho_rheum",
+    "primary_nutrition"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "30度斜坡减压枕悬空骶尾骨突伴真皮毛细血管红润通畅防压疮基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "dermatology",
+      "ortho_rheum",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "30度侧卧双枕悬空骨突防压疮",
+      "骶尾部毛细血管供血通畅基线",
+      "两小时翻身减压枕正确角度",
+      "骨突悬空免受挤压健康皮肤剖面",
+      "指压变白正常微循环皮肤层",
+      "卧床30度斜坡承托防褥疮基线"
+    ],
+    "pair_group_id": "sacral_stage1_pressure_injury_wedge_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    133,
+    820,
+    727
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      133,
+      820,
+      727
+    ],
+    "transparent_ratio": 0.4465,
+    "opaque_ratio": 0.5496,
+    "translucent_ratio": 0.0037,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 71,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N31-B 专科立体剪纸（替换原代用 skin_barrier_inflamed + wedge_pillow（过敏角质裂隙与反流头枕无法表现骨突压迫下指压不变白I期压疮与30度侧卧悬空减压）），用于 01_stage1_pressure_injury_30deg_turn_no_massage, 00_tube_dislodgement_aspiration_and_urosepsis_flags。",
+  "asset": {
+    "asset_id": "sacral_30deg_wedge_perfused_skin_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      133,
+      820,
+      727
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f3e1a72b6e64123b0e62c310000a80902b30ae4c4573600c6e6e868b603b9f39",
+      "bytes": 523338
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "917803ecfca2f76fd3a6657c32824a6b101d6edc6dab3715998fa0a5dc20a717",
+      "bytes": 76354
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "be212d066ce87ef35f42f0fb0c2d983c40009c7902b98a99ab18a3be4a8935e4",
+      "bytes": 1830
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "88b6e442e8c424538f2aed07aa808077996fe731b8cddbe78887fb134adbc09b",
+      "bytes": 785
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:sacral_30deg_wedge_perfused_skin_papercut_v1@e4b1d1a3dc8d533f0613",
+    "source_record_sha256": "2244e43f1f51d84ddb6d8749a95a4f4c9efcb4cbb52a202a5660f452c478e516",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d59eb15b928fb52cf457c7dfabb82531b6479c9be5a072a9da28725b9b05446b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9ee3be5ce70d45def43d"
+}

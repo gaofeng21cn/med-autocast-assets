@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "parkinson_freezing_floor_visual_cue_strips_papercut_v1",
+  "title": "帕金森病冻结步态居家门框地面高对比亮色跨步引导横条配节拍器声波起步防扑倒组件立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "neuro_sleep_mental",
+    "ortho_rheum"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "帕金森病冻结步态居家门框地面高对比亮色跨步引导横条配节拍器声波起步防扑倒组件立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "帕金森冻结步态地板贴亮色横条跨步",
+      "门口脚粘地迈不开步视觉引导线改造",
+      "节拍器节奏口令辅助帕金森起步道具",
+      "防老人转身窄门框原地急转扑倒横线",
+      "帕金森居家防跌倒地面平行斑马引导贴",
+      "视觉横条与稳步包跟鞋跨步康复组件"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    731
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      743
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      731
+    ],
+    "transparent_ratio": 0.3188,
+    "opaque_ratio": 0.671,
+    "translucent_ratio": 0.0089,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 544,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N32-A 专科立体剪纸（替换原代用 safety_grab_bar + wide_shoes（浴室扶手与防滑鞋缺少帕金森最具特征性的地板平行视觉横条跨越冻结步态与节拍器引导）），用于 04_freezing_of_gait_visual_cue_and_fall_shield, 02_parkinson_beyond_tremor_mask_face_and_rbd。",
+  "asset": {
+    "asset_id": "parkinson_freezing_floor_visual_cue_strips_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      731
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f36e6e6ac87ef9eed6af3b2555c8394b85d669cc45d01ec8296827dc9274b356",
+      "bytes": 582786
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "37a8c844a1087465f8e4d7ff4dd01834f1febbbe74df59f663bfd3f71edaddfa",
+      "bytes": 81390
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3b648f6f94f377180568c92b17b1c9315d495543a3960361e1c2d71dbdf97463",
+      "bytes": 1419
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "39762d2ab05325e8571519d670843dbe063db523a54d7d6db2d22b9489dab788",
+      "bytes": 803
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:parkinson_freezing_floor_visual_cue_strips_papercut_v1@5ad32cf9645594cb645f",
+    "source_record_sha256": "25584cd02df9b24f0a57816d4d1667980f324c0aee5f62c63e5e81cac00a9252",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9b359e75dce0e2bcf9fb1bb0ea903f3354001544300bc8f7bdb5d0f742a21140",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 743,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2d716db42c0c3eb9d7c9"
+}

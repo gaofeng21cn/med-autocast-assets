@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ovary_severe_ohss_cystic_ascites_papercut_v1",
+  "title": "取卵后重度卵巢过度刺激综合征多黄体巨囊肿大伴盆腹腔大量渗出腹水与高凝急症立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "obgyn_breast",
+    "endocrine_metabolic"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "取卵后重度卵巢过度刺激综合征多黄体巨囊肿大伴盆腹腔大量渗出腹水与高凝急症立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "重度卵巢过度刺激综合征OHSS腹水",
+      "取卵后卵巢巨囊肿大肚子骤胀尿少",
+      "毛细血管渗漏腹腔积液与血液浓缩",
+      "试管促排后重度OHSS胸闷血栓红旗",
+      "双侧多囊黄体巨型肿大伴盆腔积液",
+      "辅助生殖取卵后急诊腹水警示剖面"
+    ],
+    "pair_group_id": "ovary_controlled_follicle_vs_severe_ohss_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    90,
+    820,
+    770
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      90,
+      820,
+      770
+    ],
+    "transparent_ratio": 0.3944,
+    "opaque_ratio": 0.6016,
+    "translucent_ratio": 0.0038,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N33-A 专科立体剪纸（替换原代用 uterus_pcos（多囊卵巢串珠微囊无法体现促排取卵后卵巢巨囊肿大伴毛细血管渗漏腹水与血液浓缩血栓的重度OHSS急症）），用于 00_severe_ohss_ascites_and_heterotopic_pregnancy_flags, 03_iui_vs_ivf_gen_1_2_3_not_smarter_tier。",
+  "asset": {
+    "asset_id": "ovary_severe_ohss_cystic_ascites_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      90,
+      820,
+      770
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f54654d45d7a8219ff0fc224a1174339f309d3f15d8adb8f30ea376fb40a7d79",
+      "bytes": 709670
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7ec137de38c170f33f8ca9a7e9c4c29d21456f7b6c0b1428dd36822ca4f2aa04",
+      "bytes": 106042
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "2808e88cb8746b4c291473cc2ffb2f5d5a39462ea67a0f99769ade0a1de5f87c",
+      "bytes": 1460
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "45f9cdc7fe88ae03b460f74992732cbd41437bbdffeff4c745e1bfaefc4286fa",
+      "bytes": 803
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ovary_severe_ohss_cystic_ascites_papercut_v1@000d283995fd27044c28",
+    "source_record_sha256": "f8314748ec34b3c003322201b1757d2ff862dd86379cf4a072aa5e40d2746673",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4347ae5a2fc7a544e4961e88bf24d720989d6a12acd17e79da5b41e3bb211dba",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c90f0ad95c06a51f5cbf"
+}

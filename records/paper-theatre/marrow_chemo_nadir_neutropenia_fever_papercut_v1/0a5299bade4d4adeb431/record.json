@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "marrow_chemo_nadir_neutropenia_fever_papercut_v1",
+  "title": "化疗后第7至14天骨髓抑制波谷期中性粒细胞骤空伴细菌突破粒缺发热急症病理立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "oncology_screening",
+    "hematology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "化疗后第7至14天骨髓抑制波谷期中性粒细胞骤空伴细菌突破粒缺发热急症病理立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "hematology"
+    ],
+    "aliases": [
+      "化疗骨髓抑制粒缺波谷病理",
+      "中性粒细胞缺乏伴发热急症",
+      "化疗第7到14天白细胞跌入谷底",
+      "粒缺免疫防线空虚细菌入侵",
+      "骨髓造血低谷急诊抗生素窗",
+      "白细胞骤降免疫缺口警示剖面"
+    ],
+    "pair_group_id": "bone_marrow_nadir_neutropenia_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    174,
+    40,
+    685,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      174,
+      40,
+      685,
+      820
+    ],
+    "transparent_ratio": 0.5205,
+    "opaque_ratio": 0.4758,
+    "translucent_ratio": 0.0034,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 385,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N31-A 专科立体剪纸（替换原代用 blood_three（通用微血管三系细胞缺乏骨髓腔造血储备与化疗第7-14天粒缺波谷细菌突破护盾的对比）），用于 00_febrile_neutropenia_and_irae_red_flags, 02_low_wbc_gcsf_bone_pain_and_food_hygiene, 05_chemo_cycle_cbc_temp_log_and_clinic_kit。",
+  "asset": {
+    "asset_id": "marrow_chemo_nadir_neutropenia_fever_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      174,
+      40,
+      685,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "38f613dca8d115de8033745e6ccbf09d7d5d894ffd4cd3e4ca0ac3919455b538",
+      "bytes": 476834
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5a60d8631290dc158bfacbdc5ac8bf0ac22deadec1c3407960723e936172c5f7",
+      "bytes": 76112
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8926667713891d04dc3e193da7b5ef4f41b5ae89bc36873dd43eb06fedd737b5",
+      "bytes": 1421
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "464537bf253dcfa82b1fd88ab68c6cc4488815f7142e20923e96086742447667",
+      "bytes": 806
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:marrow_chemo_nadir_neutropenia_fever_papercut_v1@275d1be6e5a04f7ba994",
+    "source_record_sha256": "b090c424cb098dfd886c1b38926eabf2594fcb0897c3547daf65c019c346141f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2b74f3cac93a911ef996a4607c2af31660ff1678f311c192da9020fb3f4189d4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0a5299bade4d4adeb431"
+}

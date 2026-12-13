@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "coronary_expanded_mesh_stent_med_shield_papercut_v1",
+  "title": "冠脉纵剖金属网状支架精准撑开最窄处恢复红润血流并由他汀抗板护盾加固全血管斑块基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "冠脉纵剖金属网状支架精准撑开最窄处恢复红润血流并由他汀抗板护盾加固全血管斑块基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "冠脉支架撑开狭窄恢复畅通血流",
+      "心脏支架局部疏通加药物守护全冠脉",
+      "金属网状支架贴壁与厚纤维帽稳斑",
+      "冠心病支架术后双抗他汀协同护航",
+      "冠状动脉纵剖支架扩张通畅基线",
+      "支架解决局部卡点药物稳定全树斑块"
+    ],
+    "pair_group_id": "coronary_plaque_rupture_vs_stent_scaffold_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    192,
+    820,
+    667
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      192,
+      820,
+      667
+    ],
+    "transparent_ratio": 0.6122,
+    "opaque_ratio": 0.3841,
+    "translucent_ratio": 0.0032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P9-A 专科立体剪纸（替换原代用 artery_plaque + heart_coronary_ischemia（静态横截面缺冠脉纵剖下薄帽斑块破裂急性血栓堵死对比金属支架撑开局部狭窄但远端仍需他汀护航的直观对比）），用于 01_episode, 03_episode, 04_episode, 05_episode。",
+  "asset": {
+    "asset_id": "coronary_expanded_mesh_stent_med_shield_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      192,
+      820,
+      667
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b64fbddb03c3764b73809f18929161e5f5ef5d9b3c4085d3f4dd6de0db06722e",
+      "bytes": 409204
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a5844ac47b22ac0ca4c4e7bcd7bf8161b84336d7a197d8d732365a50c4145c8f",
+      "bytes": 73154
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d48b1b3117ee3231018a4edcf75dfb4220fe9eea897828ae66d02b3a7369462b",
+      "bytes": 1846
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7264f762355ef2f9b357311f61956e727e514ed19d46e950371b7bcf74db694c",
+      "bytes": 803
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:coronary_expanded_mesh_stent_med_shield_papercut_v1@a83bc0c1812bcedd1d4a",
+    "source_record_sha256": "b7e82c472e16c22c74b923f594957f83dd7a96588faed4b088aade8ebb342a7e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "dd19e6baccffe10f8056bc66f75d4f55016080b03937a3c321b27a413ff618b3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "284aac10fd76d868083e"
+}

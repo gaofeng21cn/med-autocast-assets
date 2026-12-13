@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "seizure_recovery_side_lying_5min_no_spoon_map_papercut_v1",
+  "title": "癫痫发作标准侧卧复原位护头5分钟计时急救图配严禁塞铁勺塞毛巾掐人中强按四肢红叉警示板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps",
+    "neuro_sleep_mental"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "癫痫发作标准侧卧复原位护头5分钟计时急救图配严禁塞铁勺塞毛巾掐人中强按四肢红叉警示板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "癫痫发作侧卧垫软枕护头看表计时急救图",
+      "严禁往抽搐患者嘴里塞勺子塞毛巾红叉板",
+      "癫痫持续超过5分钟立即拨打120分诊卡",
+      "防唾液呕吐物窒息复原侧卧位标准姿势",
+      "拒绝掐人中撬牙齿强按四肢骨折急救误区板",
+      "居家与公共场所癫痫大发作三做三不做图板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    653
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      665
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      653
+    ],
+    "transparent_ratio": 0.0623,
+    "opaque_ratio": 0.9377,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N32-A 专科立体剪纸（替换原代用 supine_legs_30 + phone_120（晕厥平卧抬高双腿30度与癫痫防窒息稳定侧卧位完全相反，绝不可混用）），用于 01_seizure_first_aid_side_lying_never_force_mouth, 00_status_epilepticus_5min_and_parkinson_stop_flags, 05_antiepileptic_adherence_safety_bans_and_video_prep。",
+  "asset": {
+    "asset_id": "seizure_recovery_side_lying_5min_no_spoon_map_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      653
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3c219bc0b1e9e04bc143b46a7212bf8713de78cc3e54d1437d65c5820f0d40cf",
+      "bytes": 663324
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3c2e22b18a14954f674ce193afa4dc2984e68dc911ec859e57cb0f8477cae4b1",
+      "bytes": 83108
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "26624893c137fc958b9f8c11da66ae2bcff0abe4a48121bc9c25741f7e830535",
+      "bytes": 1454
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6aadae0023c4863ffa23476550887cc0b2d5c86575bc4cf4f4fb62bc575a2939",
+      "bytes": 851
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:seizure_recovery_side_lying_5min_no_spoon_map_papercut_v1@e19065fdb00da150313e",
+    "source_record_sha256": "0d0c7087bf50a5ebeee99461971d18d0935f47d5f2be8a25d0dca6bb6e17efbf",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "baeac4b101c2480ede7c198aff1e98ee51dd91f74c5731cddf4e5444429d4d18",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 665,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6e58fb84ea63bf572d56"
+}

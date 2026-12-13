@@ -1143,6 +1143,154 @@
           "current_asset_ids": [
             "paper:oral_rehydration_salts_iii_sachet_and_spoon_cup_papercut_v1@85aed254bbd43f803fd1"
           ]
+        },
+        {
+          "id": "nasogastric_tube_40deg_feeding_flush",
+          "title": "卧床鼻胃管抬高床头40度半卧位鼻饲与喂食前后温开水脉冲冲管防反流误吸照护立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "nasogastric_tube_40deg_feeding_flush_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "nasogastric_tube_40deg_feeding_flush_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:nasogastric_tube_40deg_feeding_flush_papercut_v1@9d862f74a6eaad2e1286"
+          ],
+          "wave": "N31-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary",
+            "respiratory_allergy",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "indwelling_catheter_below_bladder_bed",
+          "title": "留置导尿管集尿袋稳挂床框低于膀胱水平且悬空不触地防尿液逆流感染床旁立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "indwelling_catheter_below_bladder_bed_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "indwelling_catheter_below_bladder_bed_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:indwelling_catheter_below_bladder_bed_papercut_v1@0c572187a63887f841ca"
+          ],
+          "wave": "N31-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "renal_urology"
+          ]
+        },
+        {
+          "id": "picc_waterproof_sleeve_and_chest_port",
+          "title": "上臂PICC导管透明淋浴防水护套配前胸皮下植入式输液港底座双窗居家维护立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "picc_waterproof_sleeve_and_chest_port_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "picc_waterproof_sleeve_and_chest_port_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:picc_waterproof_sleeve_and_chest_port_papercut_v1@f8ba3a3f666967b40aa1"
+          ],
+          "wave": "N31-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "oncology_screening",
+            "hematology",
+            "cardiovascular"
+          ]
+        },
+        {
+          "id": "closed_suction_drain_bulb_three_color_card",
+          "title": "外科负压引流球捏瘪蓄压状态配暗红转淡粉至清亮淡黄三阶正常转归比色卡立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "closed_suction_drain_bulb_three_color_card_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "closed_suction_drain_bulb_three_color_card_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:closed_suction_drain_bulb_three_color_card_papercut_v1@9fdbe988d6eb6bedc79d"
+          ],
+          "wave": "N31-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "oncology_screening",
+            "gi_hepatobiliary",
+            "obgyn_breast"
+          ]
+        },
+        {
+          "id": "radiation_field_urea_hand_foot_care_card",
+          "title": "放疗照射野画线区温和保湿禁撕胶布护盾与靶向药手足综合征厚涂尿素霜软袜减摩双联卡立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "radiation_field_urea_hand_foot_care_card_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "radiation_field_urea_hand_foot_care_card_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:radiation_field_urea_hand_foot_care_card_papercut_v1@c6d402a8f588e6583bec"
+          ],
+          "wave": "N31-A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "oncology_screening",
+            "dermatology"
+          ]
+        },
+        {
+          "id": "parkinson_freezing_floor_visual_cue_strips",
+          "title": "帕金森病冻结步态居家门框地面高对比亮色跨步引导横条配节拍器声波起步防扑倒组件立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "parkinson_freezing_floor_visual_cue_strips_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "parkinson_freezing_floor_visual_cue_strips_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:parkinson_freezing_floor_visual_cue_strips_papercut_v1@2d716db42c0c3eb9d7c9"
+          ],
+          "wave": "N32-A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "neuro_sleep_mental",
+            "ortho_rheum"
+          ]
+        },
+        {
+          "id": "levothyroxine_4h_calcium_iron_gap_clock",
+          "title": "左甲状腺素晨起空腹白开水吞服与早餐隔半小时、与豆浆牛奶钙铁胃药严隔4小时双环时间盘立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "levothyroxine_4h_calcium_iron_gap_clock_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "levothyroxine_4h_calcium_iron_gap_clock_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:levothyroxine_4h_calcium_iron_gap_clock_papercut_v1@770048d29207b863ae0b"
+          ],
+          "wave": "N32-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "endocrine_metabolic"
+          ]
         }
       ]
     },
@@ -1823,6 +1971,49 @@
           ],
           "current_asset_ids": [
             "paper:transcutaneous_bilirubinometer_and_diaper_growth_board_papercut_v1@1f9249f23940342edeca"
+          ]
+        },
+        {
+          "id": "amh_egg_basket_vs_age_chromosome_card",
+          "title": "AMH篮子鸡蛋剩余库存数量对比年龄决定单颗卵子内在质量配男方精液无创先行双窗评估卡立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "amh_egg_basket_vs_age_chromosome_card_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "amh_egg_basket_vs_age_chromosome_card_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:amh_egg_basket_vs_age_chromosome_card_papercut_v1@d8b6994064af59ce8694"
+          ],
+          "wave": "N33-A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "obgyn_breast",
+            "endocrine_metabolic",
+            "renal_urology"
+          ]
+        },
+        {
+          "id": "tirads_ultrasound_fna_vs_stage_tri_folder",
+          "title": "甲状腺超声TI-RADS纵横比微钙化形态卡、细针穿刺细胞学采样针与癌症分期互不相等三联报告板立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "tirads_ultrasound_fna_vs_stage_tri_folder_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "tirads_ultrasound_fna_vs_stage_tri_folder_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:tirads_ultrasound_fna_vs_stage_tri_folder_papercut_v1@65f1be50d11721d10784"
+          ],
+          "wave": "P8-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "oncology_screening"
           ]
         }
       ]
@@ -5147,6 +5338,197 @@
           "current_asset_ids": [
             "paper:psoriatic_arthritis_nail_and_tb_hbv_biologic_shield_papercut_v1@5e37765f6a03edf445cf"
           ]
+        },
+        {
+          "id": "bone_marrow_nadir_neutropenia_pair",
+          "title": "健康红骨髓三系造血充盈伴中性粒细胞完整免疫护盾基线立体剪纸 / 化疗后第7至14天骨髓抑制波谷期中性粒细胞骤空伴细菌突破粒缺发热急症病理立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "marrow_hematopoiesis_normal_wbc_papercut_v1",
+            "marrow_chemo_nadir_neutropenia_fever_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "marrow_hematopoiesis_normal_wbc_papercut_v1",
+            "marrow_chemo_nadir_neutropenia_fever_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:marrow_hematopoiesis_normal_wbc_papercut_v1@e93e0b46fdeb03a77547",
+            "paper:marrow_chemo_nadir_neutropenia_fever_papercut_v1@0a5299bade4d4adeb431"
+          ],
+          "wave": "N31-A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "oncology_screening",
+            "hematology"
+          ]
+        },
+        {
+          "id": "sacral_stage1_pressure_injury_wedge_pair",
+          "title": "30度斜坡减压枕悬空骶尾骨突伴真皮毛细血管红润通畅防压疮基线立体剪纸 / 骨突直压致真皮缺血I期压疮透明指压不变白红斑伴严禁揉搓微血管破裂病理立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "sacral_30deg_wedge_perfused_skin_papercut_v1",
+            "sacral_90deg_stage1_nonblanchable_erythema_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "sacral_30deg_wedge_perfused_skin_papercut_v1",
+            "sacral_90deg_stage1_nonblanchable_erythema_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:sacral_30deg_wedge_perfused_skin_papercut_v1@9ee3be5ce70d45def43d",
+            "paper:sacral_90deg_stage1_nonblanchable_erythema_papercut_v1@7d8f3c1f0f1690ac2c92"
+          ],
+          "wave": "N31-B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "dermatology",
+            "ortho_rheum",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "post_thyroidectomy_neck_hematoma_pair",
+          "title": "甲状腺术后颈前平坦精细缝合切口伴圆畅气管与四枚甲状旁腺完好基线立体剪纸 / 甲状腺术后24至48小时急性切口下张力性血肿鼓胀压扁气管窒息急症病理立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "neck_post_thyroidectomy_flat_airway_papercut_v1",
+            "neck_acute_hematoma_tracheal_compression_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "neck_post_thyroidectomy_flat_airway_papercut_v1",
+            "neck_acute_hematoma_tracheal_compression_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:neck_post_thyroidectomy_flat_airway_papercut_v1@7bd68807b7abff5dcadc",
+            "paper:neck_acute_hematoma_tracheal_compression_papercut_v1@5bd60947330f89fb1203"
+          ],
+          "wave": "N32-B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "ent_eye_dental"
+          ]
+        },
+        {
+          "id": "ovary_controlled_follicle_vs_severe_ohss_pair",
+          "title": "促排监测期大小适中卵巢卵泡与干爽清亮盆腹腔稳态基线立体剪纸 / 取卵后重度卵巢过度刺激综合征多黄体巨囊肿大伴盆腹腔大量渗出腹水与高凝急症立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "ovary_single_dominant_follicle_calm_papercut_v1",
+            "ovary_severe_ohss_cystic_ascites_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "ovary_single_dominant_follicle_calm_papercut_v1",
+            "ovary_severe_ohss_cystic_ascites_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:ovary_single_dominant_follicle_calm_papercut_v1@bb564dc26cec9543e09d",
+            "paper:ovary_severe_ohss_cystic_ascites_papercut_v1@c90f0ad95c06a51f5cbf"
+          ],
+          "wave": "N33-A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "obgyn_breast",
+            "endocrine_metabolic"
+          ]
+        },
+        {
+          "id": "cornea_smile_lenticule_vs_icl_vault_pair",
+          "title": "角膜基质层做减法：全飞秒微切口透镜取出与保留安全剩余角膜床厚度眼前节纵剖立体剪纸 / 眼内后房做加法：完整保留薄角膜并将超薄可逆ICL晶体精准植入虹膜后天然晶状体前安全拱高剖面立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "cornea_laser_subtraction_smile_lasik_papercut_v1",
+            "posterior_chamber_icl_addition_vault_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "cornea_laser_subtraction_smile_lasik_papercut_v1",
+            "posterior_chamber_icl_addition_vault_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:cornea_laser_subtraction_smile_lasik_papercut_v1@8907bcb659b8ed32f82b",
+            "paper:posterior_chamber_icl_addition_vault_papercut_v1@412b101e79cddebb998c"
+          ],
+          "wave": "N33-B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "ent_eye_dental"
+          ]
+        },
+        {
+          "id": "pulmonary_ggn_vs_part_solid_spiculated_pair",
+          "title": "薄层CT放大窗：半透明薄纱云雾状纯磨玻璃肺结节（pGGN）伴内部血管自然穿行惰性基线立体剪纸 / 薄层CT放大窗：混杂磨玻璃肺结节中央致密实性核心增大伴边缘放射毛刺分叶与胸膜凹陷牵拉高危病理立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "lung_pure_ground_glass_nodule_indolent_papercut_v1",
+            "lung_mixed_part_solid_spiculated_nodule_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "lung_pure_ground_glass_nodule_indolent_papercut_v1",
+            "lung_mixed_part_solid_spiculated_nodule_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:lung_pure_ground_glass_nodule_indolent_papercut_v1@1e9f1d42811538ff144b",
+            "paper:lung_mixed_part_solid_spiculated_nodule_papercut_v1@f8294a1775d4046cf39a"
+          ],
+          "wave": "P8-A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "respiratory_allergy",
+            "oncology_screening"
+          ]
+        },
+        {
+          "id": "coronary_plaque_rupture_vs_stent_scaffold_pair",
+          "title": "冠脉纵剖金属网状支架精准撑开最窄处恢复红润血流并由他汀抗板护盾加固全血管斑块基线立体剪纸 / 急性冠脉综合征薄纤维帽脂质斑块突然破裂诱发血小板纤维蛋白血栓瞬间封死冠脉心梗急症立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "coronary_expanded_mesh_stent_med_shield_papercut_v1",
+            "coronary_plaque_rupture_acute_thrombus_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "coronary_expanded_mesh_stent_med_shield_papercut_v1",
+            "coronary_plaque_rupture_acute_thrombus_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:coronary_expanded_mesh_stent_med_shield_papercut_v1@284aac10fd76d868083e",
+            "paper:coronary_plaque_rupture_acute_thrombus_papercut_v1@b594ff1b957d4024e52e"
+          ],
+          "wave": "P9-A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "cardiovascular"
+          ]
+        },
+        {
+          "id": "cerebral_ischemic_occlusion_vs_hemorrhage_pair",
+          "title": "缺血性脑卒中（脑梗死）：大脑中动脉血栓栓塞致小核心缺血与外围大片待溶栓挽救缺血半暗带冠状立体剪纸 / 出血性脑卒中（脑出血）：深部穿支脑动脉高压破裂喷涌形成脑实质高张力血肿压迫中线移位急症立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "brain_artery_clot_ischemic_penumbra_papercut_v1",
+            "brain_artery_rupture_intracerebral_hematoma_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "brain_artery_clot_ischemic_penumbra_papercut_v1",
+            "brain_artery_rupture_intracerebral_hematoma_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:brain_artery_clot_ischemic_penumbra_papercut_v1@9c5183277ce23532a8c1",
+            "paper:brain_artery_rupture_intracerebral_hematoma_papercut_v1@49adf08bf3acda067a81"
+          ],
+          "wave": "P9-B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "neuro_sleep_mental",
+            "cardiovascular"
+          ]
         }
       ]
     },
@@ -5589,6 +5971,27 @@
           "current_asset_ids": [
             "paper:glp1_pen_delayed_gastric_retention_symbol_papercut_v1@8d5fc852f543ae998d78"
           ]
+        },
+        {
+          "id": "levodopa_amino_acid_carrier_competition_symbol",
+          "title": "左旋多巴药片与高蛋白肉蛋奶氨基酸抢占肠道及血脑屏障同一转运窄门错峰通行机制微件立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "levodopa_amino_acid_carrier_competition_symbol_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "levodopa_amino_acid_carrier_competition_symbol_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:levodopa_amino_acid_carrier_competition_symbol_papercut_v1@e08b571bedb7d7bbe5fb"
+          ],
+          "wave": "N32-A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "neuro_sleep_mental",
+            "primary_nutrition"
+          ]
         }
       ]
     },
@@ -5963,24 +6366,65 @@
           "current_asset_ids": [
             "paper:heatstroke_golden_30min_cold_immersion_ice_pack_map_papercut_v1@e8c4427fe011fa38bb25"
           ]
+        },
+        {
+          "id": "seizure_recovery_side_lying_5min_no_spoon_map",
+          "title": "癫痫发作标准侧卧复原位护头5分钟计时急救图配严禁塞铁勺塞毛巾掐人中强按四肢红叉警示板立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "seizure_recovery_side_lying_5min_no_spoon_map_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "seizure_recovery_side_lying_5min_no_spoon_map_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:seizure_recovery_side_lying_5min_no_spoon_map_papercut_v1@6e58fb84ea63bf572d56"
+          ],
+          "wave": "N32-A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "neuro_sleep_mental"
+          ]
+        },
+        {
+          "id": "stroke_befast_five_signs_and_dysphagia_spoon_map",
+          "title": "脑卒中BE-FAST失衡视物模糊面歪臂垂语含糊五维闪电识别图配出院吞咽筛查增稠流质防呛咳板立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "stroke_befast_five_signs_and_dysphagia_spoon_map_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "stroke_befast_five_signs_and_dysphagia_spoon_map_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:stroke_befast_five_signs_and_dysphagia_spoon_map_papercut_v1@3ff907cfb603db8f3391"
+          ],
+          "wave": "P9-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "neuro_sleep_mental",
+            "cardiovascular"
+          ]
         }
       ]
     }
   },
   "summary": {
-    "total_slots": 276,
-    "covered_slots": 276,
+    "total_slots": 296,
+    "covered_slots": 296,
     "pending_slots": 0,
-    "active_papercut_assets": 350,
+    "active_papercut_assets": 378,
     "by_group": {
       "care_props": {
-        "total_slots": 53,
-        "covered_slots": 53,
+        "total_slots": 60,
+        "covered_slots": 60,
         "pending_slots": 0
       },
       "monitoring_devices": {
-        "total_slots": 33,
-        "covered_slots": 33,
+        "total_slots": 35,
+        "covered_slots": 35,
         "pending_slots": 0
       },
       "lifestyle_and_documents": {
@@ -5994,18 +6438,18 @@
         "pending_slots": 0
       },
       "paired_organ_pathology": {
-        "total_slots": 110,
-        "covered_slots": 110,
+        "total_slots": 118,
+        "covered_slots": 118,
         "pending_slots": 0
       },
       "mechanism_micro_symbols": {
-        "total_slots": 20,
-        "covered_slots": 20,
+        "total_slots": 21,
+        "covered_slots": 21,
         "pending_slots": 0
       },
       "triage_and_emergency_maps": {
-        "total_slots": 17,
-        "covered_slots": 17,
+        "total_slots": 19,
+        "covered_slots": 19,
         "pending_slots": 0
       }
     }

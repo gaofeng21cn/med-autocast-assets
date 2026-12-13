@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lung_mixed_part_solid_spiculated_nodule_papercut_v1",
+  "title": "薄层CT放大窗：混杂磨玻璃肺结节中央致密实性核心增大伴边缘放射毛刺分叶与胸膜凹陷牵拉高危病理立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "respiratory_allergy",
+    "oncology_screening"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "薄层CT放大窗：混杂磨玻璃肺结节中央致密实性核心增大伴边缘放射毛刺分叶与胸膜凹陷牵拉高危病理立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "混杂磨玻璃肺结节实性核心增大",
+      "部分实性结节分叶毛刺与胸膜牵拉",
+      "肺结节随访实性成分加密高危红旗",
+      "血管集束征与放射状毛刺肺结节窗",
+      "需胸外科MDT评估的高危混杂结节",
+      "纯磨玻璃演变为带核实性毛刺对照"
+    ],
+    "pair_group_id": "pulmonary_ggn_vs_part_solid_spiculated_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    48,
+    40,
+    812,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      48,
+      40,
+      812,
+      820
+    ],
+    "transparent_ratio": 0.3726,
+    "opaque_ratio": 0.6231,
+    "translucent_ratio": 0.0039,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P8-A 专科立体剪纸（替换原代用 lung_copd_nodule（慢阻肺肺大疱混合实性孤立球无法表现纯磨玻璃薄纱云雾密度与混杂磨玻璃实性核心毛刺胸膜牵拉的关键CT征象）），用于 00_red_flags_during_followup, 01_ggo_is_not_cancer, 02_why_guidelines_and_sizes_differ, 04_biopsy_mdt_and_multiple_nodules。",
+  "asset": {
+    "asset_id": "lung_mixed_part_solid_spiculated_nodule_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      48,
+      40,
+      812,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "683c5aff4811c3708abc7faf21b3549dda146bc41233bca3016dc249ca3110f4",
+      "bytes": 684438
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "382598f70e99173bb5a3ce070eb149d0ce9305e3a264020b3abc52b5c490fcee",
+      "bytes": 95188
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d26c2dd52bb64371a8a00aed6ffe8efe52995aa96815fcfe368b49240cbc3304",
+      "bytes": 1432
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "bd982cdaf3f3655ef43a20e172e48daa3637e4e08ce310555f80f33775428310",
+      "bytes": 869
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lung_mixed_part_solid_spiculated_nodule_papercut_v1@34b6ea4330230ff3c141",
+    "source_record_sha256": "7c80d39026256a0b360438ed05fd731b8b197e1967a93f27488ff365c482e2b4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b5ad8c792396b0ff8b4ce4e31cf24bfcde431647239d0f8d8320588cd7ee65cd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f8294a1775d4046cf39a"
+}

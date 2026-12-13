@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "nasogastric_tube_40deg_feeding_flush_papercut_v1",
+  "title": "卧床鼻胃管抬高床头40度半卧位鼻饲与喂食前后温开水脉冲冲管防反流误吸照护立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "gi_hepatobiliary",
+    "respiratory_allergy",
+    "primary_nutrition"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "卧床鼻胃管抬高床头40度半卧位鼻饲与喂食前后温开水脉冲冲管防反流误吸照护立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "respiratory_allergy",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "鼻胃管40度半卧位鼻饲防误吸",
+      "居家胃管喂食前后温开水脉冲冲管",
+      "严禁平躺鼻饲防吸入性肺炎床位图",
+      "鼻饲后保持半卧30分钟抗反流姿势",
+      "出院带胃管居家注射器安全推注道具",
+      "鼻胃管固定刻度检查与温水冲管组"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    584
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      596
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      584
+    ],
+    "transparent_ratio": 0.4975,
+    "opaque_ratio": 0.4831,
+    "translucent_ratio": 0.0174,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2717,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N31-B 专科立体剪纸（替换原代用 wedge_pillow + water_cup（15度睡眠垫枕与普通水杯无法展示鼻胃管经鼻入胃路径、40度半卧床头抬高角与灌注注射器脉冲冲管）），用于 03_nasogastric_feeding_angle_and_warm_flush, 00_tube_dislodgement_aspiration_and_urosepsis_flags。",
+  "asset": {
+    "asset_id": "nasogastric_tube_40deg_feeding_flush_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      584
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b06bf367c5d9af2e7c988dd13e5635761e261d3cba355ef5c5a214ce213c75e3",
+      "bytes": 354236
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "21f136d738f210713e3976e18d6c8b24b350a89bb0218ec60833fcdbbd73d946",
+      "bytes": 68359
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "bdb57c4e6cf4c9785f2b71188e0f31712416e8f60b91310254642449694d3b82",
+      "bytes": 1370
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b3b17bd57663f78e6d66a6071966a07f496c96f43165ec8c518fde427012e72f",
+      "bytes": 806
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:nasogastric_tube_40deg_feeding_flush_papercut_v1@0c94f6f92aa53a11aaef",
+    "source_record_sha256": "cc79973fec5abd987fd3aff80a37384a49cd50b0c927a56f8735481f27ddad33",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e738b7b193f87475f72c3392482cfab8112088693fc45489b61b2dd5123b530a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 596,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9d862f74a6eaad2e1286"
+}

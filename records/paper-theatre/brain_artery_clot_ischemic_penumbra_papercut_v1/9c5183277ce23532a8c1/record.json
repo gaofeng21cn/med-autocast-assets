@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "brain_artery_clot_ischemic_penumbra_papercut_v1",
+  "title": "缺血性脑卒中（脑梗死）：大脑中动脉血栓栓塞致小核心缺血与外围大片待溶栓挽救缺血半暗带冠状立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "neuro_sleep_mental",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "缺血性脑卒中（脑梗死）：大脑中动脉血栓栓塞致小核心缺血与外围大片待溶栓挽救缺血半暗带冠状立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "缺血性脑梗塞血管堵死与缺血半暗带",
+      "脑动脉栓塞黄金4.5小时溶栓抢救窗",
+      "占八成脑卒中的脑血管堵塞半暗带图",
+      "头颅CT排除出血后争分夺秒开通血管",
+      "核心梗死区与外围可挽救脑组织对照",
+      "TIA小中风与急性脑梗缺血血管剖面"
+    ],
+    "pair_group_id": "cerebral_ischemic_occlusion_vs_hemorrhage_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    101,
+    820,
+    759
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      101,
+      820,
+      759
+    ],
+    "transparent_ratio": 0.4056,
+    "opaque_ratio": 0.5902,
+    "translucent_ratio": 0.0039,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P9-B 专科立体剪纸（替换原代用 brain_stroke（既有单态脑卒中剪纸未区分80%缺血性脑梗塞半暗带溶栓窗与20%脑血管破裂脑出血血肿禁盲喂阿司匹林的生死分野）），用于 01_episode, 02_episode, 03_episode, 04_episode。",
+  "asset": {
+    "asset_id": "brain_artery_clot_ischemic_penumbra_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      101,
+      820,
+      759
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "33765c1f31f9fec0c127de682fa77fd372469144342f9ef5b61b376eb959dd6b",
+      "bytes": 613184
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "424a322adeee48cdfda6c3efbcffb6653a99e539066385e7e2ed7f75759b6ece",
+      "bytes": 95300
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a9caeb8a683bb4568e4b90c9a9166d50250f6099b40a04956336c3d2529e6528",
+      "bytes": 1837
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9d7330b2cec9698757177a61ffc0f986893536a0efe4bc7b8c29ee87381fee79",
+      "bytes": 788
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:brain_artery_clot_ischemic_penumbra_papercut_v1@490f017bbeaa890ff7cc",
+    "source_record_sha256": "ef0148f8192760861c028d7e3235783b2fb08ec07b896a79f45e71ec454e37a4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b1f3ed725c89f2c565d4c46e60272c10ad64aceb7b40a213dc5ccf5516417cfb",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9c5183277ce23532a8c1"
+}

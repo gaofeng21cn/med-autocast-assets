@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "posterior_chamber_icl_addition_vault_papercut_v1",
+  "title": "眼内后房做加法：完整保留薄角膜并将超薄可逆ICL晶体精准植入虹膜后天然晶状体前安全拱高剖面立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "ent_eye_dental"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "眼内后房做加法：完整保留薄角膜并将超薄可逆ICL晶体精准植入虹膜后天然晶状体前安全拱高剖面立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "ICL晶体植入眼内做加法解剖位置",
+      "虹膜后天然晶状体前可逆ICL拱高",
+      "薄角膜高度近视免削角膜ICL术式",
+      "保留天然晶状体与完整角膜的ICL层",
+      "眼内接触镜后房安全间隙纵剖图",
+      "角膜减法对比眼内ICL加法双态切面"
+    ],
+    "pair_group_id": "cornea_smile_lenticule_vs_icl_vault_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    163,
+    820,
+    697
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      163,
+      820,
+      697
+    ],
+    "transparent_ratio": 0.5301,
+    "opaque_ratio": 0.4662,
+    "translucent_ratio": 0.0034,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N33-B 专科立体剪纸（替换原代用 cataract_vs_iol_card + eyeball_myopia_elongated（老年白内障置换天然晶状体与成人ICL保留天然晶状体的虹膜后植入解剖完全不同）），用于 01_smile_lasik_tprk_vs_icl_four_surgery_anatomy, 02_keratoconus_corneal_thickness_who_cannot_operate, 00_flap_dislocation_infection_and_retinal_detachment。",
+  "asset": {
+    "asset_id": "posterior_chamber_icl_addition_vault_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      163,
+      820,
+      697
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "13a5b06cf1908f754f021f901b3a17e46541cb4ac41bef005fc3d6625b745a0a",
+      "bytes": 476088
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c911119b12a01576e14693e31091bf78a9e6d9f849e36216c39b862eae50592d",
+      "bytes": 78951
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "30ea8d48255e1a99a72932c43dcd149c4201b55b6aa527ad7501fcedad5bc87c",
+      "bytes": 1495
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e3de5a13da3bda14403f502f32193e3b793ae2a67a509929557293860b76a7e6",
+      "bytes": 887
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:posterior_chamber_icl_addition_vault_papercut_v1@c38ee2c01f1eacb435c7",
+    "source_record_sha256": "10d83b7e966b7ebf92e4d1e080b0394f389c6aced689c4c8c38c4ac9e099cc53",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "72aa2eca4836cac92cf78f1e06dd073681f1b5c1daee07959e3d0d8c3cc112b8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "412b101e79cddebb998c"
+}

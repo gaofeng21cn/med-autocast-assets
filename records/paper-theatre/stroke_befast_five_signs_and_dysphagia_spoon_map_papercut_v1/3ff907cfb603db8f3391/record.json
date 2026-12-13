@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "stroke_befast_five_signs_and_dysphagia_spoon_map_papercut_v1",
+  "title": "脑卒中BE-FAST失衡视物模糊面歪臂垂语含糊五维闪电识别图配出院吞咽筛查增稠流质防呛咳板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps",
+    "neuro_sleep_mental",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "脑卒中BE-FAST失衡视物模糊面歪臂垂语含糊五维闪电识别图配出院吞咽筛查增稠流质防呛咳板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "中风BE-FAST五秒急诊识别图标分诊板",
+      "脸歪手垂说话含糊走路偏斜立刻打120图",
+      "卒中出院吞咽安全筛查与增稠勺防误吸卡",
+      "严禁中风院前喂水喂药扎手指放血警示板",
+      "脑卒中黄金时间窗识别与居家防呛咳双联图",
+      "端坐微收下颌小勺喂增稠食物护肺康复板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    522
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      534
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      522
+    ],
+    "transparent_ratio": 0.0709,
+    "opaque_ratio": 0.9291,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P9-B 专科立体剪纸（替换原代用 vertigo_dial + ors_rehydration_sachet_cup（眩晕时长罗盘与腹泻补液盐小勺无法覆盖BE-FAST面瘫单臂下垂五联体征及卒中增稠流质收下颌吞咽动作）），用于 01_episode, 06_episode, 08_episode。",
+  "asset": {
+    "asset_id": "stroke_befast_five_signs_and_dysphagia_spoon_map_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      522
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "765d0eb51f341911d581a081be04a1b5b9eb2e8ce2a88e2f071203916bf3898d",
+      "bytes": 498256
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "de3db5e0145b5c83893a6198b0b2fca3f03e30e73b3464f247e48e091bc24508",
+      "bytes": 79331
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "608fdb1b1231bcbea82bb734f825cce3ad9254cde5dfe9ae24f61f81a063d750",
+      "bytes": 1518
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d165983d5cca601ad8fc845a90ad0054662eb694342ddad9369fbe2bb34bea6e",
+      "bytes": 780
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:stroke_befast_five_signs_and_dysphagia_spoon_map_papercut_v1@295ca8e47f40088e8ba5",
+    "source_record_sha256": "1e2bc7377e3456d8caed5b46c59e4811a4b31c622fc8187525e06aafc74777ae",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "84c712840a8c537d2eb6a2f2662917ce13e9f12c95b4da021b24589f5c374ebe",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 534,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3ff907cfb603db8f3391"
+}

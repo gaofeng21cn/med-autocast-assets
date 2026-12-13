@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "marrow_hematopoiesis_normal_wbc_papercut_v1",
+  "title": "健康红骨髓三系造血充盈伴中性粒细胞完整免疫护盾基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "oncology_screening",
+    "hematology"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "健康红骨髓三系造血充盈伴中性粒细胞完整免疫护盾基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "oncology_screening",
+      "hematology"
+    ],
+    "aliases": [
+      "正常红骨髓造血充盈基线",
+      "中性粒细胞充足免疫防线",
+      "化疗前正常白细胞骨髓腔剖面",
+      "升白针动员骨髓造血稳态",
+      "完整中性粒细胞护盾微血管",
+      "三系血细胞饱满健康骨髓"
+    ],
+    "pair_group_id": "bone_marrow_nadir_neutropenia_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    174,
+    40,
+    685,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      174,
+      40,
+      685,
+      820
+    ],
+    "transparent_ratio": 0.5205,
+    "opaque_ratio": 0.4758,
+    "translucent_ratio": 0.0034,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 465,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N31-A 专科立体剪纸（替换原代用 blood_three（通用微血管三系细胞缺乏骨髓腔造血储备与化疗第7-14天粒缺波谷细菌突破护盾的对比）），用于 00_febrile_neutropenia_and_irae_red_flags, 02_low_wbc_gcsf_bone_pain_and_food_hygiene, 05_chemo_cycle_cbc_temp_log_and_clinic_kit。",
+  "asset": {
+    "asset_id": "marrow_hematopoiesis_normal_wbc_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      174,
+      40,
+      685,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ac03981cfbdd92fbd7af8dbc91e3f49c038500167002abc39bdef60541515140",
+      "bytes": 483560
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3c4cf0cc0aded567bb4d1484327c9df280bec462e54b013b46f7974d83ebafec",
+      "bytes": 77138
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "02479c6dd986236be70e472af7ad19d8ab2504bcfa2594b370e35f9568ac6dfc",
+      "bytes": 1774
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "32e9c6a54277ec69ec4c788423a0f6df1407328d43e12759f3e2139d4dd50dfb",
+      "bytes": 779
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:marrow_hematopoiesis_normal_wbc_papercut_v1@d812c1b080ff23d33e6e",
+    "source_record_sha256": "4f92118e604fbab5d30dfc0d49a15357a6f8c0334c16f0852442e5b3405b8a8c",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "eb38f11279f1c02df6cc6e5dad2b540d7c639916957490599a969ce02f0c54d2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e93e0b46fdeb03a77547"
+}

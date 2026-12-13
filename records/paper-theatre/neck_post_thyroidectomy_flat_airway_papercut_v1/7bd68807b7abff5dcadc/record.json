@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "neck_post_thyroidectomy_flat_airway_papercut_v1",
+  "title": "甲状腺术后颈前平坦精细缝合切口伴圆畅气管与四枚甲状旁腺完好基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "endocrine_metabolic",
+    "ent_eye_dental"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "甲状腺术后颈前平坦精细缝合切口伴圆畅气管与四枚甲状旁腺完好基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "甲状腺术后颈部平坦气道通畅基线",
+      "甲术后正常切口与圆畅气管横纵剖",
+      "甲状旁腺血供完好无血肿压迫",
+      "甲状腺切除术后平稳恢复颈部模型",
+      "术后颈前无肿胀呼吸顺畅基线",
+      "甲状腺手术床位恢复安全气道"
+    ],
+    "pair_group_id": "post_thyroidectomy_neck_hematoma_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    59,
+    40,
+    801,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      59,
+      40,
+      801,
+      820
+    ],
+    "transparent_ratio": 0.3219,
+    "opaque_ratio": 0.6737,
+    "translucent_ratio": 0.004,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 6,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N32-B 专科立体剪纸（替换原代用 thyroid_nodule（术前甲状腺结节无法展示甲术后切口下急性张力性血肿压迫气管窒息与甲状旁腺保护）），用于 00_post_thyroidectomy_hematoma_hypocalcemia_flags, 03_postop_tsh_suppression_recurrence_vs_heart_bone, 05_four_to_six_week_recheck_rule_and_neck_scar_care。",
+  "asset": {
+    "asset_id": "neck_post_thyroidectomy_flat_airway_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      59,
+      40,
+      801,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5c0106ce22766003d08ba603faa50999c0379a8d76bdaef9bc3edaeb0ca9a0d8",
+      "bytes": 644260
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a8c15ccfd9cf506464d75eabecc34bbbd3c51762482373edba83aa740e4249e4",
+      "bytes": 79566
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "740aba0b9f0ff75091c5122f91298f6ed44fde0ea1a547ded779d917abc4b1a8",
+      "bytes": 1790
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "27e4c4e62b11b9aeb63bb62e6e0393c9dfa0c623f2d68737e44111c9627808c1",
+      "bytes": 824
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:neck_post_thyroidectomy_flat_airway_papercut_v1@88ae293f8f61c0ae8c54",
+    "source_record_sha256": "65269ac0a8a47ac70658563f14030b9f5f6a615d8fa793f288d9cfb562679e56",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "48a84b16c0decc6775702718711a773dbea6fa3205b675dea0ace83e3627fca3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7bd68807b7abff5dcadc"
+}

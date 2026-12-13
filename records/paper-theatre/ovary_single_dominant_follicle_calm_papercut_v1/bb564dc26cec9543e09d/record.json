@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ovary_single_dominant_follicle_calm_papercut_v1",
+  "title": "促排监测期大小适中卵巢卵泡与干爽清亮盆腹腔稳态基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "obgyn_breast",
+    "endocrine_metabolic"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "促排监测期大小适中卵巢卵泡与干爽清亮盆腹腔稳态基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "正常大小卵巢与干爽盆腹腔基线",
+      "温和促排安全卵泡发育剖面",
+      "取卵后无腹水卵巢平稳恢复图",
+      "生殖科正常子宫卵巢与清亮腹膜腔",
+      "血管通透性正常无渗漏卵巢基线",
+      "健康卵泡发育盆腔稳态剪纸"
+    ],
+    "pair_group_id": "ovary_controlled_follicle_vs_severe_ohss_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    90,
+    820,
+    770
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      90,
+      820,
+      770
+    ],
+    "transparent_ratio": 0.3944,
+    "opaque_ratio": 0.6016,
+    "translucent_ratio": 0.0038,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N33-A 专科立体剪纸（替换原代用 uterus_pcos（多囊卵巢串珠微囊无法体现促排取卵后卵巢巨囊肿大伴毛细血管渗漏腹水与血液浓缩血栓的重度OHSS急症）），用于 00_severe_ohss_ascites_and_heterotopic_pregnancy_flags, 03_iui_vs_ivf_gen_1_2_3_not_smarter_tier。",
+  "asset": {
+    "asset_id": "ovary_single_dominant_follicle_calm_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      90,
+      820,
+      770
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1290981c18ebcae5452fed80ade27210c62c0150538541b62da1c36c3f6e016b",
+      "bytes": 648030
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c84643ec2e35a30edf7eb4a6be128be5872c50f8fa896bcbe53239728b68f450",
+      "bytes": 95520
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f2405d162dd2f81b7a74667b75f26ada09c2cd8206e9b2c747b6f3a2a95c09fa",
+      "bytes": 1751
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3a054bba7f045070e0a3dfe388a741d84e1a5c6fca2390f33a97c1f8436060ed",
+      "bytes": 770
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ovary_single_dominant_follicle_calm_papercut_v1@b15f73af1a388dc7b3ae",
+    "source_record_sha256": "e6f3bf4b5c6c899bfd704e987383372f794142008f5b2e6285d0099795296bbf",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "20e9997bc663b3ad4c7167339c6d7861a5c303fb5a3084043183e8a2c2cb1037",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "bb564dc26cec9543e09d"
+}

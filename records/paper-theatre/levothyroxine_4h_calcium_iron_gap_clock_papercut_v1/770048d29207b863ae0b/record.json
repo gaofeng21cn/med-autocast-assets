@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "levothyroxine_4h_calcium_iron_gap_clock_papercut_v1",
+  "title": "左甲状腺素晨起空腹白开水吞服与早餐隔半小时、与豆浆牛奶钙铁胃药严隔4小时双环时间盘立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "endocrine_metabolic"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "左甲状腺素晨起空腹白开水吞服与早餐隔半小时、与豆浆牛奶钙铁胃药严隔4小时双环时间盘立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "优甲乐晨起空腹白水与钙铁豆奶隔4小时盘",
+      "左甲状腺素防食物药物抢吸收时间转盘",
+      "早起吞药隔半小时吃早饭双扇区时钟",
+      "豆浆牛奶钙片铁剂间隔四小时服药规矩",
+      "甲减终身稳态服药黄金时间轴圆盘",
+      "甲状腺激素片空腹吸收避干扰图板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    842,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      854,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      842,
+      844
+    ],
+    "transparent_ratio": 0.2611,
+    "opaque_ratio": 0.7339,
+    "translucent_ratio": 0.0045,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1671,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N32-B 专科立体剪纸（替换原代用 sleep_clock + pill_box（睡眠闹钟加普通药盒无法直观划出空腹清水30分钟早餐区与豆奶钙片铁剂4小时隔离扇区）），用于 02_levothyroxine_fasting_water_4h_calcium_iron_gap, 01_clinical_vs_subclinical_hypothyroidism_pregnancy, 05_four_to_six_week_recheck_rule_and_neck_scar_care。",
+  "asset": {
+    "asset_id": "levothyroxine_4h_calcium_iron_gap_clock_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      842,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9217fcf40e5039423e0259bce59b5c610688a5e490e5387c376dbad1f4096c5c",
+      "bytes": 754846
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bac457450b1245e20cae5d159b3165482a1c796bf6749c43f58884a40ce6f5ff",
+      "bytes": 77172
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5d1274c133ef05feb318e589a0507219f9851050254790326fdda89ea40452fb",
+      "bytes": 1491
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e1b20dfb2ac600fed1644af393890119fb0f1f57daf63af78688e1ff2bbad919",
+      "bytes": 865
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:levothyroxine_4h_calcium_iron_gap_clock_papercut_v1@0d47e09ea43f62711ed6",
+    "source_record_sha256": "180d241a44138a85d3c0c4f3fe17168530476162a8619544ffc60fcd695d2cc1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fd23b398fb075e3e81d6faf998089d60ccda516cef494c477a7f6e436c4c171c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 854,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "770048d29207b863ae0b"
+}

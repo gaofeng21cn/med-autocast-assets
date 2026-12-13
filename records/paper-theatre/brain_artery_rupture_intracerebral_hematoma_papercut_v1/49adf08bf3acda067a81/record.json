@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "brain_artery_rupture_intracerebral_hematoma_papercut_v1",
+  "title": "出血性脑卒中（脑出血）：深部穿支脑动脉高压破裂喷涌形成脑实质高张力血肿压迫中线移位急症立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "neuro_sleep_mental",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "出血性脑卒中（脑出血）：深部穿支脑动脉高压破裂喷涌形成脑实质高张力血肿压迫中线移位急症立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "脑出血深部血管破裂实质血肿压迫",
+      "脑梗堵血管对比脑出血爆血管双态图",
+      "未做CT前严禁院前乱喂阿司匹林警示",
+      "高血压脑出血血肿占位与中线移位",
+      "占两成脑卒中的脑血管破裂急症剖面",
+      "急诊平扫CT一秒区分脑梗与脑出血"
+    ],
+    "pair_group_id": "cerebral_ischemic_occlusion_vs_hemorrhage_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    101,
+    820,
+    759
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      101,
+      820,
+      759
+    ],
+    "transparent_ratio": 0.4056,
+    "opaque_ratio": 0.5902,
+    "translucent_ratio": 0.0039,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P9-B 专科立体剪纸（替换原代用 brain_stroke（既有单态脑卒中剪纸未区分80%缺血性脑梗塞半暗带溶栓窗与20%脑血管破裂脑出血血肿禁盲喂阿司匹林的生死分野）），用于 01_episode, 02_episode, 03_episode, 04_episode。",
+  "asset": {
+    "asset_id": "brain_artery_rupture_intracerebral_hematoma_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      101,
+      820,
+      759
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "dab4454ebdcba4c667ccabf9ce37dd9b815c73c593448bd89de144b3c6b3356a",
+      "bytes": 624778
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b81c56a791de0cba40efb4787b65f81ddc4a4b7e3f4790c9f6cf4ef8f59c435a",
+      "bytes": 94320
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c62f3c8cee5edbd0a4e3616615da5324206a5fe8c5004b0df10942def02a0868",
+      "bytes": 1438
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d987129174591ba74d9c588c3480cfb3c56f73b26d45b4d052392aeed84720c5",
+      "bytes": 785
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:brain_artery_rupture_intracerebral_hematoma_papercut_v1@b698de795e8602cd6d73",
+    "source_record_sha256": "8214a2780c54b29470242b3d9e57572393bb9b03740d06bd232537808cec7150",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e22eafb630c4b1cee0d00654e83b6a070e2ddc8ff2de3466be2174a52ff6eaaf",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "49adf08bf3acda067a81"
+}

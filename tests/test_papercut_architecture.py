@@ -24,10 +24,10 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         cov_doc = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))
         coverage = cov_doc['summary']
-        self.assertEqual(coverage['total_slots'], 276)
-        self.assertEqual(coverage['covered_slots'], 276)
+        self.assertEqual(coverage['total_slots'], 296)
+        self.assertEqual(coverage['covered_slots'], 296)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 350)
+        self.assertEqual(coverage['active_papercut_assets'], 378)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
 
@@ -75,6 +75,29 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         self.assertIn('newborn_golden_vs_acholic_pale_clay_stool_card_papercut_v1', {r['source_id'] for r in query(ROOT, text='胆道闭锁白陶土大便', style='papercut_theatre')})
         self.assertIn('nb_uvb_311nm_follicular_melanocyte_repigmentation_papercut_v1', {r['source_id'] for r in query(ROOT, text='311nm窄谱UVB光疗', style='papercut_theatre')})
         self.assertIn('hape_altitude_pulmonary_edema_pink_froth_alveolus_papercut_v1', {r['source_id'] for r in query(ROOT, text='高原肺水肿', style='papercut_theatre')})
+
+        self.assertIn('marrow_chemo_nadir_neutropenia_fever_papercut_v1', {r['source_id'] for r in query(ROOT, text='粒缺', style='papercut_theatre')})
+        self.assertIn('nasogastric_tube_40deg_feeding_flush_papercut_v1', {r['source_id'] for r in query(ROOT, text='鼻胃管40度半卧位', style='papercut_theatre')})
+        self.assertIn('indwelling_catheter_below_bladder_bed_papercut_v1', {r['source_id'] for r in query(ROOT, text='集尿袋低于膀胱', style='papercut_theatre')})
+        self.assertIn('levothyroxine_4h_calcium_iron_gap_clock_papercut_v1', {r['source_id'] for r in query(ROOT, text='优甲乐', style='papercut_theatre')})
+        self.assertIn('lung_pure_ground_glass_nodule_indolent_papercut_v1', {r['source_id'] for r in query(ROOT, text='纯磨玻璃肺结节', style='papercut_theatre')})
+        self.assertIn('coronary_expanded_mesh_stent_med_shield_papercut_v1', {r['source_id'] for r in query(ROOT, text='冠脉支架', style='papercut_theatre')})
+
+        for v014_pg in (
+            'bone_marrow_nadir_neutropenia_pair',
+            'sacral_stage1_pressure_injury_wedge_pair',
+            'post_thyroidectomy_neck_hematoma_pair',
+            'ovary_controlled_follicle_vs_severe_ohss_pair',
+            'cornea_smile_lenticule_vs_icl_vault_pair',
+            'pulmonary_ggn_vs_part_solid_spiculated_pair',
+            'coronary_plaque_rupture_vs_stent_scaffold_pair',
+            'cerebral_ischemic_occlusion_vs_hemorrhage_pair',
+        ):
+            pg_rows = query(ROOT, pair_group=v014_pg)
+            self.assertEqual([r['discovery']['state_role'] for r in pg_rows], ['normal', 'pathology'])
+            for member in pg_rows:
+                rec = json.loads((ROOT / member['portable_record']).read_text(encoding='utf-8'))
+                self.assertEqual(rec['alpha_measurement']['image_size'], [860, 860])
 
         for n29_n30_pg in (
             'stomach_empty_fasted_vs_full_regurgitation_pair',
@@ -210,7 +233,7 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         taxonomy = json.loads((ROOT / "collections/taxonomy.json").read_text(encoding="utf-8"))
         valid_categories = {c["id"] for c in taxonomy["categories"]}
         self.assertEqual(len(valid_categories), 17)
-        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 19)
+        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 20)
         self.assertCountEqual(
             [row['source_id'] for row in query(ROOT, category='triage_maps')],
             [
@@ -231,6 +254,8 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
                 'somatization_brain_visceral_pain_amplifier_map_papercut_v1',
                 'preop_fasting_8642_four_tier_clock_dial_papercut_v1',
                 'heatstroke_golden_30min_cold_immersion_ice_pack_map_papercut_v1',
+                'seizure_recovery_side_lying_5min_no_spoon_map_papercut_v1',
+                'stroke_befast_five_signs_and_dysphagia_spoon_map_papercut_v1',
             ],
         )
         self.assertEqual(len(taxonomy["medical_systems"]), 14)

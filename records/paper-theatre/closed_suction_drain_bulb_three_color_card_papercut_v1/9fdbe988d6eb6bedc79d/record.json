@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "closed_suction_drain_bulb_three_color_card_papercut_v1",
+  "title": "外科负压引流球捏瘪蓄压状态配暗红转淡粉至清亮淡黄三阶正常转归比色卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "oncology_screening",
+    "gi_hepatobiliary",
+    "obgyn_breast"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "外科负压引流球捏瘪蓄压状态配暗红转淡粉至清亮淡黄三阶正常转归比色卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "gi_hepatobiliary",
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "外科负压引流球捏瘪保持吸力操作",
+      "术后引流液红转粉转淡黄三色比色卡",
+      "JP手雷球排空记量再捏扁扣塞规范",
+      "出院带引流管居家观察鲜血脓液红旗",
+      "乳腺甲状腺胃肠术后负压引流球道具",
+      "闭合式负压吸引球与三阶颜色转归板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    629
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      641
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      629
+    ],
+    "transparent_ratio": 0.0636,
+    "opaque_ratio": 0.9364,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N31-B 专科立体剪纸（替换原代用 urine_specimen_cup（普通留尿杯无法体现椭球形手捏负压引流球凹陷蓄压造型与术后三色浆液转归）），用于 05_surgical_drain_bulb_suction_color_log_and_kit, 00_tube_dislodgement_aspiration_and_urosepsis_flags。",
+  "asset": {
+    "asset_id": "closed_suction_drain_bulb_three_color_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      629
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a471c1d25e9a8ff7f1b9ad1313054da0a40dca2176ebb58ed8da5f38c5427efa",
+      "bytes": 588626
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "cc3a31509a416a200841df7785c2725ff4c367cb573a4496d5b7a90bfee85100",
+      "bytes": 69395
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ecf4020fcc9df618c49a7c910a3f6299ef983d6027027446e8e97466d042a615",
+      "bytes": 1731
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3a5867acc958ae74d7069440bd0023e9d5ca67ad0ee96298b752ad76651b1d9a",
+      "bytes": 772
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:closed_suction_drain_bulb_three_color_card_papercut_v1@a9aaff0548ef31d85013",
+    "source_record_sha256": "4415563988ab1fbc449f3aef865d9e0e94e04473a002f67cce173358b62aa6fb",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "55fda48f04e4163c7eac7c7fc90ba632b952714b522ab990a66dcbd2b70864a4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 641,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9fdbe988d6eb6bedc79d"
+}

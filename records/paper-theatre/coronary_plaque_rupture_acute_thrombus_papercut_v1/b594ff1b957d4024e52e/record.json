@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "coronary_plaque_rupture_acute_thrombus_papercut_v1",
+  "title": "急性冠脉综合征薄纤维帽脂质斑块突然破裂诱发血小板纤维蛋白血栓瞬间封死冠脉心梗急症立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "急性冠脉综合征薄纤维帽脂质斑块突然破裂诱发血小板纤维蛋白血栓瞬间封死冠脉心梗急症立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "急性心梗冠脉斑块破裂血栓堵死",
+      "薄皮软斑块裂开瞬间凝血封堵血管",
+      "急性冠脉综合征ACS与稳定心绞痛区别",
+      "冠脉管腔急性闭塞心肌缺血坏死红旗",
+      "停他汀或抗板致斑块破裂急性血栓",
+      "静息剧烈胸痛冠脉急性血栓阻塞剖面"
+    ],
+    "pair_group_id": "coronary_plaque_rupture_vs_stent_scaffold_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    192,
+    820,
+    667
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      192,
+      820,
+      667
+    ],
+    "transparent_ratio": 0.6122,
+    "opaque_ratio": 0.3841,
+    "translucent_ratio": 0.0032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P9-A 专科立体剪纸（替换原代用 artery_plaque + heart_coronary_ischemia（静态横截面缺冠脉纵剖下薄帽斑块破裂急性血栓堵死对比金属支架撑开局部狭窄但远端仍需他汀护航的直观对比）），用于 01_episode, 03_episode, 04_episode, 05_episode。",
+  "asset": {
+    "asset_id": "coronary_plaque_rupture_acute_thrombus_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      192,
+      820,
+      667
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "744933d74e1722fca840def050277324d2e7473873753f10a6e834c45ef02f30",
+      "bytes": 457366
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6599d1d9cbd2a77c51f9c1c30f53ff670218f2c56e0fde97c6d2938b075a3989",
+      "bytes": 75684
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1612e07f00402fe74f8263a7ac09e7dd32cad1c2b8d78e53f2758ec790751986",
+      "bytes": 1481
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b6f154be22fb9193a2e16828fed21e864a2653fe05ef5f323b493ba394e78527",
+      "bytes": 803
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:coronary_plaque_rupture_acute_thrombus_papercut_v1@3ab398e66a43715bcb72",
+    "source_record_sha256": "1e62f500e51011de2fd6c7228a06ff3112bb835b1fedba2025c6cd8d3a754b3a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b70b7f9f5689a8ecf33d64f192118973b79baa4d3bb675257801818049c97a0f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b594ff1b957d4024e52e"
+}

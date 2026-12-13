@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cornea_laser_subtraction_smile_lasik_papercut_v1",
+  "title": "角膜基质层做减法：全飞秒微切口透镜取出与保留安全剩余角膜床厚度眼前节纵剖立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "ent_eye_dental"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "角膜基质层做减法：全飞秒微切口透镜取出与保留安全剩余角膜床厚度眼前节纵剖立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "角膜激光近视手术做减法剖面",
+      "全飞秒SMILE微切口基质透镜取出",
+      "半飞秒与全飞秒角膜安全剩余厚度",
+      "保留天然晶状体的角膜屈光消融层",
+      "近视激光切削角膜曲率重塑图",
+      "角膜厚度充足激光摘镜解剖基线"
+    ],
+    "pair_group_id": "cornea_smile_lenticule_vs_icl_vault_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    163,
+    820,
+    697
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      163,
+      820,
+      697
+    ],
+    "transparent_ratio": 0.5301,
+    "opaque_ratio": 0.4662,
+    "translucent_ratio": 0.0034,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N33-B 专科立体剪纸（替换原代用 cataract_vs_iol_card + eyeball_myopia_elongated（老年白内障置换天然晶状体与成人ICL保留天然晶状体的虹膜后植入解剖完全不同）），用于 01_smile_lasik_tprk_vs_icl_four_surgery_anatomy, 02_keratoconus_corneal_thickness_who_cannot_operate, 00_flap_dislocation_infection_and_retinal_detachment。",
+  "asset": {
+    "asset_id": "cornea_laser_subtraction_smile_lasik_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      163,
+      820,
+      697
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0efc423bca127ae76bda39fd5f655f1dac65fe7a006da51b2d64721453a896a2",
+      "bytes": 487102
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bb1928c6273640a33bbb38c80f76005c5e0c6556617397750c777306895b7e9b",
+      "bytes": 77270
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "779ad08294c3695aec50bbe79608b57af7cfe7b86404c2822de1ba380adc3868",
+      "bytes": 1853
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "00e130e914f161046e88f599c68e0fb5cc7687f671b28be9aa88cefdd40e5ddb",
+      "bytes": 866
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cornea_laser_subtraction_smile_lasik_papercut_v1@fb91a3bcc1201b4f8b27",
+    "source_record_sha256": "4a65605d475b89f60a7a8c48cfa31ea20c9bcf009c443ec7b4c3f93718719cfa",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c0a530dd25ae52a71b63611a9fa0e2a318681b07d537170736ba23b9b12f5b48",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8907bcb659b8ed32f82b"
+}
