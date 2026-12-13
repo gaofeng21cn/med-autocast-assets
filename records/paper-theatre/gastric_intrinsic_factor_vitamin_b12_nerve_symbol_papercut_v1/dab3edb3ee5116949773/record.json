@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gastric_intrinsic_factor_vitamin_b12_nerve_symbol_papercut_v1",
+  "title": "胃壁细胞内因子牵手护送维生素B12合成红细胞与周围神经髓鞘（切胃后内因子缺失需终身监测补充）机制微件立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism",
+    "gi_hepatobiliary",
+    "hematology",
+    "neuro_sleep_mental"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "胃壁细胞内因子牵手护送维生素B12合成红细胞与周围神经髓鞘（切胃后内因子缺失需终身监测补充）机制微件立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "hematology",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "胃内因子护送维生素B12吸收护神经造血微件",
+      "全胃或大部切胃后失去内因子致B12缺乏贫血麻木",
+      "术后3到5年耗尽肝内B12库存手脚针刺麻木机制",
+      "胃切除术后终身盯紧维生素B12铁剂与钙吸收卡",
+      "内因子小船搭载B12保护神经髓鞘与红细胞图",
+      "切胃后口服普通维B12难吸收需注射或高剂量补充"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    798
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      810
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      798
+    ],
+    "transparent_ratio": 0.2086,
+    "opaque_ratio": 0.7858,
+    "translucent_ratio": 0.0052,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 64,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N34-A 专科立体剪纸（替换原代用 micro_iron_hemoglobin + nerve_myelin（单纯二价铁环与神经剥脱缺胃壁“内因子护送载体”这一连接胃手术与数年后神经贫血的核心钥匙）），用于 04_post_gastrectomy_b12_iron_calcium_lifelong_watch。",
+  "asset": {
+    "asset_id": "gastric_intrinsic_factor_vitamin_b12_nerve_symbol_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      798
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0639bb80e3ae128237824409846256a6acd9425b0b7c3d8be73711e084a2a307",
+      "bytes": 839384
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "940ff326efe5dd9f26eaab4347ebf3afd6a527bae7b36eccbf8643a5451117b4",
+      "bytes": 99026
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5acfcc8ab8cf7636a3014043d84a1f5e8c52d39c9df3bc93c3375adedeb23822",
+      "bytes": 1446
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "976d9b9b196c1cd9351b1d4a8ac50390088ba687cc3de05d22b819ea50b6933e",
+      "bytes": 812
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gastric_intrinsic_factor_vitamin_b12_nerve_symbol_papercut_v1@dd3e7a221330eadee171",
+    "source_record_sha256": "84cbc78051dafb16b2b3a1ff260ca3ac1f25db0f5215f11c4498223e671a46f2",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "dfdf8f571d120a282cd287325d895a1a8229e6d60754316c4a1932151b67d641",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 810,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "dab3edb3ee5116949773"
+}

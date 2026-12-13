@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "esophagogastric_les_crural_pinch_closed_papercut_v1",
+  "title": "食管胃交界处食管下括约肌（LES）与膈肌脚协同夹紧形成高压单向抗反流阀门屏障基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "gi_hepatobiliary"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "食管胃交界处食管下括约肌（LES）与膈肌脚协同夹紧形成高压单向抗反流阀门屏障基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "食管下括约肌与膈肌脚双重夹紧抗反流屏障",
+      "贲门单向阀门严密闭合锁住胃酸生理基线",
+      "健康食管胃交界角His锐角防倒灌剖面",
+      "食管下段粉红光滑黏膜零酸蚀稳态切面",
+      "抗反流物理门锁完好胃液安居胃腔基线",
+      "胃食管交界双肌环高压闭合解剖特写"
+    ],
+    "pair_group_id": "les_diaphragm_closed_barrier_vs_gerd_reflux_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    124,
+    40,
+    736,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      124,
+      40,
+      736,
+      820
+    ],
+    "transparent_ratio": 0.3739,
+    "opaque_ratio": 0.6222,
+    "translucent_ratio": 0.0037,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P10-B 专科立体剪纸（替换原代用 stomach_reflux（一代宏观胃轮廓未拆解食管下括约肌LES与膈肌脚“双重夹紧防反流阀门”对比阀门松弛裂孔上移导致不是胃酸过多而是关门不严的ACG核心机制）），用于 e00_alarm_features_need_assessment, 01_symptoms_and_barrier, 03_tests_answer_different_questions, 06_lifestyle_without_extreme_restriction, 07_surgery_needs_objective_evidence。",
+  "asset": {
+    "asset_id": "esophagogastric_les_crural_pinch_closed_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      124,
+      40,
+      736,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fefbedbcb7d6e346991da637c43ea9206a9da69b4a356e5df057da65dd1880e7",
+      "bytes": 640352
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b600b4e8ed8b5b4e27afe910f8fedac538eb6dd9789d3828e25eda9cb8108d80",
+      "bytes": 73007
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "56328ce73aa15152d3d01d69b5c3872efe4c9ea95da8e290d0480224e85ea3d0",
+      "bytes": 1893
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "1c7da93a2d6edf63dc03d611b98f7feccd80affa722f7c510cd902084a61a27a",
+      "bytes": 941
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:esophagogastric_les_crural_pinch_closed_papercut_v1@1ee4c0d9938d7ec242a6",
+    "source_record_sha256": "51703bb527aa0128d2dd6d7804b85384ce15b1e2fc38d35196a9202ae6aebb9a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "84615817012d2c3f6cf77b4ccdf215f60a46b1f3ba0297915fea9b0f97e9af28",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fee7d6aeb9857678b41d"
+}

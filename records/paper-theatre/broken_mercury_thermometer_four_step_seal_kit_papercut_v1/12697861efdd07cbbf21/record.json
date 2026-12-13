@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "broken_mercury_thermometer_four_step_seal_kit_papercut_v1",
+  "title": "水银体温计打碎标准四步除汞包：开窗通风、硬纸片胶带聚拢银珠、装入水封密闭瓶及严禁吸尘器吹扫加热挥发立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "respiratory_allergy",
+    "pediatrics",
+    "primary_nutrition"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "水银体温计打碎标准四步除汞包：开窗通风、硬纸片胶带聚拢银珠、装入水封密闭瓶及严禁吸尘器吹扫加热挥发立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "pediatrics",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "水银体温计摔碎硬纸片收集加清水密封瓶四步包",
+      "严禁用吸尘器吸扫把扫吹风机吹水银珠红叉卡",
+      "居家打碎水银计开窗关暖气防汞蒸气中毒指南",
+      "手电筒低角度找反光汞珠胶带粘附水封投递包",
+      "淘汰水银计安全除汞应急处置四象限图板",
+      "防吸入无色剧毒汞蒸气家庭标准清理工具组"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    776
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      788
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      776
+    ],
+    "transparent_ratio": 0.0568,
+    "opaque_ratio": 0.9432,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N34-B 专科立体剪纸（替换原代用 thermometer（完好电子体温计无法演示水银玻璃计打碎后硬纸板聚珠、水封瓶隔绝汞蒸气及禁用吸尘器加热的四步除汞铁律）），用于 04_pulse_oximeter_pi_nail_polish_and_broken_mercury。",
+  "asset": {
+    "asset_id": "broken_mercury_thermometer_four_step_seal_kit_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      776
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "6935ff71881dc7e434159e58414ead45f591b306cf1c24865955823ca3ea7e5e",
+      "bytes": 814914
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "477fcf1ac99c7114de1db72d9768de6bd8fbe6ed959b3a817795cff8213369b7",
+      "bytes": 97691
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "132ec339315336f4a5402a16ad777c14125f0de711da13f448ce41759a5f90cd",
+      "bytes": 1639
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "eef78f194dcdc056c18ab6a00b56ef45066745fd1322f0ae86801d5e62541f46",
+      "bytes": 805
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:broken_mercury_thermometer_four_step_seal_kit_papercut_v1@8759fa75fa7ccb3a73c6",
+    "source_record_sha256": "ce9df6c19c58e6791ab8daa9c0b8b38d15f13b3f9643e7f2df96766a629f6e02",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4268b45687f433913bbfb1a4fc0a434df95902511c2f26768ee0b09caa431e4f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 788,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "12697861efdd07cbbf21"
+}

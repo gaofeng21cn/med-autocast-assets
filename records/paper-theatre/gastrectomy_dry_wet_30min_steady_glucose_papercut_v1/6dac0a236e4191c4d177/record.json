@@ -1,0 +1,156 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gastrectomy_dry_wet_30min_steady_glucose_papercut_v1",
+  "title": "胃切除术后干饭蛋白固体餐与汤水间隔30分钟缓释进入空肠维持血容量血糖平稳基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "gi_hepatobiliary",
+    "primary_nutrition",
+    "oncology_screening"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "胃切除术后干饭蛋白固体餐与汤水间隔30分钟缓释进入空肠维持血容量血糖平稳基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "primary_nutrition",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "胃术后干湿分离少食多餐平稳排空基线",
+      "残胃吻合口固体高蛋白餐缓慢下行剖面",
+      "预防早晚期倾倒综合征干湿分开吃法",
+      "切胃后无幽门把关靠干食控速稳血糖",
+      "胃肠吻合术后舒缓吸收肠壁无水肿基线",
+      "干饭与汤水隔半小时防心慌冷汗解剖图"
+    ],
+    "pair_group_id": "gastrectomy_dry_wet_vs_dumping_syndrome_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    119,
+    40,
+    740,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      119,
+      40,
+      740,
+      820
+    ],
+    "transparent_ratio": 0.4228,
+    "opaque_ratio": 0.5732,
+    "translucent_ratio": 0.0036,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N34-A 专科立体剪纸（替换原代用 stomach_ulcer_perforation（消化性溃疡穿孔无法展示胃大部切除吻合口无幽门闸门时干湿分离平稳排空对比甜汤猛灌诱发倾倒综合征肠腔高渗抽水休克）），用于 02_gastrectomy_dumping_syndrome_dry_wet_separation, 00_anastomotic_leak_fever_bleeding_obstruction_flags, 01_four_stage_postop_diet_broth_malnutrition_myth。",
+  "asset": {
+    "asset_id": "gastrectomy_dry_wet_30min_steady_glucose_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      119,
+      40,
+      740,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e68222ff737016cada0aba2ef1d02154857f5526c227fce3fee26e0ffac88437",
+      "bytes": 622416
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7c9a929eac8d471aa3c7546e4063ebd1a9fb2852b90baca17755cb750c879d16",
+      "bytes": 83861
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3edcb2c2c1bc2856d0d543e484a423f8ffa977c92d04bde369c455c56b44f21b",
+      "bytes": 1848
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0d65fe9e540175336fb56de901ee1d94d28f3a3fbcbf15205cbf5af58c015373",
+      "bytes": 904
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gastrectomy_dry_wet_30min_steady_glucose_papercut_v1@40650ca44c021ff36730",
+    "source_record_sha256": "22db484e5c89538e29a6de3b8311f76bea6e29f677bcf0745cf009c3997cdb93",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "57f9cf63acb2e990260e2b71ad89e85d488f7a3d970beb496651d35afc577d4a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6dac0a236e4191c4d177"
+}

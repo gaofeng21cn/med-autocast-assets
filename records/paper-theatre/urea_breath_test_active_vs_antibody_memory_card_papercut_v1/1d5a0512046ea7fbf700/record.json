@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "urea_breath_test_active_vs_antibody_memory_card_papercut_v1",
+  "title": "幽门螺杆菌碳13或14呼气集气袋停药满4周查现症活菌金标准对比抽血查历史抗体记忆双窗鉴别卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "gi_hepatobiliary"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "幽门螺杆菌碳13或14呼气集气袋停药满4周查现症活菌金标准对比抽血查历史抗体记忆双窗鉴别卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "碳13碳14呼气吹气袋查现症活菌对比抽血查抗体",
+      "根除停抗生素满4周停抑酸药满2周复查吹气卡",
+      "抽血抗体阳性可能是过去感染留下的免疫脚印",
+      "呼气试验数值高低不等于胃黏膜糜烂严重度板",
+      "幽门螺杆菌现症检测与历史抗体双窗口分流卡",
+      "吹气集气袋配粪便抗原对比血清抗体检验板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    694
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      706
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      694
+    ],
+    "transparent_ratio": 0.0602,
+    "opaque_ratio": 0.9398,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P10-A 专科立体剪纸（替换原代用 spirometer + antibody_shield（肺功能咬嘴仪并非碳13集气铝箔袋，缺乏现症呼气活菌检测与抽血历史抗体记忆的双窗口直观对照）），用于 02_tests_have_different_jobs, 03_number_is_not_severity, 06_confirm_eradication, 08_family_testing_without_blame。",
+  "asset": {
+    "asset_id": "urea_breath_test_active_vs_antibody_memory_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      694
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "37372d24e74adc189720a3847f72af72880421b3ae76e544e74ab606ffc148c2",
+      "bytes": 712766
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "cc84cf791f6fcad22b6af04221aa5f6f41e242bcbdae77d249f8d5e1c57db130",
+      "bytes": 93933
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "558d1db2d7d77cc0d217794ead0e873f94d37a8229607c351ba4a6d801d8fee6",
+      "bytes": 1477
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b2c4a2ff5184aec4a459ab3e6c33f3ce3e900d94e87a3be358be8daadd8b5d1d",
+      "bytes": 845
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:urea_breath_test_active_vs_antibody_memory_card_papercut_v1@debc0c962f23f9889886",
+    "source_record_sha256": "80eb2622d43600be92a6a72097958e3834c5c70889ffa0948e5b8b31356f4c83",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "58d89333c110636459f0fe468a97842f6a44a86143de1beff0e2c7615f520faf",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 706,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1d5a0512046ea7fbf700"
+}

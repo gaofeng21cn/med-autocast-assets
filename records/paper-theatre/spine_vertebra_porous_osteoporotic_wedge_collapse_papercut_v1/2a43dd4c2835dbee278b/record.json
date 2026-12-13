@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "spine_vertebra_porous_osteoporotic_wedge_collapse_papercut_v1",
+  "title": "骨质疏松镂空断裂骨小梁致椎体前缘无痛楔形压缩塌陷引发身高变矮超3至4厘米驼背脆性微骨折病理立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "ortho_rheum",
+    "endocrine_metabolic"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "骨质疏松镂空断裂骨小梁致椎体前缘无痛楔形压缩塌陷引发身高变矮超3至4厘米驼背脆性微骨折病理立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "骨质疏松椎体无痛楔形压缩变扁身高变矮病理",
+      "比年轻时变矮超3到4厘米隐匿脊柱脆性骨折",
+      "骨小梁镂空断梁致咳嗽弯腰引发椎体塌陷",
+      "老缩身高驼背不是正常衰老而是椎体压扁红旗",
+      "地舒单抗擅自停药反跳性多发椎体压缩骨折警示",
+      "稀疏断裂骨小梁与楔形塌陷椎体1:1对照图"
+    ],
+    "pair_group_id": "vertebral_trabeculae_dense_vs_wedge_fracture_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    216,
+    40,
+    644,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      216,
+      40,
+      644,
+      820
+    ],
+    "transparent_ratio": 0.5859,
+    "opaque_ratio": 0.4107,
+    "translucent_ratio": 0.0032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P11-B 专科立体剪纸（替换原代用 bone_osteoporosis（纯圆形骨小梁放大镜缺脊柱椎体从方正挺拔因骨小梁断裂发生“无痛楔形压缩变扁导致身高变矮超3-4厘米驼背”的核心临床体征联系）），用于 01_silent_risk, 02_density_in_context, 03_small_fall_big_clue, 06_do_not_stop_alone。",
+  "asset": {
+    "asset_id": "spine_vertebra_porous_osteoporotic_wedge_collapse_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      216,
+      40,
+      644,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "cd80932c3dc93b2c785f795ee08c6753b31b8589c28e308bf7f2b3cbc14f8a4c",
+      "bytes": 412894
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b7b105a6c49d7451343b8e6dec2683acfb7c0d077eed1fb7e8c68f8da3a884ff",
+      "bytes": 65440
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "841f132c3c7a49cb191342f4d14680a0cafac39d0c5c5c00a5b8316d2b6719f7",
+      "bytes": 1483
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6d501ec3e1ba0340dded4403df5b40e64a6ffdc13acd97c5e00feaa46d0ebf1f",
+      "bytes": 857
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:spine_vertebra_porous_osteoporotic_wedge_collapse_papercut_v1@9d31f9ce6e3fce2673c4",
+    "source_record_sha256": "bba1d33dcb5f7133dbcde8aecbeaac99e292468bbdee6742d6a86b2a53a1b60b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1b8a5862c5ef7846f821cd1a607a43dd301b8d815ed46c9a4c37549dc17ab6bf",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2a43dd4c2835dbee278b"
+}

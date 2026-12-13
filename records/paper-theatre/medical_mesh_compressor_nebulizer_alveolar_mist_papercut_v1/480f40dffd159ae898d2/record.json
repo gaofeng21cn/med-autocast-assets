@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "medical_mesh_compressor_nebulizer_alveolar_mist_papercut_v1",
+  "title": "医用压缩或微网雾化器将无菌雾化药液打成3至5微米超细气溶胶直达下呼吸道细支气管基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "respiratory_allergy",
+    "pediatrics"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "医用压缩或微网雾化器将无菌雾化药液打成3至5微米超细气溶胶直达下呼吸道细支气管基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "respiratory_allergy",
+      "pediatrics"
+    ],
+    "aliases": [
+      "医用压缩微网雾化器3到5微米超细入肺药雾",
+      "雾化专用无菌小支药液直达细支气管剖面",
+      "居家正确医用雾化颗粒均匀沉积下气道",
+      "儿童老人哮喘慢阻肺规范医用雾化主机面罩",
+      "雾化后洗脸漱口防激素残留在口周黏膜基线",
+      "正规械字号雾化杯细腻气溶胶顺畅入肺图"
+    ],
+    "pair_group_id": "medical_nebulizer_micron_mist_vs_humidifier_ban_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    57,
+    820,
+    803
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      57,
+      820,
+      803
+    ],
+    "transparent_ratio": 0.3222,
+    "opaque_ratio": 0.6727,
+    "translucent_ratio": 0.0044,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 427,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N34-B 专科立体剪纸（替换原代用 nebulizer（单只雾化面罩缺少3-5微米超细药雾直达下呼吸道对比家用加湿器粗大水雾卡喉加霉菌污染诱发喘憋的1:1防坑对照）），用于 02_home_nebulizer_never_use_humidifier_rinse_face。",
+  "asset": {
+    "asset_id": "medical_mesh_compressor_nebulizer_alveolar_mist_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      57,
+      820,
+      803
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d205bac077e56105de117415d2e53a72ba31bdabd12acd779db4141f067311db",
+      "bytes": 667648
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e51b44b49bca4ec94b04837231ac7f5e6e6a0debb0cb2111d7a3c6092decda48",
+      "bytes": 87855
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7e69365a5e8cce724455a9c7780c325010d0202b1ac29867b22d43e49bc7bccb",
+      "bytes": 1824
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d572d57470f969f3b9bb41b87f781419ac8fa7d80c297407434f5d3a5fe72273",
+      "bytes": 776
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:medical_mesh_compressor_nebulizer_alveolar_mist_papercut_v1@7c790cb7eb93b1ef4291",
+    "source_record_sha256": "317fdfb6ca26663ac85e89487d0c266208a2cdbcbb70ff1f90c58471c990938c",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f874f16bee0871f5888b8fd48f10e5bb5e7f9528508d6e186a261ed7a87305c6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "480f40dffd159ae898d2"
+}

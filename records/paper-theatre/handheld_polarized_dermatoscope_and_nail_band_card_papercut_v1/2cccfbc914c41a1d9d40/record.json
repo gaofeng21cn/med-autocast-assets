@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "handheld_polarized_dermatoscope_and_nail_band_card_papercut_v1",
+  "title": "皮肤科无创偏振光手持皮肤镜透视色素网配指甲细窄平行良性黑线对比宽窄不均染黑甲周皮肤（Hutchinson征）双窗卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "dermatology",
+    "oncology_screening"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "皮肤科无创偏振光手持皮肤镜透视色素网配指甲细窄平行良性黑线对比宽窄不均染黑甲周皮肤（Hutchinson征）双窗卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "手持偏振光皮肤镜无创放大透视黑痣色素网",
+      "指甲纵行黑甲良性均匀细线对比恶性Hutchinson征",
+      "甲黑线突然变宽颜色深浅不一浸润甲沟皮肤红旗",
+      "查黑痣先做无创皮肤镜免盲目挨刀面诊道具",
+      "甲母痣与甲下肢端黑色素瘤双指甲1:1对照板",
+      "皮肤科色素病灶皮肤镜放大视窗与黑甲鉴别卡"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    571
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      583
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      571
+    ],
+    "transparent_ratio": 0.0672,
+    "opaque_ratio": 0.9328,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N35-B 专科立体剪纸（替换原代用 magnifier + toe_straight（普通阅读放大镜与修剪趾甲图无法呈现偏振皮肤镜环形LED探头及恶性黑甲色素溢入甲小皮的Hutchinson征）），用于 01_mole_abcde_rule_and_nail_matrix_nevus_hutchinson, 05_dermoscopy_noninvasive_check_and_skin_surgery_kit, 00_acral_melanoma_bleeding_and_caustic_mole_drop_flags。",
+  "asset": {
+    "asset_id": "handheld_polarized_dermatoscope_and_nail_band_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      571
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b0b3af118e3176fe44465ffd93638b3407ea443cdd7384d21fb7ba2ed734c2c8",
+      "bytes": 539908
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "031cb0f2c1c6b22bc0916732b2aa294e6fdae03e92478cd8dfbaccea40dda053",
+      "bytes": 73570
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5037530b6d1b7774fbd69b3a0baa9cba8484882a0367889ee78b5543e5962e28",
+      "bytes": 1467
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ef78a2e94da0e4f97bbd935058c7cbbc65ca586d4d1a193bbaf1aa7373ef5556",
+      "bytes": 921
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:handheld_polarized_dermatoscope_and_nail_band_card_papercut_v1@5a9f21740433540278cb",
+    "source_record_sha256": "113884a161894fb2b9976f57356ea0ec8fc364f6490fb894ab438468c07ef676",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9a959ff4ff5671e75e232dd33281b68d20037133d668cb4159a7ed25122842ef",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 583,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2cccfbc914c41a1d9d40"
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "kawasaki_five_signs_coronary_10day_ivig_map_papercut_v1",
+  "title": "儿童川崎病高烧满5天双眼充血无脓、草莓舌红唇、皮疹、手足硬肿五联征与黄金10天丙种球蛋白护冠脉防动脉瘤分诊图立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps",
+    "pediatrics",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "儿童川崎病高烧满5天双眼充血无脓、草莓舌红唇、皮疹、手足硬肿五联征与黄金10天丙种球蛋白护冠脉防动脉瘤分诊图立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "儿童发烧满5天抗生素无效警惕川崎病五联征图",
+      "红眼无脓草莓舌干裂唇皮疹手足硬肿急诊识别板",
+      "川崎病发病黄金10天输丙球预防冠状动脉瘤图",
+      "莫把川崎病当普通上火感冒耽误心脏冠脉保护",
+      "儿科黏膜皮肤淋巴结综合征五大体征与心脏彩超卡",
+      "退烧后指尖膜状脱皮与定期儿心科随访警示图"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    844,
+    833
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      845
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      844,
+      833
+    ],
+    "transparent_ratio": 0.2883,
+    "opaque_ratio": 0.7064,
+    "translucent_ratio": 0.0047,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1651,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N35-A 专科立体剪纸（替换原代用 thermometer + heart_coronary_ischemia（成人冠脉粥样硬化狭窄与儿童川崎病免疫性血管炎冠脉瘤扩张病理相反，且缺红眼草莓舌手足硬肿五联征）），用于 00_kawasaki_5day_fever_and_hsp_intussusception_flags, 05_home_behavior_videos_and_pediatric_followup_kit。",
+  "asset": {
+    "asset_id": "kawasaki_five_signs_coronary_10day_ivig_map_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      844,
+      833
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "bbd405360a602e2760df60ffb3c79734cc59a95e4dddc0a0318183bb4cf7dbce",
+      "bytes": 762832
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b7ba65808435f41351a5ba10e5626307e036944ef8c63be2502f540d3bbfdfe5",
+      "bytes": 95399
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "63cb26acfb91c8848ab2f45eb9a1078d2e18d9c9c9dd5435c86bf2ce60599b63",
+      "bytes": 1504
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4694ba621aaec0e1c18f0db5751cf67bc272fb8fe936f7bc5268d370c450b5c7",
+      "bytes": 887
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:kawasaki_five_signs_coronary_10day_ivig_map_papercut_v1@ec581071bbdb280cc471",
+    "source_record_sha256": "1dc571cd483798845c29be7ab18891247a788601ab8f3e5abedf9c451281800a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2f727aaa570cb6a577e3a1a410f1698a28fe9116d7c8028604e7e90816958e68",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 845,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fbbc0e7a3f096fd081ad"
+}

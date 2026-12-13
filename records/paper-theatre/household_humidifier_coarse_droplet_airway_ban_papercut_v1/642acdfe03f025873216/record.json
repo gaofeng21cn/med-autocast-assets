@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "household_humidifier_coarse_droplet_airway_ban_papercut_v1",
+  "title": "严禁拿普通家用加湿器做雾化：粗大水滴卡死咽喉叠加水箱生物膜霉菌诱发支气管痉挛急症警示立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "respiratory_allergy",
+    "pediatrics"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "严禁拿普通家用加湿器做雾化：粗大水滴卡死咽喉叠加水箱生物膜霉菌诱发支气管痉挛急症警示立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "pediatrics"
+    ],
+    "aliases": [
+      "严禁拿普通家用加湿器灌药水吸雾化红叉板",
+      "加湿器水雾颗粒过大卡在咽喉进不了下气道",
+      "水箱滋生霉菌军团菌吸入诱发加湿器肺炎哮喘",
+      "自来水精油倒加湿器刺激气道痉挛窒息警示",
+      "医用雾化器对比家用环境加湿器本质区别",
+      "错误加湿器熏鼻致儿童老人喘憋加重病理"
+    ],
+    "pair_group_id": "medical_nebulizer_micron_mist_vs_humidifier_ban_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    57,
+    820,
+    803
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      57,
+      820,
+      803
+    ],
+    "transparent_ratio": 0.3222,
+    "opaque_ratio": 0.6727,
+    "translucent_ratio": 0.0044,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 181,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N34-B 专科立体剪纸（替换原代用 nebulizer（单只雾化面罩缺少3-5微米超细药雾直达下呼吸道对比家用加湿器粗大水雾卡喉加霉菌污染诱发喘憋的1:1防坑对照）），用于 02_home_nebulizer_never_use_humidifier_rinse_face。",
+  "asset": {
+    "asset_id": "household_humidifier_coarse_droplet_airway_ban_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      57,
+      820,
+      803
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e3780b89d753c504711d71e9b27cf16baba5d00f1642ae7b0794dbe085ac4f56",
+      "bytes": 693200
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e6ad6b8eb0526f34ce133bb3b757a6d85b1dd34ac769e2a3788dce62e2480354",
+      "bytes": 97791
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8292e67e0385a1a6fddc4f3e20929d358eafd866b7190fe13badf21b05ed0e67",
+      "bytes": 1783
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0b7c8646d96d0607919e846026424d4f0be7acbd3b0b04cab61224f93491e3f8",
+      "bytes": 783
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:household_humidifier_coarse_droplet_airway_ban_papercut_v1@e217661ac61c29746005",
+    "source_record_sha256": "aa321a68ce9c0919d70c299fb9e9785e1bfc36aa5bc05149bcea54d82393d0ae",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b8938be52ebf6dfcbab7092937d51c1a4af3c08a7262e4899381013885b8fc97",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "642acdfe03f025873216"
+}

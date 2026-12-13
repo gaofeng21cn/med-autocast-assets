@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "esophagogastric_les_transient_relax_acid_reflux_papercut_v1",
+  "title": "食管下括约肌松弛伴膈肌裂孔滑脱失守致酸性胃内容物逆流冲刷灼伤食管下段黏膜反流病病理立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "gi_hepatobiliary"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "食管下括约肌松弛伴膈肌裂孔滑脱失守致酸性胃内容物逆流冲刷灼伤食管下段黏膜反流病病理立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "食管下括约肌LES松弛关门不严胃酸逆流病理",
+      "不是胃酸太多而是阀门松开内容物向上反流",
+      "滑动性食管裂孔疝伴反流性食管炎烧心剖面",
+      "平躺饱餐腹压高撑开贲门反酸烧心机制图",
+      "反流物灼伤食管下段糜烂条纹与胸骨后烧灼",
+      "胃食管反流病阀门失守反向冲刷立体特写"
+    ],
+    "pair_group_id": "les_diaphragm_closed_barrier_vs_gerd_reflux_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    124,
+    40,
+    736,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      124,
+      40,
+      736,
+      820
+    ],
+    "transparent_ratio": 0.3739,
+    "opaque_ratio": 0.6222,
+    "translucent_ratio": 0.0037,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P10-B 专科立体剪纸（替换原代用 stomach_reflux（一代宏观胃轮廓未拆解食管下括约肌LES与膈肌脚“双重夹紧防反流阀门”对比阀门松弛裂孔上移导致不是胃酸过多而是关门不严的ACG核心机制）），用于 e00_alarm_features_need_assessment, 01_symptoms_and_barrier, 03_tests_answer_different_questions, 06_lifestyle_without_extreme_restriction, 07_surgery_needs_objective_evidence。",
+  "asset": {
+    "asset_id": "esophagogastric_les_transient_relax_acid_reflux_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      124,
+      40,
+      736,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3f8eef243ae4dddba62b3ecc3d69f70b3dc9a07561484c2496efbd0f9108b155",
+      "bytes": 650820
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9ae285078a490f7c5370f43040a7294c976fe3a40ec19f331a968db216bbb745",
+      "bytes": 77305
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "20dbd1a1c9738f437011dee1d6b180320cd79d4ebaf1d92f46ba88e9bfb85ae1",
+      "bytes": 1500
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "26143b419ef7b325df2101734974aa8d7b63c2717a448c4079097901fcbbb71d",
+      "bytes": 950
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:esophagogastric_les_transient_relax_acid_reflux_papercut_v1@28dd2e656149441f97d2",
+    "source_record_sha256": "3136c6b98aee985db5e9d2d5bcadb19bc8e9819759dc19ac95d22c4c6efe9b28",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "39a1c81c0624ee891aebd2121572dc62a6a8e5d3e3b8cf8ac352640659aa4b63",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f26c35476d5e1337e488"
+}

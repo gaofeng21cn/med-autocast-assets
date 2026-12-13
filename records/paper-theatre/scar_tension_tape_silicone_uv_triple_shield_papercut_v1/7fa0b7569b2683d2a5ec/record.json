@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "scar_tension_tape_silicone_uv_triple_shield_papercut_v1",
+  "title": "拆线掉痂后黄金半年防疤三联护盾：垂直切口拉拢减张胶布、医用硅酮凝胶贴保湿压迫与硬防晒遮阳防色素沉着立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "dermatology",
+    "endocrine_metabolic"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "拆线掉痂后黄金半年防疤三联护盾：垂直切口拉拢减张胶布、医用硅酮凝胶贴保湿压迫与硬防晒遮阳防色素沉着立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "拆线后黄金6个月减张贴加硅酮贴加防晒三联盾",
+      "垂直伤口贴免缝减张胶布抵抗皮肤向两侧拉宽",
+      "硅酮凝胶片锁水软化瘢痕配紫外线遮阳伞护盾",
+      "甲状腺剖腹产外伤术后防增生变宽变黑护理组",
+      "伤口完全闭合脱痂后启动科学防疤三件套",
+      "物理拉住张力加硅酮水合加防晒抗色沉图板"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    723,
+    844
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      735,
+      856
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      723,
+      844
+    ],
+    "transparent_ratio": 0.1791,
+    "opaque_ratio": 0.8149,
+    "translucent_ratio": 0.0055,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1246,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N35-B 专科立体剪纸（替换原代用 scar_strip（既有水胶体与硅酮贴未拆解最关键的“垂直伤口方向拉紧减张胶布抵抗真皮张力”与“硬防晒防黑印”三层顺序）），用于 03_golden_6month_scar_shield_tape_silicone_sunscreen, 02_hypertrophic_scar_vs_keloid_chest_ear_piercing。",
+  "asset": {
+    "asset_id": "scar_tension_tape_silicone_uv_triple_shield_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      723,
+      844
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "bf12fe1a0e1523ce07e54d1cd080c4351b36e647a988bf35f31128070eac338b",
+      "bytes": 754190
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bbb67129e2a9191a4a9b3fa7936c6b4756629c640be01ca3ae34f6657082ad93",
+      "bytes": 78073
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "47fe0872e9214724909dfefe9d091069e7ab2ec01a691388431ff1db45dc633e",
+      "bytes": 1582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "23b5b0c345a95e03ef01b89f2bf8ebcfd15304df7be61f15ea77d91575094c04",
+      "bytes": 859
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:scar_tension_tape_silicone_uv_triple_shield_papercut_v1@fd9ca0ae6c9af91a7d5e",
+    "source_record_sha256": "98738bcf0803e3d83bc6232a4acd1780e67d3c103f7df039ca9860466c3992ce",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "32d061a256141402ee61ab71de15122ea26c52e66dcf9c1c3ed898401e087c4a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 735,
+        "height": 856,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7fa0b7569b2683d2a5ec"
+}

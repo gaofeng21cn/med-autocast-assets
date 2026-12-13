@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "medical_5l_molecular_sieve_oxygen_concentrator_papercut_v1",
+  "title": "医用5升双塔分子筛立式制氧机配湿化水瓶与鼻氧管稳定输出高浓度纯氧补氧基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "respiratory_allergy",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "医用5升双塔分子筛立式制氧机配湿化水瓶与鼻氧管稳定输出高浓度纯氧补氧基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "respiratory_allergy",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "医用5升分子筛立式制氧机配鼻氧管",
+      "分离氮气恒定输出93%医用氧浓度主机",
+      "慢阻肺低流量持续家庭氧疗制氧机剖面",
+      "认准医用3升5升制氧机避开1升保健机",
+      "只负责提高吸入氧浓度的分子筛制氧机",
+      "家用带滚轮湿化瓶正规医用制氧设备"
+    ],
+    "pair_group_id": "oxygen_concentrator_5l_vs_home_bipap_ventilator_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    58,
+    820,
+    801
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      58,
+      820,
+      801
+    ],
+    "transparent_ratio": 0.2802,
+    "opaque_ratio": 0.7153,
+    "translucent_ratio": 0.0041,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 453,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N34-B 专科立体剪纸（替换原代用 cpap_humidifier_mask（单台睡眠打鼾CPAP无法1:1同框对比立式5升分子筛制氧机“制纯氧不排碳”与双水平无创呼吸机“推风通气排二氧化碳”的核心功能差异）），用于 01_oxygen_concentrator_vs_home_ventilator_1l_trap, 00_copd_high_oxygen_coma_and_diabetic_lamp_burn_flags。",
+  "asset": {
+    "asset_id": "medical_5l_molecular_sieve_oxygen_concentrator_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      58,
+      820,
+      801
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f45f74d5075c0b99e0c4b70f14053391156116e30f23f92f36bbaa212d45764c",
+      "bytes": 781700
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "234351d7fc5be65d60127019e69ab30559e7f12fcb6fb6a8f5a3bc5cb85a1ab1",
+      "bytes": 101249
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b350b880bffd4059957cd5f088d738365f40933aa2e8b51ddbc1e2407edf3060",
+      "bytes": 1878
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4e0c7aa04d8b9b61bc157bf62eab420cf811abac2e0a82e69e269fb89a506c02",
+      "bytes": 858
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:medical_5l_molecular_sieve_oxygen_concentrator_papercut_v1@877382484ee4df721b83",
+    "source_record_sha256": "114055ea5627aaa3f28f08279a176f5063678a8290a5c0f19fbb060885f59e1e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c0441ced9b21b1eced6557f6a12c695453004981a32a6d71d4e0498b8d39ecc5",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f912bb9dd156b76cf3b8"
+}

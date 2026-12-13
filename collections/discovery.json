@@ -28680,6 +28680,686 @@
       "medium": [
         "cutout"
       ]
+    },
+    "gastrectomy_dry_wet_30min_steady_glucose_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "胃切除术后干饭蛋白固体餐与汤水间隔30分钟缓释进入空肠维持血容量血糖平稳基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "primary_nutrition",
+        "oncology_screening"
+      ],
+      "aliases": [
+        "胃术后干湿分离少食多餐平稳排空基线",
+        "残胃吻合口固体高蛋白餐缓慢下行剖面",
+        "预防早晚期倾倒综合征干湿分开吃法",
+        "切胃后无幽门把关靠干食控速稳血糖",
+        "胃肠吻合术后舒缓吸收肠壁无水肿基线",
+        "干饭与汤水隔半小时防心慌冷汗解剖图"
+      ],
+      "pair_group_id": "gastrectomy_dry_wet_vs_dumping_syndrome_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "gastrectomy_sugary_soup_rapid_dumping_shock_papercut_v1": {
+      "category": "pathology",
+      "display_title": "切胃后一顿猛灌甜汤热稀粥致高渗食糜瞬间倾倒入空肠抽吸血管水分引发心慌冷汗腹泻倾倒综合征病理立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "primary_nutrition",
+        "oncology_screening"
+      ],
+      "aliases": [
+        "胃术后倾倒综合征甜食热粥直冲小肠病理",
+        "高渗糖汤抽干血管水分致心慌冷汗低血压",
+        "早期与晚期反应性低血糖倾倒综合征剖面",
+        "失去幽门阀门流质猛灌肠腔急剧膨胀腹泻",
+        "切胃后喝甜粥头晕出汗拉肚子机制图",
+        "残胃空肠高渗液体转移急剧蠕动病理"
+      ],
+      "pair_group_id": "gastrectomy_dry_wet_vs_dumping_syndrome_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "medical_5l_molecular_sieve_oxygen_concentrator_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "医用5升双塔分子筛立式制氧机配湿化水瓶与鼻氧管稳定输出高浓度纯氧补氧基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "respiratory_allergy",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "医用5升分子筛立式制氧机配鼻氧管",
+        "分离氮气恒定输出93%医用氧浓度主机",
+        "慢阻肺低流量持续家庭氧疗制氧机剖面",
+        "认准医用3升5升制氧机避开1升保健机",
+        "只负责提高吸入氧浓度的分子筛制氧机",
+        "家用带滚轮湿化瓶正规医用制氧设备"
+      ],
+      "pair_group_id": "oxygen_concentrator_5l_vs_home_bipap_ventilator_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "home_bipap_noninvasive_ventilator_co2_washout_papercut_v1": {
+      "category": "pathology",
+      "display_title": "家用双水平无创正压呼吸机（BiPAP）涡轮推风配合密封口鼻面罩辅助肺泡扩张排出潴留二氧化碳对照立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "家用双水平无创呼吸机BiPAP推风排二氧化碳",
+        "二型呼衰辅助呼吸肌做功排碳无创呼吸机",
+        "制氧机产氧对比无创呼吸机通气排碳双机对照",
+        "吸气高压推开肺泡呼气低压排废气面罩主机",
+        "慢阻肺二氧化碳潴留防昏迷双水平呼吸机",
+        "制氧机与呼吸机联用或分工辨析设备卡"
+      ],
+      "pair_group_id": "oxygen_concentrator_5l_vs_home_bipap_ventilator_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "medical_mesh_compressor_nebulizer_alveolar_mist_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "医用压缩或微网雾化器将无菌雾化药液打成3至5微米超细气溶胶直达下呼吸道细支气管基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "respiratory_allergy",
+        "pediatrics"
+      ],
+      "aliases": [
+        "医用压缩微网雾化器3到5微米超细入肺药雾",
+        "雾化专用无菌小支药液直达细支气管剖面",
+        "居家正确医用雾化颗粒均匀沉积下气道",
+        "儿童老人哮喘慢阻肺规范医用雾化主机面罩",
+        "雾化后洗脸漱口防激素残留在口周黏膜基线",
+        "正规械字号雾化杯细腻气溶胶顺畅入肺图"
+      ],
+      "pair_group_id": "medical_nebulizer_micron_mist_vs_humidifier_ban_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "household_humidifier_coarse_droplet_airway_ban_papercut_v1": {
+      "category": "pathology",
+      "display_title": "严禁拿普通家用加湿器做雾化：粗大水滴卡死咽喉叠加水箱生物膜霉菌诱发支气管痉挛急症警示立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy",
+        "pediatrics"
+      ],
+      "aliases": [
+        "严禁拿普通家用加湿器灌药水吸雾化红叉板",
+        "加湿器水雾颗粒过大卡在咽喉进不了下气道",
+        "水箱滋生霉菌军团菌吸入诱发加湿器肺炎哮喘",
+        "自来水精油倒加湿器刺激气道痉挛窒息警示",
+        "医用雾化器对比家用环境加湿器本质区别",
+        "错误加湿器熏鼻致儿童老人喘憋加重病理"
+      ],
+      "pair_group_id": "medical_nebulizer_micron_mist_vs_humidifier_ban_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "pigmented_nevus_symmetric_uniform_benign_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "良性规则色素痣俯视与表真皮双层剖面：左右对称边缘圆润单色棕褐且基底膜完整安心随访基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "dermatology",
+        "oncology_screening"
+      ],
+      "aliases": [
+        "良性色素痣左右对称边缘光滑色泽均匀基线",
+        "多年稳定不破溃小于6毫米安全普通黑痣",
+        "表真皮交界基底膜完整良性痣细胞巢剖面",
+        "无需盲目药水烧灼的安静规则良性痣",
+        "皮肤镜下规则网格对称色素痣立体模型",
+        "普通色素痣与恶性黑素瘤对照健康侧"
+      ],
+      "pair_group_id": "benign_nevus_vs_acral_melanoma_abcde_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "acral_melanoma_asymmetric_abcde_ulcerated_papercut_v1": {
+      "category": "pathology",
+      "display_title": "恶性黑色素瘤ABCDE五维高危病理：不对称锯齿毛边、蓝黑褐粉杂色斑驳、迅速增大破溃并穿透真皮淋巴血管立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology",
+        "oncology_screening"
+      ],
+      "aliases": [
+        "恶性黑色素瘤ABCDE不对称锯齿杂色破溃病理",
+        "手掌脚底肢端黑痣突然变大流血恶变红旗",
+        "街边药水点痣反复激惹诱发深部浸润转移",
+        "黑痣边缘呈地图锯齿状且多色混杂高危信号",
+        "穿透基底膜侵入真皮血管的黑色素瘤切面",
+        "黑痣恶变五字自查法高危阳性对照模型"
+      ],
+      "pair_group_id": "benign_nevus_vs_acral_melanoma_abcde_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "linear_hypertrophic_scar_confined_margin_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "局限于原伤口切口线边界以内且随时间逐渐退红变平软化的普通线性与增生性瘢痕剖面基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "aliases": [
+        "不超出原伤口边界的普通增生性瘢痕基线",
+        "沿切口线整齐愈合逐步软化变平的细线疤",
+        "胶原纤维束局限在原创面内有序重塑剖面",
+        "半年至一年可自然退红平复的普通手术疤",
+        "普通增生疤对比蟹足肿瘢痕疙瘩良性侧",
+        "张力受控下平整愈合的皮肤真皮切面"
+      ],
+      "pair_group_id": "hypertrophic_scar_vs_keloid_crab_claw_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "keloid_crab_claw_beyond_wound_invasion_papercut_v1": {
+      "category": "pathology",
+      "display_title": "瘢痕疙瘩（蟹足肿）：突破原伤口边缘像螃蟹爪般向周围正常皮肤持续隆起扩张且单纯切除极易翻倍复发病理立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "aliases": [
+        "蟹足肿瘢痕疙瘩突破原伤口边界疯长病理",
+        "胸口肩背打耳洞鼓出硬红大疙瘩越界浸润",
+        "严禁单纯一刀切除防复发翻倍的高危瘢痕疙瘩",
+        "致密玻璃样胶原团块向周围健康真皮横行扩张",
+        "伴痛痒持续生长不自愈的蟹足样瘢痕立体剖面",
+        "需激素注射加浅层放疗联合压制的瘢痕疙瘩"
+      ],
+      "pair_group_id": "hypertrophic_scar_vs_keloid_crab_claw_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "esophagogastric_les_crural_pinch_closed_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "食管胃交界处食管下括约肌（LES）与膈肌脚协同夹紧形成高压单向抗反流阀门屏障基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "aliases": [
+        "食管下括约肌与膈肌脚双重夹紧抗反流屏障",
+        "贲门单向阀门严密闭合锁住胃酸生理基线",
+        "健康食管胃交界角His锐角防倒灌剖面",
+        "食管下段粉红光滑黏膜零酸蚀稳态切面",
+        "抗反流物理门锁完好胃液安居胃腔基线",
+        "胃食管交界双肌环高压闭合解剖特写"
+      ],
+      "pair_group_id": "les_diaphragm_closed_barrier_vs_gerd_reflux_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "esophagogastric_les_transient_relax_acid_reflux_papercut_v1": {
+      "category": "pathology",
+      "display_title": "食管下括约肌松弛伴膈肌裂孔滑脱失守致酸性胃内容物逆流冲刷灼伤食管下段黏膜反流病病理立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "aliases": [
+        "食管下括约肌LES松弛关门不严胃酸逆流病理",
+        "不是胃酸太多而是阀门松开内容物向上反流",
+        "滑动性食管裂孔疝伴反流性食管炎烧心剖面",
+        "平躺饱餐腹压高撑开贲门反酸烧心机制图",
+        "反流物灼伤食管下段糜烂条纹与胸骨后烧灼",
+        "胃食管反流病阀门失守反向冲刷立体特写"
+      ],
+      "pair_group_id": "les_diaphragm_closed_barrier_vs_gerd_reflux_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "abdomen_normal_waist_lean_visceral_organ_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "平脐腹部躯干横断面：腰围达标腹肌紧实且腹腔内肝脏肠管清爽无内脏脂肪堆积代谢稳态基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "gi_hepatobiliary",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "腰围达标腹腔清爽无内脏脂肪堆积横断面",
+        "仅薄层良性皮下脂肪加紧实肌肉环代谢基线",
+        "稳减5%到10%体重优先消退内脏脂肪获益图",
+        "平脐CT视角健康内脏间隙与红润肝脏切面",
+        "抗阻保肌刷掉内脏油包肝理想体型剖面",
+        "正常腰围男低于90女低于85厘米腹部基线"
+      ],
+      "pair_group_id": "abdomen_subcutaneous_vs_visceral_fat_waist_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "abdomen_central_obesity_visceral_fat_liver_wrap_papercut_v1": {
+      "category": "pathology",
+      "display_title": "中心性腹型肥胖躯干横断面：平脐腰围超标致厚重炎性金黄内脏脂肪填满腹腔紧紧包裹肝脏与大血管代谢高危立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "gi_hepatobiliary",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "中心性肥胖深部内脏脂肪包裹肝脏肠系膜病理",
+        "体重不算极高但肚子大腰围超标隐形内脏胖",
+        "诱发胰岛素抵抗脂肪肝高血压的炎性内脏脂肪",
+        "腹腔内厚重黄油层挤压脏器代谢综合征切面",
+        "为什么不能只看体重秤必须量平脐腰围对照图",
+        "皮下脂肪对比深层高危内脏脂肪横断面特写"
+      ],
+      "pair_group_id": "abdomen_subcutaneous_vs_visceral_fat_waist_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "spine_vertebra_dense_honeycomb_trabeculae_papercut_v1": {
+      "category": "anatomy",
+      "display_title": "胸腰椎矢状剖面配骨小梁视窗：致密粗壮蜂窝骨小梁支撑椎体方正饱满挺拔承重健康基线立体剪纸",
+      "pack_tier": "papercut-core",
+      "medical_systems": [
+        "ortho_rheum",
+        "endocrine_metabolic"
+      ],
+      "aliases": [
+        "骨小梁致密粗壮支撑脊柱椎体方正挺拔基线",
+        "身高挺直无椎体压缩微骨折健康脊柱剖面",
+        "充足骨量承托日常弯腰负重稳固椎体柱",
+        "抗骨质疏松规范治疗守住骨小梁横梁连接",
+        "健康松质骨钢筋网架与饱满椎体高度对照",
+        "正常骨密度T值大于负1.0挺拔椎体模型"
+      ],
+      "pair_group_id": "vertebral_trabeculae_dense_vs_wedge_fracture_pair",
+      "state_role": "normal",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "spine_vertebra_porous_osteoporotic_wedge_collapse_papercut_v1": {
+      "category": "pathology",
+      "display_title": "骨质疏松镂空断裂骨小梁致椎体前缘无痛楔形压缩塌陷引发身高变矮超3至4厘米驼背脆性微骨折病理立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ortho_rheum",
+        "endocrine_metabolic"
+      ],
+      "aliases": [
+        "骨质疏松椎体无痛楔形压缩变扁身高变矮病理",
+        "比年轻时变矮超3到4厘米隐匿脊柱脆性骨折",
+        "骨小梁镂空断梁致咳嗽弯腰引发椎体塌陷",
+        "老缩身高驼背不是正常衰老而是椎体压扁红旗",
+        "地舒单抗擅自停药反跳性多发椎体压缩骨折警示",
+        "稀疏断裂骨小梁与楔形塌陷椎体1:1对照图"
+      ],
+      "pair_group_id": "vertebral_trabeculae_dense_vs_wedge_fracture_pair",
+      "state_role": "pathology",
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "postop_four_stage_protein_diet_stair_tray_papercut_v1": {
+      "category": "care",
+      "display_title": "胃肠胆囊术后清流质、全流质、高蛋白半流质蒸蛋至少渣软食四阶梯渐进营养托盘（破除单喝白米汤骨头汤低蛋白误区）立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "primary_nutrition"
+      ],
+      "aliases": [
+        "胃肠术后清流质到半流质软食四阶梯升级餐盘",
+        "破除术后只喝白米汤老火骨头汤饿垮伤口误区",
+        "乳清蛋白蒸蛋嫩豆腐鱼泥高蛋白术后康复食谱",
+        "消化道与胆囊切除术后渐进低脂四步饮食板",
+        "外科出院回家四周饮食质地过渡阶梯托盘",
+        "促刀口吻合口愈合足量优质蛋白四格进阶盘"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "ostomy_baseplate_2mm_snug_fit_caliper_card_papercut_v1": {
+      "category": "care",
+      "display_title": "肠造口水胶体护肤底盘裁剪比色尺：孔径贴合玫瑰红造口根部仅留1至2毫米严防粪水渗漏腐蚀周围皮炎照护卡立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "oncology_screening",
+        "dermatology"
+      ],
+      "aliases": [
+        "肠造口底盘裁剪比根部大1到2毫米防渗漏板",
+        "防碱性肠液粪水腐蚀造口周围皮肤红疹技巧",
+        "水胶体造口底盘孔径测量尺与防漏膏贴合卡",
+        "剪孔过大露白皮肤糜烂对比精准贴合双窗板",
+        "结直肠术后居家更换造口袋皮肤保护四步卡",
+        "健康玫瑰红润造口黏膜与严密贴合底盘模型"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "broken_mercury_thermometer_four_step_seal_kit_papercut_v1": {
+      "category": "care",
+      "display_title": "水银体温计打碎标准四步除汞包：开窗通风、硬纸片胶带聚拢银珠、装入水封密闭瓶及严禁吸尘器吹扫加热挥发立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "respiratory_allergy",
+        "pediatrics",
+        "primary_nutrition"
+      ],
+      "aliases": [
+        "水银体温计摔碎硬纸片收集加清水密封瓶四步包",
+        "严禁用吸尘器吸扫把扫吹风机吹水银珠红叉卡",
+        "居家打碎水银计开窗关暖气防汞蒸气中毒指南",
+        "手电筒低角度找反光汞珠胶带粘附水封投递包",
+        "淘汰水银计安全除汞应急处置四象限图板",
+        "防吸入无色剧毒汞蒸气家庭标准清理工具组"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "scar_tension_tape_silicone_uv_triple_shield_papercut_v1": {
+      "category": "care",
+      "display_title": "拆线掉痂后黄金半年防疤三联护盾：垂直切口拉拢减张胶布、医用硅酮凝胶贴保湿压迫与硬防晒遮阳防色素沉着立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology",
+        "endocrine_metabolic"
+      ],
+      "aliases": [
+        "拆线后黄金6个月减张贴加硅酮贴加防晒三联盾",
+        "垂直伤口贴免缝减张胶布抵抗皮肤向两侧拉宽",
+        "硅酮凝胶片锁水软化瘢痕配紫外线遮阳伞护盾",
+        "甲状腺剖腹产外伤术后防增生变宽变黑护理组",
+        "伤口完全闭合脱痂后启动科学防疤三件套",
+        "物理拉住张力加硅酮水合加防晒抗色沉图板"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "palmar_axillary_sweat_antiperspirant_botox_card_papercut_v1": {
+      "category": "care",
+      "display_title": "原发性手汗症与腋臭阶梯管理板：睡前汗腺休眠干涂氯化铝走珠、真皮肉毒网格注射与胸交感神经术代偿出汗权衡卡立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology",
+        "neuro_sleep_mental"
+      ],
+      "aliases": [
+        "止汗露必须晚上睡前擦干皮肤涂才成膜有效卡",
+        "手汗湿试卷与腋下异味阶梯治疗三档选择板",
+        "氯化铝走珠对比肉毒毒素网格止汗注射剖面",
+        "胸腔镜交感神经链切断术前必知躯干代偿出汗图",
+        "大汗腺细菌分解异味与小汗腺多汗区分护理板",
+        "原发性多汗症与腋臭无创到微创知情权衡卡"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "urea_breath_test_active_vs_antibody_memory_card_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "幽门螺杆菌碳13或14呼气集气袋停药满4周查现症活菌金标准对比抽血查历史抗体记忆双窗鉴别卡立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "aliases": [
+        "碳13碳14呼气吹气袋查现症活菌对比抽血查抗体",
+        "根除停抗生素满4周停抑酸药满2周复查吹气卡",
+        "抽血抗体阳性可能是过去感染留下的免疫脚印",
+        "呼气试验数值高低不等于胃黏膜糜烂严重度板",
+        "幽门螺杆菌现症检测与历史抗体双窗口分流卡",
+        "吹气集气袋配粪便抗原对比血清抗体检验板"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "handheld_polarized_dermatoscope_and_nail_band_card_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "皮肤科无创偏振光手持皮肤镜透视色素网配指甲细窄平行良性黑线对比宽窄不均染黑甲周皮肤（Hutchinson征）双窗卡立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "dermatology",
+        "oncology_screening"
+      ],
+      "aliases": [
+        "手持偏振光皮肤镜无创放大透视黑痣色素网",
+        "指甲纵行黑甲良性均匀细线对比恶性Hutchinson征",
+        "甲黑线突然变宽颜色深浅不一浸润甲沟皮肤红旗",
+        "查黑痣先做无创皮肤镜免盲目挨刀面诊道具",
+        "甲母痣与甲下肢端黑色素瘤双指甲1:1对照板",
+        "皮肤科色素病灶皮肤镜放大视窗与黑甲鉴别卡"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "dxa_t_score_gauge_and_brick_mason_bone_card_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "双能X线DXA髋部腰椎骨密度三色T值标尺配钙加维D只是砖头水泥而抗骨松药才是砌墙护墙师傅分工双联卡立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ortho_rheum",
+        "endocrine_metabolic"
+      ],
+      "aliases": [
+        "双能X线DXA骨密度绿黄红三档T值判读标尺卡",
+        "补钙和维生素D是砖头抗骨质疏松药是砌墙师傅",
+        "不能拿夹手指超声骨密度代替中心腰椎髋部DXA",
+        "双膦酸盐与地舒单抗锁住骨量严禁擅自停药板",
+        "骨质疏松只吃钙片挡不住破骨细胞拆墙对照图",
+        "DXA中心骨密度检测仪滑床与建骨护墙双窗卡"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "nmpa_medical_device_license_vs_fraud_gadget_shield_papercut_v1": {
+      "category": "monitoring",
+      "display_title": "国家药监局正规医疗器械备案注册验真绿盾对比伪科学万元磁疗床垫与激光净血测糖手表红叉防骗老鉴别板立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "primary_nutrition",
+        "cardiovascular",
+        "endocrine_metabolic"
+      ],
+      "aliases": [
+        "国家药监局械字号注册查询绿盾防骗老鉴别卡",
+        "识破磁疗床垫电位治疗仪包治百病保健骗局板",
+        "淘汰无创激光测血糖手表与激光净血仪红叉卡",
+        "给爸妈买医疗器械必查医疗器械注册证防坑盾",
+        "正规医用上臂血压计血氧仪对比伪科技忽悠产品",
+        "家庭医疗器械验真防欺诈双栏避雷图板"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "gastric_intrinsic_factor_vitamin_b12_nerve_symbol_papercut_v1": {
+      "category": "mechanism",
+      "display_title": "胃壁细胞内因子牵手护送维生素B12合成红细胞与周围神经髓鞘（切胃后内因子缺失需终身监测补充）机制微件立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "hematology",
+        "neuro_sleep_mental"
+      ],
+      "aliases": [
+        "胃内因子护送维生素B12吸收护神经造血微件",
+        "全胃或大部切胃后失去内因子致B12缺乏贫血麻木",
+        "术后3到5年耗尽肝内B12库存手脚针刺麻木机制",
+        "胃切除术后终身盯紧维生素B12铁剂与钙吸收卡",
+        "内因子小船搭载B12保护神经髓鞘与红细胞图",
+        "切胃后口服普通维B12难吸收需注射或高剂量补充"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "kawasaki_five_signs_coronary_10day_ivig_map_papercut_v1": {
+      "category": "triage_maps",
+      "display_title": "儿童川崎病高烧满5天双眼充血无脓、草莓舌红唇、皮疹、手足硬肿五联征与黄金10天丙种球蛋白护冠脉防动脉瘤分诊图立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "pediatrics",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "儿童发烧满5天抗生素无效警惕川崎病五联征图",
+        "红眼无脓草莓舌干裂唇皮疹手足硬肿急诊识别板",
+        "川崎病发病黄金10天输丙球预防冠状动脉瘤图",
+        "莫把川崎病当普通上火感冒耽误心脏冠脉保护",
+        "儿科黏膜皮肤淋巴结综合征五大体征与心脏彩超卡",
+        "退烧后指尖膜状脱皮与定期儿心科随访警示图"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
+    },
+    "iga_vasculitis_purpura_intussusception_6m_urine_map_papercut_v1": {
+      "category": "triage_maps",
+      "display_title": "儿童IgA血管炎（原过敏性紫癜）双下肢对称隆起紫癜伴剧烈腹痛果酱便肠套叠急诊红旗与出院半年晨尿护肾随访图板立体剪纸",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "pediatrics",
+        "renal_urology",
+        "dermatology"
+      ],
+      "aliases": [
+        "过敏性紫癜本质是IgA小血管炎不是食物过敏图",
+        "双腿臀部对称按压不退色紫癜伴腹痛肠套叠红旗",
+        "拒绝几个月只喂白水挂面盲目忌口营养不良板",
+        "紫癜出院后必须盯紧半年晨尿常规防紫癜性肾炎",
+        "儿童下肢出血性皮疹关节肿痛与肾脏随访分诊卡",
+        "腹型紫癜果酱样便急诊超声与护肾日历双联图"
+      ],
+      "style": [
+        "papercut_theatre"
+      ],
+      "medium": [
+        "cutout"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"

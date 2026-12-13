@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "iga_vasculitis_purpura_intussusception_6m_urine_map_papercut_v1",
+  "title": "儿童IgA血管炎（原过敏性紫癜）双下肢对称隆起紫癜伴剧烈腹痛果酱便肠套叠急诊红旗与出院半年晨尿护肾随访图板立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps",
+    "pediatrics",
+    "renal_urology",
+    "dermatology"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "儿童IgA血管炎（原过敏性紫癜）双下肢对称隆起紫癜伴剧烈腹痛果酱便肠套叠急诊红旗与出院半年晨尿护肾随访图板立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "renal_urology",
+      "dermatology"
+    ],
+    "aliases": [
+      "过敏性紫癜本质是IgA小血管炎不是食物过敏图",
+      "双腿臀部对称按压不退色紫癜伴腹痛肠套叠红旗",
+      "拒绝几个月只喂白水挂面盲目忌口营养不良板",
+      "紫癜出院后必须盯紧半年晨尿常规防紫癜性肾炎",
+      "儿童下肢出血性皮疹关节肿痛与肾脏随访分诊卡",
+      "腹型紫癜果酱样便急诊超声与护肾日历双联图"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    633
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      645
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      633
+    ],
+    "transparent_ratio": 0.0633,
+    "opaque_ratio": 0.9367,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N35-A 专科立体剪纸（替换原代用 skin_purpura + urine_specimen_cup（局部微血管瘀斑切面看不出儿童双下肢臀部对称重力分布紫癜、并发肠套叠急腹症及半年晨尿护肾随访主线）），用于 01_henoch_schonlein_purpura_not_food_allergy_urine_6m, 00_kawasaki_5day_fever_and_hsp_intussusception_flags, 05_home_behavior_videos_and_pediatric_followup_kit。",
+  "asset": {
+    "asset_id": "iga_vasculitis_purpura_intussusception_6m_urine_map_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      633
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c6ea8e951fd75b3ee6a36f7db4130cf381cde8112b724942e64f37a920979726",
+      "bytes": 636322
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "14f27dbd6935731d0ee45ea7a77a40212e40e391ee340b5c5e1feb2cd1824d39",
+      "bytes": 88764
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ac5a1089c088a8472be1af5c6c9b01871c2452b848717255f318fd3bfc5aa220",
+      "bytes": 1499
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a7ed19b62946a2b1e6930226f30a7a47f2d0a74755e3c44f65a39bc2327884ed",
+      "bytes": 938
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:iga_vasculitis_purpura_intussusception_6m_urine_map_papercut_v1@01db315940a4c8b079c6",
+    "source_record_sha256": "591dac56c956cd95ca6ec1148b9e580d287499ae4dfade30a7babbed11ae787b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "43c195b4ce1d75db6aa81f44b0e0354d6c63c9f24d434fb755cf83ef1ce9e4bd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 645,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e7c91745996a75556859"
+}

@@ -1,0 +1,156 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gastrectomy_sugary_soup_rapid_dumping_shock_papercut_v1",
+  "title": "切胃后一顿猛灌甜汤热稀粥致高渗食糜瞬间倾倒入空肠抽吸血管水分引发心慌冷汗腹泻倾倒综合征病理立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "gi_hepatobiliary",
+    "primary_nutrition",
+    "oncology_screening"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "切胃后一顿猛灌甜汤热稀粥致高渗食糜瞬间倾倒入空肠抽吸血管水分引发心慌冷汗腹泻倾倒综合征病理立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "primary_nutrition",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "胃术后倾倒综合征甜食热粥直冲小肠病理",
+      "高渗糖汤抽干血管水分致心慌冷汗低血压",
+      "早期与晚期反应性低血糖倾倒综合征剖面",
+      "失去幽门阀门流质猛灌肠腔急剧膨胀腹泻",
+      "切胃后喝甜粥头晕出汗拉肚子机制图",
+      "残胃空肠高渗液体转移急剧蠕动病理"
+    ],
+    "pair_group_id": "gastrectomy_dry_wet_vs_dumping_syndrome_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    119,
+    40,
+    740,
+    820
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      119,
+      40,
+      740,
+      820
+    ],
+    "transparent_ratio": 0.4228,
+    "opaque_ratio": 0.5732,
+    "translucent_ratio": 0.0036,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N34-A 专科立体剪纸（替换原代用 stomach_ulcer_perforation（消化性溃疡穿孔无法展示胃大部切除吻合口无幽门闸门时干湿分离平稳排空对比甜汤猛灌诱发倾倒综合征肠腔高渗抽水休克）），用于 02_gastrectomy_dumping_syndrome_dry_wet_separation, 00_anastomotic_leak_fever_bleeding_obstruction_flags, 01_four_stage_postop_diet_broth_malnutrition_myth。",
+  "asset": {
+    "asset_id": "gastrectomy_sugary_soup_rapid_dumping_shock_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      119,
+      40,
+      740,
+      820
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "abb9a716c283230bda02a538457111aa9c53f0f715c08451e6979003cc79ceed",
+      "bytes": 614648
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "51962d51800dd8f1117a97f3e70b681f2dcebb2f0cabf81a81c2b224c293ab91",
+      "bytes": 85876
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "db021a788c63ac8689a340ff15db364617d4c88517660f02cec983d120415b73",
+      "bytes": 1486
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "49148542505ba4a29ad15b69844faab8eda7f8b49a147b997d24172b530875c4",
+      "bytes": 929
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gastrectomy_sugary_soup_rapid_dumping_shock_papercut_v1@668cd1c446ba2792bfa2",
+    "source_record_sha256": "b272aab397192192ac992e1fe45aa8d2d693a22e34472155669b888bc9190375",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fb3259fd63b89a7d28515634f5b69c4b0ff6ae162f379e85d0d404c2325135ed",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e38da9c496a6ed2b27b0"
+}

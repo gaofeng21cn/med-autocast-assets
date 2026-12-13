@@ -24,10 +24,10 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         cov_doc = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))
         coverage = cov_doc['summary']
-        self.assertEqual(coverage['total_slots'], 296)
-        self.assertEqual(coverage['covered_slots'], 296)
+        self.assertEqual(coverage['total_slots'], 316)
+        self.assertEqual(coverage['covered_slots'], 316)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 378)
+        self.assertEqual(coverage['active_papercut_assets'], 406)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
 
@@ -82,6 +82,29 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         self.assertIn('levothyroxine_4h_calcium_iron_gap_clock_papercut_v1', {r['source_id'] for r in query(ROOT, text='优甲乐', style='papercut_theatre')})
         self.assertIn('lung_pure_ground_glass_nodule_indolent_papercut_v1', {r['source_id'] for r in query(ROOT, text='纯磨玻璃肺结节', style='papercut_theatre')})
         self.assertIn('coronary_expanded_mesh_stent_med_shield_papercut_v1', {r['source_id'] for r in query(ROOT, text='冠脉支架', style='papercut_theatre')})
+
+        self.assertIn('medical_5l_molecular_sieve_oxygen_concentrator_papercut_v1', {r['source_id'] for r in query(ROOT, text='分子筛', style='papercut_theatre')})
+        self.assertIn('household_humidifier_coarse_droplet_airway_ban_papercut_v1', {r['source_id'] for r in query(ROOT, text='加湿器', style='papercut_theatre')})
+        self.assertIn('gastrectomy_sugary_soup_rapid_dumping_shock_papercut_v1', {r['source_id'] for r in query(ROOT, text='倾倒综合征', style='papercut_theatre')})
+        self.assertIn('acral_melanoma_asymmetric_abcde_ulcerated_papercut_v1', {r['source_id'] for r in query(ROOT, text='黑色素瘤', style='papercut_theatre')})
+        self.assertIn('broken_mercury_thermometer_four_step_seal_kit_papercut_v1', {r['source_id'] for r in query(ROOT, text='水银体温计', style='papercut_theatre')})
+        self.assertIn('kawasaki_five_signs_coronary_10day_ivig_map_papercut_v1', {r['source_id'] for r in query(ROOT, text='川崎病', style='papercut_theatre')})
+
+        for v015_pg in (
+            'gastrectomy_dry_wet_vs_dumping_syndrome_pair',
+            'oxygen_concentrator_5l_vs_home_bipap_ventilator_pair',
+            'medical_nebulizer_micron_mist_vs_humidifier_ban_pair',
+            'benign_nevus_vs_acral_melanoma_abcde_pair',
+            'hypertrophic_scar_vs_keloid_crab_claw_pair',
+            'les_diaphragm_closed_barrier_vs_gerd_reflux_pair',
+            'abdomen_subcutaneous_vs_visceral_fat_waist_pair',
+            'vertebral_trabeculae_dense_vs_wedge_fracture_pair',
+        ):
+            pg_rows = query(ROOT, pair_group=v015_pg)
+            self.assertEqual([r['discovery']['state_role'] for r in pg_rows], ['normal', 'pathology'])
+            for member in pg_rows:
+                rec = json.loads((ROOT / member['portable_record']).read_text(encoding='utf-8'))
+                self.assertEqual(rec['alpha_measurement']['image_size'], [860, 860])
 
         for v014_pg in (
             'bone_marrow_nadir_neutropenia_pair',
@@ -233,7 +256,7 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         taxonomy = json.loads((ROOT / "collections/taxonomy.json").read_text(encoding="utf-8"))
         valid_categories = {c["id"] for c in taxonomy["categories"]}
         self.assertEqual(len(valid_categories), 17)
-        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 20)
+        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 21)
         self.assertCountEqual(
             [row['source_id'] for row in query(ROOT, category='triage_maps')],
             [
@@ -256,6 +279,8 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
                 'heatstroke_golden_30min_cold_immersion_ice_pack_map_papercut_v1',
                 'seizure_recovery_side_lying_5min_no_spoon_map_papercut_v1',
                 'stroke_befast_five_signs_and_dysphagia_spoon_map_papercut_v1',
+                'kawasaki_five_signs_coronary_10day_ivig_map_papercut_v1',
+                'iga_vasculitis_purpura_intussusception_6m_urine_map_papercut_v1',
             ],
         )
         self.assertEqual(len(taxonomy["medical_systems"]), 14)

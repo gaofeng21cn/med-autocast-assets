@@ -2,7 +2,7 @@
 
 当前素材按人物任务、结构解释和实际动作管理。当前数量、类别与精确可用版本读取 `catalog/assets.jsonl`、`collections/taxonomy.json` 和实时默认查询 `tools/query_assets.py`；历史问题版本保留来源，不进入默认推荐。
 
-临床学科标准枚举与别名见 `collections/taxonomy.json` 的 `medical_systems`。`collections/packs.json` 定义目录、剪纸核心、剪纸百科、工作室、公共音频与老版拼贴分包。`collections/papercut-coverage.json` 当前登记 **296 个覆盖槽位（296/296 全部已覆盖，`pending_slots = 0`）**，100% 纳管全库 **378 件活跃 `papercut_theatre` 立体剪纸资产**（含 82 组 1:1 正常/病理对照对），覆盖状态由 `tools/pack_papercut_asset.py refresh-coverage` 从可用目录行自动同步。
+临床学科标准枚举与别名见 `collections/taxonomy.json` 的 `medical_systems`。`collections/packs.json` 定义目录、剪纸核心、剪纸百科、工作室、公共音频与老版拼贴分包。`collections/papercut-coverage.json` 当前登记 **316 个覆盖槽位（316/316 全部已覆盖，`pending_slots = 0`）**，100% 纳管全库 **406 件活跃 `papercut_theatre` 立体剪纸资产**（含 90 组 1:1 正常/病理对照对），覆盖状态由 `tools/pack_papercut_asset.py refresh-coverage` 从可用目录行自动同步。
 
 检索可组合使用 `query_assets.py --pack papercut --system 心脑血管`，`--system` 同时接受标准 ID、学科名称和别名。`--pair-group artery_plaque_pair` 返回完整正常/病理对照组，状态顺序固定为正常、缓解、病理。
 

@@ -2,7 +2,7 @@
   "schema_version": "opl.package.v2",
   "identity": {
     "id": "mac-media-assets",
-    "version": "0.14.0",
+    "version": "0.15.0",
     "intent": "extension",
     "name": {
       "zh-CN": "Med Auto Cast Assets",

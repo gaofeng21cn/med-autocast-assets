@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "home_bipap_noninvasive_ventilator_co2_washout_papercut_v1",
+  "title": "家用双水平无创正压呼吸机（BiPAP）涡轮推风配合密封口鼻面罩辅助肺泡扩张排出潴留二氧化碳对照立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "respiratory_allergy",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "家用双水平无创正压呼吸机（BiPAP）涡轮推风配合密封口鼻面罩辅助肺泡扩张排出潴留二氧化碳对照立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "家用双水平无创呼吸机BiPAP推风排二氧化碳",
+      "二型呼衰辅助呼吸肌做功排碳无创呼吸机",
+      "制氧机产氧对比无创呼吸机通气排碳双机对照",
+      "吸气高压推开肺泡呼气低压排废气面罩主机",
+      "慢阻肺二氧化碳潴留防昏迷双水平呼吸机",
+      "制氧机与呼吸机联用或分工辨析设备卡"
+    ],
+    "pair_group_id": "oxygen_concentrator_5l_vs_home_bipap_ventilator_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    58,
+    820,
+    801
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      58,
+      820,
+      801
+    ],
+    "transparent_ratio": 0.2802,
+    "opaque_ratio": 0.7153,
+    "translucent_ratio": 0.0041,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 8,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N34-B 专科立体剪纸（替换原代用 cpap_humidifier_mask（单台睡眠打鼾CPAP无法1:1同框对比立式5升分子筛制氧机“制纯氧不排碳”与双水平无创呼吸机“推风通气排二氧化碳”的核心功能差异）），用于 01_oxygen_concentrator_vs_home_ventilator_1l_trap, 00_copd_high_oxygen_coma_and_diabetic_lamp_burn_flags。",
+  "asset": {
+    "asset_id": "home_bipap_noninvasive_ventilator_co2_washout_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      58,
+      820,
+      801
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "07283731c14ccda5f443e17687a6369179c4e0c890ba77e6fc608d40eb92728c",
+      "bytes": 814444
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d4df32c1acbad189f07acbdc9efc1eaa19796e05b27efe63c2f2a373687bd69f",
+      "bytes": 108582
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c83f488dbaf537d6d0a6a9cd86de4f22d380a5cab427a603399edd48d2c48ae0",
+      "bytes": 1548
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "67ae4e1a31ab650720ff22cf004a482a03c547526ac2377460f0b031db04e3ba",
+      "bytes": 883
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:home_bipap_noninvasive_ventilator_co2_washout_papercut_v1@6ed36955f865a0b9bc57",
+    "source_record_sha256": "bece27ca8d1eef219ff36b772d5490fa26183c8a66cf4d61df1d949130ab78ab",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5ef6f1dce6ff687922c6c2ac1c67d50c2582a36e918d95dc4bf6012d9f4b59f9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7315c8e90e4ae05f5a58"
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "palmar_axillary_sweat_antiperspirant_botox_card_papercut_v1",
+  "title": "原发性手汗症与腋臭阶梯管理板：睡前汗腺休眠干涂氯化铝走珠、真皮肉毒网格注射与胸交感神经术代偿出汗权衡卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "dermatology",
+    "neuro_sleep_mental"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "原发性手汗症与腋臭阶梯管理板：睡前汗腺休眠干涂氯化铝走珠、真皮肉毒网格注射与胸交感神经术代偿出汗权衡卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "止汗露必须晚上睡前擦干皮肤涂才成膜有效卡",
+      "手汗湿试卷与腋下异味阶梯治疗三档选择板",
+      "氯化铝走珠对比肉毒毒素网格止汗注射剖面",
+      "胸腔镜交感神经链切断术前必知躯干代偿出汗图",
+      "大汗腺细菌分解异味与小汗腺多汗区分护理板",
+      "原发性多汗症与腋臭无创到微创知情权衡卡"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    646
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      658
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      646
+    ],
+    "transparent_ratio": 0.0626,
+    "opaque_ratio": 0.9374,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N35-B 专科立体剪纸（替换原代用 ointment + hand_sanitizer_pump（普通软膏管与免洗洗手液无法表现睡前月亮干涂走珠堵汗管、肉毒点阵及交感术后前胸后背代偿出汗图）），用于 04_palmar_hyperhidrosis_bromhidrosis_antiperspirant_botox。",
+  "asset": {
+    "asset_id": "palmar_axillary_sweat_antiperspirant_botox_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      646
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "97bca3ac5a86b364428991dab84084a7bd3570303bb60abb364fd45ff0ef76e1",
+      "bytes": 640908
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "56697c3bdb5f9bb74677435fecd0c152b46b645bc92959cb53405fe21b18216a",
+      "bytes": 85109
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "aa9baffe3c4fa9df9acdadca84d053f4fb3e46ccdee9a30a08fd73d54bf0bae9",
+      "bytes": 1443
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7025b616d2f42b8a6e2112ea971f3aa82db2563a087bfd74b58f666ba9f0650e",
+      "bytes": 827
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:palmar_axillary_sweat_antiperspirant_botox_card_papercut_v1@5a10ac518e826d234be2",
+    "source_record_sha256": "a8ef4e9d1108940ea60b94d7ce81665c731344715da0231bdef7941a06d6a1ce",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "3294cf0dab0477b65b62525fb1a67d1a81d7bf52cc297ccc0bb1f333a22c1178",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 658,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3c9e846f51a2e64553e4"
+}

@@ -1,0 +1,156 @@
+{
+  "schema": "animation_element/v1",
+  "id": "abdomen_normal_waist_lean_visceral_organ_papercut_v1",
+  "title": "平脐腹部躯干横断面：腰围达标腹肌紧实且腹腔内肝脏肠管清爽无内脏脂肪堆积代谢稳态基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "endocrine_metabolic",
+    "gi_hepatobiliary",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "平脐腹部躯干横断面：腰围达标腹肌紧实且腹腔内肝脏肠管清爽无内脏脂肪堆积代谢稳态基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "gi_hepatobiliary",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "腰围达标腹腔清爽无内脏脂肪堆积横断面",
+      "仅薄层良性皮下脂肪加紧实肌肉环代谢基线",
+      "稳减5%到10%体重优先消退内脏脂肪获益图",
+      "平脐CT视角健康内脏间隙与红润肝脏切面",
+      "抗阻保肌刷掉内脏油包肝理想体型剖面",
+      "正常腰围男低于90女低于85厘米腹部基线"
+    ],
+    "pair_group_id": "abdomen_subcutaneous_vs_visceral_fat_waist_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    132,
+    820,
+    727
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      132,
+      820,
+      727
+    ],
+    "transparent_ratio": 0.4695,
+    "opaque_ratio": 0.5265,
+    "translucent_ratio": 0.0037,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P11-A 专科立体剪纸（替换原代用 liver_fatty + waist_measuring_tape（单独脂肪肝缺少平脐躯干横断面上“无害薄层皮下脂肪”与“中心性肥胖深部金黄内脏脂肪紧紧包裹挤压肝脏肠系膜致胰岛素抵抗”的1:1空间对比）），用于 01_more_than_the_scale, 02_changes_that_stay, 07_read_the_plateau, 08_treatment_continues_the_story。",
+  "asset": {
+    "asset_id": "abdomen_normal_waist_lean_visceral_organ_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      132,
+      820,
+      727
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a7df55dea5062289b9dcf82ff3c9d3cce43a79e967d84844e2979f272eb95dc7",
+      "bytes": 565428
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9592b7ecfbff39868bfa57f32b8618c0bf39093abfa6665c5138293c09d2b05f",
+      "bytes": 90732
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4fe54f0779bba02b22a1e9f65c6be5dbf31dd835d44bbfed59524a800d165195",
+      "bytes": 1846
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e0169fec5f808d0a8cf1fd5f9b3b15eaad98214a0db592a3477b9ed5c55fd535",
+      "bytes": 900
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:abdomen_normal_waist_lean_visceral_organ_papercut_v1@39eeab91852e936822a6",
+    "source_record_sha256": "2d12ddf1c776be22a673e3b33584bcd1f937daf40cce38a2b496e242f3b483d3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "be7c2cf6e8a1e22c4b6209bba6307ed0466111d94bd8bec29ecb5e32fd7c1ab0",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "60bfc4e9894b4297b874"
+}

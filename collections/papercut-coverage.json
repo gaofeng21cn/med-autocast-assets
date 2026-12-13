@@ -1291,6 +1291,113 @@
           "medical_systems": [
             "endocrine_metabolic"
           ]
+        },
+        {
+          "id": "postop_four_stage_protein_diet_stair_tray",
+          "title": "胃肠胆囊术后清流质、全流质、高蛋白半流质蒸蛋至少渣软食四阶梯渐进营养托盘（破除单喝白米汤骨头汤低蛋白误区）立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "postop_four_stage_protein_diet_stair_tray_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "postop_four_stage_protein_diet_stair_tray_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:postop_four_stage_protein_diet_stair_tray_papercut_v1@a957e5230269ad9bba8e"
+          ],
+          "wave": "N34-A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "ostomy_baseplate_2mm_snug_fit_caliper_card",
+          "title": "肠造口水胶体护肤底盘裁剪比色尺：孔径贴合玫瑰红造口根部仅留1至2毫米严防粪水渗漏腐蚀周围皮炎照护卡立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "ostomy_baseplate_2mm_snug_fit_caliper_card_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "ostomy_baseplate_2mm_snug_fit_caliper_card_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:ostomy_baseplate_2mm_snug_fit_caliper_card_papercut_v1@92ec667a1a061cbd5d8a"
+          ],
+          "wave": "N34-A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary",
+            "oncology_screening",
+            "dermatology"
+          ]
+        },
+        {
+          "id": "broken_mercury_thermometer_four_step_seal_kit",
+          "title": "水银体温计打碎标准四步除汞包：开窗通风、硬纸片胶带聚拢银珠、装入水封密闭瓶及严禁吸尘器吹扫加热挥发立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "broken_mercury_thermometer_four_step_seal_kit_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "broken_mercury_thermometer_four_step_seal_kit_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:broken_mercury_thermometer_four_step_seal_kit_papercut_v1@12697861efdd07cbbf21"
+          ],
+          "wave": "N34-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "respiratory_allergy",
+            "pediatrics",
+            "primary_nutrition"
+          ]
+        },
+        {
+          "id": "scar_tension_tape_silicone_uv_triple_shield",
+          "title": "拆线掉痂后黄金半年防疤三联护盾：垂直切口拉拢减张胶布、医用硅酮凝胶贴保湿压迫与硬防晒遮阳防色素沉着立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "scar_tension_tape_silicone_uv_triple_shield_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "scar_tension_tape_silicone_uv_triple_shield_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:scar_tension_tape_silicone_uv_triple_shield_papercut_v1@7fa0b7569b2683d2a5ec"
+          ],
+          "wave": "N35-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "dermatology",
+            "endocrine_metabolic"
+          ]
+        },
+        {
+          "id": "palmar_axillary_sweat_antiperspirant_botox_card",
+          "title": "原发性手汗症与腋臭阶梯管理板：睡前汗腺休眠干涂氯化铝走珠、真皮肉毒网格注射与胸交感神经术代偿出汗权衡卡立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "palmar_axillary_sweat_antiperspirant_botox_card_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "palmar_axillary_sweat_antiperspirant_botox_card_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:palmar_axillary_sweat_antiperspirant_botox_card_papercut_v1@3c9e846f51a2e64553e4"
+          ],
+          "wave": "N35-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "dermatology",
+            "neuro_sleep_mental"
+          ]
         }
       ]
     },
@@ -2014,6 +2121,90 @@
           "medical_systems": [
             "endocrine_metabolic",
             "oncology_screening"
+          ]
+        },
+        {
+          "id": "urea_breath_test_active_vs_antibody_memory_card",
+          "title": "幽门螺杆菌碳13或14呼气集气袋停药满4周查现症活菌金标准对比抽血查历史抗体记忆双窗鉴别卡立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "urea_breath_test_active_vs_antibody_memory_card_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "urea_breath_test_active_vs_antibody_memory_card_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:urea_breath_test_active_vs_antibody_memory_card_papercut_v1@1d5a0512046ea7fbf700"
+          ],
+          "wave": "P10-A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary"
+          ]
+        },
+        {
+          "id": "handheld_polarized_dermatoscope_and_nail_band_card",
+          "title": "皮肤科无创偏振光手持皮肤镜透视色素网配指甲细窄平行良性黑线对比宽窄不均染黑甲周皮肤（Hutchinson征）双窗卡立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "handheld_polarized_dermatoscope_and_nail_band_card_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "handheld_polarized_dermatoscope_and_nail_band_card_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:handheld_polarized_dermatoscope_and_nail_band_card_papercut_v1@2cccfbc914c41a1d9d40"
+          ],
+          "wave": "N35-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "dermatology",
+            "oncology_screening"
+          ]
+        },
+        {
+          "id": "dxa_t_score_gauge_and_brick_mason_bone_card",
+          "title": "双能X线DXA髋部腰椎骨密度三色T值标尺配钙加维D只是砖头水泥而抗骨松药才是砌墙护墙师傅分工双联卡立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "dxa_t_score_gauge_and_brick_mason_bone_card_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "dxa_t_score_gauge_and_brick_mason_bone_card_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:dxa_t_score_gauge_and_brick_mason_bone_card_papercut_v1@5c85bdb858556f69c2b0"
+          ],
+          "wave": "P11-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "ortho_rheum",
+            "endocrine_metabolic"
+          ]
+        },
+        {
+          "id": "nmpa_medical_device_license_vs_fraud_gadget_shield",
+          "title": "国家药监局正规医疗器械备案注册验真绿盾对比伪科学万元磁疗床垫与激光净血测糖手表红叉防骗老鉴别板立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "nmpa_medical_device_license_vs_fraud_gadget_shield_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "nmpa_medical_device_license_vs_fraud_gadget_shield_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:nmpa_medical_device_license_vs_fraud_gadget_shield_papercut_v1@86f592e45d407a3086f7"
+          ],
+          "wave": "N34-B",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "primary_nutrition",
+            "cardiovascular",
+            "endocrine_metabolic"
           ]
         }
       ]
@@ -5529,6 +5720,198 @@
             "neuro_sleep_mental",
             "cardiovascular"
           ]
+        },
+        {
+          "id": "gastrectomy_dry_wet_vs_dumping_syndrome_pair",
+          "title": "胃切除术后干饭蛋白固体餐与汤水间隔30分钟缓释进入空肠维持血容量血糖平稳基线立体剪纸 / 切胃后一顿猛灌甜汤热稀粥致高渗食糜瞬间倾倒入空肠抽吸血管水分引发心慌冷汗腹泻倾倒综合征病理立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "gastrectomy_dry_wet_30min_steady_glucose_papercut_v1",
+            "gastrectomy_sugary_soup_rapid_dumping_shock_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gastrectomy_dry_wet_30min_steady_glucose_papercut_v1",
+            "gastrectomy_sugary_soup_rapid_dumping_shock_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:gastrectomy_dry_wet_30min_steady_glucose_papercut_v1@6dac0a236e4191c4d177",
+            "paper:gastrectomy_sugary_soup_rapid_dumping_shock_papercut_v1@e38da9c496a6ed2b27b0"
+          ],
+          "wave": "N34-A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "gi_hepatobiliary",
+            "primary_nutrition",
+            "oncology_screening"
+          ]
+        },
+        {
+          "id": "oxygen_concentrator_5l_vs_home_bipap_ventilator_pair",
+          "title": "医用5升双塔分子筛立式制氧机配湿化水瓶与鼻氧管稳定输出高浓度纯氧补氧基线立体剪纸 / 家用双水平无创正压呼吸机（BiPAP）涡轮推风配合密封口鼻面罩辅助肺泡扩张排出潴留二氧化碳对照立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "medical_5l_molecular_sieve_oxygen_concentrator_papercut_v1",
+            "home_bipap_noninvasive_ventilator_co2_washout_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "medical_5l_molecular_sieve_oxygen_concentrator_papercut_v1",
+            "home_bipap_noninvasive_ventilator_co2_washout_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:medical_5l_molecular_sieve_oxygen_concentrator_papercut_v1@f912bb9dd156b76cf3b8",
+            "paper:home_bipap_noninvasive_ventilator_co2_washout_papercut_v1@7315c8e90e4ae05f5a58"
+          ],
+          "wave": "N34-B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "respiratory_allergy",
+            "cardiovascular"
+          ]
+        },
+        {
+          "id": "medical_nebulizer_micron_mist_vs_humidifier_ban_pair",
+          "title": "医用压缩或微网雾化器将无菌雾化药液打成3至5微米超细气溶胶直达下呼吸道细支气管基线立体剪纸 / 严禁拿普通家用加湿器做雾化：粗大水滴卡死咽喉叠加水箱生物膜霉菌诱发支气管痉挛急症警示立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "medical_mesh_compressor_nebulizer_alveolar_mist_papercut_v1",
+            "household_humidifier_coarse_droplet_airway_ban_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "medical_mesh_compressor_nebulizer_alveolar_mist_papercut_v1",
+            "household_humidifier_coarse_droplet_airway_ban_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:medical_mesh_compressor_nebulizer_alveolar_mist_papercut_v1@480f40dffd159ae898d2",
+            "paper:household_humidifier_coarse_droplet_airway_ban_papercut_v1@642acdfe03f025873216"
+          ],
+          "wave": "N34-B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "respiratory_allergy",
+            "pediatrics"
+          ]
+        },
+        {
+          "id": "benign_nevus_vs_acral_melanoma_abcde_pair",
+          "title": "良性规则色素痣俯视与表真皮双层剖面：左右对称边缘圆润单色棕褐且基底膜完整安心随访基线立体剪纸 / 恶性黑色素瘤ABCDE五维高危病理：不对称锯齿毛边、蓝黑褐粉杂色斑驳、迅速增大破溃并穿透真皮淋巴血管立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "pigmented_nevus_symmetric_uniform_benign_papercut_v1",
+            "acral_melanoma_asymmetric_abcde_ulcerated_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "pigmented_nevus_symmetric_uniform_benign_papercut_v1",
+            "acral_melanoma_asymmetric_abcde_ulcerated_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:pigmented_nevus_symmetric_uniform_benign_papercut_v1@20bd3e9b40c102f7ca76",
+            "paper:acral_melanoma_asymmetric_abcde_ulcerated_papercut_v1@662e0731cbf29bd87f55"
+          ],
+          "wave": "N35-B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "dermatology",
+            "oncology_screening"
+          ]
+        },
+        {
+          "id": "hypertrophic_scar_vs_keloid_crab_claw_pair",
+          "title": "局限于原伤口切口线边界以内且随时间逐渐退红变平软化的普通线性与增生性瘢痕剖面基线立体剪纸 / 瘢痕疙瘩（蟹足肿）：突破原伤口边缘像螃蟹爪般向周围正常皮肤持续隆起扩张且单纯切除极易翻倍复发病理立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "linear_hypertrophic_scar_confined_margin_papercut_v1",
+            "keloid_crab_claw_beyond_wound_invasion_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "linear_hypertrophic_scar_confined_margin_papercut_v1",
+            "keloid_crab_claw_beyond_wound_invasion_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:linear_hypertrophic_scar_confined_margin_papercut_v1@94141a7bb81976816293",
+            "paper:keloid_crab_claw_beyond_wound_invasion_papercut_v1@1ca28cd4d969d440482e"
+          ],
+          "wave": "N35-B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "dermatology"
+          ]
+        },
+        {
+          "id": "les_diaphragm_closed_barrier_vs_gerd_reflux_pair",
+          "title": "食管胃交界处食管下括约肌（LES）与膈肌脚协同夹紧形成高压单向抗反流阀门屏障基线立体剪纸 / 食管下括约肌松弛伴膈肌裂孔滑脱失守致酸性胃内容物逆流冲刷灼伤食管下段黏膜反流病病理立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "esophagogastric_les_crural_pinch_closed_papercut_v1",
+            "esophagogastric_les_transient_relax_acid_reflux_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "esophagogastric_les_crural_pinch_closed_papercut_v1",
+            "esophagogastric_les_transient_relax_acid_reflux_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:esophagogastric_les_crural_pinch_closed_papercut_v1@fee7d6aeb9857678b41d",
+            "paper:esophagogastric_les_transient_relax_acid_reflux_papercut_v1@f26c35476d5e1337e488"
+          ],
+          "wave": "P10-B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "gi_hepatobiliary"
+          ]
+        },
+        {
+          "id": "abdomen_subcutaneous_vs_visceral_fat_waist_pair",
+          "title": "平脐腹部躯干横断面：腰围达标腹肌紧实且腹腔内肝脏肠管清爽无内脏脂肪堆积代谢稳态基线立体剪纸 / 中心性腹型肥胖躯干横断面：平脐腰围超标致厚重炎性金黄内脏脂肪填满腹腔紧紧包裹肝脏与大血管代谢高危立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "abdomen_normal_waist_lean_visceral_organ_papercut_v1",
+            "abdomen_central_obesity_visceral_fat_liver_wrap_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "abdomen_normal_waist_lean_visceral_organ_papercut_v1",
+            "abdomen_central_obesity_visceral_fat_liver_wrap_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:abdomen_normal_waist_lean_visceral_organ_papercut_v1@60bfc4e9894b4297b874",
+            "paper:abdomen_central_obesity_visceral_fat_liver_wrap_papercut_v1@1c673ef803089134ac7d"
+          ],
+          "wave": "P11-A",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "endocrine_metabolic",
+            "gi_hepatobiliary",
+            "cardiovascular"
+          ]
+        },
+        {
+          "id": "vertebral_trabeculae_dense_vs_wedge_fracture_pair",
+          "title": "胸腰椎矢状剖面配骨小梁视窗：致密粗壮蜂窝骨小梁支撑椎体方正饱满挺拔承重健康基线立体剪纸 / 骨质疏松镂空断裂骨小梁致椎体前缘无痛楔形压缩塌陷引发身高变矮超3至4厘米驼背脆性微骨折病理立体剪纸（1:1 外径对齐）",
+          "priority": "P0",
+          "target_source_ids": [
+            "spine_vertebra_dense_honeycomb_trabeculae_papercut_v1",
+            "spine_vertebra_porous_osteoporotic_wedge_collapse_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "spine_vertebra_dense_honeycomb_trabeculae_papercut_v1",
+            "spine_vertebra_porous_osteoporotic_wedge_collapse_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:spine_vertebra_dense_honeycomb_trabeculae_papercut_v1@f09ff030b904b3dc5463",
+            "paper:spine_vertebra_porous_osteoporotic_wedge_collapse_papercut_v1@2a43dd4c2835dbee278b"
+          ],
+          "wave": "P11-B",
+          "pack_tier": "papercut-core",
+          "medical_systems": [
+            "ortho_rheum",
+            "endocrine_metabolic"
+          ]
         }
       ]
     },
@@ -5992,6 +6375,28 @@
             "neuro_sleep_mental",
             "primary_nutrition"
           ]
+        },
+        {
+          "id": "gastric_intrinsic_factor_vitamin_b12_nerve_symbol",
+          "title": "胃壁细胞内因子牵手护送维生素B12合成红细胞与周围神经髓鞘（切胃后内因子缺失需终身监测补充）机制微件立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "gastric_intrinsic_factor_vitamin_b12_nerve_symbol_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gastric_intrinsic_factor_vitamin_b12_nerve_symbol_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:gastric_intrinsic_factor_vitamin_b12_nerve_symbol_papercut_v1@dab3edb3ee5116949773"
+          ],
+          "wave": "N34-A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "gi_hepatobiliary",
+            "hematology",
+            "neuro_sleep_mental"
+          ]
         }
       ]
     },
@@ -6407,24 +6812,67 @@
             "neuro_sleep_mental",
             "cardiovascular"
           ]
+        },
+        {
+          "id": "kawasaki_five_signs_coronary_10day_ivig_map",
+          "title": "儿童川崎病高烧满5天双眼充血无脓、草莓舌红唇、皮疹、手足硬肿五联征与黄金10天丙种球蛋白护冠脉防动脉瘤分诊图立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "kawasaki_five_signs_coronary_10day_ivig_map_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "kawasaki_five_signs_coronary_10day_ivig_map_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:kawasaki_five_signs_coronary_10day_ivig_map_papercut_v1@fbbc0e7a3f096fd081ad"
+          ],
+          "wave": "N35-A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "pediatrics",
+            "cardiovascular"
+          ]
+        },
+        {
+          "id": "iga_vasculitis_purpura_intussusception_6m_urine_map",
+          "title": "儿童IgA血管炎（原过敏性紫癜）双下肢对称隆起紫癜伴剧烈腹痛果酱便肠套叠急诊红旗与出院半年晨尿护肾随访图板立体剪纸",
+          "priority": "P0",
+          "target_source_ids": [
+            "iga_vasculitis_purpura_intussusception_6m_urine_map_papercut_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "iga_vasculitis_purpura_intussusception_6m_urine_map_papercut_v1"
+          ],
+          "current_asset_ids": [
+            "paper:iga_vasculitis_purpura_intussusception_6m_urine_map_papercut_v1@e7c91745996a75556859"
+          ],
+          "wave": "N35-A",
+          "pack_tier": "papercut-specialty",
+          "medical_systems": [
+            "pediatrics",
+            "renal_urology",
+            "dermatology"
+          ]
         }
       ]
     }
   },
   "summary": {
-    "total_slots": 296,
-    "covered_slots": 296,
+    "total_slots": 316,
+    "covered_slots": 316,
     "pending_slots": 0,
-    "active_papercut_assets": 378,
+    "active_papercut_assets": 406,
     "by_group": {
       "care_props": {
-        "total_slots": 60,
-        "covered_slots": 60,
+        "total_slots": 65,
+        "covered_slots": 65,
         "pending_slots": 0
       },
       "monitoring_devices": {
-        "total_slots": 35,
-        "covered_slots": 35,
+        "total_slots": 39,
+        "covered_slots": 39,
         "pending_slots": 0
       },
       "lifestyle_and_documents": {
@@ -6438,18 +6886,18 @@
         "pending_slots": 0
       },
       "paired_organ_pathology": {
-        "total_slots": 118,
-        "covered_slots": 118,
+        "total_slots": 126,
+        "covered_slots": 126,
         "pending_slots": 0
       },
       "mechanism_micro_symbols": {
-        "total_slots": 21,
-        "covered_slots": 21,
+        "total_slots": 22,
+        "covered_slots": 22,
         "pending_slots": 0
       },
       "triage_and_emergency_maps": {
-        "total_slots": 19,
-        "covered_slots": 19,
+        "total_slots": 21,
+        "covered_slots": 21,
         "pending_slots": 0
       }
     }

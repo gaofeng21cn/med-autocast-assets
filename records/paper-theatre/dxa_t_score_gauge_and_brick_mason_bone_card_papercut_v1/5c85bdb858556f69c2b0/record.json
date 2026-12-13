@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dxa_t_score_gauge_and_brick_mason_bone_card_papercut_v1",
+  "title": "双能X线DXA髋部腰椎骨密度三色T值标尺配钙加维D只是砖头水泥而抗骨松药才是砌墙护墙师傅分工双联卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "ortho_rheum",
+    "endocrine_metabolic"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "双能X线DXA髋部腰椎骨密度三色T值标尺配钙加维D只是砖头水泥而抗骨松药才是砌墙护墙师傅分工双联卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "双能X线DXA骨密度绿黄红三档T值判读标尺卡",
+      "补钙和维生素D是砖头抗骨质疏松药是砌墙师傅",
+      "不能拿夹手指超声骨密度代替中心腰椎髋部DXA",
+      "双膦酸盐与地舒单抗锁住骨量严禁擅自停药板",
+      "骨质疏松只吃钙片挡不住破骨细胞拆墙对照图",
+      "DXA中心骨密度检测仪滑床与建骨护墙双窗卡"
+    ],
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    12,
+    12,
+    872,
+    490
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      884,
+      502
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      12,
+      12,
+      872,
+      490
+    ],
+    "transparent_ratio": 0.0737,
+    "opaque_ratio": 0.9263,
+    "translucent_ratio": 0.0,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P11-B 专科立体剪纸（替换原代用 calcium_block + ct_mri_gantry（圆环CT机架并非平躺开放式双能X线DXA扫描臂，且缺钙砖头原料与抗破骨药物砌墙护盾的核心分工）），用于 02_density_in_context, 04_calcium_and_treatment, 06_do_not_stop_alone。",
+  "asset": {
+    "asset_id": "dxa_t_score_gauge_and_brick_mason_bone_card_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      12,
+      12,
+      872,
+      490
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2d102080a491f93c8d6bc0f0293a78d12c718222dfbae0ca746a91d464c1ef26",
+      "bytes": 453424
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e80b21c953161c0b095caf457741dad32302d77242109e5bf7e5db84ce730eb1",
+      "bytes": 79256
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e6d305b6a04e41e5e269d57a78682f6f32064b9e8963e3784a05c3cf6178727c",
+      "bytes": 1470
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "8bf6c6fb803552e504264e263af7fd799fc9c129dbc84181774b98404fdb6e06",
+      "bytes": 811
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dxa_t_score_gauge_and_brick_mason_bone_card_papercut_v1@552d8da672d9f7aed9e1",
+    "source_record_sha256": "dca4b059e25b2b1fca1d3571ad21fe6e866dd03967c923862c6fd7bc4606934b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2debd5f69c910a4b348ef781a4ae878bb9e0f15c4202f05291f113230a6763e3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 884,
+        "height": 502,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5c85bdb858556f69c2b0"
+}

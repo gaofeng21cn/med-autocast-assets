@@ -1,0 +1,154 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pigmented_nevus_symmetric_uniform_benign_papercut_v1",
+  "title": "良性规则色素痣俯视与表真皮双层剖面：左右对称边缘圆润单色棕褐且基底膜完整安心随访基线立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy",
+    "dermatology",
+    "oncology_screening"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "良性规则色素痣俯视与表真皮双层剖面：左右对称边缘圆润单色棕褐且基底膜完整安心随访基线立体剪纸",
+    "pack_tier": "papercut-core",
+    "medical_systems": [
+      "dermatology",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "良性色素痣左右对称边缘光滑色泽均匀基线",
+      "多年稳定不破溃小于6毫米安全普通黑痣",
+      "表真皮交界基底膜完整良性痣细胞巢剖面",
+      "无需盲目药水烧灼的安静规则良性痣",
+      "皮肤镜下规则网格对称色素痣立体模型",
+      "普通色素痣与恶性黑素瘤对照健康侧"
+    ],
+    "pair_group_id": "benign_nevus_vs_acral_melanoma_abcde_pair",
+    "state_role": "normal",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    63,
+    820,
+    796
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      63,
+      820,
+      796
+    ],
+    "transparent_ratio": 0.2484,
+    "opaque_ratio": 0.7474,
+    "translucent_ratio": 0.004,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave N35-B 专科立体剪纸（替换原代用 pie_pih_scar_trio_card（痤疮红黑痘印凹坑卡无法表现良性对称交界/复合痣对比恶性黑色素瘤ABCDE不对称锯齿杂色破溃及真皮深部浸润）），用于 00_acral_melanoma_bleeding_and_caustic_mole_drop_flags, 01_mole_abcde_rule_and_nail_matrix_nevus_hutchinson, 05_dermoscopy_noninvasive_check_and_skin_surgery_kit。",
+  "asset": {
+    "asset_id": "pigmented_nevus_symmetric_uniform_benign_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      63,
+      820,
+      796
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a11097ce65273253cd30e092902f54900e3bf7f6da5231dbe7a3bbe6642ae43d",
+      "bytes": 843058
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2706c8b7c848f05de9030bf2487f598a41be11e670beb8ab1bfe8c8bafd34fe3",
+      "bytes": 102151
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f46ac414981f4ae8db6ced03b38ecaa98d340b4ebb8e2a202ca98362262d8c32",
+      "bytes": 1829
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0e04ff319133329a37324f9bbef5d5251ec770e68a8b82568fc858c38a28cb21",
+      "bytes": 905
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pigmented_nevus_symmetric_uniform_benign_papercut_v1@efca511fbe442d1953ca",
+    "source_record_sha256": "1435824f8ab3e902efa161b3ac6ae0cfa6ba37a9e7ad85933c4c021678fd97d8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a73c77b36d1878b312bcd8474da9a04e3e0ca9a1b9ad6c7a5993c885e777509e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "20bd3e9b40c102f7ca76"
+}

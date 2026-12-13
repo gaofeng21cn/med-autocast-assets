@@ -1,0 +1,156 @@
+{
+  "schema": "animation_element/v1",
+  "id": "abdomen_central_obesity_visceral_fat_liver_wrap_papercut_v1",
+  "title": "中心性腹型肥胖躯干横断面：平脐腰围超标致厚重炎性金黄内脏脂肪填满腹腔紧紧包裹肝脏与大血管代谢高危立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology",
+    "endocrine_metabolic",
+    "gi_hepatobiliary",
+    "cardiovascular"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "中心性腹型肥胖躯干横断面：平脐腰围超标致厚重炎性金黄内脏脂肪填满腹腔紧紧包裹肝脏与大血管代谢高危立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "gi_hepatobiliary",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "中心性肥胖深部内脏脂肪包裹肝脏肠系膜病理",
+      "体重不算极高但肚子大腰围超标隐形内脏胖",
+      "诱发胰岛素抵抗脂肪肝高血压的炎性内脏脂肪",
+      "腹腔内厚重黄油层挤压脏器代谢综合征切面",
+      "为什么不能只看体重秤必须量平脐腰围对照图",
+      "皮下脂肪对比深层高危内脏脂肪横断面特写"
+    ],
+    "pair_group_id": "abdomen_subcutaneous_vs_visceral_fat_waist_pair",
+    "state_role": "pathology",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    40,
+    132,
+    820,
+    727
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      860,
+      860
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      40,
+      132,
+      820,
+      727
+    ],
+    "transparent_ratio": 0.4695,
+    "opaque_ratio": 0.5265,
+    "translucent_ratio": 0.0037,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "Wave P11-A 专科立体剪纸（替换原代用 liver_fatty + waist_measuring_tape（单独脂肪肝缺少平脐躯干横断面上“无害薄层皮下脂肪”与“中心性肥胖深部金黄内脏脂肪紧紧包裹挤压肝脏肠系膜致胰岛素抵抗”的1:1空间对比）），用于 01_more_than_the_scale, 02_changes_that_stay, 07_read_the_plateau, 08_treatment_continues_the_story。",
+  "asset": {
+    "asset_id": "abdomen_central_obesity_visceral_fat_liver_wrap_papercut_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      40,
+      132,
+      820,
+      727
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9c1f2224fd9aaf1bc330e6d15738da02afec40f7777881e9bfde9f5b7885ae3e",
+      "bytes": 620690
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "01ec7bf2fd38a6634a0f1b3f965625153dffc222e3bd1eb8d4d0e39efd6e9ac2",
+      "bytes": 95264
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "952ab81f030371699d82dd150d1e1dc23ca6087d708c2e9dc8db87dfeb1b4f08",
+      "bytes": 1501
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "91bc8d82da37e57f6d63c2ac84d37f32d98dd1ceca35d63c85c21a0d85b4cdce",
+      "bytes": 921
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:abdomen_central_obesity_visceral_fat_liver_wrap_papercut_v1@b0c02464b273753c1ef3",
+    "source_record_sha256": "d18692f12af8b9240c0eefb8ae8b2a0dc47e643759eedc10ed59df1ca3487cab",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "74478f21c2f4c659b8e039051c4606520844327e66593f92709fce973e650363",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 860,
+        "height": 860,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1c673ef803089134ac7d"
+}
