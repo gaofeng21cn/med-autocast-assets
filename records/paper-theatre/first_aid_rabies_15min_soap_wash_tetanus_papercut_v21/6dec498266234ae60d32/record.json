@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "first_aid_rabies_15min_soap_wash_tetanus_papercut_v21",
+  "title": "猫狗抓咬伤立即肥皂水流动冲洗十五分钟狂犬病暴露分级与破伤风评估盾剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "猫狗抓咬伤立即肥皂水流动冲洗十五分钟狂犬病暴露分级与破伤风评估盾剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "15-Min Soap-Water Bite Wash & Rabies PEP",
+      "Deep Punctured Wound Tetanus Risk Check",
+      "猫狗抓咬破皮流血肥皂水冲足十五分钟规范暴露后免疫",
+      "深窄钉扎污染伤口破伤风免疫史核查盾",
+      "first_aid_rabies_15min_soap_wash_tetanus_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "first_aid_rabies_15min_soap_wash_tetanus_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "60ec56ec7c64016fcbf674d4acbd9c5560d865e1ea3cc130bec510dace2ebd7a",
+      "bytes": 144852
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "11627d9adaf722051ec21e82592971edd3f2dc93648badeb63a83c1eccf19381",
+      "bytes": 54987
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4fdaa8728f3570b378e82935998c4304208422b0142d72c7c71ef6013365a59b",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "fe0ccd7f0cb235be21171b5142076a5960c6f4b4983269b6571d5ad85d7c75b8",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:first_aid_rabies_15min_soap_wash_tetanus_papercut_v21@0d31bb6cafac15bc9144",
+    "source_record_sha256": "9eae531d65986fca9bd5258bd8aad98ab7a76a3923a315a2617d04a94729dc66",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c1155be8e2420d81e8aa1df31f1326ee1007d84341cfbe83dd9022182936f432",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6dec498266234ae60d32"
+}

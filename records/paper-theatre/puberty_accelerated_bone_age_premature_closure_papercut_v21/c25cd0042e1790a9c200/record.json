@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "puberty_accelerated_bone_age_premature_closure_papercut_v21",
+  "title": "性早熟或盲目进补催熟骨龄超前致骨骺线提早闭合透支身高（1:1 锁轮廓骨龄透支态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "性早熟或盲目进补催熟骨龄超前致骨骺线提早闭合透支身高（1:1 锁轮廓骨龄透支态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "child_growth_puberty_late_bone_age_vs_timely_epiphyseal_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Advanced Bone Age & Early Epiphyseal Fusion",
+      "Unmonitored Pubertal Growth Spurt Loss",
+      "盲目大补或早熟致骨龄超前骨骺提早闭合",
+      "puberty_accelerated_bone_age_premature_closure_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "puberty_accelerated_bone_age_premature_closure_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "33499ef3d30645568695feb1b17b435d49106506f4b09938d81f0f53ee5393ba",
+      "bytes": 289042
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "325238fb21081a867932ab37e82e32b4499010bea5369d08768b8e5260afd43b",
+      "bytes": 68309
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e5f17ffb2fb017f08fd89afa88e2d2790ddc22304df76338ff6cfb44d57a52f9",
+      "bytes": 702
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "17bda19d455263ed0c1ca6a165da8c767a2b6cadb2b1d00f5f7b744ce6a28545",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:puberty_accelerated_bone_age_premature_closure_papercut_v21@75d65241effc9cb6683f",
+    "source_record_sha256": "7aa79b410cd0da343afd4b54fc7505c6db635c7aed3f7751160ebe74a14653ce",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "be0ccb803abc2af6d5c5e3550ffb77943d4a8abb69f142bcedb386937e9f7ec7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c25cd0042e1790a9c200"
+}

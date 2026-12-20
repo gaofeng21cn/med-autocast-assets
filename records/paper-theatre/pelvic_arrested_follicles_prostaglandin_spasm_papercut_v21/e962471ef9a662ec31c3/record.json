@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pelvic_arrested_follicles_prostaglandin_spasm_papercut_v21",
+  "title": "胰岛素抵抗卵泡发育停滞或前列腺素激增子宫缺血痉挛（1:1 锁轮廓失调痉挛态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "胰岛素抵抗卵泡发育停滞或前列腺素激增子宫缺血痉挛（1:1 锁轮廓失调痉挛态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "pcos_dysmenorrhea_prostaglandin_cramp_vs_ovulatory_calm_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Arrested Polycystic Follicles & Cramp Spasm",
+      "Unopposed Endometrial Proliferation Risk",
+      "多囊排卵稀发内膜久不脱落或痛经缺血痉挛",
+      "pelvic_arrested_follicles_prostaglandin_spasm_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pelvic_arrested_follicles_prostaglandin_spasm_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1b22e4b8a3a46c92dc9edc4320a69412b3992f047e2b97df84306b3ea1408486",
+      "bytes": 274418
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d174209b637660e7f9bd5e80b7403975603fe0eb45f9338cbc64a5aee288fc8d",
+      "bytes": 66338
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d0109ffc6d76635f43f43c57f988679e15817093b37126dd27e1a511f9e06629",
+      "bytes": 701
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "951e65189a0d32097b48cb07ac1cd39a4cf28f81c676793b16d68b22089d1fbb",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pelvic_arrested_follicles_prostaglandin_spasm_papercut_v21@bc917b4bad2c94c86be6",
+    "source_record_sha256": "ad98b987e2c6cac63bd612c1b816b6b0ceb87e223d6e3b6ce7ec4ee3bd1f3a97",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ab9e325c00c0d125e48665e3e8dfedfd8bb030df5c394fd5ee3cc25fb9c42f11",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e962471ef9a662ec31c3"
+}

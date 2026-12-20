@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gerd_late_meal_flat_supine_acid_backflow_papercut_v21",
+  "title": "宵夜饱餐后平躺胃酸跨过松弛贲门灼伤食管咽喉（1:1 锁轮廓反流态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "宵夜饱餐后平躺胃酸跨过松弛贲门灼伤食管咽喉（1:1 锁轮廓反流态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "gerd_supine_night_reflux_vs_elevated_wedge_calm_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Supine Nocturnal Acid Reflux Overflow",
+      "Late Heavy Meal LES Relaxation Burn",
+      "饱食平卧夜间胃酸倒流灼伤食管",
+      "gerd_late_meal_flat_supine_acid_backflow_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gerd_late_meal_flat_supine_acid_backflow_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5254684dc5b8951d69326c7d6064ecb197dc5c6fdbd02a4d1054071668caacab",
+      "bytes": 273766
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f7f442bd78e74d1ae7cab105fc16fb4612e23f4465d82fa61783dbb2f5a24713",
+      "bytes": 63439
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "45de689c18510609fcdee099a5fd3b77ddb817309aec17d21e3fb15033762a8c",
+      "bytes": 696
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "84522718e511f91d570667d8408490ed20ec44d5448da5d55fe2224dfd063253",
+      "bytes": 530
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gerd_late_meal_flat_supine_acid_backflow_papercut_v21@86623e8e5c968c50a82e",
+    "source_record_sha256": "cf50a58cc8a856a4ab33a01635293aff3c79daf9767b2483761b8e1eb5ecf8e7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "71e2b76a32e1a2e340deb9d1c19a449931e14b487c544605eb5026e7b441e06e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "609bb691e2fdc4539303"
+}

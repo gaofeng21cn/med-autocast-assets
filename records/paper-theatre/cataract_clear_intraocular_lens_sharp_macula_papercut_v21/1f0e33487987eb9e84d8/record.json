@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cataract_clear_intraocular_lens_sharp_macula_papercut_v21",
+  "title": "超声乳化置换透明人工晶状体光线精准汇聚黄斑（1:1 锁轮廓清晰态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "超声乳化置换透明人工晶状体光线精准汇聚黄斑（1:1 锁轮廓清晰态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "eye_cloudy_cataract_lens_vs_clear_iol_focus_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Clear Intraocular Lens Sharp Retinal Focus",
+      "Restored Macular Contrast & Crisp Vision",
+      "透明人工晶状体精准聚焦清晰视网膜",
+      "cataract_clear_intraocular_lens_sharp_macula_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2172,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cataract_clear_intraocular_lens_sharp_macula_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a3d4f1edc87d4b29967fcd64bc04f4539c939ab293df8d2198ab30647188176f",
+      "bytes": 257466
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c214c86b33766484e4024ec96e66e3d408c70141101793d1881a1ba92fc47fb3",
+      "bytes": 70633
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d3c27d50873d8b47284257e47d63d34101964fbaf3bfef74dfda63517af82374",
+      "bytes": 699
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "decb5e10fd2c6d5994d617503bdd00423b153ac22e0e0613d46623e6150950ce",
+      "bytes": 530
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cataract_clear_intraocular_lens_sharp_macula_papercut_v21@5edd06061ab983a678c2",
+    "source_record_sha256": "df26d03706d4deef053d63d293a1c75b192e9e93c680be0ce7a560f4bf0a9b8a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "31975f34a75fc5525fd9931fd95bd15282e815cdbf01d96a1df204ae7b533a6a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1f0e33487987eb9e84d8"
+}

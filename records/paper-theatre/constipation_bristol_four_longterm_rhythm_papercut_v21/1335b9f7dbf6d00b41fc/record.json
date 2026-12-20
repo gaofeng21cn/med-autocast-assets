@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "constipation_bristol_four_longterm_rhythm_papercut_v21",
+  "title": "布里斯托四型香蕉便连续四周舒适排便日志告别临时泻药依赖剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "布里斯托四型香蕉便连续四周舒适排便日志告别临时泻药依赖剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "Bristol Stool Rhythm & Comfort Diary",
+      "Beyond Single-Day Relief Motility Tracker",
+      "一次通畅不等于解决连续跟踪四周排便省力度与成形度",
+      "足量水溶性纤维晨起定时如厕习惯盘",
+      "constipation_bristol_four_longterm_rhythm_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 900,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "constipation_bristol_four_longterm_rhythm_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fb2c145b1b9f60fce463551ae5a81068e365efaaf91b912d7e175cdfe0817196",
+      "bytes": 180418
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1435196b98cccf7eb23969fb8a23c6d5ad67ad6cae55b211dcc725662fbee725",
+      "bytes": 57506
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "18ea12e66fdbd35697dbcd79e35466f0d5a973c896b370607031083560492ab1",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "fcd103f963b476f1999ac1f079b2bb95e96ba01a1554528e0fec4eae3a112a1f",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:constipation_bristol_four_longterm_rhythm_papercut_v21@be5e367efb1f546b1624",
+    "source_record_sha256": "ba035986454012f7087097994a1c6555f8a3d272167b611e9713ea6645daa5db",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0228c7233eab046f3abe0cc9f03d8db033be5b32aeb4e4daa9d3e3b2529e653b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1335b9f7dbf6d00b41fc"
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "vertigo_posterior_stroke_hints_red_flag_papercut_v21",
+  "title": "持续眩晕伴复视吞咽构音障碍行走偏斜警惕后循环小脑脑干卒中即刻急诊剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "持续眩晕伴复视吞咽构音障碍行走偏斜警惕后循环小脑脑干卒中即刻急诊剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ent_eye_dental",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "Posterior Circulation Stroke Vertigo Flags",
+      "Diplopia Dysarthria Ataxia & HINTS Triage",
+      "头晕伴重影说话含糊吞咽呛咳站立不稳高度警惕后循环脑卒中",
+      "眩晕发作秒级分钟级小时级时长日记卡",
+      "vertigo_posterior_stroke_hints_red_flag_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "vertigo_posterior_stroke_hints_red_flag_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "46800875f4e609d7748df62c965491c37c76375b7ba385b135ea6f16fe8c2c6f",
+      "bytes": 144612
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2e102d271dd60c1ffff541fa553fa019fda054b6bff0f94503c4659cfc69cad2",
+      "bytes": 58206
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "324c9762c4a1bd64418fc300403213d8771a11592d79469851170fdb3cdfd4b6",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "535b1c6bafee44df49dad286af84d16e6d5580d27156643e638244d19432037d",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:vertigo_posterior_stroke_hints_red_flag_papercut_v21@a6943efa4a5c5198aa2f",
+    "source_record_sha256": "70c3d4e807189ad595885458945cdd841c06b8d871dffeec6beb51a05ea297ff",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "07ea0ac6feeacf0ec3d1af6e580f70a13b1adddf800dc1745c058eba4037733a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9f95854ca1e1761f2d27"
+}

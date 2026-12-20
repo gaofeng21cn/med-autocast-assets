@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gyn_ectopic_torsion_emergency_fibroid_map_papercut_v21",
+  "title": "育龄期停经下腹撕裂痛宫外孕卵巢囊肿蒂扭转急诊与子宫肌瘤位置症状地图剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "育龄期停经下腹撕裂痛宫外孕卵巢囊肿蒂扭转急诊与子宫肌瘤位置症状地图剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "Ectopic Pregnancy & Ovarian Torsion Alert",
+      "Submucosal vs Subserosal Fibroid Map",
+      "突发单侧下腹剧痛伴恶心停经警惕宫外孕与蒂扭转肌瘤轻大小重位置",
+      "生理性黄体囊肿月经后复查自然消退卡",
+      "gyn_ectopic_torsion_emergency_fibroid_map_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    383
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      397
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "transparent_ratio": 0.5814,
+    "opaque_ratio": 0.3555,
+    "translucent_ratio": 0.0454,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gyn_ectopic_torsion_emergency_fibroid_map_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d9c373d67a4f734c4a521fb7938d1641f66c5c11851a5b7cd7a24644b71e984e",
+      "bytes": 72096
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ffff4d64121ea0965068fce612bf7c386c714bfa5308750baccf83803a8285b3",
+      "bytes": 46625
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6861f3642d1e5983da9b18fca0ca7779672bb0400483193d2a4ffc0285b38669",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7485f2a71102afbb3592516624be7f1c215ed243f16724825f2ce25ac97a3217",
+      "bytes": 532
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gyn_ectopic_torsion_emergency_fibroid_map_papercut_v21@59ab0732f1fc12cd46a8",
+    "source_record_sha256": "8e557e7486160b1dc13aae9e383a7ceed450a6747743cb5c6e662149d0c3c7be",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1f4c4b1c2c3a515647b19ea74b1bb0741ccb0f4736f65e41997833861ba936e8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 397,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4bbce518b216a9126517"
+}

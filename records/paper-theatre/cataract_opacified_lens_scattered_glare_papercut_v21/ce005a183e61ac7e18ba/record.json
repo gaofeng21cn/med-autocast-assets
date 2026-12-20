@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cataract_opacified_lens_scattered_glare_papercut_v21",
+  "title": "晶状体蛋白变性混浊遮挡光线散射眩光视物雾蒙（1:1 锁轮廓混浊态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "晶状体蛋白变性混浊遮挡光线散射眩光视物雾蒙（1:1 锁轮廓混浊态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "eye_cloudy_cataract_lens_vs_clear_iol_focus_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Cloudy Cataract Lens Light Scatter",
+      "Blurred Glare & Misleading Cure-Drop Myth",
+      "白内障晶状体混浊眩光雾视切面",
+      "cataract_opacified_lens_scattered_glare_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2172,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cataract_opacified_lens_scattered_glare_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "54531a2d4aaeec2aa7de8b34fce6534512fe4ff411147fbe0bbb854bbd75ae2b",
+      "bytes": 262318
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c9cc6e9b79c3f755851fb5fc80086499e0d0d3e4feddde2ec5d22e7b568fdbf9",
+      "bytes": 67580
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "031ff7b87873a82f377e0e798a54a793c5030ccb7cf18ed60c13004cef1abc32",
+      "bytes": 694
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "8349794d709d34c295f6f7db10a715eeb654c1ceb0532c454c3d08ef5042c72f",
+      "bytes": 530
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cataract_opacified_lens_scattered_glare_papercut_v21@cc157398cacc5c708e9c",
+    "source_record_sha256": "09ac3c3feb2babc050d59340609a2cba139e8d5f99d4a313a694f4226a80e5f8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4049024620a2a3811b0f41a2292af7b63bc4bdf78b184f1f58732947f8322560",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ce005a183e61ac7e18ba"
+}

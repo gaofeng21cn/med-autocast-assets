@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "sleep_circadian_adenosine_melatonin_clock_rig_v21",
+  "title": "昼夜晨光生物钟齿轮与日间腺苷睡眠驱动力双过程平衡可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "昼夜晨光生物钟齿轮与日间腺苷睡眠驱动力双过程平衡可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "Two-Process Circadian & Sleep Drive Clock",
+      "CBT-I Fixed Wake-Time & Melatonin Gear",
+      "失眠固定起床时间积累睡眠压力双齿轮偶",
+      "晨光校准褪黑素节律与卧床效率偶",
+      "sleep_circadian_adenosine_melatonin_clock_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "sleep_circadian_adenosine_melatonin_clock_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f768d04d619047c2a10c4ef36bcc5250820fc35aa0ee0656b96a1cc2f9279109",
+      "bytes": 105378
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "7623c7a308b3bec12e0bbc7e943bb223c5ef23e974972814f4d7c5b9d7fc68ba",
+      "bytes": 2180
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "59e684c5c1ad9117517e908ec14dd2a89389596384560ed207111aa624704696",
+      "bytes": 62833
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "4e6304629e14a2f39a25e138f6fc0fb86677d4735b7918379228319ae7fb8e43",
+      "bytes": 57630
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "65f9d2ea8478b3ad86fa5050df3abef56ab2ec259dd37053c045a692fa5bdcce",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e1eed80c9270324af770480185a7bb5f03fb86b7021798ad0929715aa57f7db8",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:sleep_circadian_adenosine_melatonin_clock_rig_v21@0d33789e0b125ae8987b",
+    "source_record_sha256": "d0061074d4d6799b72467159c26552eb7a0fc71eaac0e81116e44a1d4bb4b867",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8b305b5f68d471a609e84459131d4ff3416adb89bee9a58e2486771106be2129",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "06009c9e81cbec638cb3"
+}

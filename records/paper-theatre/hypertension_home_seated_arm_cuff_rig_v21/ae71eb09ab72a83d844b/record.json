@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hypertension_home_seated_arm_cuff_rig_v21",
+  "title": "居家规范坐姿与心脏同高袖带晨晚血压复测表盘可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "居家规范坐姿与心脏同高袖带晨晚血压复测表盘可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "Home Blood Pressure Cuff Gauge",
+      "Heart-Level Seated BP Monitor",
+      "居家静坐五分钟晨晚血压测量表盘",
+      "家庭血压日记双臂核对偶",
+      "hypertension_home_seated_arm_cuff_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    22,
+    1057,
+    465
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1086,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "transparent_ratio": 0.6683,
+    "opaque_ratio": 0.3018,
+    "translucent_ratio": 0.0207,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hypertension_home_seated_arm_cuff_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ea0802fb35cc9c731d32a0f36d291d52cafc67987f1dda6f9fb612924017be49",
+      "bytes": 126254
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "fd7523e88360655c6aaf7765dc57e18b255a2f614beed604395175379fa3b998",
+      "bytes": 1450
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5302b9855e817118dec76f022ef65aec1c83cf5eca430426db2c931f4130a0b7",
+      "bytes": 62727
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "9fe0a8f26ea5ddeab6cc9c4709b765a930e801c8f551c1736b987da609b6206e",
+      "bytes": 63738
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "742146bb611f174553077bdcc2c2fce11d989516111590e02cd73988ed1a764e",
+      "bytes": 574
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "71631bb74c1c8f9c8347e48c7362c51e9672f09695ae9826c01672943a4858a7",
+      "bytes": 505
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hypertension_home_seated_arm_cuff_rig_v21@f5ba570ce65bbca00269",
+    "source_record_sha256": "ea393d1930ffca2f8ae3fcffdbe44db6c81a9f33301eecf319d4940db6044e16",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4800ef12818a0ff5de75f678a8b56fb8a889232c4c3cc40c1ce9a8893b2f534c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1086,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ae71eb09ab72a83d844b"
+}

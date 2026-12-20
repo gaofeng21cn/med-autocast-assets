@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lipids_risk_stratified_ldl_target_meter_papercut_v21",
+  "title": "同样胆固醇化验值按合并冠心病糖尿病分层设定不同低密度脂蛋白目标剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "同样胆固醇化验值按合并冠心病糖尿病分层设定不同低密度脂蛋白目标剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "Risk-Stratified Personal LDL-C Targets",
+      "Same Lipid Number Different Patient Goal",
+      "同一个血脂数字两个人达标红线完全不同",
+      "按心脑血管危险分层忽略化验单普通箭头",
+      "lipids_risk_stratified_ldl_target_meter_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1674,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "lipids_risk_stratified_ldl_target_meter_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0b3a7f07671f249f499f7724ac2da29d6dede630872bbdf833c1ea66526ae328",
+      "bytes": 177688
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "479bedc2d3e2d16ac17972f1e99a0561a88bce5fa9e8ac6516524d9b9d71cca7",
+      "bytes": 66391
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "752cdf9ef3e83336bffd30f4d2b88ce76dc9124ec2c35733266f11a56de8a398",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "543328ae65d27ea6b7497ef3545745fdb8127abfc19a6d1f3837feb794e88aca",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lipids_risk_stratified_ldl_target_meter_papercut_v21@bcdac35dc79e3416a212",
+    "source_record_sha256": "5c33c4d18e86a3af44b639c84d781a61242f5240dd4b8367bf98d53f339dbf61",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a210f3c730592fe45474d90da2cf48764cc9c9cba7aacf5d9bf0235ac102e5db",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2e74427130ab688ec096"
+}

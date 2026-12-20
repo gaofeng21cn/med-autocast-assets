@@ -13478,13 +13478,2510 @@
           ]
         }
       ]
+    },
+    "clinical_subtopic_articulated_rigs_v21": {
+      "title": "临床专科二级机制与双语系列专属可动骨骼偶（v2.1）",
+      "slots": [
+        {
+          "id": "diabetes_cgm_tir_curve_sensor_rig_v21",
+          "title": "diabetes_cgm_tir_curve_sensor_rig_v21",
+          "target_source_ids": [
+            "diabetes_cgm_tir_curve_sensor_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "diabetes_cgm_tir_curve_sensor_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:diabetes_cgm_tir_curve_sensor_rig_v21@68adb3f34227754780f6"
+          ]
+        },
+        {
+          "id": "hypertension_home_seated_arm_cuff_rig_v21",
+          "title": "hypertension_home_seated_arm_cuff_rig_v21",
+          "target_source_ids": [
+            "hypertension_home_seated_arm_cuff_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "hypertension_home_seated_arm_cuff_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:hypertension_home_seated_arm_cuff_rig_v21@ae71eb09ab72a83d844b"
+          ]
+        },
+        {
+          "id": "hypertension_hidden_sodium_dash_scale_rig_v21",
+          "title": "hypertension_hidden_sodium_dash_scale_rig_v21",
+          "target_source_ids": [
+            "hypertension_hidden_sodium_dash_scale_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "hypertension_hidden_sodium_dash_scale_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:hypertension_hidden_sodium_dash_scale_rig_v21@df1c358acc38eaadee45"
+          ]
+        },
+        {
+          "id": "allergic_rhinitis_nasal_spray_lateral_angle_rig_v21",
+          "title": "allergic_rhinitis_nasal_spray_lateral_angle_rig_v21",
+          "target_source_ids": [
+            "allergic_rhinitis_nasal_spray_lateral_angle_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "allergic_rhinitis_nasal_spray_lateral_angle_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:allergic_rhinitis_nasal_spray_lateral_angle_rig_v21@38d6b89ed62c54472675"
+          ]
+        },
+        {
+          "id": "asthma_peak_flow_action_zone_rig_v21",
+          "title": "asthma_peak_flow_action_zone_rig_v21",
+          "target_source_ids": [
+            "asthma_peak_flow_action_zone_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "asthma_peak_flow_action_zone_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:asthma_peak_flow_action_zone_rig_v21@cd80d9ab17a0790582ac"
+          ]
+        },
+        {
+          "id": "copd_spirometry_oximeter_bellows_rig_v21",
+          "title": "copd_spirometry_oximeter_bellows_rig_v21",
+          "target_source_ids": [
+            "copd_spirometry_oximeter_bellows_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "copd_spirometry_oximeter_bellows_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:copd_spirometry_oximeter_bellows_rig_v21@0a32b9d347e4c0e51c29"
+          ]
+        },
+        {
+          "id": "breast_birads_mammogram_ultrasound_sweep_rig_v21",
+          "title": "breast_birads_mammogram_ultrasound_sweep_rig_v21",
+          "target_source_ids": [
+            "breast_birads_mammogram_ultrasound_sweep_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "breast_birads_mammogram_ultrasound_sweep_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:breast_birads_mammogram_ultrasound_sweep_rig_v21@ddb1e68d6f3685b4f8ad"
+          ]
+        },
+        {
+          "id": "first_aid_cool_running_water_burn_dissipation_rig_v21",
+          "title": "first_aid_cool_running_water_burn_dissipation_rig_v21",
+          "target_source_ids": [
+            "first_aid_cool_running_water_burn_dissipation_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "first_aid_cool_running_water_burn_dissipation_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:first_aid_cool_running_water_burn_dissipation_rig_v21@fee2623a0de7f5dff335"
+          ]
+        },
+        {
+          "id": "colonoscopy_split_dose_peg_lumen_wash_rig_v21",
+          "title": "colonoscopy_split_dose_peg_lumen_wash_rig_v21",
+          "target_source_ids": [
+            "colonoscopy_split_dose_peg_lumen_wash_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "colonoscopy_split_dose_peg_lumen_wash_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:colonoscopy_split_dose_peg_lumen_wash_rig_v21@8d390e4acef1e87c8ab6"
+          ]
+        },
+        {
+          "id": "psych_autonomic_somatization_synapse_gate_rig_v21",
+          "title": "psych_autonomic_somatization_synapse_gate_rig_v21",
+          "target_source_ids": [
+            "psych_autonomic_somatization_synapse_gate_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "psych_autonomic_somatization_synapse_gate_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:psych_autonomic_somatization_synapse_gate_rig_v21@77e37c035621c552f311"
+          ]
+        },
+        {
+          "id": "dry_eye_mgd_warm_compress_tear_film_rig_v21",
+          "title": "dry_eye_mgd_warm_compress_tear_film_rig_v21",
+          "target_source_ids": [
+            "dry_eye_mgd_warm_compress_tear_film_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "dry_eye_mgd_warm_compress_tear_film_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:dry_eye_mgd_warm_compress_tear_film_rig_v21@5bedee1d0b5531b73bcd"
+          ]
+        },
+        {
+          "id": "lipids_hepatic_ldl_receptor_statin_gate_rig_v21",
+          "title": "lipids_hepatic_ldl_receptor_statin_gate_rig_v21",
+          "target_source_ids": [
+            "lipids_hepatic_ldl_receptor_statin_gate_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "lipids_hepatic_ldl_receptor_statin_gate_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:lipids_hepatic_ldl_receptor_statin_gate_rig_v21@335b56f68a0a94a23bd9"
+          ]
+        },
+        {
+          "id": "gerd_impedance_ph_bed_wedge_barrier_rig_v21",
+          "title": "gerd_impedance_ph_bed_wedge_barrier_rig_v21",
+          "target_source_ids": [
+            "gerd_impedance_ph_bed_wedge_barrier_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gerd_impedance_ph_bed_wedge_barrier_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:gerd_impedance_ph_bed_wedge_barrier_rig_v21@b70e08da0145b140aed5"
+          ]
+        },
+        {
+          "id": "gout_renal_urat1_urate_excretion_pump_rig_v21",
+          "title": "gout_renal_urat1_urate_excretion_pump_rig_v21",
+          "target_source_ids": [
+            "gout_renal_urat1_urate_excretion_pump_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gout_renal_urat1_urate_excretion_pump_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:gout_renal_urat1_urate_excretion_pump_rig_v21@02269234eaeaaed25be3"
+          ]
+        },
+        {
+          "id": "syncope_leg_cross_counterpressure_return_rig_v21",
+          "title": "syncope_leg_cross_counterpressure_return_rig_v21",
+          "target_source_ids": [
+            "syncope_leg_cross_counterpressure_return_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "syncope_leg_cross_counterpressure_return_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:syncope_leg_cross_counterpressure_return_rig_v21@31248af40de10b0b7f25"
+          ]
+        },
+        {
+          "id": "lung_ggn_low_dose_ct_followup_sweep_rig_v21",
+          "title": "lung_ggn_low_dose_ct_followup_sweep_rig_v21",
+          "target_source_ids": [
+            "lung_ggn_low_dose_ct_followup_sweep_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "lung_ggn_low_dose_ct_followup_sweep_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:lung_ggn_low_dose_ct_followup_sweep_rig_v21@55dc4db04a56441a92e9"
+          ]
+        },
+        {
+          "id": "contrast_ct_multiphase_washin_egfr_rig_v21",
+          "title": "contrast_ct_multiphase_washin_egfr_rig_v21",
+          "target_source_ids": [
+            "contrast_ct_multiphase_washin_egfr_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "contrast_ct_multiphase_washin_egfr_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:contrast_ct_multiphase_washin_egfr_rig_v21@700befcbcf72de6e216b"
+          ]
+        },
+        {
+          "id": "vertigo_hints_epley_canalith_rotation_rig_v21",
+          "title": "vertigo_hints_epley_canalith_rotation_rig_v21",
+          "target_source_ids": [
+            "vertigo_hints_epley_canalith_rotation_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "vertigo_hints_epley_canalith_rotation_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:vertigo_hints_epley_canalith_rotation_rig_v21@9b4ae443b8328218c0a5"
+          ]
+        },
+        {
+          "id": "bph_prostate_urethral_outlet_valve_rig_v21",
+          "title": "bph_prostate_urethral_outlet_valve_rig_v21",
+          "target_source_ids": [
+            "bph_prostate_urethral_outlet_valve_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "bph_prostate_urethral_outlet_valve_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:bph_prostate_urethral_outlet_valve_rig_v21@90342999780be4c4eaa5"
+          ]
+        },
+        {
+          "id": "myopia_posterior_vitreous_retinal_focus_rig_v21",
+          "title": "myopia_posterior_vitreous_retinal_focus_rig_v21",
+          "target_source_ids": [
+            "myopia_posterior_vitreous_retinal_focus_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "myopia_posterior_vitreous_retinal_focus_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:myopia_posterior_vitreous_retinal_focus_rig_v21@b483d711640fa1cd1fae"
+          ]
+        },
+        {
+          "id": "dementia_cognitive_clock_routine_lever_rig_v21",
+          "title": "dementia_cognitive_clock_routine_lever_rig_v21",
+          "target_source_ids": [
+            "dementia_cognitive_clock_routine_lever_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "dementia_cognitive_clock_routine_lever_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:dementia_cognitive_clock_routine_lever_rig_v21@ad34e313148ac9e95ec1"
+          ]
+        },
+        {
+          "id": "hepatitis_b_antiviral_cccdna_shield_rig_v21",
+          "title": "hepatitis_b_antiviral_cccdna_shield_rig_v21",
+          "target_source_ids": [
+            "hepatitis_b_antiviral_cccdna_shield_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "hepatitis_b_antiviral_cccdna_shield_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:hepatitis_b_antiviral_cccdna_shield_rig_v21@e38660525a1774456bba"
+          ]
+        },
+        {
+          "id": "h_pylori_urea_breath_quadruple_barrier_rig_v21",
+          "title": "h_pylori_urea_breath_quadruple_barrier_rig_v21",
+          "target_source_ids": [
+            "h_pylori_urea_breath_quadruple_barrier_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "h_pylori_urea_breath_quadruple_barrier_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:h_pylori_urea_breath_quadruple_barrier_rig_v21@470098234bee12c76b67"
+          ]
+        },
+        {
+          "id": "constipation_pelvic_floor_peristalsis_rig_v21",
+          "title": "constipation_pelvic_floor_peristalsis_rig_v21",
+          "target_source_ids": [
+            "constipation_pelvic_floor_peristalsis_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "constipation_pelvic_floor_peristalsis_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:constipation_pelvic_floor_peristalsis_rig_v21@7f3c62ead7d9cfee9420"
+          ]
+        },
+        {
+          "id": "coronary_ffr_plaque_cap_hemodynamic_rig_v21",
+          "title": "coronary_ffr_plaque_cap_hemodynamic_rig_v21",
+          "target_source_ids": [
+            "coronary_ffr_plaque_cap_hemodynamic_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "coronary_ffr_plaque_cap_hemodynamic_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:coronary_ffr_plaque_cap_hemodynamic_rig_v21@d21b0f8fce4bfb6f3a26"
+          ]
+        },
+        {
+          "id": "low_back_neck_core_spine_hinge_rig_v21",
+          "title": "low_back_neck_core_spine_hinge_rig_v21",
+          "target_source_ids": [
+            "low_back_neck_core_spine_hinge_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "low_back_neck_core_spine_hinge_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:low_back_neck_core_spine_hinge_rig_v21@14086642052de979f7d1"
+          ]
+        },
+        {
+          "id": "oral_subgingival_calculus_ultrasonic_rig_v21",
+          "title": "oral_subgingival_calculus_ultrasonic_rig_v21",
+          "target_source_ids": [
+            "oral_subgingival_calculus_ultrasonic_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "oral_subgingival_calculus_ultrasonic_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:oral_subgingival_calculus_ultrasonic_rig_v21@19b5cc443388700ead47"
+          ]
+        },
+        {
+          "id": "home_medicine_cabinet_temp_humidity_rig_v21",
+          "title": "home_medicine_cabinet_temp_humidity_rig_v21",
+          "target_source_ids": [
+            "home_medicine_cabinet_temp_humidity_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "home_medicine_cabinet_temp_humidity_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:home_medicine_cabinet_temp_humidity_rig_v21@9c0ad3294a608ef45d37"
+          ]
+        },
+        {
+          "id": "perimenopause_endometrial_thermostat_rig_v21",
+          "title": "perimenopause_endometrial_thermostat_rig_v21",
+          "target_source_ids": [
+            "perimenopause_endometrial_thermostat_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "perimenopause_endometrial_thermostat_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:perimenopause_endometrial_thermostat_rig_v21@adfc04248614097a6caf"
+          ]
+        },
+        {
+          "id": "stroke_safe_pivot_transfer_gait_belt_rig_v21",
+          "title": "stroke_safe_pivot_transfer_gait_belt_rig_v21",
+          "target_source_ids": [
+            "stroke_safe_pivot_transfer_gait_belt_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "stroke_safe_pivot_transfer_gait_belt_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:stroke_safe_pivot_transfer_gait_belt_rig_v21@4fec39050ad10edc74fb"
+          ]
+        },
+        {
+          "id": "ckd_albuminuria_egfr_twodimension_rig_v21",
+          "title": "ckd_albuminuria_egfr_twodimension_rig_v21",
+          "target_source_ids": [
+            "ckd_albuminuria_egfr_twodimension_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "ckd_albuminuria_egfr_twodimension_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:ckd_albuminuria_egfr_twodimension_rig_v21@36ad74c72fd5efe232d0"
+          ]
+        },
+        {
+          "id": "weight_visceral_fat_muscle_basal_scale_rig_v21",
+          "title": "weight_visceral_fat_muscle_basal_scale_rig_v21",
+          "target_source_ids": [
+            "weight_visceral_fat_muscle_basal_scale_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "weight_visceral_fat_muscle_basal_scale_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:weight_visceral_fat_muscle_basal_scale_rig_v21@19323078dbe32591e3a0"
+          ]
+        },
+        {
+          "id": "lupus_ra_autoimmune_complement_flare_rig_v21",
+          "title": "lupus_ra_autoimmune_complement_flare_rig_v21",
+          "target_source_ids": [
+            "lupus_ra_autoimmune_complement_flare_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "lupus_ra_autoimmune_complement_flare_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:lupus_ra_autoimmune_complement_flare_rig_v21@5e3423eb0099a218f38a"
+          ]
+        },
+        {
+          "id": "osteoporosis_osteoblast_osteoclast_scale_rig_v21",
+          "title": "osteoporosis_osteoblast_osteoclast_scale_rig_v21",
+          "target_source_ids": [
+            "osteoporosis_osteoblast_osteoclast_scale_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "osteoporosis_osteoblast_osteoclast_scale_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:osteoporosis_osteoblast_osteoclast_scale_rig_v21@ada058ddb4221e7daff9"
+          ]
+        },
+        {
+          "id": "graves_thyroid_tsh_pituitary_feedback_rig_v21",
+          "title": "graves_thyroid_tsh_pituitary_feedback_rig_v21",
+          "target_source_ids": [
+            "graves_thyroid_tsh_pituitary_feedback_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "graves_thyroid_tsh_pituitary_feedback_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:graves_thyroid_tsh_pituitary_feedback_rig_v21@3b09281b1641104b3127"
+          ]
+        },
+        {
+          "id": "sleep_circadian_adenosine_melatonin_clock_rig_v21",
+          "title": "sleep_circadian_adenosine_melatonin_clock_rig_v21",
+          "target_source_ids": [
+            "sleep_circadian_adenosine_melatonin_clock_rig_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "sleep_circadian_adenosine_melatonin_clock_rig_v21"
+          ],
+          "current_asset_ids": [
+            "paper:sleep_circadian_adenosine_melatonin_clock_rig_v21@06009c9e81cbec638cb3"
+          ]
+        }
+      ]
+    },
+    "clinical_subtopic_morph_pairs_v21": {
+      "title": "临床专科二级病机与高频误区 1:1 锁轮廓转化对（v2.1）",
+      "slots": [
+        {
+          "id": "breast_birads_irregular_vs_smooth_capsule_v21_pair",
+          "title": "breast_birads_irregular_vs_smooth_capsule_v21_pair",
+          "target_source_ids": [
+            "breast_nodule_irregular_vertical_shadow_papercut_v21",
+            "breast_nodule_smooth_parallel_benign_capsule_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "breast_nodule_irregular_vertical_shadow_papercut_v21",
+            "breast_nodule_smooth_parallel_benign_capsule_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:breast_nodule_irregular_vertical_shadow_papercut_v21@144f48272749e96b9305",
+            "paper:breast_nodule_smooth_parallel_benign_capsule_papercut_v21@c73889db54296729df17"
+          ]
+        },
+        {
+          "id": "burn_wound_toothpaste_infection_vs_moist_healing_v21_pair",
+          "title": "burn_wound_toothpaste_infection_vs_moist_healing_v21_pair",
+          "target_source_ids": [
+            "burn_wound_folk_paste_trapped_heat_damage_papercut_v21",
+            "burn_wound_cool_rinse_intact_blister_moist_heal_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "burn_wound_folk_paste_trapped_heat_damage_papercut_v21",
+            "burn_wound_cool_rinse_intact_blister_moist_heal_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:burn_wound_folk_paste_trapped_heat_damage_papercut_v21@8982b4ccdfb398dce011",
+            "paper:burn_wound_cool_rinse_intact_blister_moist_heal_papercut_v21@a023b5cb2596cab5807d"
+          ]
+        },
+        {
+          "id": "colon_melanosis_anthraquinone_vs_pink_mucosa_v21_pair",
+          "title": "colon_melanosis_anthraquinone_vs_pink_mucosa_v21_pair",
+          "target_source_ids": [
+            "colon_melanosis_anthraquinone_tea_pigment_papercut_v21",
+            "colon_healthy_pink_haustra_recovered_mucosa_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "colon_melanosis_anthraquinone_tea_pigment_papercut_v21",
+            "colon_healthy_pink_haustra_recovered_mucosa_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:colon_melanosis_anthraquinone_tea_pigment_papercut_v21@02e09c421881f316dbaf",
+            "paper:colon_healthy_pink_haustra_recovered_mucosa_papercut_v21@05242df8fb1859198e42"
+          ]
+        },
+        {
+          "id": "psych_abrupt_stop_rebound_vs_gradual_taper_v21_pair",
+          "title": "psych_abrupt_stop_rebound_vs_gradual_taper_v21_pair",
+          "target_source_ids": [
+            "psych_ssri_abrupt_stop_discontinuation_shock_papercut_v21",
+            "psych_full_consolidation_gradual_taper_steady_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "psych_ssri_abrupt_stop_discontinuation_shock_papercut_v21",
+            "psych_full_consolidation_gradual_taper_steady_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:psych_ssri_abrupt_stop_discontinuation_shock_papercut_v21@986c54fba8ed602dd910",
+            "paper:psych_full_consolidation_gradual_taper_steady_papercut_v21@b678e0f2f714ae56b2f6"
+          ]
+        },
+        {
+          "id": "eye_cloudy_cataract_lens_vs_clear_iol_focus_v21_pair",
+          "title": "eye_cloudy_cataract_lens_vs_clear_iol_focus_v21_pair",
+          "target_source_ids": [
+            "cataract_opacified_lens_scattered_glare_papercut_v21",
+            "cataract_clear_intraocular_lens_sharp_macula_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "cataract_opacified_lens_scattered_glare_papercut_v21",
+            "cataract_clear_intraocular_lens_sharp_macula_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:cataract_opacified_lens_scattered_glare_papercut_v21@ce005a183e61ac7e18ba",
+            "paper:cataract_clear_intraocular_lens_sharp_macula_papercut_v21@1f0e33487987eb9e84d8"
+          ]
+        },
+        {
+          "id": "lipid_vulnerable_thin_cap_vs_statin_fibrous_cap_v21_pair",
+          "title": "lipid_vulnerable_thin_cap_vs_statin_fibrous_cap_v21_pair",
+          "target_source_ids": [
+            "artery_thin_cap_lipid_rich_vulnerable_plaque_papercut_v21",
+            "artery_thick_fibrous_cap_stabilized_lumen_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "artery_thin_cap_lipid_rich_vulnerable_plaque_papercut_v21",
+            "artery_thick_fibrous_cap_stabilized_lumen_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:artery_thin_cap_lipid_rich_vulnerable_plaque_papercut_v21@afa01dee774f4cfa9203",
+            "paper:artery_thick_fibrous_cap_stabilized_lumen_papercut_v21@06645c04c275258d894b"
+          ]
+        },
+        {
+          "id": "gerd_supine_night_reflux_vs_elevated_wedge_calm_v21_pair",
+          "title": "gerd_supine_night_reflux_vs_elevated_wedge_calm_v21_pair",
+          "target_source_ids": [
+            "gerd_late_meal_flat_supine_acid_backflow_papercut_v21",
+            "gerd_bedtime_fast_elevated_wedge_sealed_les_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gerd_late_meal_flat_supine_acid_backflow_papercut_v21",
+            "gerd_bedtime_fast_elevated_wedge_sealed_les_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:gerd_late_meal_flat_supine_acid_backflow_papercut_v21@609bb691e2fdc4539303",
+            "paper:gerd_bedtime_fast_elevated_wedge_sealed_les_papercut_v21@4ba5fa35ee5591b40f2c"
+          ]
+        },
+        {
+          "id": "gout_fructose_tophus_spike_vs_urate_target_clear_v21_pair",
+          "title": "gout_fructose_tophus_spike_vs_urate_target_clear_v21_pair",
+          "target_source_ids": [
+            "gout_silent_intercritical_urate_crystal_coat_papercut_v21",
+            "gout_sustained_sub360_crystal_dissolved_joint_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gout_silent_intercritical_urate_crystal_coat_papercut_v21",
+            "gout_sustained_sub360_crystal_dissolved_joint_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:gout_silent_intercritical_urate_crystal_coat_papercut_v21@0883854a2aab016491aa",
+            "paper:gout_sustained_sub360_crystal_dissolved_joint_papercut_v21@7b58efa0196db3ebda1e"
+          ]
+        },
+        {
+          "id": "bp_erratic_stop_start_surge_vs_smooth_24h_control_v21_pair",
+          "title": "bp_erratic_stop_start_surge_vs_smooth_24h_control_v21_pair",
+          "target_source_ids": [
+            "bp_symptom_driven_dosing_morning_pressure_surge_papercut_v21",
+            "bp_long_acting_daily_dash_smooth_arterial_tone_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "bp_symptom_driven_dosing_morning_pressure_surge_papercut_v21",
+            "bp_long_acting_daily_dash_smooth_arterial_tone_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:bp_symptom_driven_dosing_morning_pressure_surge_papercut_v21@59965486f01d039e585a",
+            "paper:bp_long_acting_daily_dash_smooth_arterial_tone_papercut_v21@00eb0d381891ecd09ea9"
+          ]
+        },
+        {
+          "id": "syncope_standing_pooling_vs_supine_brain_perfusion_v21_pair",
+          "title": "syncope_standing_pooling_vs_supine_brain_perfusion_v21_pair",
+          "target_source_ids": [
+            "syncope_upright_venous_pooling_cerebral_dip_papercut_v21",
+            "syncope_supine_leg_raise_restored_perfusion_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "syncope_upright_venous_pooling_cerebral_dip_papercut_v21",
+            "syncope_supine_leg_raise_restored_perfusion_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:syncope_upright_venous_pooling_cerebral_dip_papercut_v21@6cd9d5a47ae1777082f1",
+            "paper:syncope_supine_leg_raise_restored_perfusion_papercut_v21@51e5bb5f0361e385a910"
+          ]
+        },
+        {
+          "id": "lung_ggn_panic_overresection_vs_calm_ct_stability_v21_pair",
+          "title": "lung_ggn_panic_overresection_vs_calm_ct_stability_v21_pair",
+          "target_source_ids": [
+            "lung_nodule_acute_inflammatory_ground_glass_haze_papercut_v21",
+            "lung_nodule_resorbed_or_indolent_stable_parenchyma_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "lung_nodule_acute_inflammatory_ground_glass_haze_papercut_v21",
+            "lung_nodule_resorbed_or_indolent_stable_parenchyma_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:lung_nodule_acute_inflammatory_ground_glass_haze_papercut_v21@b154305ad3a149657076",
+            "paper:lung_nodule_resorbed_or_indolent_stable_parenchyma_papercut_v21@3619e7f386c56be7e903"
+          ]
+        },
+        {
+          "id": "imaging_unenhanced_ambiguous_vs_contrast_triage_v21_pair",
+          "title": "imaging_unenhanced_ambiguous_vs_contrast_triage_v21_pair",
+          "target_source_ids": [
+            "plain_scan_indeterminate_shadow_anxiety_papercut_v21",
+            "contrast_enhanced_benign_cyst_hemangioma_clarity_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "plain_scan_indeterminate_shadow_anxiety_papercut_v21",
+            "contrast_enhanced_benign_cyst_hemangioma_clarity_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:plain_scan_indeterminate_shadow_anxiety_papercut_v21@df11617ef52fdf5e2d87",
+            "paper:contrast_enhanced_benign_cyst_hemangioma_clarity_papercut_v21@021901cefd49538bb752"
+          ]
+        },
+        {
+          "id": "vertigo_meniere_hydrops_vs_balanced_labyrinth_v21_pair",
+          "title": "vertigo_meniere_hydrops_vs_balanced_labyrinth_v21_pair",
+          "target_source_ids": [
+            "inner_ear_endolymphatic_hydrops_displaced_otolith_papercut_v21",
+            "inner_ear_repositioned_utricle_balanced_fluid_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "inner_ear_endolymphatic_hydrops_displaced_otolith_papercut_v21",
+            "inner_ear_repositioned_utricle_balanced_fluid_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:inner_ear_endolymphatic_hydrops_displaced_otolith_papercut_v21@f68dce776256ff60cd5f",
+            "paper:inner_ear_repositioned_utricle_balanced_fluid_papercut_v21@81144da92db347f29557"
+          ]
+        },
+        {
+          "id": "diabetes_hidden_carb_spike_vs_balanced_tir_curve_v21_pair",
+          "title": "diabetes_hidden_carb_spike_vs_balanced_tir_curve_v21_pair",
+          "target_source_ids": [
+            "diabetes_sugarfree_starch_rollercoaster_spike_papercut_v21",
+            "diabetes_veggie_protein_first_smooth_tir_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "diabetes_sugarfree_starch_rollercoaster_spike_papercut_v21",
+            "diabetes_veggie_protein_first_smooth_tir_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:diabetes_sugarfree_starch_rollercoaster_spike_papercut_v21@1d0e898c22064c9b46bd",
+            "paper:diabetes_veggie_protein_first_smooth_tir_papercut_v21@265c0a24de668d388f56"
+          ]
+        },
+        {
+          "id": "asthma_rhinitis_septal_misuse_vs_deep_mucosal_calm_v21_pair",
+          "title": "asthma_rhinitis_septal_misuse_vs_deep_mucosal_calm_v21_pair",
+          "target_source_ids": [
+            "airway_improper_inhaler_throat_deposit_edema_papercut_v21",
+            "airway_spacer_coordinated_deep_bronchial_calm_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "airway_improper_inhaler_throat_deposit_edema_papercut_v21",
+            "airway_spacer_coordinated_deep_bronchial_calm_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:airway_improper_inhaler_throat_deposit_edema_papercut_v21@8889f157db2a476fac9d",
+            "paper:airway_spacer_coordinated_deep_bronchial_calm_papercut_v21@9a3d244fb8af44583033"
+          ]
+        },
+        {
+          "id": "hepatitis_b_untreated_flare_vs_antiviral_fibrosis_reversal_v21_pair",
+          "title": "hepatitis_b_untreated_flare_vs_antiviral_fibrosis_reversal_v21_pair",
+          "target_source_ids": [
+            "liver_viral_replication_bridging_fibrosis_scar_papercut_v21",
+            "liver_sustained_suppression_soft_parenchyma_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "liver_viral_replication_bridging_fibrosis_scar_papercut_v21",
+            "liver_sustained_suppression_soft_parenchyma_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:liver_viral_replication_bridging_fibrosis_scar_papercut_v21@aa8e4f45af123bba985d",
+            "paper:liver_sustained_suppression_soft_parenchyma_papercut_v21@5880004700d230f5866c"
+          ]
+        },
+        {
+          "id": "h_pylori_gastric_erosion_vs_intact_mucus_shield_v21_pair",
+          "title": "h_pylori_gastric_erosion_vs_intact_mucus_shield_v21_pair",
+          "target_source_ids": [
+            "gastric_h_pylori_spiral_colonization_erosion_papercut_v21",
+            "gastric_eradicated_thick_bicarbonate_mucosa_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gastric_h_pylori_spiral_colonization_erosion_papercut_v21",
+            "gastric_eradicated_thick_bicarbonate_mucosa_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:gastric_h_pylori_spiral_colonization_erosion_papercut_v21@10cbbbf2be25a9338de1",
+            "paper:gastric_eradicated_thick_bicarbonate_mucosa_papercut_v21@5da9b37e43224db42d56"
+          ]
+        },
+        {
+          "id": "bph_acute_retention_bladder_vs_decompressed_flow_v21_pair",
+          "title": "bph_acute_retention_bladder_vs_decompressed_flow_v21_pair",
+          "target_source_ids": [
+            "bph_cold_antihistamine_acute_urinary_retention_papercut_v21",
+            "bph_relaxed_prostate_neck_smooth_bladder_empty_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "bph_cold_antihistamine_acute_urinary_retention_papercut_v21",
+            "bph_relaxed_prostate_neck_smooth_bladder_empty_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:bph_cold_antihistamine_acute_urinary_retention_papercut_v21@acc30c7f7dec06e26ebc",
+            "paper:bph_relaxed_prostate_neck_smooth_bladder_empty_papercut_v21@4e43ed3eaf26c42c1367"
+          ]
+        },
+        {
+          "id": "myopia_vitreous_retinal_tear_vs_sealed_healthy_fundus_v21_pair",
+          "title": "myopia_vitreous_retinal_tear_vs_sealed_healthy_fundus_v21_pair",
+          "target_source_ids": [
+            "myopia_elongated_axial_retinal_traction_flash_papercut_v21",
+            "myopia_outdoor_defocus_controlled_fundus_safe_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "myopia_elongated_axial_retinal_traction_flash_papercut_v21",
+            "myopia_outdoor_defocus_controlled_fundus_safe_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:myopia_elongated_axial_retinal_traction_flash_papercut_v21@0cc1c7d9db9564fd478b",
+            "paper:myopia_outdoor_defocus_controlled_fundus_safe_papercut_v21@cc5fb129c9cdc93a3973"
+          ]
+        },
+        {
+          "id": "oral_hidden_caries_pocket_vs_clean_alveolar_gum_v21_pair",
+          "title": "oral_hidden_caries_pocket_vs_clean_alveolar_gum_v21_pair",
+          "target_source_ids": [
+            "dental_asymptomatic_interproximal_caries_tartar_papercut_v21",
+            "dental_preventive_clean_enamel_firm_gingiva_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "dental_asymptomatic_interproximal_caries_tartar_papercut_v21",
+            "dental_preventive_clean_enamel_firm_gingiva_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:dental_asymptomatic_interproximal_caries_tartar_papercut_v21@d56b57ab267ce346c30d",
+            "paper:dental_preventive_clean_enamel_firm_gingiva_papercut_v21@cd7db1c8d86ba99b8445"
+          ]
+        },
+        {
+          "id": "dementia_chaotic_overload_vs_structured_calm_home_v21_pair",
+          "title": "dementia_chaotic_overload_vs_structured_calm_home_v21_pair",
+          "target_source_ids": [
+            "dementia_sleep_polypharmacy_cognitive_confusion_papercut_v21",
+            "dementia_visual_cues_single_step_cognitive_calm_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "dementia_sleep_polypharmacy_cognitive_confusion_papercut_v21",
+            "dementia_visual_cues_single_step_cognitive_calm_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:dementia_sleep_polypharmacy_cognitive_confusion_papercut_v21@3b9e972d3c3550064e3c",
+            "paper:dementia_visual_cues_single_step_cognitive_calm_papercut_v21@d5284681568863b9a2c8"
+          ]
+        },
+        {
+          "id": "perimenopause_unassessed_bleeding_vs_checked_endometrium_v21_pair",
+          "title": "perimenopause_unassessed_bleeding_vs_checked_endometrium_v21_pair",
+          "target_source_ids": [
+            "perimenopause_irregular_heavy_endometrial_thick_papercut_v21",
+            "perimenopause_ultrasound_verified_healthy_pelvis_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "perimenopause_irregular_heavy_endometrial_thick_papercut_v21",
+            "perimenopause_ultrasound_verified_healthy_pelvis_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:perimenopause_irregular_heavy_endometrial_thick_papercut_v21@66ba5c293a53f974e066",
+            "paper:perimenopause_ultrasound_verified_healthy_pelvis_papercut_v21@9995fe18dafbdc35e662"
+          ]
+        },
+        {
+          "id": "osteoarthritis_cartilage_overload_vs_quad_supported_joint_v21_pair",
+          "title": "osteoarthritis_cartilage_overload_vs_quad_supported_joint_v21_pair",
+          "target_source_ids": [
+            "knee_oa_weak_muscle_synovial_friction_effusion_papercut_v21",
+            "knee_oa_quad_strength_offloaded_smooth_glide_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "knee_oa_weak_muscle_synovial_friction_effusion_papercut_v21",
+            "knee_oa_quad_strength_offloaded_smooth_glide_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:knee_oa_weak_muscle_synovial_friction_effusion_papercut_v21@624babadaf30d2796790",
+            "paper:knee_oa_quad_strength_offloaded_smooth_glide_papercut_v21@ef8c7c7802ed56d403bd"
+          ]
+        },
+        {
+          "id": "spine_slumped_shear_vs_neutral_lordosis_support_v21_pair",
+          "title": "spine_slumped_shear_vs_neutral_lordosis_support_v21_pair",
+          "target_source_ids": [
+            "spine_flexed_lifting_annular_bulge_nerve_pinch_papercut_v21",
+            "spine_neutral_curve_core_braced_free_foramen_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "spine_flexed_lifting_annular_bulge_nerve_pinch_papercut_v21",
+            "spine_neutral_curve_core_braced_free_foramen_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:spine_flexed_lifting_annular_bulge_nerve_pinch_papercut_v21@d22e54e09d5ee806ddd6",
+            "paper:spine_neutral_curve_core_braced_free_foramen_papercut_v21@b589aeb218eb2ed00d4c"
+          ]
+        },
+        {
+          "id": "copd_hypercapnic_air_trapping_vs_cleared_alveolar_exchange_v21_pair",
+          "title": "copd_hypercapnic_air_trapping_vs_cleared_alveolar_exchange_v21_pair",
+          "target_source_ids": [
+            "copd_air_trapping_hypercapnic_exacerbation_lung_papercut_v21",
+            "copd_controlled_oxygen_rehab_ventilated_alveoli_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "copd_air_trapping_hypercapnic_exacerbation_lung_papercut_v21",
+            "copd_controlled_oxygen_rehab_ventilated_alveoli_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:copd_air_trapping_hypercapnic_exacerbation_lung_papercut_v21@ccfc1ffa7e385bd620ca",
+            "paper:copd_controlled_oxygen_rehab_ventilated_alveoli_papercut_v21@fe7ac0ba524d6ac61785"
+          ]
+        },
+        {
+          "id": "ckd_glomerular_hyperfiltration_vs_raas_protected_tuft_v21_pair",
+          "title": "ckd_glomerular_hyperfiltration_vs_raas_protected_tuft_v21_pair",
+          "target_source_ids": [
+            "ckd_intraglomerular_high_pressure_protein_leak_papercut_v21",
+            "ckd_efferent_relaxed_intact_podocyte_barrier_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "ckd_intraglomerular_high_pressure_protein_leak_papercut_v21",
+            "ckd_efferent_relaxed_intact_podocyte_barrier_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:ckd_intraglomerular_high_pressure_protein_leak_papercut_v21@1b8c53bb33359e4ef0a6",
+            "paper:ckd_efferent_relaxed_intact_podocyte_barrier_papercut_v21@199dd660f92e6eeb7d16"
+          ]
+        },
+        {
+          "id": "kidney_stone_dehydrated_supersaturation_vs_dilute_citrate_v21_pair",
+          "title": "kidney_stone_dehydrated_supersaturation_vs_dilute_citrate_v21_pair",
+          "target_source_ids": [
+            "renal_concentrated_urine_oxalate_crystal_nidus_papercut_v21",
+            "renal_two_liter_pale_urine_citrate_clear_pelvis_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "renal_concentrated_urine_oxalate_crystal_nidus_papercut_v21",
+            "renal_two_liter_pale_urine_citrate_clear_pelvis_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:renal_concentrated_urine_oxalate_crystal_nidus_papercut_v21@4dff61bc7661aac2cfb1",
+            "paper:renal_two_liter_pale_urine_citrate_clear_pelvis_papercut_v21@a84813c57618fd482608"
+          ]
+        },
+        {
+          "id": "pcos_dysmenorrhea_prostaglandin_cramp_vs_ovulatory_calm_v21_pair",
+          "title": "pcos_dysmenorrhea_prostaglandin_cramp_vs_ovulatory_calm_v21_pair",
+          "target_source_ids": [
+            "pelvic_arrested_follicles_prostaglandin_spasm_papercut_v21",
+            "pelvic_metabolic_balanced_regular_endometrium_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "pelvic_arrested_follicles_prostaglandin_spasm_papercut_v21",
+            "pelvic_metabolic_balanced_regular_endometrium_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:pelvic_arrested_follicles_prostaglandin_spasm_papercut_v21@e962471ef9a662ec31c3",
+            "paper:pelvic_metabolic_balanced_regular_endometrium_papercut_v21@eec356e4feaa68938f18"
+          ]
+        },
+        {
+          "id": "coronary_afib_laa_stasis_clot_vs_sinus_anticoag_clear_v21_pair",
+          "title": "coronary_afib_laa_stasis_clot_vs_sinus_anticoag_clear_v21_pair",
+          "target_source_ids": [
+            "heart_afib_appendage_turbulence_ischemic_strain_papercut_v21",
+            "heart_anticoag_rhythm_controlled_efficient_pump_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "heart_afib_appendage_turbulence_ischemic_strain_papercut_v21",
+            "heart_anticoag_rhythm_controlled_efficient_pump_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:heart_afib_appendage_turbulence_ischemic_strain_papercut_v21@bff58f86b2cf30112206",
+            "paper:heart_anticoag_rhythm_controlled_efficient_pump_papercut_v21@8afc2138056382cbb86c"
+          ]
+        },
+        {
+          "id": "weight_masld_crash_diet_rebound_vs_steady_liver_clearing_v21_pair",
+          "title": "weight_masld_crash_diet_rebound_vs_steady_liver_clearing_v21_pair",
+          "target_source_ids": [
+            "masld_visceral_steatosis_crash_fasting_muscle_loss_papercut_v21",
+            "masld_gradual_weight_loss_lean_hepatic_lobule_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "masld_visceral_steatosis_crash_fasting_muscle_loss_papercut_v21",
+            "masld_gradual_weight_loss_lean_hepatic_lobule_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:masld_visceral_steatosis_crash_fasting_muscle_loss_papercut_v21@eb5c993384211c98551d",
+            "paper:masld_gradual_weight_loss_lean_hepatic_lobule_papercut_v21@f667e760aa05221c647b"
+          ]
+        },
+        {
+          "id": "ra_lupus_synovial_pannus_erosion_vs_remission_joint_v21_pair",
+          "title": "ra_lupus_synovial_pannus_erosion_vs_remission_joint_v21_pair",
+          "target_source_ids": [
+            "ra_synovial_pannus_morning_stiffness_bone_erosion_papercut_v21",
+            "ra_dmard_early_window_remission_preserved_joint_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "ra_synovial_pannus_morning_stiffness_bone_erosion_papercut_v21",
+            "ra_dmard_early_window_remission_preserved_joint_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:ra_synovial_pannus_morning_stiffness_bone_erosion_papercut_v21@cc9173068495f1bd5fce",
+            "paper:ra_dmard_early_window_remission_preserved_joint_papercut_v21@73c660d0625d2020518c"
+          ]
+        },
+        {
+          "id": "osteoporosis_porous_trabeculae_vs_dense_supported_matrix_v21_pair",
+          "title": "osteoporosis_porous_trabeculae_vs_dense_supported_matrix_v21_pair",
+          "target_source_ids": [
+            "bone_thinned_broken_trabecular_microarch_fracture_papercut_v21",
+            "bone_connected_mineralized_trabecular_pillar_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "bone_thinned_broken_trabecular_microarch_fracture_papercut_v21",
+            "bone_connected_mineralized_trabecular_pillar_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:bone_thinned_broken_trabecular_microarch_fracture_papercut_v21@2175d47b24586155d3c6",
+            "paper:bone_connected_mineralized_trabecular_pillar_papercut_v21@6d56c7ab10d00ca617be"
+          ]
+        },
+        {
+          "id": "graves_hypermetabolic_storm_vs_euthyroid_calm_gland_v21_pair",
+          "title": "graves_hypermetabolic_storm_vs_euthyroid_calm_gland_v21_pair",
+          "target_source_ids": [
+            "thyroid_graves_hypervascular_hormone_surge_papercut_v21",
+            "thyroid_euthyroid_balanced_follicle_steady_rate_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "thyroid_graves_hypervascular_hormone_surge_papercut_v21",
+            "thyroid_euthyroid_balanced_follicle_steady_rate_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:thyroid_graves_hypervascular_hormone_surge_papercut_v21@3d6d0647833fd73c8b45",
+            "paper:thyroid_euthyroid_balanced_follicle_steady_rate_papercut_v21@b0a9b505c944cb673e84"
+          ]
+        },
+        {
+          "id": "skin_damaged_barrier_overwash_vs_ceramide_brick_wall_v21_pair",
+          "title": "skin_damaged_barrier_overwash_vs_ceramide_brick_wall_v21_pair",
+          "target_source_ids": [
+            "skin_overexfoliated_cracked_stratum_allergen_entry_papercut_v21",
+            "skin_intact_ceramide_brick_mortar_hydrated_shield_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "skin_overexfoliated_cracked_stratum_allergen_entry_papercut_v21",
+            "skin_intact_ceramide_brick_mortar_hydrated_shield_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:skin_overexfoliated_cracked_stratum_allergen_entry_papercut_v21@aee38aac26c5a848a43e",
+            "paper:skin_intact_ceramide_brick_mortar_hydrated_shield_papercut_v21@23c4f325ad1c1818e800"
+          ]
+        },
+        {
+          "id": "sleep_fragmented_blue_light_vs_deep_slow_wave_arch_v21_pair",
+          "title": "sleep_fragmented_blue_light_vs_deep_slow_wave_arch_v21_pair",
+          "target_source_ids": [
+            "sleep_bed_scrolling_hyperarousal_fragmented_night_papercut_v21",
+            "sleep_stimulus_control_continuous_deep_cycles_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "sleep_bed_scrolling_hyperarousal_fragmented_night_papercut_v21",
+            "sleep_stimulus_control_continuous_deep_cycles_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:sleep_bed_scrolling_hyperarousal_fragmented_night_papercut_v21@6eca802caec4b0d9409d",
+            "paper:sleep_stimulus_control_continuous_deep_cycles_papercut_v21@628ddfd0af99f01840d9"
+          ]
+        },
+        {
+          "id": "colorectal_missed_polyp_sequence_vs_early_snare_cure_v21_pair",
+          "title": "colorectal_missed_polyp_sequence_vs_early_snare_cure_v21_pair",
+          "target_source_ids": [
+            "colon_untreated_adenoma_dysplasia_invasion_papercut_v21",
+            "colon_screened_early_polypectomy_clean_wall_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "colon_untreated_adenoma_dysplasia_invasion_papercut_v21",
+            "colon_screened_early_polypectomy_clean_wall_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:colon_untreated_adenoma_dysplasia_invasion_papercut_v21@5ed471d66b9da427a2b5",
+            "paper:colon_screened_early_polypectomy_clean_wall_papercut_v21@1a318c4ec2bc590d9a06"
+          ]
+        },
+        {
+          "id": "gdm_uncontrolled_macrosomia_vs_euglycemic_placenta_v21_pair",
+          "title": "gdm_uncontrolled_macrosomia_vs_euglycemic_placenta_v21_pair",
+          "target_source_ids": [
+            "gdm_maternal_hyperglycemia_fetal_hyperinsulin_papercut_v21",
+            "gdm_split_meals_walk_balanced_placental_growth_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gdm_maternal_hyperglycemia_fetal_hyperinsulin_papercut_v21",
+            "gdm_split_meals_walk_balanced_placental_growth_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:gdm_maternal_hyperglycemia_fetal_hyperinsulin_papercut_v21@f50cd5518205858c5000",
+            "paper:gdm_split_meals_walk_balanced_placental_growth_papercut_v21@23f0eb7f5d474d745b99"
+          ]
+        },
+        {
+          "id": "stroke_shoulder_pull_subluxation_vs_supported_gait_belt_v21_pair",
+          "title": "stroke_shoulder_pull_subluxation_vs_supported_gait_belt_v21_pair",
+          "target_source_ids": [
+            "stroke_hemiplegic_arm_yank_glenohumeral_gap_papercut_v21",
+            "stroke_supported_scapula_trunk_pivot_safe_joint_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "stroke_hemiplegic_arm_yank_glenohumeral_gap_papercut_v21",
+            "stroke_supported_scapula_trunk_pivot_safe_joint_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:stroke_hemiplegic_arm_yank_glenohumeral_gap_papercut_v21@e03394e8ffd52e8e2284",
+            "paper:stroke_supported_scapula_trunk_pivot_safe_joint_papercut_v21@29fb2cb293f0633da4d2"
+          ]
+        },
+        {
+          "id": "home_med_humid_fridge_degraded_vs_dry_labeled_box_v21_pair",
+          "title": "home_med_humid_fridge_degraded_vs_dry_labeled_box_v21_pair",
+          "target_source_ids": [
+            "home_med_bathroom_fridge_moisture_clumped_pills_papercut_v21",
+            "home_med_original_pack_cool_dry_quarterly_check_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "home_med_bathroom_fridge_moisture_clumped_pills_papercut_v21",
+            "home_med_original_pack_cool_dry_quarterly_check_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:home_med_bathroom_fridge_moisture_clumped_pills_papercut_v21@d73113c94f4c399371b6",
+            "paper:home_med_original_pack_cool_dry_quarterly_check_papercut_v21@6680f201eb2e4877284a"
+          ]
+        },
+        {
+          "id": "child_growth_puberty_late_bone_age_vs_timely_epiphyseal_v21_pair",
+          "title": "child_growth_puberty_late_bone_age_vs_timely_epiphyseal_v21_pair",
+          "target_source_ids": [
+            "puberty_accelerated_bone_age_premature_closure_papercut_v21",
+            "puberty_monitored_open_growth_plate_steady_curve_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "puberty_accelerated_bone_age_premature_closure_papercut_v21",
+            "puberty_monitored_open_growth_plate_steady_curve_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:puberty_accelerated_bone_age_premature_closure_papercut_v21@c25cd0042e1790a9c200",
+            "paper:puberty_monitored_open_growth_plate_steady_curve_papercut_v21@246643b08d553341b5d9"
+          ]
+        },
+        {
+          "id": "youth_psych_blame_shutdown_vs_empathetic_safe_bridge_v21_pair",
+          "title": "youth_psych_blame_shutdown_vs_empathetic_safe_bridge_v21_pair",
+          "target_source_ids": [
+            "youth_judgmental_lecturing_amygdala_defense_wall_papercut_v21",
+            "youth_nonjudgmental_listening_prefrontal_safety_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "youth_judgmental_lecturing_amygdala_defense_wall_papercut_v21",
+            "youth_nonjudgmental_listening_prefrontal_safety_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:youth_judgmental_lecturing_amygdala_defense_wall_papercut_v21@9c345d06cf0f3c24a2a5",
+            "paper:youth_nonjudgmental_listening_prefrontal_safety_papercut_v21@31bb083fcd6649faf9b5"
+          ]
+        },
+        {
+          "id": "constipation_one_day_laxative_vs_steady_motility_rhythm_v21_pair",
+          "title": "constipation_one_day_laxative_vs_steady_motility_rhythm_v21_pair",
+          "target_source_ids": [
+            "constipation_single_purge_rebound_sluggish_colon_papercut_v21",
+            "constipation_morning_gastrocolic_reflex_soft_rhythm_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "constipation_single_purge_rebound_sluggish_colon_papercut_v21",
+            "constipation_morning_gastrocolic_reflex_soft_rhythm_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:constipation_single_purge_rebound_sluggish_colon_papercut_v21@675e982f4c76eb69a09c",
+            "paper:constipation_morning_gastrocolic_reflex_soft_rhythm_papercut_v21@682c8f270cef241a04f5"
+          ]
+        },
+        {
+          "id": "cancer_screening_fear_delay_vs_risk_stratified_peace_v21_pair",
+          "title": "cancer_screening_fear_delay_vs_risk_stratified_peace_v21_pair",
+          "target_source_ids": [
+            "checkup_blind_expensive_blood_panel_missed_organ_papercut_v21",
+            "checkup_age_family_tailored_gold_standard_shield_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "checkup_blind_expensive_blood_panel_missed_organ_papercut_v21",
+            "checkup_age_family_tailored_gold_standard_shield_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:checkup_blind_expensive_blood_panel_missed_organ_papercut_v21@90598cedc7d906718a73",
+            "paper:checkup_age_family_tailored_gold_standard_shield_papercut_v21@b63bd8eef9fd77c9e509"
+          ]
+        },
+        {
+          "id": "allergy_blind_igg_food_ban_vs_verified_ige_epipen_ready_v21_pair",
+          "title": "allergy_blind_igg_food_ban_vs_verified_ige_epipen_ready_v21_pair",
+          "target_source_ids": [
+            "allergy_unproven_igg_mass_food_avoidance_malnutrition_papercut_v21",
+            "allergy_history_matched_ige_targeted_protection_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "allergy_unproven_igg_mass_food_avoidance_malnutrition_papercut_v21",
+            "allergy_history_matched_ige_targeted_protection_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:allergy_unproven_igg_mass_food_avoidance_malnutrition_papercut_v21@0df42547f729ae8ef4a8",
+            "paper:allergy_history_matched_ige_targeted_protection_papercut_v21@618db3dde89cf0c8b704"
+          ]
+        },
+        {
+          "id": "anemia_tea_coffee_blocked_iron_vs_ferritin_replenished_v21_pair",
+          "title": "anemia_tea_coffee_blocked_iron_vs_ferritin_replenished_v21_pair",
+          "target_source_ids": [
+            "anemia_pale_microcytic_rbc_depleted_ferritin_vault_papercut_v21",
+            "anemia_full_hemoglobin_replenished_ferritin_rbc_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "anemia_pale_microcytic_rbc_depleted_ferritin_vault_papercut_v21",
+            "anemia_full_hemoglobin_replenished_ferritin_rbc_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:anemia_pale_microcytic_rbc_depleted_ferritin_vault_papercut_v21@9b17d40625e3536f13e9",
+            "paper:anemia_full_hemoglobin_replenished_ferritin_rbc_papercut_v21@d48645d5762ea8d48c39"
+          ]
+        },
+        {
+          "id": "vaccine_waned_adult_immunity_vs_boosted_memory_shield_v21_pair",
+          "title": "vaccine_waned_adult_immunity_vs_boosted_memory_shield_v21_pair",
+          "target_source_ids": [
+            "immunity_aging_waned_memory_bcell_breach_risk_papercut_v21",
+            "immunity_awakened_memory_antibody_mucosal_shield_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "immunity_aging_waned_memory_bcell_breach_risk_papercut_v21",
+            "immunity_awakened_memory_antibody_mucosal_shield_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:immunity_aging_waned_memory_bcell_breach_risk_papercut_v21@a4c18d281ebb76125a32",
+            "paper:immunity_awakened_memory_antibody_mucosal_shield_papercut_v21@fd52a92caea91c7eda11"
+          ]
+        },
+        {
+          "id": "gallbladder_skipped_breakfast_sludge_vs_rhythmic_bile_v21_pair",
+          "title": "gallbladder_skipped_breakfast_sludge_vs_rhythmic_bile_v21_pair",
+          "target_source_ids": [
+            "gallbladder_fasting_bile_stasis_cholesterol_stone_papercut_v21",
+            "gallbladder_regular_breakfast_emptying_clear_duct_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gallbladder_fasting_bile_stasis_cholesterol_stone_papercut_v21",
+            "gallbladder_regular_breakfast_emptying_clear_duct_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:gallbladder_fasting_bile_stasis_cholesterol_stone_papercut_v21@a0affab469fc5cb80dc3",
+            "paper:gallbladder_regular_breakfast_emptying_clear_duct_papercut_v21@c5953e942fd34d6d0ada"
+          ]
+        },
+        {
+          "id": "pediatric_fever_overwrap_trap_vs_comfort_hydration_v21_pair",
+          "title": "pediatric_fever_overwrap_trap_vs_comfort_hydration_v21_pair",
+          "target_source_ids": [
+            "pediatric_fever_heavy_blanket_alcohol_wipe_hazard_papercut_v21",
+            "pediatric_fever_light_clothing_oral_rehydration_calm_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "pediatric_fever_heavy_blanket_alcohol_wipe_hazard_papercut_v21",
+            "pediatric_fever_light_clothing_oral_rehydration_calm_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:pediatric_fever_heavy_blanket_alcohol_wipe_hazard_papercut_v21@c233e8343a033db0d725",
+            "paper:pediatric_fever_light_clothing_oral_rehydration_calm_papercut_v21@7fa883c0dc6f8c853ff7"
+          ]
+        }
+      ]
+    },
+    "clinical_subtopic_atomics_v21": {
+      "title": "单集精准场景、居家照护与中英双语博物馆标签道具剪纸（v2.1）",
+      "slots": [
+        {
+          "id": "asthma_written_green_yellow_red_action_plan_papercut_v21",
+          "title": "asthma_written_green_yellow_red_action_plan_papercut_v21",
+          "target_source_ids": [
+            "asthma_written_green_yellow_red_action_plan_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "asthma_written_green_yellow_red_action_plan_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:asthma_written_green_yellow_red_action_plan_papercut_v21@b6f5a4c8c88393f332af"
+          ]
+        },
+        {
+          "id": "asthma_inhaler_spacer_technique_check_papercut_v21",
+          "title": "asthma_inhaler_spacer_technique_check_papercut_v21",
+          "target_source_ids": [
+            "asthma_inhaler_spacer_technique_check_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "asthma_inhaler_spacer_technique_check_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:asthma_inhaler_spacer_technique_check_papercut_v21@c92e924373d8309dc048"
+          ]
+        },
+        {
+          "id": "asthma_diurnal_cough_wheeze_diary_papercut_v21",
+          "title": "asthma_diurnal_cough_wheeze_diary_papercut_v21",
+          "target_source_ids": [
+            "asthma_diurnal_cough_wheeze_diary_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "asthma_diurnal_cough_wheeze_diary_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:asthma_diurnal_cough_wheeze_diary_papercut_v21@e95c76d63eb36f5a5a9c"
+          ]
+        },
+        {
+          "id": "rhinitis_four_week_symptom_calendar_papercut_v21",
+          "title": "rhinitis_four_week_symptom_calendar_papercut_v21",
+          "target_source_ids": [
+            "rhinitis_four_week_symptom_calendar_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "rhinitis_four_week_symptom_calendar_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:rhinitis_four_week_symptom_calendar_papercut_v21@5208206e67aa0b21e01a"
+          ]
+        },
+        {
+          "id": "rhinitis_saline_rinse_and_lateral_spray_papercut_v21",
+          "title": "rhinitis_saline_rinse_and_lateral_spray_papercut_v21",
+          "target_source_ids": [
+            "rhinitis_saline_rinse_and_lateral_spray_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "rhinitis_saline_rinse_and_lateral_spray_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:rhinitis_saline_rinse_and_lateral_spray_papercut_v21@262c8c9fc83280951012"
+          ]
+        },
+        {
+          "id": "copd_ct_oximeter_spirometry_trio_badge_papercut_v21",
+          "title": "copd_ct_oximeter_spirometry_trio_badge_papercut_v21",
+          "target_source_ids": [
+            "copd_ct_oximeter_spirometry_trio_badge_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "copd_ct_oximeter_spirometry_trio_badge_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:copd_ct_oximeter_spirometry_trio_badge_papercut_v21@f62dca684983f8253714"
+          ]
+        },
+        {
+          "id": "copd_smoking_cessation_pulmonary_rehab_papercut_v21",
+          "title": "copd_smoking_cessation_pulmonary_rehab_papercut_v21",
+          "target_source_ids": [
+            "copd_smoking_cessation_pulmonary_rehab_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "copd_smoking_cessation_pulmonary_rehab_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:copd_smoking_cessation_pulmonary_rehab_papercut_v21@dda996e93b003619d2c4"
+          ]
+        },
+        {
+          "id": "copd_cyanosis_drowsiness_emergency_flag_papercut_v21",
+          "title": "copd_cyanosis_drowsiness_emergency_flag_papercut_v21",
+          "target_source_ids": [
+            "copd_cyanosis_drowsiness_emergency_flag_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "copd_cyanosis_drowsiness_emergency_flag_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:copd_cyanosis_drowsiness_emergency_flag_papercut_v21@0e31d605faa70e4fa2ed"
+          ]
+        },
+        {
+          "id": "diabetes_back_of_pack_carb_nutrition_label_papercut_v21",
+          "title": "diabetes_back_of_pack_carb_nutrition_label_papercut_v21",
+          "target_source_ids": [
+            "diabetes_back_of_pack_carb_nutrition_label_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "diabetes_back_of_pack_carb_nutrition_label_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:diabetes_back_of_pack_carb_nutrition_label_papercut_v21@267df5caa18cfd580779"
+          ]
+        },
+        {
+          "id": "diabetes_cgm_curve_plus_fingerstick_pair_papercut_v21",
+          "title": "diabetes_cgm_curve_plus_fingerstick_pair_papercut_v21",
+          "target_source_ids": [
+            "diabetes_cgm_curve_plus_fingerstick_pair_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "diabetes_cgm_curve_plus_fingerstick_pair_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:diabetes_cgm_curve_plus_fingerstick_pair_papercut_v21@ed497b02cd304c3cc3bd"
+          ]
+        },
+        {
+          "id": "diabetes_annual_eye_kidney_foot_triad_papercut_v21",
+          "title": "diabetes_annual_eye_kidney_foot_triad_papercut_v21",
+          "target_source_ids": [
+            "diabetes_annual_eye_kidney_foot_triad_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "diabetes_annual_eye_kidney_foot_triad_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:diabetes_annual_eye_kidney_foot_triad_papercut_v21@c54031b86c16e3a8e437"
+          ]
+        },
+        {
+          "id": "hypertension_hidden_condiment_sodium_spoon_papercut_v21",
+          "title": "hypertension_hidden_condiment_sodium_spoon_papercut_v21",
+          "target_source_ids": [
+            "hypertension_hidden_condiment_sodium_spoon_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "hypertension_hidden_condiment_sodium_spoon_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:hypertension_hidden_condiment_sodium_spoon_papercut_v21@9ab890fb6c715416a969"
+          ]
+        },
+        {
+          "id": "hypertension_seven_day_home_bp_clinic_log_papercut_v21",
+          "title": "hypertension_seven_day_home_bp_clinic_log_papercut_v21",
+          "target_source_ids": [
+            "hypertension_seven_day_home_bp_clinic_log_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "hypertension_seven_day_home_bp_clinic_log_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:hypertension_seven_day_home_bp_clinic_log_papercut_v21@c4661fbfe0f7ca07c66c"
+          ]
+        },
+        {
+          "id": "hypertension_five_drug_classes_adherence_wheel_papercut_v21",
+          "title": "hypertension_five_drug_classes_adherence_wheel_papercut_v21",
+          "target_source_ids": [
+            "hypertension_five_drug_classes_adherence_wheel_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "hypertension_five_drug_classes_adherence_wheel_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:hypertension_five_drug_classes_adherence_wheel_papercut_v21@2939fa707ecb6b3ab793"
+          ]
+        },
+        {
+          "id": "lipids_risk_stratified_ldl_target_meter_papercut_v21",
+          "title": "lipids_risk_stratified_ldl_target_meter_papercut_v21",
+          "target_source_ids": [
+            "lipids_risk_stratified_ldl_target_meter_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "lipids_risk_stratified_ldl_target_meter_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:lipids_risk_stratified_ldl_target_meter_papercut_v21@2e74427130ab688ec096"
+          ]
+        },
+        {
+          "id": "lipids_triglyceride_pancreatitis_meal_cutout_v21",
+          "title": "lipids_triglyceride_pancreatitis_meal_cutout_v21",
+          "target_source_ids": [
+            "lipids_triglyceride_pancreatitis_meal_cutout_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "lipids_triglyceride_pancreatitis_meal_cutout_v21"
+          ],
+          "current_asset_ids": [
+            "paper:lipids_triglyceride_pancreatitis_meal_cutout_v21@61afb60cdf9f0593713d"
+          ]
+        },
+        {
+          "id": "lipids_familial_fh_tendon_pedigree_shield_papercut_v21",
+          "title": "lipids_familial_fh_tendon_pedigree_shield_papercut_v21",
+          "target_source_ids": [
+            "lipids_familial_fh_tendon_pedigree_shield_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "lipids_familial_fh_tendon_pedigree_shield_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:lipids_familial_fh_tendon_pedigree_shield_papercut_v21@68d9b78f6aa6abadfd53"
+          ]
+        },
+        {
+          "id": "dementia_daily_iadl_memory_change_notebook_papercut_v21",
+          "title": "dementia_daily_iadl_memory_change_notebook_papercut_v21",
+          "target_source_ids": [
+            "dementia_daily_iadl_memory_change_notebook_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "dementia_daily_iadl_memory_change_notebook_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:dementia_daily_iadl_memory_change_notebook_papercut_v21@a4037d67f17b2fe8ec5c"
+          ]
+        },
+        {
+          "id": "dementia_sleep_meds_thyroid_b12_reversible_screen_papercut_v21",
+          "title": "dementia_sleep_meds_thyroid_b12_reversible_screen_papercut_v21",
+          "target_source_ids": [
+            "dementia_sleep_meds_thyroid_b12_reversible_screen_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "dementia_sleep_meds_thyroid_b12_reversible_screen_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:dementia_sleep_meds_thyroid_b12_reversible_screen_papercut_v21@5cfe463c14c72bee0176"
+          ]
+        },
+        {
+          "id": "dementia_home_labels_clinic_care_calendar_papercut_v21",
+          "title": "dementia_home_labels_clinic_care_calendar_papercut_v21",
+          "target_source_ids": [
+            "dementia_home_labels_clinic_care_calendar_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "dementia_home_labels_clinic_care_calendar_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:dementia_home_labels_clinic_care_calendar_papercut_v21@fc18d054af12aa198607"
+          ]
+        },
+        {
+          "id": "dementia_calm_short_sentence_communication_papercut_v21",
+          "title": "dementia_calm_short_sentence_communication_papercut_v21",
+          "target_source_ids": [
+            "dementia_calm_short_sentence_communication_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "dementia_calm_short_sentence_communication_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:dementia_calm_short_sentence_communication_papercut_v21@290f4dea4593dd4f845d"
+          ]
+        },
+        {
+          "id": "dementia_caregiver_respite_relay_shield_papercut_v21",
+          "title": "dementia_caregiver_respite_relay_shield_papercut_v21",
+          "target_source_ids": [
+            "dementia_caregiver_respite_relay_shield_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "dementia_caregiver_respite_relay_shield_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:dementia_caregiver_respite_relay_shield_papercut_v21@6f09f57695c8d1ce6783"
+          ]
+        },
+        {
+          "id": "stroke_bed_to_chair_pivot_gait_belt_papercut_v21",
+          "title": "stroke_bed_to_chair_pivot_gait_belt_papercut_v21",
+          "target_source_ids": [
+            "stroke_bed_to_chair_pivot_gait_belt_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "stroke_bed_to_chair_pivot_gait_belt_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:stroke_bed_to_chair_pivot_gait_belt_papercut_v21@da55d894a5580f80c4cf"
+          ]
+        },
+        {
+          "id": "neck_pain_mri_degeneration_vs_symptom_match_papercut_v21",
+          "title": "neck_pain_mri_degeneration_vs_symptom_match_papercut_v21",
+          "target_source_ids": [
+            "neck_pain_mri_degeneration_vs_symptom_match_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "neck_pain_mri_degeneration_vs_symptom_match_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:neck_pain_mri_degeneration_vs_symptom_match_papercut_v21@7ed9d5bbc4dbc61fbb23"
+          ]
+        },
+        {
+          "id": "neck_pain_functional_rom_sleep_work_followup_papercut_v21",
+          "title": "neck_pain_functional_rom_sleep_work_followup_papercut_v21",
+          "target_source_ids": [
+            "neck_pain_functional_rom_sleep_work_followup_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "neck_pain_functional_rom_sleep_work_followup_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:neck_pain_functional_rom_sleep_work_followup_papercut_v21@be84928b183e9678dba9"
+          ]
+        },
+        {
+          "id": "puberty_respectful_child_body_talk_mirror_papercut_v21",
+          "title": "puberty_respectful_child_body_talk_mirror_papercut_v21",
+          "target_source_ids": [
+            "puberty_respectful_child_body_talk_mirror_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "puberty_respectful_child_body_talk_mirror_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:puberty_respectful_child_body_talk_mirror_papercut_v21@2ec72734aba261c6228a"
+          ]
+        },
+        {
+          "id": "youth_mental_nonblaming_active_listen_bridge_papercut_v21",
+          "title": "youth_mental_nonblaming_active_listen_bridge_papercut_v21",
+          "target_source_ids": [
+            "youth_mental_nonblaming_active_listen_bridge_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "youth_mental_nonblaming_active_listen_bridge_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:youth_mental_nonblaming_active_listen_bridge_papercut_v21@bbd84abecf6cec982f88"
+          ]
+        },
+        {
+          "id": "heb_shared_dining_safe_blood_route_clarity_papercut_v21",
+          "title": "heb_shared_dining_safe_blood_route_clarity_papercut_v21",
+          "target_source_ids": [
+            "heb_shared_dining_safe_blood_route_clarity_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "heb_shared_dining_safe_blood_route_clarity_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:heb_shared_dining_safe_blood_route_clarity_papercut_v21@1a813aed9efa8aa5902a"
+          ]
+        },
+        {
+          "id": "heb_household_hbsab_screening_protection_papercut_v21",
+          "title": "heb_household_hbsab_screening_protection_papercut_v21",
+          "target_source_ids": [
+            "heb_household_hbsab_screening_protection_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "heb_household_hbsab_screening_protection_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:heb_household_hbsab_screening_protection_papercut_v21@69fb0bc215e1850a158b"
+          ]
+        },
+        {
+          "id": "home_med_room_temp_avoid_fridge_moisture_papercut_v21",
+          "title": "home_med_room_temp_avoid_fridge_moisture_papercut_v21",
+          "target_source_ids": [
+            "home_med_room_temp_avoid_fridge_moisture_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "home_med_room_temp_avoid_fridge_moisture_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:home_med_room_temp_avoid_fridge_moisture_papercut_v21@131a41dde99a8514173d"
+          ]
+        },
+        {
+          "id": "bph_acute_urinary_retention_er_decompression_papercut_v21",
+          "title": "bph_acute_urinary_retention_er_decompression_papercut_v21",
+          "target_source_ids": [
+            "bph_acute_urinary_retention_er_decompression_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "bph_acute_urinary_retention_er_decompression_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:bph_acute_urinary_retention_er_decompression_papercut_v21@d42c2fd4f3293791fb74"
+          ]
+        },
+        {
+          "id": "oral_asymptomatic_annual_probe_bitewing_papercut_v21",
+          "title": "oral_asymptomatic_annual_probe_bitewing_papercut_v21",
+          "target_source_ids": [
+            "oral_asymptomatic_annual_probe_bitewing_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "oral_asymptomatic_annual_probe_bitewing_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:oral_asymptomatic_annual_probe_bitewing_papercut_v21@ecc1f2a59407fbdb631d"
+          ]
+        },
+        {
+          "id": "oa_whole_medication_bag_nsaid_audit_papercut_v21",
+          "title": "oa_whole_medication_bag_nsaid_audit_papercut_v21",
+          "target_source_ids": [
+            "oa_whole_medication_bag_nsaid_audit_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "oa_whole_medication_bag_nsaid_audit_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:oa_whole_medication_bag_nsaid_audit_papercut_v21@137e57952dabb740f620"
+          ]
+        },
+        {
+          "id": "oa_cartilage_cushion_realistic_rehab_goal_papercut_v21",
+          "title": "oa_cartilage_cushion_realistic_rehab_goal_papercut_v21",
+          "target_source_ids": [
+            "oa_cartilage_cushion_realistic_rehab_goal_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "oa_cartilage_cushion_realistic_rehab_goal_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:oa_cartilage_cushion_realistic_rehab_goal_papercut_v21@39c782aaf28fe122e5ff"
+          ]
+        },
+        {
+          "id": "myopia_sudden_floaters_curtain_emergency_papercut_v21",
+          "title": "myopia_sudden_floaters_curtain_emergency_papercut_v21",
+          "target_source_ids": [
+            "myopia_sudden_floaters_curtain_emergency_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "myopia_sudden_floaters_curtain_emergency_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:myopia_sudden_floaters_curtain_emergency_papercut_v21@3fcf9ae6d08265b8610a"
+          ]
+        },
+        {
+          "id": "myopia_clinic_axial_length_followup_chart_papercut_v21",
+          "title": "myopia_clinic_axial_length_followup_chart_papercut_v21",
+          "target_source_ids": [
+            "myopia_clinic_axial_length_followup_chart_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "myopia_clinic_axial_length_followup_chart_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:myopia_clinic_axial_length_followup_chart_papercut_v21@6daaebf483fb1e519f17"
+          ]
+        },
+        {
+          "id": "perimenopause_abnormal_bleeding_ultrasound_triage_papercut_v21",
+          "title": "perimenopause_abnormal_bleeding_ultrasound_triage_papercut_v21",
+          "target_source_ids": [
+            "perimenopause_abnormal_bleeding_ultrasound_triage_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "perimenopause_abnormal_bleeding_ultrasound_triage_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:perimenopause_abnormal_bleeding_ultrasound_triage_papercut_v21@a65c75a01673ca73b7b8"
+          ]
+        },
+        {
+          "id": "perimenopause_gsm_pelvic_comfort_hydration_papercut_v21",
+          "title": "perimenopause_gsm_pelvic_comfort_hydration_papercut_v21",
+          "target_source_ids": [
+            "perimenopause_gsm_pelvic_comfort_hydration_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "perimenopause_gsm_pelvic_comfort_hydration_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:perimenopause_gsm_pelvic_comfort_hydration_papercut_v21@2ced7afddbaa8d5080c0"
+          ]
+        },
+        {
+          "id": "constipation_bristol_four_longterm_rhythm_papercut_v21",
+          "title": "constipation_bristol_four_longterm_rhythm_papercut_v21",
+          "target_source_ids": [
+            "constipation_bristol_four_longterm_rhythm_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "constipation_bristol_four_longterm_rhythm_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:constipation_bristol_four_longterm_rhythm_papercut_v21@1335b9f7dbf6d00b41fc"
+          ]
+        },
+        {
+          "id": "masld_five_percent_first_step_plate_walk_papercut_v21",
+          "title": "masld_five_percent_first_step_plate_walk_papercut_v21",
+          "target_source_ids": [
+            "masld_five_percent_first_step_plate_walk_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "masld_five_percent_first_step_plate_walk_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:masld_five_percent_first_step_plate_walk_papercut_v21@010f548446fda7b8fa9b"
+          ]
+        },
+        {
+          "id": "breast_birads_core_biopsy_pathology_ribbon_papercut_v21",
+          "title": "breast_birads_core_biopsy_pathology_ribbon_papercut_v21",
+          "target_source_ids": [
+            "breast_birads_core_biopsy_pathology_ribbon_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "breast_birads_core_biopsy_pathology_ribbon_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:breast_birads_core_biopsy_pathology_ribbon_papercut_v21@a53c4c982fc1dd86e167"
+          ]
+        },
+        {
+          "id": "first_aid_rabies_15min_soap_wash_tetanus_papercut_v21",
+          "title": "first_aid_rabies_15min_soap_wash_tetanus_papercut_v21",
+          "target_source_ids": [
+            "first_aid_rabies_15min_soap_wash_tetanus_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "first_aid_rabies_15min_soap_wash_tetanus_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:first_aid_rabies_15min_soap_wash_tetanus_papercut_v21@6dec498266234ae60d32"
+          ]
+        },
+        {
+          "id": "first_aid_arterial_direct_pressure_burn_airway_papercut_v21",
+          "title": "first_aid_arterial_direct_pressure_burn_airway_papercut_v21",
+          "target_source_ids": [
+            "first_aid_arterial_direct_pressure_burn_airway_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "first_aid_arterial_direct_pressure_burn_airway_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:first_aid_arterial_direct_pressure_burn_airway_papercut_v21@ade7c39ef1567ffa4c2b"
+          ]
+        },
+        {
+          "id": "colon_adenoma_vs_hyperplastic_surveillance_papercut_v21",
+          "title": "colon_adenoma_vs_hyperplastic_surveillance_papercut_v21",
+          "target_source_ids": [
+            "colon_adenoma_vs_hyperplastic_surveillance_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "colon_adenoma_vs_hyperplastic_surveillance_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:colon_adenoma_vs_hyperplastic_surveillance_papercut_v21@995adf2d4cf7d64706ac"
+          ]
+        },
+        {
+          "id": "psych_bipolar_hypomania_adhd_sleep_triage_papercut_v21",
+          "title": "psych_bipolar_hypomania_adhd_sleep_triage_papercut_v21",
+          "target_source_ids": [
+            "psych_bipolar_hypomania_adhd_sleep_triage_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "psych_bipolar_hypomania_adhd_sleep_triage_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:psych_bipolar_hypomania_adhd_sleep_triage_papercut_v21@ccb1c5354298ca1e56db"
+          ]
+        },
+        {
+          "id": "psych_crisis_12356_serotonin_toxicity_guard_papercut_v21",
+          "title": "psych_crisis_12356_serotonin_toxicity_guard_papercut_v21",
+          "target_source_ids": [
+            "psych_crisis_12356_serotonin_toxicity_guard_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "psych_crisis_12356_serotonin_toxicity_guard_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:psych_crisis_12356_serotonin_toxicity_guard_papercut_v21@f53ab35a18e6d98508b7"
+          ]
+        },
+        {
+          "id": "eye_acute_angle_closure_glaucoma_halo_flag_papercut_v21",
+          "title": "eye_acute_angle_closure_glaucoma_halo_flag_papercut_v21",
+          "target_source_ids": [
+            "eye_acute_angle_closure_glaucoma_halo_flag_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "eye_acute_angle_closure_glaucoma_halo_flag_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:eye_acute_angle_closure_glaucoma_halo_flag_papercut_v21@687e73f21feb456bb7da"
+          ]
+        },
+        {
+          "id": "eye_preservative_free_tears_punctal_plug_papercut_v21",
+          "title": "eye_preservative_free_tears_punctal_plug_papercut_v21",
+          "target_source_ids": [
+            "eye_preservative_free_tears_punctal_plug_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "eye_preservative_free_tears_punctal_plug_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:eye_preservative_free_tears_punctal_plug_papercut_v21@8ca40178afcddff6f1a1"
+          ]
+        },
+        {
+          "id": "gerd_alarm_dysphagia_ppi_premeal_timer_papercut_v21",
+          "title": "gerd_alarm_dysphagia_ppi_premeal_timer_papercut_v21",
+          "target_source_ids": [
+            "gerd_alarm_dysphagia_ppi_premeal_timer_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gerd_alarm_dysphagia_ppi_premeal_timer_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:gerd_alarm_dysphagia_ppi_premeal_timer_papercut_v21@46d51d09c018364036b6"
+          ]
+        },
+        {
+          "id": "gout_fructose_beer_broth_purine_table_papercut_v21",
+          "title": "gout_fructose_beer_broth_purine_table_papercut_v21",
+          "target_source_ids": [
+            "gout_fructose_beer_broth_purine_table_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gout_fructose_beer_broth_purine_table_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:gout_fructose_beer_broth_purine_table_papercut_v21@7a6c5524d5115e364b99"
+          ]
+        },
+        {
+          "id": "syncope_cardiac_exertional_vs_vasovagal_flag_papercut_v21",
+          "title": "syncope_cardiac_exertional_vs_vasovagal_flag_papercut_v21",
+          "target_source_ids": [
+            "syncope_cardiac_exertional_vs_vasovagal_flag_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "syncope_cardiac_exertional_vs_vasovagal_flag_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:syncope_cardiac_exertional_vs_vasovagal_flag_papercut_v21@cd7c28b7976113f02739"
+          ]
+        },
+        {
+          "id": "thyroid_tirads_4_not_cancer_stage_tsh_map_papercut_v21",
+          "title": "thyroid_tirads_4_not_cancer_stage_tsh_map_papercut_v21",
+          "target_source_ids": [
+            "thyroid_tirads_4_not_cancer_stage_tsh_map_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "thyroid_tirads_4_not_cancer_stage_tsh_map_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:thyroid_tirads_4_not_cancer_stage_tsh_map_papercut_v21@a858e64777a5d83d35a3"
+          ]
+        },
+        {
+          "id": "imaging_radiation_free_mri_us_vs_ct_pet_papercut_v21",
+          "title": "imaging_radiation_free_mri_us_vs_ct_pet_papercut_v21",
+          "target_source_ids": [
+            "imaging_radiation_free_mri_us_vs_ct_pet_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "imaging_radiation_free_mri_us_vs_ct_pet_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:imaging_radiation_free_mri_us_vs_ct_pet_papercut_v21@79f01cbe63b1d52e82ce"
+          ]
+        },
+        {
+          "id": "vertigo_posterior_stroke_hints_red_flag_papercut_v21",
+          "title": "vertigo_posterior_stroke_hints_red_flag_papercut_v21",
+          "target_source_ids": [
+            "vertigo_posterior_stroke_hints_red_flag_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "vertigo_posterior_stroke_hints_red_flag_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:vertigo_posterior_stroke_hints_red_flag_papercut_v21@9f95854ca1e1761f2d27"
+          ]
+        },
+        {
+          "id": "afib_24h_holter_cha2ds2_stroke_shield_papercut_v21",
+          "title": "afib_24h_holter_cha2ds2_stroke_shield_papercut_v21",
+          "target_source_ids": [
+            "afib_24h_holter_cha2ds2_stroke_shield_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "afib_24h_holter_cha2ds2_stroke_shield_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:afib_24h_holter_cha2ds2_stroke_shield_papercut_v21@583fc6abac829d902823"
+          ]
+        },
+        {
+          "id": "heart_failure_lvef_hfpef_diastolic_weight_papercut_v21",
+          "title": "heart_failure_lvef_hfpef_diastolic_weight_papercut_v21",
+          "target_source_ids": [
+            "heart_failure_lvef_hfpef_diastolic_weight_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "heart_failure_lvef_hfpef_diastolic_weight_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:heart_failure_lvef_hfpef_diastolic_weight_papercut_v21@a2a4d74ff674c633a263"
+          ]
+        },
+        {
+          "id": "carotid_imt_plaque_stenosis_statin_criteria_papercut_v21",
+          "title": "carotid_imt_plaque_stenosis_statin_criteria_papercut_v21",
+          "target_source_ids": [
+            "carotid_imt_plaque_stenosis_statin_criteria_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "carotid_imt_plaque_stenosis_statin_criteria_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:carotid_imt_plaque_stenosis_statin_criteria_papercut_v21@901e77f16ba5df558165"
+          ]
+        },
+        {
+          "id": "anticoag_aspirin_primary_secondary_gi_guard_papercut_v21",
+          "title": "anticoag_aspirin_primary_secondary_gi_guard_papercut_v21",
+          "target_source_ids": [
+            "anticoag_aspirin_primary_secondary_gi_guard_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "anticoag_aspirin_primary_secondary_gi_guard_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:anticoag_aspirin_primary_secondary_gi_guard_papercut_v21@562c9329a6d8d0a13060"
+          ]
+        },
+        {
+          "id": "cbc_neutrophil_viral_vs_bacterial_triage_papercut_v21",
+          "title": "cbc_neutrophil_viral_vs_bacterial_triage_papercut_v21",
+          "target_source_ids": [
+            "cbc_neutrophil_viral_vs_bacterial_triage_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "cbc_neutrophil_viral_vs_bacterial_triage_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:cbc_neutrophil_viral_vs_bacterial_triage_papercut_v21@040b174216160b45cbb1"
+          ]
+        },
+        {
+          "id": "acute_abdomen_four_quadrant_no_painkiller_papercut_v21",
+          "title": "acute_abdomen_four_quadrant_no_painkiller_papercut_v21",
+          "target_source_ids": [
+            "acute_abdomen_four_quadrant_no_painkiller_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "acute_abdomen_four_quadrant_no_painkiller_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:acute_abdomen_four_quadrant_no_painkiller_papercut_v21@c3954cebde198de54d45"
+          ]
+        },
+        {
+          "id": "ibs_fodmap_alarm_signs_gut_brain_calm_papercut_v21",
+          "title": "ibs_fodmap_alarm_signs_gut_brain_calm_papercut_v21",
+          "target_source_ids": [
+            "ibs_fodmap_alarm_signs_gut_brain_calm_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "ibs_fodmap_alarm_signs_gut_brain_calm_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:ibs_fodmap_alarm_signs_gut_brain_calm_papercut_v21@58847afe490f15b6b942"
+          ]
+        },
+        {
+          "id": "kidney_liver_function_alt_creatinine_muscle_papercut_v21",
+          "title": "kidney_liver_function_alt_creatinine_muscle_papercut_v21",
+          "target_source_ids": [
+            "kidney_liver_function_alt_creatinine_muscle_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "kidney_liver_function_alt_creatinine_muscle_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:kidney_liver_function_alt_creatinine_muscle_papercut_v21@9c7906eb8312bac4d85c"
+          ]
+        },
+        {
+          "id": "urology_testicular_torsion_6h_hematuria_flag_papercut_v21",
+          "title": "urology_testicular_torsion_6h_hematuria_flag_papercut_v21",
+          "target_source_ids": [
+            "urology_testicular_torsion_6h_hematuria_flag_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "urology_testicular_torsion_6h_hematuria_flag_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:urology_testicular_torsion_6h_hematuria_flag_papercut_v21@8b42fea246953f65bf57"
+          ]
+        },
+        {
+          "id": "gyn_ectopic_torsion_emergency_fibroid_map_papercut_v21",
+          "title": "gyn_ectopic_torsion_emergency_fibroid_map_papercut_v21",
+          "target_source_ids": [
+            "gyn_ectopic_torsion_emergency_fibroid_map_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "gyn_ectopic_torsion_emergency_fibroid_map_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:gyn_ectopic_torsion_emergency_fibroid_map_papercut_v21@4bbce518b216a9126517"
+          ]
+        },
+        {
+          "id": "postpartum_mastitis_pelvic_floor_diastasis_papercut_v21",
+          "title": "postpartum_mastitis_pelvic_floor_diastasis_papercut_v21",
+          "target_source_ids": [
+            "postpartum_mastitis_pelvic_floor_diastasis_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "postpartum_mastitis_pelvic_floor_diastasis_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:postpartum_mastitis_pelvic_floor_diastasis_papercut_v21@bbf4d267daf51bdcf085"
+          ]
+        },
+        {
+          "id": "hpv_transient_clearance_tct_colposcopy_step_papercut_v21",
+          "title": "hpv_transient_clearance_tct_colposcopy_step_papercut_v21",
+          "target_source_ids": [
+            "hpv_transient_clearance_tct_colposcopy_step_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "hpv_transient_clearance_tct_colposcopy_step_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:hpv_transient_clearance_tct_colposcopy_step_papercut_v21@92df7e6dc52cef9eaf3b"
+          ]
+        },
+        {
+          "id": "preconception_folic_acid_thyroid_rubella_kit_papercut_v21",
+          "title": "preconception_folic_acid_thyroid_rubella_kit_papercut_v21",
+          "target_source_ids": [
+            "preconception_folic_acid_thyroid_rubella_kit_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "preconception_folic_acid_thyroid_rubella_kit_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:preconception_folic_acid_thyroid_rubella_kit_papercut_v21@56612a3f33ca82adaef2"
+          ]
+        },
+        {
+          "id": "child_growth_percentile_curve_bone_age_chart_papercut_v21",
+          "title": "child_growth_percentile_curve_bone_age_chart_papercut_v21",
+          "target_source_ids": [
+            "child_growth_percentile_curve_bone_age_chart_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "child_growth_percentile_curve_bone_age_chart_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:child_growth_percentile_curve_bone_age_chart_papercut_v21@1d41ae0f2d3ef7b5cfbf"
+          ]
+        },
+        {
+          "id": "brain_mri_wmh_perivascular_5mm_aneurysm_papercut_v21",
+          "title": "brain_mri_wmh_perivascular_5mm_aneurysm_papercut_v21",
+          "target_source_ids": [
+            "brain_mri_wmh_perivascular_5mm_aneurysm_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "brain_mri_wmh_perivascular_5mm_aneurysm_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:brain_mri_wmh_perivascular_5mm_aneurysm_papercut_v21@1567818e2358066f6271"
+          ]
+        },
+        {
+          "id": "migraine_aura_triptan_moh_headache_diary_papercut_v21",
+          "title": "migraine_aura_triptan_moh_headache_diary_papercut_v21",
+          "target_source_ids": [
+            "migraine_aura_triptan_moh_headache_diary_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "migraine_aura_triptan_moh_headache_diary_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:migraine_aura_triptan_moh_headache_diary_papercut_v21@7c3e9610b03c7cbf47bb"
+          ]
+        },
+        {
+          "id": "neuropathy_carpal_tunnel_vs_cervical_b12_papercut_v21",
+          "title": "neuropathy_carpal_tunnel_vs_cervical_b12_papercut_v21",
+          "target_source_ids": [
+            "neuropathy_carpal_tunnel_vs_cervical_b12_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "neuropathy_carpal_tunnel_vs_cervical_b12_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:neuropathy_carpal_tunnel_vs_cervical_b12_papercut_v21@44f2db82946f779c224c"
+          ]
+        },
+        {
+          "id": "chest_ct_bronchiectasis_drainage_bullae_flight_papercut_v21",
+          "title": "chest_ct_bronchiectasis_drainage_bullae_flight_papercut_v21",
+          "target_source_ids": [
+            "chest_ct_bronchiectasis_drainage_bullae_flight_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "chest_ct_bronchiectasis_drainage_bullae_flight_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:chest_ct_bronchiectasis_drainage_bullae_flight_papercut_v21@66507c1ca1e86b92f01b"
+          ]
+        },
+        {
+          "id": "sleep_apnea_cpap_mask_pediatric_adenoid_papercut_v21",
+          "title": "sleep_apnea_cpap_mask_pediatric_adenoid_papercut_v21",
+          "target_source_ids": [
+            "sleep_apnea_cpap_mask_pediatric_adenoid_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "sleep_apnea_cpap_mask_pediatric_adenoid_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:sleep_apnea_cpap_mask_pediatric_adenoid_papercut_v21@904fd2b2c4617a4ab984"
+          ]
+        },
+        {
+          "id": "shingles_72h_antiviral_no_folk_ink_neuralgia_papercut_v21",
+          "title": "shingles_72h_antiviral_no_folk_ink_neuralgia_papercut_v21",
+          "target_source_ids": [
+            "shingles_72h_antiviral_no_folk_ink_neuralgia_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "shingles_72h_antiviral_no_folk_ink_neuralgia_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:shingles_72h_antiviral_no_folk_ink_neuralgia_papercut_v21@333f91373f4367cc1b49"
+          ]
+        },
+        {
+          "id": "med_aesthetics_three_credentials_nmpa_vascular_papercut_v21",
+          "title": "med_aesthetics_three_credentials_nmpa_vascular_papercut_v21",
+          "target_source_ids": [
+            "med_aesthetics_three_credentials_nmpa_vascular_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "med_aesthetics_three_credentials_nmpa_vascular_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:med_aesthetics_three_credentials_nmpa_vascular_papercut_v21@a39a76deae897d347afd"
+          ]
+        },
+        {
+          "id": "heatstroke_30min_ice_bath_foodborne_ors_papercut_v21",
+          "title": "heatstroke_30min_ice_bath_foodborne_ors_papercut_v21",
+          "target_source_ids": [
+            "heatstroke_30min_ice_bath_foodborne_ors_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "heatstroke_30min_ice_bath_foodborne_ors_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:heatstroke_30min_ice_bath_foodborne_ors_papercut_v21@e9bf33dbbe8510e9af0c"
+          ]
+        },
+        {
+          "id": "anesthesia_fasting_6_4_2_no_memory_myth_eras_papercut_v21",
+          "title": "anesthesia_fasting_6_4_2_no_memory_myth_eras_papercut_v21",
+          "target_source_ids": [
+            "anesthesia_fasting_6_4_2_no_memory_myth_eras_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "anesthesia_fasting_6_4_2_no_memory_myth_eras_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:anesthesia_fasting_6_4_2_no_memory_myth_eras_papercut_v21@363dea87a7891ce85238"
+          ]
+        },
+        {
+          "id": "ankylosing_spondylitis_inflammatory_morning_swim_papercut_v21",
+          "title": "ankylosing_spondylitis_inflammatory_morning_swim_papercut_v21",
+          "target_source_ids": [
+            "ankylosing_spondylitis_inflammatory_morning_swim_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "ankylosing_spondylitis_inflammatory_morning_swim_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:ankylosing_spondylitis_inflammatory_morning_swim_papercut_v21@ef826758bd752beb0731"
+          ]
+        },
+        {
+          "id": "adult_ent_fishbone_no_rice_epistaxis_lean_papercut_v21",
+          "title": "adult_ent_fishbone_no_rice_epistaxis_lean_papercut_v21",
+          "target_source_ids": [
+            "adult_ent_fishbone_no_rice_epistaxis_lean_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "adult_ent_fishbone_no_rice_epistaxis_lean_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:adult_ent_fishbone_no_rice_epistaxis_lean_papercut_v21@3fdadff93f26e5118a78"
+          ]
+        },
+        {
+          "id": "chronic_cough_acei_switch_postnasal_cva_map_papercut_v21",
+          "title": "chronic_cough_acei_switch_postnasal_cva_map_papercut_v21",
+          "target_source_ids": [
+            "chronic_cough_acei_switch_postnasal_cva_map_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "chronic_cough_acei_switch_postnasal_cva_map_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:chronic_cough_acei_switch_postnasal_cva_map_papercut_v21@3372fc410303f9d500a1"
+          ]
+        },
+        {
+          "id": "male_hypogonadism_morning_testosterone_sleep_fat_papercut_v21",
+          "title": "male_hypogonadism_morning_testosterone_sleep_fat_papercut_v21",
+          "target_source_ids": [
+            "male_hypogonadism_morning_testosterone_sleep_fat_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "male_hypogonadism_morning_testosterone_sleep_fat_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:male_hypogonadism_morning_testosterone_sleep_fat_papercut_v21@1c2ea3c42cc8e3f6d670"
+          ]
+        },
+        {
+          "id": "metastatic_crc_msi_ras_biomarker_mdt_compass_papercut_v21",
+          "title": "metastatic_crc_msi_ras_biomarker_mdt_compass_papercut_v21",
+          "target_source_ids": [
+            "metastatic_crc_msi_ras_biomarker_mdt_compass_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "metastatic_crc_msi_ras_biomarker_mdt_compass_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:metastatic_crc_msi_ras_biomarker_mdt_compass_papercut_v21@df97003cab7803802021"
+          ]
+        },
+        {
+          "id": "tinnitus_noise_60_60_cotton_swab_ban_ear_papercut_v21",
+          "title": "tinnitus_noise_60_60_cotton_swab_ban_ear_papercut_v21",
+          "target_source_ids": [
+            "tinnitus_noise_60_60_cotton_swab_ban_ear_papercut_v21"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "tinnitus_noise_60_60_cotton_swab_ban_ear_papercut_v21"
+          ],
+          "current_asset_ids": [
+            "paper:tinnitus_noise_60_60_cotton_swab_ban_ear_papercut_v21@cf5c07b15420c8da50ed"
+          ]
+        }
+      ]
     }
   },
   "summary": {
-    "total_slots": 766,
-    "covered_slots": 766,
+    "total_slots": 933,
+    "covered_slots": 933,
     "pending_slots": 0,
-    "active_papercut_assets": 958,
+    "active_papercut_assets": 1173,
     "by_group": {
       "care_props": {
         "total_slots": 65,
@@ -13534,6 +16031,21 @@
       "clinical_specialty_atomics_v2": {
         "total_slots": 276,
         "covered_slots": 276,
+        "pending_slots": 0
+      },
+      "clinical_subtopic_articulated_rigs_v21": {
+        "total_slots": 36,
+        "covered_slots": 36,
+        "pending_slots": 0
+      },
+      "clinical_subtopic_morph_pairs_v21": {
+        "total_slots": 48,
+        "covered_slots": 48,
+        "pending_slots": 0
+      },
+      "clinical_subtopic_atomics_v21": {
+        "total_slots": 83,
+        "covered_slots": 83,
         "pending_slots": 0
       }
     }

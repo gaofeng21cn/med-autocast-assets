@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "male_hypogonadism_morning_testosterone_sleep_fat_papercut_v21",
+  "title": "男性晨间八至十点空腹两次总睾酮复测排查肥胖睡眠呼吸暂停可逆抑制慎盲目外源补酮剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "男性晨间八至十点空腹两次总睾酮复测排查肥胖睡眠呼吸暂停可逆抑制慎盲目外源补酮剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "renal_urology"
+    ],
+    "aliases": [
+      "Morning Fasting Testosterone Dual Check",
+      "Obesity/OSA Axis Recovery vs Fertility Guard",
+      "乏力体能下降选早晨八至十点空腹复测睾酮先减腹围治打鼾勿乱用外源雄激素",
+      "保护内源垂体性腺轴与生育精子生成",
+      "male_hypogonadism_morning_testosterone_sleep_fat_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "male_hypogonadism_morning_testosterone_sleep_fat_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "590f6a2336ccbdc28f5e547a0a4e2eba685b3caf50902f2bc1c125f61d055669",
+      "bytes": 175816
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b194113b582051a57d419514e98af26c2a25cc4794929e35de84fb973a2b8db6",
+      "bytes": 68394
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9376c93f8e40a9043706fe1bc66dbdb23934c1b864057bf2e206d0c1fcd215a4",
+      "bytes": 590
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "50d5fe93c1ef506de61567449ffcb3d6f2de88e2c501ff2ed15a45548166d5fc",
+      "bytes": 547
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:male_hypogonadism_morning_testosterone_sleep_fat_papercut_v21@4ef11839aae43996bab5",
+    "source_record_sha256": "f70fb4e2abaf52c5e7cab58581d7663bf83af305b423078c363acba97fb7b0f9",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "530d5ac50b0a5d83dcf4af2110ec9a9045c51676da16b7d20c0deb1ee00098af",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1c2ea3c42cc8e3f6d670"
+}

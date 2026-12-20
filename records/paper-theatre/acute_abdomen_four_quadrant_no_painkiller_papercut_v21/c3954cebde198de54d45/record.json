@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "acute_abdomen_four_quadrant_no_painkiller_papercut_v21",
+  "title": "急性剧烈腹痛九分区定位禁食禁水勿自行先吃强效止痛药掩盖急腹症体征剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "急性剧烈腹痛九分区定位禁食禁水勿自行先吃强效止痛药掩盖急腹症体征剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "Acute Abdomen Quadrant Map & ER Prep",
+      "Fasting Before Triage Without Masking Signs",
+      "突发板状腹转移性右下腹痛禁食水勿乱吃止痛药防掩盖穿孔阑尾炎",
+      "右上腹胆绞痛向肩背放射与束带状胰腺痛",
+      "acute_abdomen_four_quadrant_no_painkiller_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 900,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "acute_abdomen_four_quadrant_no_painkiller_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a8a55bbbd58c466f78cb60b883b69dd8b9e06b96cb6033baa93fd7f99d6d1b55",
+      "bytes": 182158
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "71974f0311b04dbc8c8003fb53b241f9de88f9a1f41a235854a5239010a5d974",
+      "bytes": 60964
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "857b525f4f293e16b9b83a7132d79c1e925f6f58b183e8de80f0660ded5bd50f",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e348b4fa0c6e6dbe9607bf4c10dfba33ec760814e17a0a48b2b219a155247536",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:acute_abdomen_four_quadrant_no_painkiller_papercut_v21@4b5b7a374c61cf657dc0",
+    "source_record_sha256": "3ef5f149fc4ee0f62cc2258ccd96736c732a7be7d2756ff9099858102321d181",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "29e70a6c44cbb02f626a174a408674e290a3ec146d54cf342780fab8ccb3b2d4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c3954cebde198de54d45"
+}

@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "asthma_peak_flow_action_zone_rig_v21",
+  "title": "呼气峰流速变异率监测与绿黄红三区书面哮喘行动计划可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "呼气峰流速变异率监测与绿黄红三区书面哮喘行动计划可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "Peak Expiratory Flow Zone Meter",
+      "Written Asthma Action Plan Dial",
+      "反复咳喘呼气峰流速日夜波动表盘",
+      "哮喘绿黄红分区行动计划指针偶",
+      "asthma_peak_flow_action_zone_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    22,
+    1057,
+    465
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1086,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "transparent_ratio": 0.6683,
+    "opaque_ratio": 0.3018,
+    "translucent_ratio": 0.0207,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "asthma_peak_flow_action_zone_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "694e593ca66b1b61299d992e66752a7bab196c03fea62326d79604077e5231f6",
+      "bytes": 124466
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "945a39feaa086fe3e6f1cac8fe2215e3d5987aafb82bc4a1b51190eed29a745e",
+      "bytes": 1440
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1ae7b4fa1c6a59bf3ebfc143ce9062b66b2932e73dc275d0508276b05fdee954",
+      "bytes": 62991
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "cc3b460a9bf2d7c676b4e7771da221b50f094d25f997e26ff9e743b65708e85e",
+      "bytes": 63325
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "481b14c198d879f3ae3b93cfeb77033bb376a37532cca8c823c2c632247eeb9b",
+      "bytes": 569
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e6aedc5cc617e35a40e72b535aa2e454d0c3b951ddfe787fb720a33e0b79855d",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:asthma_peak_flow_action_zone_rig_v21@6d0ec1fcf83135c1c375",
+    "source_record_sha256": "5d022ebc1c5eba4c508aa29290c1f0ce0526193c1041a1eff7f19216210c543b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0dac5659aeaa4d30cf3e76299cf53902a380b348da6567c5133533b452f52a43",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1086,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cd80d9ab17a0790582ac"
+}

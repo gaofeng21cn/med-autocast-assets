@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "graves_thyroid_tsh_pituitary_feedback_rig_v21",
+  "title": "垂体促甲状腺激素与游离甲状腺素负反馈恒温调平飞轮可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "垂体促甲状腺激素与游离甲状腺素负反馈恒温调平飞轮可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "Pituitary TSH-FT4 Feedback Regulator",
+      "Graves TRAb & Heart Rate Stabilization",
+      "甲亢TSH滞后恢复与TRAb抗体转阴调平偶",
+      "桥本甲减优甲乐晨起空腹稳态吸收偶",
+      "graves_thyroid_tsh_pituitary_feedback_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "graves_thyroid_tsh_pituitary_feedback_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "466d8f1c81f9a046551f0eebc2deb19afa9ec6dcef234b18a1b4ddc22ed7a1a4",
+      "bytes": 103722
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "564f35e763653a04d4f91597e0a07bf0a875bda99e07ab2edf6c857d162c3bc1",
+      "bytes": 2172
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9f0b9654d33552b91e6bcfe3b3b622c58f880d663621f49a3cfcee6bd27be398",
+      "bytes": 62298
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "3bd88883433ed8270a72331c112ae67f6c78787d921d49e0508469fc2bdd9c5c",
+      "bytes": 56565
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "31fb087cb13ef66d60543588674d31193d067db9a9bb8fe7eb734fd3e7aab237",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "14c22b4989f96521ec8945615100267b4e631951cb07e2c92ceded1ffd285c6f",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:graves_thyroid_tsh_pituitary_feedback_rig_v21@adaa20afe3268b799ff2",
+    "source_record_sha256": "71ca5daceb269342ca38dedef2a4b8586e192253c53423fbe95d0743fdd0a73e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c67468275fa4a42063d0206b4e2887774ca052c4c3bbdc5a685248933e3c95c9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3b09281b1641104b3127"
+}

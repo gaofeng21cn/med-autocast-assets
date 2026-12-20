@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "checkup_age_family_tailored_gold_standard_shield_papercut_v21",
+  "title": "按年龄家族史精准匹配胃肠镜低剂量CT宫颈乳腺金标准早筛（1:1 锁轮廓精准早筛态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "按年龄家族史精准匹配胃肠镜低剂量CT宫颈乳腺金标准早筛（1:1 锁轮廓精准早筛态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "primary_nutrition"
+    ],
+    "pair_group_id": "cancer_screening_fear_delay_vs_risk_stratified_peace_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Age & Risk-Stratified Gold-Standard Screen",
+      "Evidence-Based Organ Prevention Checklist",
+      "按年龄高危因素精准匹配靶器官金标准早筛",
+      "checkup_age_family_tailored_gold_standard_shield_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2097,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "checkup_age_family_tailored_gold_standard_shield_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "13b42220bff6a2380cf64ced449288ce5088680fa8b4a540bf374c24c8986dbe",
+      "bytes": 271624
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2ea1fbc1ed599c7d9b7c32a9aa54ce811ed00319d17a09ad53712920a31c3b6f",
+      "bytes": 66280
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "2d8a73894f86d0107fa66615115f2306d22f6ff4f68058a2e589a052f3e4d8c2",
+      "bytes": 704
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "fd2b45bab796aa2f488916ac8776d96e3d494471c26e34697c35d2a314de5bcf",
+      "bytes": 550
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:checkup_age_family_tailored_gold_standard_shield_papercut_v21@34848dce55bd43a6f953",
+    "source_record_sha256": "e2c2b12fd914a56570a172b5d468d0ca0322cd6e1888359a6a151da49d18a5df",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fd67190e30469511c4c4c58b506a6113b45fc3a8358934f7b9bbc28096248aa8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b63bd8eef9fd77c9e509"
+}

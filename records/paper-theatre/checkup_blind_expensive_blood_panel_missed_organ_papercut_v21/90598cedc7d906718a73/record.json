@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "checkup_blind_expensive_blood_panel_missed_organ_papercut_v21",
+  "title": "迷信昂贵滴血查癌套餐却漏做针对高发器官的金标准镜检影像（1:1 锁轮廓错配漏筛态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "迷信昂贵滴血查癌套餐却漏做针对高发器官的金标准镜检影像（1:1 锁轮廓错配漏筛态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "primary_nutrition"
+    ],
+    "pair_group_id": "cancer_screening_fear_delay_vs_risk_stratified_peace_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Unvalidated Pan-Marker Panel Missed Target",
+      "Symptom-Wait Delay vs True Organ Screening",
+      "盲目抽血查全套肿瘤标志物却漏做靶器官筛查",
+      "checkup_blind_expensive_blood_panel_missed_organ_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "checkup_blind_expensive_blood_panel_missed_organ_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "44d630668a9b96429d58cbefbd4faf1e836ae0391386e41dd14f48aff2d62b57",
+      "bytes": 297592
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3042e622977c548a32fd876a916c3a0d5001cb7897f321fc93f758d4c41d9031",
+      "bytes": 73827
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6ed45f29468a601ff3de863ed619cb2bb1aab2fad7720dd861ab2a220c9b0ce0",
+      "bytes": 704
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "65aa61421f26bfecbb3c00fbfb47e5763e3fdef488df70aa827f7a737a05b02b",
+      "bytes": 554
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:checkup_blind_expensive_blood_panel_missed_organ_papercut_v21@5caae8e829ab4d0ae329",
+    "source_record_sha256": "a5c774f4397ec9d12acef68ed633319314dd576f934dd9548937dce612840e87",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "30e9dde61e5efc005cae5f44ffb8d40176a97bbd61c7bb526c7e548f0cd9b7c6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "90598cedc7d906718a73"
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "heatstroke_30min_ice_bath_foodborne_ors_papercut_v21",
+  "title": "热射病核心体温超四十度意识模糊黄金三十分钟冷水冰敷急速降温勿喂退烧药剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "热射病核心体温超四十度意识模糊黄金三十分钟冷水冰敷急速降温勿喂退烧药剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "Heatstroke 30-Min Rapid Ice-Water Cooling",
+      "No Antipyretics in Heatstroke & ORS Rehydration",
+      "热射病高热昏迷无汗退烧药无效抢在三十分钟内冷水冰袋全身物理降温",
+      "夏季剩菜急性胃肠炎口服补液盐防脱水",
+      "heatstroke_30min_ice_bath_foodborne_ors_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "heatstroke_30min_ice_bath_foodborne_ors_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5b1835149ae9a4d0e6ea9a7d94bce423ec93ba9788429ecff5163e1b955eadd1",
+      "bytes": 144164
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "991e298ecfc54ea88d49b194c730442a9ce45192ac34cab59091870f827e6605",
+      "bytes": 58918
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8177d26b08ac5d5cc2a84897ef7fd79edcc7da837619c736aae38f9ce4f3f5cf",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f0029f36191df3e4e76b2c6dd4825627599eb4d5304994794cd98ba166eddf87",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:heatstroke_30min_ice_bath_foodborne_ors_papercut_v21@f3ab80059d8eb60d2643",
+    "source_record_sha256": "92cec1dfb6bb413324598857c9cc21729ba072b4a9d66ecad1d6b4b390bd65f0",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fb10dea5f1b107920f1766c25f8847e5fbdd4d64bc4e5b6336d8994c51b7e6c0",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e9bf33dbbe8510e9af0c"
+}

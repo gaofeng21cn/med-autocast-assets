@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "home_med_original_pack_cool_dry_quarterly_check_papercut_v21",
+  "title": "保留原包装说明书阴凉干燥分区存放并每季清理过期药（1:1 锁轮廓规范储药态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "保留原包装说明书阴凉干燥分区存放并每季清理过期药（1:1 锁轮廓规范储药态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition"
+    ],
+    "pair_group_id": "home_med_humid_fridge_degraded_vs_dry_labeled_box_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Original-Box Cool-Dry Sorted Medicine Kit",
+      "Quarterly Expiry Audit & Child-Safe Lock",
+      "保留原盒说明书阴凉干燥分类定检家庭药箱",
+      "home_med_original_pack_cool_dry_quarterly_check_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2097,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "home_med_original_pack_cool_dry_quarterly_check_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "86df3240e9270e8751a7c1dad3d064f906bdcf19514772b2a4f5fc7449d0a433",
+      "bytes": 274910
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b68e541c4add7de0ff28fea5407ea523d8aa7b1365c0b91c6fe41b0b16020ff6",
+      "bytes": 63155
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "012c335469757709c05ab167932a054c41eb019b7e602e2101e2d68dbba26377",
+      "bytes": 703
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "47d0b45b3e26f3b15530b9f37765408b61fac448d79c6c87119c39fdbb50db66",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:home_med_original_pack_cool_dry_quarterly_check_papercut_v21@4c7fcb31afe9f21b5ec3",
+    "source_record_sha256": "93c7d563595845e7bf36f4903d63306934a815aac285099bd30f565b096bce42",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9b08c8807b3fcacf63fc39a996c3345d3f6b91958437e5740ce25e8fb09cad91",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6680f201eb2e4877284a"
+}

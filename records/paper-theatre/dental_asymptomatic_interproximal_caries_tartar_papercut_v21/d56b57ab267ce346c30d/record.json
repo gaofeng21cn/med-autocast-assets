@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dental_asymptomatic_interproximal_caries_tartar_papercut_v21",
+  "title": "不疼期牙缝隐匿浅龋与龈下牙石悄然吸收牙槽骨高度（1:1 锁轮廓隐匿受损态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "不疼期牙缝隐匿浅龋与龈下牙石悄然吸收牙槽骨高度（1:1 锁轮廓隐匿受损态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "oral_hidden_caries_pocket_vs_clean_alveolar_gum_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Silent Interproximal Caries & Bone Loss",
+      "Subgingival Calculus Periodontal Pocket",
+      "牙齿不疼但牙缝潜伏邻面龋与龈下牙结石",
+      "dental_asymptomatic_interproximal_caries_tartar_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "dental_asymptomatic_interproximal_caries_tartar_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8c7f356bfe7dda8b3b740986a9b167c2bf1e2fbcbf24fde5e7ca0b53b42a50fb",
+      "bytes": 276688
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b1d315e752a4e7eaad0353b5588cfc30a0de2f302279c3e37baa770e345cbd31",
+      "bytes": 63974
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e933b64903f928e2da8abd79ea0871532ae80d41b7a31151f3611958195d752b",
+      "bytes": 703
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5f797bf9f0f44c68bc0f860e53f2b6ae40f036e4a18064f95e5453b8e72a894c",
+      "bytes": 542
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dental_asymptomatic_interproximal_caries_tartar_papercut_v21@fe8ddeacc7b57e4ee49c",
+    "source_record_sha256": "fc482a309d691066a81505e4d767d9c22fb7a07ecf5ae9dcd68c3d3df7e2d6b7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "23faf8b4efb0b858502bcee3964c487dbceb689b66bdb30e703ce3445a4ab4d3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d56b57ab267ce346c30d"
+}

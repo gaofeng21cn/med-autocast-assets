@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "rhinitis_saline_rinse_and_lateral_spray_papercut_v21",
+  "title": "生理盐水洗鼻清除花粉尘螨与鼻喷激素向外侧喷洒示范剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "生理盐水洗鼻清除花粉尘螨与鼻喷激素向外侧喷洒示范剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "Isotonic Saline Rinse & Lateral Spray",
+      "Cross-Hand Nasal Nozzle Direction",
+      "鼻喷药感觉没用先看清洗与朝外眼角喷法",
+      "避开鼻中隔防鼻出血规范喷鼻",
+      "rhinitis_saline_rinse_and_lateral_spray_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 451,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "rhinitis_saline_rinse_and_lateral_spray_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "df6321dd61ee7bd4659082b2fa6b9208961c4ac8d0f7e7d130f3562eea218be8",
+      "bytes": 121862
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "48418f220f6fdf1d94d58c7b1ce46bd0313fbe40acbce893c5f52b90273030ec",
+      "bytes": 52033
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7949afe07868e7ec00214f5fdfa214f846d7c6c11fa578a1ab71fa3a90aaff58",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "be367d7779fdd14f63177e18d28cc580885d2649eba2d16154b19443bd48946d",
+      "bytes": 505
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:rhinitis_saline_rinse_and_lateral_spray_papercut_v21@7cbc102ceae163032fab",
+    "source_record_sha256": "98deac048a15cea7a4e4202d89729d9916b87a3a4150f8161fa389665b537361",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8a2e7e22d79623388e7b314c7626edd9e1acde09026e438f2d6957751a8ee5c6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "262c8c9fc83280951012"
+}

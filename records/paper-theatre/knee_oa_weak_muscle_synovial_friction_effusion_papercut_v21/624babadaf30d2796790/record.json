@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "knee_oa_weak_muscle_synovial_friction_effusion_papercut_v21",
+  "title": "股四头肌萎缩叠加久蹲爬楼致膝关节软骨磨损滑膜积液（1:1 锁轮廓磨损态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "股四头肌萎缩叠加久蹲爬楼致膝关节软骨磨损滑膜积液（1:1 锁轮廓磨损态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "pair_group_id": "osteoarthritis_cartilage_overload_vs_quad_supported_joint_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Cartilage Wear & Synovial Effusion Flare",
+      "Unrealistic Cartilage-Regrowth Myth Trap",
+      "大腿肌力薄弱深蹲负重致软骨磨损关节积液",
+      "knee_oa_weak_muscle_synovial_friction_effusion_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "knee_oa_weak_muscle_synovial_friction_effusion_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "33499ef3d30645568695feb1b17b435d49106506f4b09938d81f0f53ee5393ba",
+      "bytes": 289042
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9791e33535e2ee484e8aef3aed0b40483a7170eb0029712eb14be06ee11129cf",
+      "bytes": 67350
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "879efa1c5d7c8bfba6184040650c6fc775a887bed67909e77d471258c36351c7",
+      "bytes": 702
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "00856b61f0327c9acb9301bd0140e179c7300aa82a60c65800b20857ee4c159c",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:knee_oa_weak_muscle_synovial_friction_effusion_papercut_v21@5ee2c1527ad812c6b481",
+    "source_record_sha256": "dbb0d3bd23b168b57d1dddbf52f29749604766cd3ef533258de110469e6798ec",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "be0ccb803abc2af6d5c5e3550ffb77943d4a8abb69f142bcedb386937e9f7ec7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "624babadaf30d2796790"
+}

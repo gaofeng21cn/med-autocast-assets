@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dementia_sleep_polypharmacy_cognitive_confusion_papercut_v21",
+  "title": "失眠镇静多重用药叠加责备式追问加重老人定向混乱（1:1 锁轮廓混乱超载态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "失眠镇静多重用药叠加责备式追问加重老人定向混乱（1:1 锁轮廓混乱超载态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "dementia_chaotic_overload_vs_structured_calm_home_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Polypharmacy & Sleep-Deprived Confusion",
+      "Multi-Question Overload & Caregiver Strain",
+      "睡眠紊乱多重用药与反复纠正加重认知混乱",
+      "dementia_sleep_polypharmacy_cognitive_confusion_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "dementia_sleep_polypharmacy_cognitive_confusion_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5254684dc5b8951d69326c7d6064ecb197dc5c6fdbd02a4d1054071668caacab",
+      "bytes": 273766
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "cd1c5945a6b619a1078bb6ac812be72971f522ac254dfe1bff9e2e2cc1818577",
+      "bytes": 64532
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6e1f7944b0e7ad0ccd0e9a85fa03a4f8ebe561d59d02d83d8593e44a5e70783d",
+      "bytes": 703
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "8ca6c36bb9095030241ce476ec1485a5125fc1f58861a0d4d37592ab229f1d72",
+      "bytes": 542
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dementia_sleep_polypharmacy_cognitive_confusion_papercut_v21@efaec17c0776b748a414",
+    "source_record_sha256": "f81b15e233cd3d75cf67977f8c6e2a30be6c2f62f4b8749ab1cd2fdd4e59ff16",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "71e2b76a32e1a2e340deb9d1c19a449931e14b487c544605eb5026e7b441e06e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3b9e972d3c3550064e3c"
+}

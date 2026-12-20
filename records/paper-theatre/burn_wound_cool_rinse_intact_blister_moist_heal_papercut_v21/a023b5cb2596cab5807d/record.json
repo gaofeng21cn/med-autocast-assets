@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "burn_wound_cool_rinse_intact_blister_moist_heal_papercut_v21",
+  "title": "冷水冲淋降温保留完整水疱皮与湿性敷料平顺愈合（1:1 锁轮廓修复态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "冷水冲淋降温保留完整水疱皮与湿性敷料平顺愈合（1:1 锁轮廓修复态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "dermatology"
+    ],
+    "pair_group_id": "burn_wound_toothpaste_infection_vs_moist_healing_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Intact Blister Biological Shield & Moist Heal",
+      "Cool-Water Cooled Clean Epithelial Repair",
+      "冷水降温保留水疱生物保护膜湿性愈合",
+      "burn_wound_cool_rinse_intact_blister_moist_heal_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2106,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "burn_wound_cool_rinse_intact_blister_moist_heal_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "964df25b9c119e7ebaba42bdaff46faedae33aca8c4ed3a8aa1b71efd230b741",
+      "bytes": 283610
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "259723d5ab576f1b795c2cb94c9b79ad7ebcb0d38ad557ef548e3edbd5fde5c0",
+      "bytes": 63432
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7c6f5354981ac5d202ec370876067cb103d75d70792db9b1e5b14d1c7e677faf",
+      "bytes": 703
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f3db320805b9525597f8a6355158fbee81a20fd35ef6c983c35d8cff3c33ec2c",
+      "bytes": 533
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:burn_wound_cool_rinse_intact_blister_moist_heal_papercut_v21@31c734c4bfe27969d7c1",
+    "source_record_sha256": "cf3fc7cb18269b3c70fe95046c6270e7ce2ea16d4cc489ca2e790a584481fd36",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c2d3f76ddf71bf0c1e7bc08c9b9fdfec98c9d75a6c4bc11d1fca74a29587edd8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a023b5cb2596cab5807d"
+}

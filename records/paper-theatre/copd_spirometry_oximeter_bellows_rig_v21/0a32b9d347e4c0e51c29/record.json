@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "copd_spirometry_oximeter_bellows_rig_v21",
+  "title": "肺功能第一秒用力呼气容积风箱与缩唇腹式呼吸康复可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "肺功能第一秒用力呼气容积风箱与缩唇腹式呼吸康复可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "Spirometry Airflow Bellows Rig",
+      "Pursed-Lip Pulmonary Rehab Lung",
+      "肺功能FEV1气流受限与肺康复呼吸风箱",
+      "慢阻肺血氧与肺通气分工偶",
+      "copd_spirometry_oximeter_bellows_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    56,
+    32,
+    1224,
+    322
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1250,
+      348
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      56,
+      32,
+      1224,
+      322
+    ],
+    "transparent_ratio": 0.6979,
+    "opaque_ratio": 0.2542,
+    "translucent_ratio": 0.0323,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 129,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "copd_spirometry_oximeter_bellows_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      56,
+      32,
+      1224,
+      322
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e68287da15b63ff260fde4284ff0a99cafc82c4fc14f5f129025a60fbc30c2c1",
+      "bytes": 81466
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "fcb3b4d56964d09d11bdb99e4b74f04d4919946c73acce12a1d4932cc1ea3557",
+      "bytes": 1817
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e83ac5799e0cb243d0c7739cc473716d915ba6154b0d567090a6a4dd080a54ba",
+      "bytes": 53869
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "6669c566cdace9a1abcfba601a284f26a6713e17b122a305053c3f54bfaded9e",
+      "bytes": 50706
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b43950d26e2df10efebe80aa4f940869407a80ec5ddbde9e6161f79061c91090",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c3710fe5ca625d6de77adbf9566b1490d182718320993e3e2df24ea3aa0e2278",
+      "bytes": 511
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:copd_spirometry_oximeter_bellows_rig_v21@26f2d6932acf461a930b",
+    "source_record_sha256": "4ec47ea2ad9b1a3319308f7cdadcd77318095feb2aaf207d34d0c5ec19a11780",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "652b39f25df2e3572da1b5ca5a5b062ea522388e6dfd6f09dc5782489c0714d2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1250,
+        "height": 348,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0a32b9d347e4c0e51c29"
+}

@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hypertension_hidden_sodium_dash_scale_rig_v21",
+  "title": "隐形钠盐酱料加工食品与高钾果蔬得舒饮食平衡天平可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "隐形钠盐酱料加工食品与高钾果蔬得舒饮食平衡天平可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "renal_urology"
+    ],
+    "aliases": [
+      "DASH Low-Sodium Potassium Scale",
+      "Hidden Pantry Sodium Balance",
+      "调味酱料隐形盐与钾钠置换天平",
+      "盐罐之外加工食品钠含量天平偶",
+      "hypertension_hidden_sodium_dash_scale_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hypertension_hidden_sodium_dash_scale_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e255b92b69f0bee28934cffc559bde9ba9946d735806499f49ac249960fdbb68",
+      "bytes": 103308
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "e69e1c3e246fd831fff206f0413b5ca2ea6e3bbd7adecabb9ed1a4578e6c94c3",
+      "bytes": 2175
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b44a66a966e774667465378ae52a377ebef2710707981622cd455e8856a3bb5b",
+      "bytes": 62052
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "309887060757be85214543c1f54a9967af3b785fc010dff29e08415a4d5b2266",
+      "bytes": 56443
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "54be998377b381663100c621131d87007dfb1fc3ae7fdd5261514ad05d17f06c",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "07d011100af5a1bbb61d5dbeb946f9cbb1254d1b1cf6232fe5c68968913e77e7",
+      "bytes": 511
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hypertension_hidden_sodium_dash_scale_rig_v21@fff4506c025931497eef",
+    "source_record_sha256": "7c22273e3b880185f4f455165e4035b8562e0d43d1c99c89fbe9a44d3f5e0452",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "95ed2c644056ce99c6a54e79dfc90708a2dfd6b8b894b7c5f568fc4d1bd4821b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "df1c358acc38eaadee45"
+}

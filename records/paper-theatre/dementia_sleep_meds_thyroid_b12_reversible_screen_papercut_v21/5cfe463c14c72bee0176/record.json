@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dementia_sleep_meds_thyroid_b12_reversible_screen_papercut_v21",
+  "title": "记性变差同步排查睡眠呼吸暂停镇静抗胆碱药甲减维生素B12缺乏盘剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "记性变差同步排查睡眠呼吸暂停镇静抗胆碱药甲减维生素B12缺乏盘剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "Reversible Cognitive Factors Triage",
+      "Sleep, Polypharmacy, B12 & Thyroid Screen",
+      "记性变差还要查睡眠多重用药抑郁甲功与维生素B12",
+      "可逆性假性痴呆诱因逐项核查轮盘",
+      "dementia_sleep_meds_thyroid_b12_reversible_screen_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "dementia_sleep_meds_thyroid_b12_reversible_screen_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8bb67e20d0d8c41d3fd60863c7f337fa38542c2ddffd65b194cd45ff97ad65d1",
+      "bytes": 144020
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c9b37c99bf40bcf3b6003055f959ca1fa0079897713b91c1a5cd3231324f9830",
+      "bytes": 58127
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "79f25fd5bf64e79b9f2faec3e3eaf7cd831ddd04d2b0b29e1cf27f305b0ddc83",
+      "bytes": 590
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "faefb55776a5df25aacf1d9b443c24a40c98ee6bf40d207b7b80a7eb21c445d7",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dementia_sleep_meds_thyroid_b12_reversible_screen_papercut_v21@f1153b4267561256a244",
+    "source_record_sha256": "930faadc316579d8e0a456a64871d9fecbc37c9814c181d80c15805620278bf3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "afe34be902e9365820c8d7de039a5856865cd7e85f64b707e4e28f143c8133c6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5cfe463c14c72bee0176"
+}

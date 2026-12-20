@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ibs_fodmap_alarm_signs_gut_brain_calm_papercut_v21",
+  "title": "肠易激综合征夜间痛醒便血消瘦报警排除与低发漫饮食脑肠轴减敏转盘剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "肠易激综合征夜间痛醒便血消瘦报警排除与低发漫饮食脑肠轴减敏转盘剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "IBS Red-Flag Exclusion & Low-FODMAP Wheel",
+      "Gut-Brain Axis Visceral Hypersensitivity",
+      "一紧张就腹痛腹泻先排除夜间醒便血消瘦报警征再调低产气饮食",
+      "肠道高敏感与菌群黏膜稳态呵护盘",
+      "ibs_fodmap_alarm_signs_gut_brain_calm_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 894,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ibs_fodmap_alarm_signs_gut_brain_calm_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b9597c0b90067b8a16303991ca56f053aa7cc5338d2b266a5d83860aebd9a286",
+      "bytes": 179218
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "47235859c2514bd23afa84611f035e3370c2c43ac47c95b4c55425239518206c",
+      "bytes": 58830
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c76a14b6eee3758e4801012e57893d2f20d9f76249680e34fb73104f6b4fb2de",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0fa2f8549225817807dff69744c2ef78938d378b06ef3ccd1e5cd9fbe7db8ef1",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ibs_fodmap_alarm_signs_gut_brain_calm_papercut_v21@1531ccbb62df25efd89b",
+    "source_record_sha256": "bcdc722a2f4a37ea66d5680ea800349772592f47c12850bd52988ea8545384a8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8d3ec3364160f1e4d70c3e86c46040610acb14d8e64ea2b750d12e205e77e662",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "58847afe490f15b6b942"
+}

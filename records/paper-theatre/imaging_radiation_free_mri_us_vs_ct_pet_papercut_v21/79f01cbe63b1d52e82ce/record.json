@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "imaging_radiation_free_mri_us_vs_ct_pet_papercut_v21",
+  "title": "超声核磁零电离辐射与CT核医学按组织分辨率精准选检查尺立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "超声核磁零电离辐射与CT核医学按组织分辨率精准选检查尺立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening"
+    ],
+    "aliases": [
+      "Ultrasound/MRI Zero-Radiation Modality Map",
+      "Right Scan Choice: Sonar, CT, MRI & PET-CT",
+      "超声核磁无电离辐射肺与骨看CT软组织脑脊髓看核磁各有所长",
+      "二甲双胍与碘造影剂肾功能停药核对卡",
+      "imaging_radiation_free_mri_us_vs_ct_pet_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "imaging_radiation_free_mri_us_vs_ct_pet_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "bd8d6d92d9be30f1e55308a8ec8ec02ca90902f9a06fa7b21847f52e8ce6ff7c",
+      "bytes": 171096
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "88f9aeb11125f808fb6a40d9c7202f0c2a5411b929de6d79783ec532d1ce9910",
+      "bytes": 64754
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "90e25ebc0ac73ee1d971d3ccec975eb7170a361211becc624cec93778c995b17",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d18ab3d830f7d2c1bccec1b8f073e6d90d6800f83c64724122457565ddc00d84",
+      "bytes": 516
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:imaging_radiation_free_mri_us_vs_ct_pet_papercut_v21@7ca66ee3016087b9415e",
+    "source_record_sha256": "ce203b1eb0b6fcbc3754a46c23ba7ce0a61ff3239afe2e9e3cd9257ef5fd9162",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b451bab966fef52b16249d44998d5d20c12f560211f245924fd77755bfa5c31a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "79f01cbe63b1d52e82ce"
+}

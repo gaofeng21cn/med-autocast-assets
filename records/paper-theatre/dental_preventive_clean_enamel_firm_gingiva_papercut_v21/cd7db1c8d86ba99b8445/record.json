@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dental_preventive_clean_enamel_firm_gingiva_papercut_v21",
+  "title": "每年定期洁牙涂氟牙线清洁守住饱满粉红牙龈与牙槽骨（1:1 锁轮廓稳固态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "每年定期洁牙涂氟牙线清洁守住饱满粉红牙龈与牙槽骨（1:1 锁轮廓稳固态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "oral_hidden_caries_pocket_vs_clean_alveolar_gum_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Firm Pink Gingiva & Intact Alveolar Crest",
+      "Annual Scaling & Flossing Protected Enamel",
+      "定期口腔检查洁牙牙线守护粉红牙龈牙槽骨",
+      "dental_preventive_clean_enamel_firm_gingiva_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2106,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "dental_preventive_clean_enamel_firm_gingiva_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "31fa5cd65fbcc57b801c48426e132fb97b4b0e77fdc1e21963034c9fd91547d4",
+      "bytes": 281990
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0f33b9ba78cff38592e8b9a3074b3aa882b423988d791dbd4483995ce89ced09",
+      "bytes": 63107
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fa30fd754af348284d58498f92b53112b9e30001561c3c73ab2d6a0dd250fe44",
+      "bytes": 699
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "01d6bc948b807eb8c9a65f29f2acd93a96133c477993c04b4a5177b5a7077bf5",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dental_preventive_clean_enamel_firm_gingiva_papercut_v21@f68ee76cc2ef990ceacb",
+    "source_record_sha256": "a0bf2296412c4f436affce9875c7475c2cb0fcd3d37d4e893712abd26a1e6e60",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "28b399dff1840e49edcd4c10778c328ca68c84391f09374d4dc426741835c763",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cd7db1c8d86ba99b8445"
+}

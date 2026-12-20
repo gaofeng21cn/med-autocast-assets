@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gdm_split_meals_walk_balanced_placental_growth_papercut_v21",
+  "title": "少食多餐粗细搭配加餐后散步守护母婴胎盘平稳营养供输（1:1 锁轮廓平稳孕育态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "少食多餐粗细搭配加餐后散步守护母婴胎盘平稳营养供输（1:1 锁轮廓平稳孕育态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "gdm_uncontrolled_macrosomia_vs_euglycemic_placenta_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Balanced GDM Split-Meal Placental Health",
+      "Steady Maternal Glucose & Healthy Birthweight",
+      "分餐控糖餐后微运动守护母婴平稳生长",
+      "gdm_split_meals_walk_balanced_placental_growth_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2103,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gdm_split_meals_walk_balanced_placental_growth_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8858bb9857776c5182399afd4841eea348f99ba39ca17f6b8f1f5c16a48f9be0",
+      "bytes": 286402
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9124ddb1d42f8e4a94d46c2dd6d412d8f9a8abc73a0597b40d75aac520271376",
+      "bytes": 69370
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8c71677cc9ccb90ac832ee45d395ab302284d9810199f2aaf10b8cdab8afa4e1",
+      "bytes": 702
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "26c071e1963dd1a9e4097725527493341a98be750fbb6a66a2b1f9184b1f8eaa",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gdm_split_meals_walk_balanced_placental_growth_papercut_v21@fa9d9af47a4729b5fd62",
+    "source_record_sha256": "b9f270e14d4216710d1c7ba64cebff66dd4c8fa0891ad60ffb50915de881a817",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "00e5be5ec5981c878aa3a208ed15d533c46f409b05b92a987d952c5a2b363928",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "23f0eb7f5d474d745b99"
+}

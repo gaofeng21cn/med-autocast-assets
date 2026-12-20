@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "oral_subgingival_calculus_ultrasonic_rig_v21",
+  "title": "无痛早期邻面龋牙周袋探诊刻度与巴氏四十五度龈沟清洁可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "无痛早期邻面龋牙周袋探诊刻度与巴氏四十五度龈沟清洁可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "Periodontal Pocket Probe & Bass Brush",
+      "Preventive Asymptomatic Dental Check",
+      "牙齿不疼定期探诊牙周袋与邻面早筛偶",
+      "超声波震碎龈下牙结石护牙槽骨偶",
+      "oral_subgingival_calculus_ultrasonic_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    51,
+    32,
+    1271,
+    189
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1290,
+      218
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "transparent_ratio": 0.5915,
+    "opaque_ratio": 0.3466,
+    "translucent_ratio": 0.0429,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 178,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "oral_subgingival_calculus_ultrasonic_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8e2c34823852ecda0f95d2e9edb23761e1259e7ca0c17fad5a7dd8d258191857",
+      "bytes": 55482
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "bdd8801a4c937d07e863d1a7427f9023326313a0cdade55db9e177df3cb63886",
+      "bytes": 1820
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6437aa0fa4a0ce80aaa01d943f1df7dbde1fcf49196b988a2e9b1e49fad9f02d",
+      "bytes": 45557
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "f9b629f40feb990adbb6f94b1b1c352222f26d9606e7ed4d2e33379afe1d16cb",
+      "bytes": 43091
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0340e5a2568b8289519b98568824578375fbf738593f7dbb445b202856c89c51",
+      "bytes": 579
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9d5478e7870175529422b0997c1286a29897c1afe2897498c49f2fe2136e49cf",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:oral_subgingival_calculus_ultrasonic_rig_v21@f181a54a453dc2b8904f",
+    "source_record_sha256": "bebb3a6d53eeb019a1e80270249c197498879644c585c670a5a8a7691e1e9070",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "95d1d75a2cc9ea9e0edd6f84ae182b36baaaa16b7d0a660ded8066333ec40d84",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1290,
+        "height": 218,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "19b5cc443388700ead47"
+}

@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "breast_birads_mammogram_ultrasound_sweep_rig_v21",
+  "title": "乳腺结节超声平行生长方位与钼靶钙化互补扫查探头可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "乳腺结节超声平行生长方位与钼靶钙化互补扫查探头可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "BI-RADS Breast Ultrasound Sweep",
+      "Complementary Mammogram & Sonar",
+      "乳腺BI-RADS分级超声与钼靶互补探头",
+      "乳腺结节边界纵横比动态扫查偶",
+      "breast_birads_mammogram_ultrasound_sweep_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    26,
+    915,
+    359
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      946,
+      388
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "transparent_ratio": 0.4905,
+    "opaque_ratio": 0.4669,
+    "translucent_ratio": 0.0259,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 534,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "breast_birads_mammogram_ultrasound_sweep_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "135dce5ae04292a27147b4c34fc8be83fb36dd416840e546ff00b06ec274267b",
+      "bytes": 112572
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "249a39f86d482946a08039efe0c6e588e1f01c6b2024a4c6693850ba71d66294",
+      "bytes": 1491
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "192a5384fac0623ba84143532bcff483d8e0f57754ffec552a8b054785b4b1bc",
+      "bytes": 49186
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "058465225218ddc30a7dcdf9a05836768d9d3393e4445747e120f4e01a4c10df",
+      "bytes": 50742
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5d986aecb2372849051ef545a89f145919d3c3fe2109c8755478c54e20d7d38f",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f82de23c6cb53da42090410e38cffb0de56b3137809912832964108e8a4127a5",
+      "bytes": 511
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:breast_birads_mammogram_ultrasound_sweep_rig_v21@c7b9705f2b83e209895f",
+    "source_record_sha256": "6637c3e089fd44981c405d1374a5516e5dfa16a533830d397f4358fc832cdfcf",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cf32f1a89719b16a12c2a040a0109dfe1e17e656cf35f4716cfe978dff62254e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 946,
+        "height": 388,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ddb1e68d6f3685b4f8ad"
+}

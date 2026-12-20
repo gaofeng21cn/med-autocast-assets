@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "renal_concentrated_urine_oxalate_crystal_nidus_papercut_v21",
+  "title": "饮水不足浓茶高盐致尿液浓缩草酸钙结晶聚集嵌顿（1:1 锁轮廓结晶聚集态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "饮水不足浓茶高盐致尿液浓缩草酸钙结晶聚集嵌顿（1:1 锁轮廓结晶聚集态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "pair_group_id": "kidney_stone_dehydrated_supersaturation_vs_dilute_citrate_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Concentrated Urine Calcium-Oxalate Nidus",
+      "Ureteral Stone Impaction & Hydronephrosis",
+      "少水高盐浓缩尿液草酸钙结晶成石",
+      "renal_concentrated_urine_oxalate_crystal_nidus_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2153,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "renal_concentrated_urine_oxalate_crystal_nidus_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "bc0136dd75e02c5d0b600095f3b1b7d4b43a2c600a597c4c6a1d4f4d5dc6b75e",
+      "bytes": 244932
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5ba7384dd713b0ad06b215f7d96d749860b49efac9da53a23ed0e9740cf7c4cd",
+      "bytes": 62650
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6dac7189a62a42a4030693e2168351760855abfd84f886ea8df5eba9a0be3678",
+      "bytes": 701
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e359a5d10a5355ea3eeb19c8084d059527a7190159cd42379bf36abf2f8c29f4",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:renal_concentrated_urine_oxalate_crystal_nidus_papercut_v21@58b093360f0ebc5a899b",
+    "source_record_sha256": "4cf37be0849ad1d3490629a935a4a99f41f9b367dc731b390af3b62ab7a97fe5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "103ecdac4fa5075a328c2ffb6e90528229321c9d0a73e763c9efa734abb47654",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4dff61bc7661aac2cfb1"
+}

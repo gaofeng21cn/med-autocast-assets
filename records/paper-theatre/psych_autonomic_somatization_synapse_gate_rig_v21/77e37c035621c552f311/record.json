@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "psych_autonomic_somatization_synapse_gate_rig_v21",
+  "title": "五羟色胺突触受体稳态起效窗口与植物神经躯体化调节闸门可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "五羟色胺突触受体稳态起效窗口与植物神经躯体化调节闸门可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "Serotonin Receptor Steady-State Gate",
+      "Autonomic Somatization Loop Rig",
+      "抗抑郁突触受体两至四周稳态起效闸门",
+      "渐进减量防撤药反应神经受体偶",
+      "psych_autonomic_somatization_synapse_gate_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    31,
+    26,
+    994,
+    246
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1018,
+      288
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "transparent_ratio": 0.6029,
+    "opaque_ratio": 0.33,
+    "translucent_ratio": 0.0453,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 348,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "psych_autonomic_somatization_synapse_gate_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e51df488de7571d2c98a30b16f227474390d8b92023e668ed5bbce7c29d1e4e6",
+      "bytes": 83968
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "3bedb7b127e95cc548c876b051484a5ca9fc13e38997836799e75a4c1288e379",
+      "bytes": 2232
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0612ff8a4552e0b71540b74f50e7554e17920a9fd19ad170b530e554afef137a",
+      "bytes": 47077
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "3da011be980a04d40d518b3d4e617d4954cc633de4e22b998bcf33460478632c",
+      "bytes": 47666
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "acb8b03f4202c88a564ae0556d5eb67d1e73da0c420996391995e793b90a1e30",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6c1581bbed39046f2636e71a5c984d18baa3e302af99fd5d7ff362f06242b1b2",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:psych_autonomic_somatization_synapse_gate_rig_v21@a6b8bb6f6804de4d095a",
+    "source_record_sha256": "92d8f9a985991d9c8737321d6da64e8b45f0bd7b55e7668a9ad11b2a5248a992",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f1b22c3a14c3eab9a89e1d9ca389c0e20a88a1778e2000e37cb4f23d8a7d57ee",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1018,
+        "height": 288,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "77e37c035621c552f311"
+}

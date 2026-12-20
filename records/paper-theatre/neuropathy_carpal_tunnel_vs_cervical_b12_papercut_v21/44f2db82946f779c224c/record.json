@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "neuropathy_carpal_tunnel_vs_cervical_b12_papercut_v21",
+  "title": "夜间甩手缓解正中神经腕管综合征与颈椎神经根手麻分布图及特发性震颤帕金森鉴别剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "夜间甩手缓解正中神经腕管综合征与颈椎神经根手麻分布图及特发性震颤帕金森鉴别剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "Carpal Tunnel Median vs Cervical Nerve Map",
+      "Action Essential Tremor vs Resting Parkinson",
+      "半夜手麻甩手好转多是腕管正中神经卡压拿筷子抖与静止搓丸震颤区分",
+      "糖尿病周围神经袜套样麻木与甲钴胺维B12",
+      "neuropathy_carpal_tunnel_vs_cervical_b12_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    372,
+    557
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      386,
+      571
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "transparent_ratio": 0.1499,
+    "opaque_ratio": 0.7698,
+    "translucent_ratio": 0.0734,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "neuropathy_carpal_tunnel_vs_cervical_b12_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "97453c33c46de3e398dbeca427c96061b5eba56beb4a1d4a4496263e0d81d82f",
+      "bytes": 97990
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "98c080f04788ea2d219968ffe7d3ef16522a65a6650bfef7152c999e5b6ec279",
+      "bytes": 50748
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3294dc4982d56ce34eab77414484cb43f56ca5ab62878ee5698c9f3bbeb17742",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ce3cd985ceb79af3512901243ede149ffbc970d7ec9826cbdac154d2cd4affbb",
+      "bytes": 544
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:neuropathy_carpal_tunnel_vs_cervical_b12_papercut_v21@6bb66f8b03569a22cc0f",
+    "source_record_sha256": "6aea9ca8854e3fbb4fe393f0f9e7015ddc4e7f3f7d6448c74ffe660ecfebf3db",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "237a10de3c2489075aa8a43017e6c8a02f69bbb0c83671d974f2782b0cac669e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 386,
+        "height": 571,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "44f2db82946f779c224c"
+}

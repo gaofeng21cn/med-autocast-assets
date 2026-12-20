@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gallbladder_fasting_bile_stasis_cholesterol_stone_papercut_v21",
+  "title": "长期不吃早餐胆汁彻夜淤积过饱和析出胆固醇泥沙结石嵌顿（1:1 锁轮廓淤积结石态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "长期不吃早餐胆汁彻夜淤积过饱和析出胆固醇泥沙结石嵌顿（1:1 锁轮廓淤积结石态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "gallbladder_skipped_breakfast_sludge_vs_rhythmic_bile_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Fasting Bile Stasis & Cholesterol Gallstones",
+      "Cystic Duct Impaction Biliary Colic Risk",
+      "长期空腹胆汁浓缩淤积析出胆囊结石",
+      "gallbladder_fasting_bile_stasis_cholesterol_stone_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2097,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gallbladder_fasting_bile_stasis_cholesterol_stone_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ff66e9cf69dd70a580b373ac6ab64f9bc5b4e3a4b7c1845cb4a009cfb1be09d5",
+      "bytes": 275532
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7555998f429c8038426ccc4cd73310a955b761b74b3349eef752bb704992ccd5",
+      "bytes": 64263
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "cff2bb2cf561531f6eb2d28881bb68d4e86469153e49698b0d71f7dcd26f50a9",
+      "bytes": 705
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6111e2c8fa32aa3d2f7f158017ace796f2be454430914530a2e30ce6ee04d479",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gallbladder_fasting_bile_stasis_cholesterol_stone_papercut_v21@8146904ed7e464e94f59",
+    "source_record_sha256": "ed35db955da155e80ad65e59cf2e254ded3e73057becbcd061db2d4c1f8f4933",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "07162ab96c456cf907cf255047d8047177fcf53d85be0bef939c83c0752f272b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a0affab469fc5cb80dc3"
+}

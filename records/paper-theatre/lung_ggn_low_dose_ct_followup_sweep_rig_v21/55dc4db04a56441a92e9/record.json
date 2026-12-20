@@ -1,0 +1,173 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lung_ggn_low_dose_ct_followup_sweep_rig_v21",
+  "title": "肺磨玻璃微小结节薄层低剂量CT实性成分动态随访比对探头可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "肺磨玻璃微小结节薄层低剂量CT实性成分动态随访比对探头可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "endocrine_metabolic",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "Low-Dose CT Ground-Glass Nodule Sweep",
+      "TI-RADS & Lung Nodule DICOM Compare",
+      "肺磨玻璃结节4至5毫米薄层CT同机随访偶",
+      "甲状腺五项超声特征与细针穿刺指征偶",
+      "lung_ggn_low_dose_ct_followup_sweep_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    26,
+    915,
+    359
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      946,
+      388
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "transparent_ratio": 0.4905,
+    "opaque_ratio": 0.4669,
+    "translucent_ratio": 0.0259,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 514,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "lung_ggn_low_dose_ct_followup_sweep_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "986bca98710d6e0798d15f82545d9d91363d98d1cad58ab5ad62462acc6e5a2c",
+      "bytes": 110800
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "0478ecbc8dadec5672910bced4978bfc3efc71797d5d0a518122ca7e76989742",
+      "bytes": 1481
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "928a44004ddbbf4f706f304c54b304ebabd5175a9e7aef742dbf559094dd3b74",
+      "bytes": 52059
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "fd1447c4f34ad1d062272cb36d66b54012a8aa239de4d4438ee86d73f6ae1798",
+      "bytes": 52603
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "26ce12cac91d8fd6772004012efd471c7f291f0f86bea6ebedf953229a3171ad",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b56536e5334251d4bf66f6d159198d38b13967cf14467b290bc2196dfa3f45bd",
+      "bytes": 519
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lung_ggn_low_dose_ct_followup_sweep_rig_v21@a73f86bcf5fc2fff10c8",
+    "source_record_sha256": "31588d5a31ce5752d3d5acefe1fcd5685e1cb07b1235bb1e9f462ee9e87b1c78",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ad01aa305a2946626095cf51842611f9048c92f0977d261a5e9060057af6f35b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 946,
+        "height": 388,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "55dc4db04a56441a92e9"
+}

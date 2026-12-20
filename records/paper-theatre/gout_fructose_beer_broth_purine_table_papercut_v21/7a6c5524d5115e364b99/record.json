@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gout_fructose_beer_broth_purine_table_papercut_v21",
+  "title": "果糖甜饮啤酒浓肉汤内脏升尿酸四害识别与低脂奶白水樱桃护关节餐桌剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "果糖甜饮啤酒浓肉汤内脏升尿酸四害识别与低脂奶白水樱桃护关节餐桌剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "Fructose-Beer-Broth Purine Trap Table",
+      "Low-Fat Dairy & Hydration Urate Balance",
+      "痛风不光忌海鲜果糖饮料果汁啤酒老火浓汤同样猛升血尿酸",
+      "无症状高尿酸血症心肾阈值管理餐盘",
+      "gout_fructose_beer_broth_purine_table_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "transparent_ratio": 0.276,
+    "opaque_ratio": 0.6945,
+    "translucent_ratio": 0.0215,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1708,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gout_fructose_beer_broth_purine_table_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3cca1adf1332d5e48bdf7c49c8ddc06c2dec0566f11289682ad5dac78d2be333",
+      "bytes": 160222
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f8ef5a629c53857c20697729df04dd9265773d752ecc90ea2b170eb414398b50",
+      "bytes": 54100
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e56bd6971c9f8008196b036f404a97eef4814febcfae8f216bad6a4637204511",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b0ac40dd8de4aae644ef7aadf2645bfee6b31c4b14a05b3a5de602f24a684e0a",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gout_fructose_beer_broth_purine_table_papercut_v21@eebec8b23c669c459e28",
+    "source_record_sha256": "a477440d838e47892bc384d2af263719a18d4d9dae2fe1adbd2875a65ccab88b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2b40d95b7d474999c4118b5f3741ebb4ca156c440fd390ed6986c10c72d2546c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7a6c5524d5115e364b99"
+}

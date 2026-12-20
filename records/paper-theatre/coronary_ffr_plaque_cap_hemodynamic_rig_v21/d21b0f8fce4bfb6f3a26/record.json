@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "coronary_ffr_plaque_cap_hemodynamic_rig_v21",
+  "title": "冠状动脉血流储备供氧平衡与心肌负荷耗氧节律搏动泵可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "冠状动脉血流储备供氧平衡与心肌负荷耗氧节律搏动泵可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "Coronary Myocardial Oxygen Supply Pump",
+      "Plaque Cap Stress & Heart Rate Rig",
+      "冠心病心肌供氧耗氧平衡四腔搏动泵偶",
+      "劳力性胸闷冠脉血流储备功能评估偶",
+      "coronary_ffr_plaque_cap_hemodynamic_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    43,
+    18,
+    1261,
+    491
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1276,
+      528
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      43,
+      18,
+      1261,
+      491
+    ],
+    "transparent_ratio": 0.651,
+    "opaque_ratio": 0.3175,
+    "translucent_ratio": 0.0218,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 616,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "coronary_ffr_plaque_cap_hemodynamic_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      43,
+      18,
+      1261,
+      491
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ab59bd686c80197edd9c751ab4030a8725c0ec99a53cfff1bb0a81d3f490bc19",
+      "bytes": 149666
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "02ad1f4ffe32cac9bbf87f710bd83e4c86a121ed228ae522022f5b8d430783f0",
+      "bytes": 2298
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "710b94fcdff9eb2cc673780fed3104e7c9c1e02b7a1bd3295f08b628358787b3",
+      "bytes": 60674
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "18cf0f210b122a1bc4eb9961cc599c4d750b826a41174718debfa19120a17095",
+      "bytes": 62124
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5cba3ba41a3727b620bcfcfece350d4ceed2fbb880068c766f87384fa4069623",
+      "bytes": 577
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "aa27a3c1e699aaf25dc5a369b3fad3611474a46abe36355a9417fcd482485c7c",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:coronary_ffr_plaque_cap_hemodynamic_rig_v21@17977cc5dc9e4c5b6602",
+    "source_record_sha256": "b576598aefa01d5c35360e12356300bb6de7f7c2e0417acb1374ed2990286458",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "986c074742f07b1f4bc78425492e9134dd2b6928e3bcc0bd82cd011f24440bfd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1276,
+        "height": 528,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d21b0f8fce4bfb6f3a26"
+}

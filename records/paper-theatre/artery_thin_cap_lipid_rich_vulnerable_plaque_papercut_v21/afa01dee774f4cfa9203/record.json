@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "artery_thin_cap_lipid_rich_vulnerable_plaque_papercut_v21",
+  "title": "薄纤维帽大脂质核易损软斑块破裂诱发急性血栓（1:1 锁轮廓易损态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "薄纤维帽大脂质核易损软斑块破裂诱发急性血栓（1:1 锁轮廓易损态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "lipid_vulnerable_thin_cap_vs_statin_fibrous_cap_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Thin-Cap Lipid-Rich Vulnerable Plaque",
+      "Uncontrolled LDL Subendothelial Oxidation",
+      "薄皮大馅易损软斑块破裂高危切面",
+      "artery_thin_cap_lipid_rich_vulnerable_plaque_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2153,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "artery_thin_cap_lipid_rich_vulnerable_plaque_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0795aad2192a456bbc3877e10ef2061785306f77118b8573d517b61a37050dd4",
+      "bytes": 258320
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "08e071f9b56b758aae5992aceb114a8ee1700d66489290daa6c3dd32c47209a1",
+      "bytes": 67395
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f6d4951504dd5a8cc4324b2ccc866ddedbec1faccc7786919d6f6253263889be",
+      "bytes": 699
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b0169c40d2414066fece7743c21b3b75c18475c440001de7d9298d4e4e1b77c4",
+      "bytes": 530
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:artery_thin_cap_lipid_rich_vulnerable_plaque_papercut_v21@73318b3c3379c3327428",
+    "source_record_sha256": "849d621ecbf1868b31b857d70909f3d5b8b88aacccb7d73889614509224d05ec",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c502a07b6fadf617988298409559b3b7aae5571e77f012a95775404321053a2c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "afa01dee774f4cfa9203"
+}

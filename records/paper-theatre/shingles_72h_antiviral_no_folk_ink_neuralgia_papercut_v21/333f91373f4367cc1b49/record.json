@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "shingles_72h_antiviral_no_folk_ink_neuralgia_papercut_v21",
+  "title": "带状疱疹单侧沿神经簇集水疱黄金七十二小时抗病毒严禁土法画圈挑破防后遗神经痛剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "带状疱疹单侧沿神经簇集水疱黄金七十二小时抗病毒严禁土法画圈挑破防后遗神经痛剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "72-Hour Shingles Antiviral Golden Window",
+      "Clean Blister Care Preventing PHN Neuralgia",
+      "单侧火烧电击痛出水疱抢抓七十二小时抗病毒切勿墨汁画圈草药敷烂",
+      "早控神经炎症降低带状疱疹后遗神经痛",
+      "shingles_72h_antiviral_no_folk_ink_neuralgia_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    589,
+    590
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      603,
+      604
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      589,
+      590
+    ],
+    "transparent_ratio": 0.2176,
+    "opaque_ratio": 0.7461,
+    "translucent_ratio": 0.032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "shingles_72h_antiviral_no_folk_ink_neuralgia_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      589,
+      590
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "322b3628820bd65002f7d3177541cc1347f815b760cabfadc5b5411eabb76155",
+      "bytes": 142076
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "146c8c4899a6425701c021e55e63a5551acf57d6a777f859483e0da3dbf77e08",
+      "bytes": 52525
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ec1de760e8c0de1d69399f42e83dc4936f7d88fda832fb0d209f5758da6a94ea",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "866d8c6e0133b74d050e1e916a01d30ba0eeac8b26c388194e47d7e13205edd6",
+      "bytes": 544
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:shingles_72h_antiviral_no_folk_ink_neuralgia_papercut_v21@4a534f1fc2fc2dfe0987",
+    "source_record_sha256": "d810978005d8dba450559d9dcb7ecb2185ef5ef5775c4b15284d73111df2499b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "10120921c43617c2ed0a0210d8c681e7999bc231d13680b966c971993047d8cc",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 603,
+        "height": 604,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "333f91373f4367cc1b49"
+}

@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "weight_visceral_fat_muscle_basal_scale_rig_v21",
+  "title": "内脏脂肪腰围缩减与骨骼肌基础代谢保护抗反弹动力天平可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "内脏脂肪腰围缩减与骨骼肌基础代谢保护抗反弹动力天平可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "Visceral Fat vs Lean Muscle Metabolic Scale",
+      "Sustainable 5-10% Weight & Liver Reset",
+      "减重保肌肉稳基础代谢防极低热量反弹天平偶",
+      "脂肪肝首步减重百分之五肝脏减脂动力偶",
+      "weight_visceral_fat_muscle_basal_scale_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "weight_visceral_fat_muscle_basal_scale_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e255b92b69f0bee28934cffc559bde9ba9946d735806499f49ac249960fdbb68",
+      "bytes": 103308
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "ea917b0fb83beb4e8d5eb791368cd9d9fd07502b451ba3feea70015e731cd7d8",
+      "bytes": 2174
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1ff7bb5beb6ddb718d553756888802a8fea0931b343727ea74b579a71b890df8",
+      "bytes": 62573
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "309887060757be85214543c1f54a9967af3b785fc010dff29e08415a4d5b2266",
+      "bytes": 56443
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "487ff7e9b8b901f9281bbcad5081aa48780b8e28be736541f16be94569a55ed6",
+      "bytes": 577
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c0770e0426b2042039df1773665db40d18c9d8d9f3fb7daf1ddfb21bbe666c22",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:weight_visceral_fat_muscle_basal_scale_rig_v21@f692e0dc4991e7e1d163",
+    "source_record_sha256": "f8ef3dfba417085e342ed27fe4a1b81482ee05d949e3d9cb4134ff4d9cfaf24f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "95ed2c644056ce99c6a54e79dfc90708a2dfd6b8b894b7c5f568fc4d1bd4821b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "19323078dbe32591e3a0"
+}

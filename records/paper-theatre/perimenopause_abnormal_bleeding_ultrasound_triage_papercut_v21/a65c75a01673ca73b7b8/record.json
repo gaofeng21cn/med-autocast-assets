@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "perimenopause_abnormal_bleeding_ultrasound_triage_papercut_v21",
+  "title": "围绝经期经量暴增周期短于二十一天同房出血或绝经后再出血必查内膜剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "围绝经期经量暴增周期短于二十一天同房出血或绝经后再出血必查内膜剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "Perimenopausal Abnormal Bleeding Red Flags",
+      "Postmenopausal Spotting Endometrial Check",
+      "绝经后出血或经期紊乱量大不能全当更年期必查内膜",
+      "排除子宫内膜息肉增生恶变分诊卡",
+      "perimenopause_abnormal_bleeding_ultrasound_triage_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    383
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      397
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "transparent_ratio": 0.5814,
+    "opaque_ratio": 0.3555,
+    "translucent_ratio": 0.0454,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 209,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "perimenopause_abnormal_bleeding_ultrasound_triage_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b6e68392d177978dfc4a60ded7798b0f7cd1e3a02b927ac6feb64edfce1d962b",
+      "bytes": 73266
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "730ac4232d37f168e5349d3f33cb403bc9f678ab66c32a0207ac3d4705d5be8b",
+      "bytes": 44036
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7e8cbff57c078673dcd380f7ac1e43bbeb494540d03c0346e70c661c3e4b97f2",
+      "bytes": 593
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "1d9773818faa82ce494d6c7bd571ce714d9f6e9769027024977c932192eda9e9",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:perimenopause_abnormal_bleeding_ultrasound_triage_papercut_v21@ef2d2253d7b680470cdd",
+    "source_record_sha256": "2afcabc9b0c1377265437519be0f22af7dda98f66bc037aaa0fae3fa6df35393",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7363115a8947147955f81418f3dd385dd88cfc2715dd6eafae1a0cbb60518ff6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 397,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a65c75a01673ca73b7b8"
+}

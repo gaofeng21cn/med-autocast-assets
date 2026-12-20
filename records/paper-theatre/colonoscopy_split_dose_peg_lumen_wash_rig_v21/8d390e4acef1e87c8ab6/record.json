@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "colonoscopy_split_dose_peg_lumen_wash_rig_v21",
+  "title": "肠镜分次聚乙二醇清肠达标澄明肠腔与腺瘤冷圈套复查可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "肠镜分次聚乙二醇清肠达标澄明肠腔与腺瘤冷圈套复查可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "Split-Dose Bowel Prep Endoscope",
+      "Clear Colonic Mucosal Inspection",
+      "分次喝清肠剂清水样达标肠腔镜检偶",
+      "结肠腺瘤性息肉与憩室精细辨识偶",
+      "colonoscopy_split_dose_peg_lumen_wash_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    33,
+    28,
+    1019,
+    347
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1036,
+      388
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      33,
+      28,
+      1019,
+      347
+    ],
+    "transparent_ratio": 0.5889,
+    "opaque_ratio": 0.3678,
+    "translucent_ratio": 0.0302,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 222,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "colonoscopy_split_dose_peg_lumen_wash_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      33,
+      28,
+      1019,
+      347
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1d6e0e40e08ca4c93fd2b5c143036cce2f4830611c7afe0dc3b5353cbd406385",
+      "bytes": 97368
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "b38dce8e8ab7eff43107dac1091e7d788005815f3bee9e18ee315dcb23a3581d",
+      "bytes": 1503
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "59ba17cf232bfb12e66c2e73940f16b4decbfe67508b5ff8a6251f08a708609d",
+      "bytes": 52970
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "8d8973dc873e9156e307f776125ff20fcc587c4c75f067bddd1f25cf2c4ae2ab",
+      "bytes": 52752
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "bef02c4d118435b661ee3dc2dc6399cf57f936098c3f23bb93fbfbb40a3656ac",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4983e0b4186f7dd8694b5e35b5fd6f9f6a1e223dd41b3d7049bc53e21a5893cf",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:colonoscopy_split_dose_peg_lumen_wash_rig_v21@91f27fa48a4d311091ca",
+    "source_record_sha256": "6ff7bf387737514cdc8d4b51419d29171bf11df4ff52af173eab9890c1e6036e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "bb93a6f3a49ed8fdc86cba514d78548cc05215a733191660f16b78ac74c3f286",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1036,
+        "height": 388,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8d390e4acef1e87c8ab6"
+}

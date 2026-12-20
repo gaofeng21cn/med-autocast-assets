@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "heart_afib_appendage_turbulence_ischemic_strain_papercut_v21",
+  "title": "心房颤动左心耳血流漩涡淤滞与心肌缺血室壁负荷过重（1:1 锁轮廓高危淤滞态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "心房颤动左心耳血流漩涡淤滞与心肌缺血室壁负荷过重（1:1 锁轮廓高危淤滞态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "coronary_afib_laa_stasis_clot_vs_sinus_anticoag_clear_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Atrial Appendage Stasis & Myocardial Strain",
+      "Paroxysmal AFib Stroke Thrombus Hazard",
+      "房颤左心耳血流淤滞血栓与心肌缺血负荷",
+      "heart_afib_appendage_turbulence_ischemic_strain_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "heart_afib_appendage_turbulence_ischemic_strain_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5254684dc5b8951d69326c7d6064ecb197dc5c6fdbd02a4d1054071668caacab",
+      "bytes": 273766
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6bd450cff5099b133e1ae7182af006f68841a0a2dd8354bdd0056f5cb142edf2",
+      "bytes": 64597
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b8086cfd1e1e9a7c319215993b33302c656b1fd4e977febc8f351532f10230f2",
+      "bytes": 703
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "75090662f1e4178822daa017e51df85bbeed8b745e6c9a0e55d28e8df51ab710",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:heart_afib_appendage_turbulence_ischemic_strain_papercut_v21@183b716919f16b91ed76",
+    "source_record_sha256": "a3a79bfff759803a513f805d4d273aeed3e7d9a23aa490145a9ac80aa4fe1950",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "71e2b76a32e1a2e340deb9d1c19a449931e14b487c544605eb5026e7b441e06e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "bff58f86b2cf30112206"
+}

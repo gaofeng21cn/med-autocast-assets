@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "copd_cyanosis_drowsiness_emergency_flag_papercut_v21",
+  "title": "慢阻肺喘憋骤增伴嗜睡神志淡漠口唇发紫二氧化碳潴留急诊盾剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "慢阻肺喘憋骤增伴嗜睡神志淡漠口唇发紫二氧化碳潴留急诊盾剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "Severe COPD Exacerbation Red Flags",
+      "Drowsiness Cyanosis & Controlled Oxygen",
+      "比平时喘得多还嗜睡或发紫立刻急诊勿高流量乱吸氧",
+      "二型呼衰低流量控氧急救警示徽",
+      "copd_cyanosis_drowsiness_emergency_flag_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "copd_cyanosis_drowsiness_emergency_flag_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5e0f787c151dcd3aadebc89ed8994d36c7451cccb03c23f49f50e5391952cc0c",
+      "bytes": 144234
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c8a4eaf8d863f30c1b2aa41f810d9c9c82228da17b3ca292a555930150ce3dc5",
+      "bytes": 57152
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d23079c45add42cc58b3d33bc3e1b5f7fe9b52bbfe2094b0ec50a3de0e4d2b5e",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7a9a07e39bf50057e9153354602574a2d87d7f75f73efc9a4ded900f3d6b2de1",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:copd_cyanosis_drowsiness_emergency_flag_papercut_v21@0baa03b35be3da01bc94",
+    "source_record_sha256": "2bfd0a2643ba856aec66385aeb0a651bdef2ccdd325395112fb24e444b9d63af",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1e1e4d6c2c2e2fe3dbb1104fe44dae380d987ecb7b43f4b1b3ef39ecb7d890a4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0e31d605faa70e4fa2ed"
+}

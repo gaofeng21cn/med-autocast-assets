@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "diabetes_annual_eye_kidney_foot_triad_papercut_v21",
+  "title": "糖尿病诊室年度眼底照相尿白蛋白肌酐比与足部尼龙丝触觉三联检剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "糖尿病诊室年度眼底照相尿白蛋白肌酐比与足部尼龙丝触觉三联检剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "ent_eye_dental",
+      "renal_urology"
+    ],
+    "aliases": [
+      "Annual Retina, Urine ACR & Foot Check",
+      "Beyond Glucose Microvascular Shield",
+      "血糖之外把眼底尿微量白蛋白和双足检查带回诊室",
+      "无症状早期微血管神经病变三联筛查徽",
+      "diabetes_annual_eye_kidney_foot_triad_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "diabetes_annual_eye_kidney_foot_triad_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "89dabe8490c3de4697c009ec965564ba6d8a07f9866e65cc074327636fc458b3",
+      "bytes": 146982
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3456b184eda1fd17e5ce087620603e681db54f93285dc33bf7340198dac946d0",
+      "bytes": 55584
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "00982dcf269e56a91290f04055755a652febe7a10fdd4b2e6ff3e2f064a8c224",
+      "bytes": 578
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f3d71cdfdbdb218705feac7bd1953af603a1aa4f3d0b2062652659c5fb600cef",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:diabetes_annual_eye_kidney_foot_triad_papercut_v21@8555ed6443a20617687e",
+    "source_record_sha256": "245b0dbaef6f6abe1579fad8984647d1793d0d08a95e9521fb4d5129318477ca",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d9e759fbdf231bfee589718a54a4e89849ab87030099315e41c51bb27c530fc0",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c54031b86c16e3a8e437"
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "thyroid_tirads_4_not_cancer_stage_tsh_map_papercut_v21",
+  "title": "超声TI-RADS四类是形态风险评估绝非癌症四期晚期且抽血甲功与结构两码事剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "超声TI-RADS四类是形态风险评估绝非癌症四期晚期且抽血甲功与结构两码事剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "TI-RADS 4 Risk Score != Stage-4 Cancer",
+      "TSH Hormone Function vs Sonar Structure",
+      "TI-RADS四类不是癌症晚期甲功抽血看功能超声看形态互不替代",
+      "穿刺指征大小位置综合评估安心徽",
+      "thyroid_tirads_4_not_cancer_stage_tsh_map_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    530,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      544,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      530,
+      611
+    ],
+    "transparent_ratio": 0.3939,
+    "opaque_ratio": 0.5664,
+    "translucent_ratio": 0.0291,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 733,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "thyroid_tirads_4_not_cancer_stage_tsh_map_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      530,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "80146474e94e017fd39834946b3a1a4c2799c590fa4fd3014e6f615faeb93069",
+      "bytes": 128996
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b0450060cff594851a9649b98f33760669fbb8569437f57de4d7f5e568f4a3fa",
+      "bytes": 51263
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8455101e515d5050a7ec646799abde9814fb22dfa4b046c386734ab71daaba93",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "16d2dae29aff5c039f62961dcf9946d62d17dbd0917c9cc4deb71b4a43a41cf7",
+      "bytes": 530
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:thyroid_tirads_4_not_cancer_stage_tsh_map_papercut_v21@db8facdc52a48f5879e6",
+    "source_record_sha256": "4e1b8b0bf008e6849432750e2ea6e8e6eb0f010fc5366684cebbdd8264e2654f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d39d1a8e32656cba0e8e0c2434a0bbfc0bead43a2bfa2ad0e502808acb64a15b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 544,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a858e64777a5d83d35a3"
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lipids_triglyceride_pancreatitis_meal_cutout_v21",
+  "title": "重度甘油三酯升高大于五点六诱发急性胰腺炎戒酒限油控精糖警示剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "重度甘油三酯升高大于五点六诱发急性胰腺炎戒酒限油控精糖警示剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "Severe Hypertriglyceridemia Pancreas Alert",
+      "Alcohol & Refined-Carb Triglyceride Cut",
+      "甘油三酯极高防范急性胰腺炎严格戒酒清淡饮食",
+      "乳糜微粒过载与餐盘结构调整剪纸",
+      "lipids_triglyceride_pancreatitis_meal_cutout_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 895,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "lipids_triglyceride_pancreatitis_meal_cutout_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3475e27ccf3ca0bdb8fe724e838f50430f02b945a344fa7ca8a8e0d7f91fc5aa",
+      "bytes": 187362
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f987cdd188570a7e9a08caafb80565cb5f0cbad3bbf1480c4aa905b1eb748246",
+      "bytes": 58094
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fb55f97051b1257ba42d762227357f9bda80ce63994632956e1ad74a57b2dbdb",
+      "bytes": 579
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f57a62d562bf4439e798a2de85269da89cc2a2f3770568b76bd2209a95f4bb1b",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lipids_triglyceride_pancreatitis_meal_cutout_v21@f8eb139c1f2e5a5d8fb3",
+    "source_record_sha256": "c584b6701878977f9b9b30191bc6f3a6c3b2c2b70174c843ddcb705e36ad7bfc",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "53a2e8cd6fd7abeac8f763af06da7f976d153d56a53b521755cc4a6967b6c855",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "61afb60cdf9f0593713d"
+}

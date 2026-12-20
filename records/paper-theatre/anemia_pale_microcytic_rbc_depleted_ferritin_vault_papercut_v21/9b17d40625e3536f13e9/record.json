@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "anemia_pale_microcytic_rbc_depleted_ferritin_vault_papercut_v21",
+  "title": "只吃红枣红糖不查失血源且铁蛋白库存见底红细胞苍白瘦小（1:1 锁轮廓缺铁空库态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "只吃红枣红糖不查失血源且铁蛋白库存见底红细胞苍白瘦小（1:1 锁轮廓缺铁空库态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "hematology"
+    ],
+    "pair_group_id": "anemia_tea_coffee_blocked_iron_vs_ferritin_replenished_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Microcytic Hypochromic RBC & Empty Ferritin",
+      "Red-Date Myth & Unchecked Blood-Loss Source",
+      "小细胞低色素贫血铁蛋白枯竭与红枣补血误区",
+      "anemia_pale_microcytic_rbc_depleted_ferritin_vault_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2172,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "anemia_pale_microcytic_rbc_depleted_ferritin_vault_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "142af35240b3e729bbb8e69cf1dcb4bfc05a95b7ba0f48d02206b84f5e5222c7",
+      "bytes": 259000
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6f5d70352a93da2b0ebc08ee1c9e837fef5aa5ddc8911ce7eaefde84f6caa395",
+      "bytes": 68612
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "56a69fb50649a720c72c1e84ecfde30bc68a466bec20c446fe41c18f8ec9a124",
+      "bytes": 705
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "88c430ce6825bc98cffa5dd732531a6a2b056b42aa14087f121bfd1f2e8f1b3d",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:anemia_pale_microcytic_rbc_depleted_ferritin_vault_papercut_v21@f5ec02c1cd9e9686dd86",
+    "source_record_sha256": "40e7c188da7997682e150e0d2eb2d75030168802a85a95fe781e6a462fcfd1be",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8b50809942dea6933ee23d5e3f7bc6ce4725e0e7e74d476fd8484bb75cf28a0f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9b17d40625e3536f13e9"
+}

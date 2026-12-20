@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dry_eye_mgd_warm_compress_tear_film_rig_v21",
+  "title": "睑板腺四十度恒温热敷疏通锁水脂质层与人工晶状体聚焦可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "睑板腺四十度恒温热敷疏通锁水脂质层与人工晶状体聚焦可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "Meibomian Gland Warm Compress Rig",
+      "Three-Layer Tear Film & IOL Focus",
+      "干眼睑板腺热敷眨眼锁住三层泪膜偶",
+      "白内障人工晶状体眼底术前聚焦偶",
+      "dry_eye_mgd_warm_compress_tear_film_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    31,
+    24,
+    735,
+    417
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      758,
+      448
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      31,
+      24,
+      735,
+      417
+    ],
+    "transparent_ratio": 0.5674,
+    "opaque_ratio": 0.3945,
+    "translucent_ratio": 0.0257,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 409,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "dry_eye_mgd_warm_compress_tear_film_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      31,
+      24,
+      735,
+      417
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ba8b0fe4bbe125bbf8c21858c0b6f1915dbfb90ac7130541acdb7e0db1739337",
+      "bytes": 97708
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "171018683bce7552ec0c4eaa4d2b95b5eea640a3fb73b5c91c2ecbf8f34a5a67",
+      "bytes": 1446
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2c36626271712b90de779c6210a5312d9d0e4617104203fdcbc6864204f2f5fc",
+      "bytes": 57965
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "9a75a85d3720e3b4ff12aa8476c3014df31088e6ec0e6bc902f41b9bcc934c39",
+      "bytes": 53106
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "05d8ee4c592137e9e7b65866a437e189d262b50147bf70fb9c8fbe75e0044432",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "822bbabf9a3417dd2a3470bd919d5a98a0281b86ee71b035e75e9a12bf22a4ee",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dry_eye_mgd_warm_compress_tear_film_rig_v21@8ccbc91e0473856b899b",
+    "source_record_sha256": "61d2ae2ba75f697fe4784204e7609dcf234573baf1bf35f67cd8cfdb2b9421fa",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "65fb423604ac33e0c609ab96455f285bfbda049dd0d52432b89540ee9958595b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 758,
+        "height": 448,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5bedee1d0b5531b73bcd"
+}

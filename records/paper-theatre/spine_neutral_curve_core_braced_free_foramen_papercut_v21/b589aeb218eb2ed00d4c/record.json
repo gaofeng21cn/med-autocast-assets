@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "spine_neutral_curve_core_braced_free_foramen_papercut_v21",
+  "title": "维持生理曲度核心肌群环抱支撑椎间孔宽敞功能自如（1:1 锁轮廓稳固态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "维持生理曲度核心肌群环抱支撑椎间孔宽敞功能自如（1:1 锁轮廓稳固态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "pair_group_id": "spine_slumped_shear_vs_neutral_lordosis_support_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Neutral Spine Curve & Decompressed Nerve",
+      "Active Core Support & Restored Function",
+      "生理曲度对位与深层核心肌群稳固支撑",
+      "spine_neutral_curve_core_braced_free_foramen_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2106,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "spine_neutral_curve_core_braced_free_foramen_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7b6a349ef8c1b0a3ba8c19159bb7b440e4811267f6b60584d4089482aa02c997",
+      "bytes": 274428
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "918ec26fb7fe853d8b89a5200af277d487e1899769ce2b13f3ee6f23e21e84fd",
+      "bytes": 65306
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ec0ebb7d9ebfd784cf3c5f2296b56e3906f361d9e899b53cbfb4bc84250975e7",
+      "bytes": 700
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3c3e491c1616484ffdcd3415a0bc36472c31a11c8f815dda9bce2aaa6ce55d0f",
+      "bytes": 536
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:spine_neutral_curve_core_braced_free_foramen_papercut_v21@2ca5242e7953f352d408",
+    "source_record_sha256": "1641cee60fb0c2f92018ebfc5d15d3ed249968db0458cb23650a0a01d2050a15",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f4b428275035ad190fba58fc80408afac79867ca657be45ee3eb47bca63b815d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b589aeb218eb2ed00d4c"
+}

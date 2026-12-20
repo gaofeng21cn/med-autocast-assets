@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "tinnitus_noise_60_60_cotton_swab_ban_ear_papercut_v21",
+  "title": "耳机双六十护耳法则耵聍自洁拒用棉签掏耳推堵鼓膜及耳鸣声治疗减敏剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "耳机双六十护耳法则耵聍自洁拒用棉签掏耳推堵鼓膜及耳鸣声治疗减敏剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "60/60 Headphone Rule & No-Cotton-Swab Ear",
+      "Cerumen Self-Cleaning & Tinnitus Sound Habituation",
+      "戴耳机音量时长双六十耳屎靠咀嚼自然排出棉签反把耵聍怼向鼓膜",
+      "慢性耳鸣温和环境背景音脱敏与睡眠调适",
+      "tinnitus_noise_60_60_cotton_swab_ban_ear_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    586,
+    467
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      600,
+      481
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      586,
+      467
+    ],
+    "transparent_ratio": 0.2861,
+    "opaque_ratio": 0.6795,
+    "translucent_ratio": 0.0254,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1426,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "tinnitus_noise_60_60_cotton_swab_ban_ear_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      586,
+      467
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "79c946725f74c0b239c1fcd65fdfd8c0bf5b43ead105bf044439cf98fe826ec2",
+      "bytes": 123156
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a860102c3ceb40b0d5e6304cd16d0bfb1003f227a092552b131dce3bbf8e751c",
+      "bytes": 50195
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "72a389e95c02721da788160e59de02ed03d24e8efdc4c6ec669f422a610cdc0f",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "13884a466fa2a3f2f8c4a815ecae80de05f1ce68e610fc16bf34e4ed639b7691",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:tinnitus_noise_60_60_cotton_swab_ban_ear_papercut_v21@6a735ad186a2c495667c",
+    "source_record_sha256": "5d9294d3d7949f228edad07e155243c8770fbd7067d7d891d620ef63fc1c8254",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "87d1c4a8228314401e241be05d5b8c9a258aba2cf53926307c453cc5d55f9652",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 600,
+        "height": 481,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cf5c07b15420c8da50ed"
+}

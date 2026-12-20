@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "liver_sustained_suppression_soft_parenchyma_papercut_v21",
+  "title": "规律抗病毒与半年甲胎蛋白超声随访肝实质柔软修复（1:1 锁轮廓软肝修复态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "规律抗病毒与半年甲胎蛋白超声随访肝实质柔软修复（1:1 锁轮廓软肝修复态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "hepatitis_b_untreated_flare_vs_antiviral_fibrosis_reversal_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Sustained Viral Suppression & Soft Liver",
+      "6-Month Ultrasound/AFP Monitored Regression",
+      "坚持抗病毒与每半年复查肝脏柔软修复",
+      "liver_sustained_suppression_soft_parenchyma_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "liver_sustained_suppression_soft_parenchyma_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b5a93da0c351b37438561ea97408d9484a143347d12cfc3699b630c39f8f175f",
+      "bytes": 275550
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d0f2e18895a295864da034ed36277cf38f13a6a7efb05b514f10de8d613042b5",
+      "bytes": 65323
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f781266f2e290e245284ea08ec918f74d110166e4a0bc529a421a01524d08d5c",
+      "bytes": 699
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "1f73e7c4fcc4ce3744da9d8a73b48be7d67c317352dd7adba907dde74e74c84c",
+      "bytes": 542
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:liver_sustained_suppression_soft_parenchyma_papercut_v21@41e643d09bd1dd47bb83",
+    "source_record_sha256": "a3101c12436fe2bae4605930a4668a3642c5d6de708463f6f102433c1aebca38",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0cf3d96aa89cd89faa4822f7110e8c4971e258bfb2a7ceb756b7cb06e6777360",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5880004700d230f5866c"
+}

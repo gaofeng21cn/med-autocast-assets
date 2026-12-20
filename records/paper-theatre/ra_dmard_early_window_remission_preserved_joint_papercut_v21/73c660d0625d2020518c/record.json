@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ra_dmard_early_window_remission_preserved_joint_papercut_v21",
+  "title": "抓住早期达标治疗窗口控制滑膜炎症保住完整关节间隙（1:1 锁轮廓达标缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "抓住早期达标治疗窗口控制滑膜炎症保住完整关节间隙（1:1 锁轮廓达标缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "pair_group_id": "ra_lupus_synovial_pannus_erosion_vs_remission_joint_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Treat-to-Target Remission & Intact Joint",
+      "halted Pannus & Preserved Hand Function",
+      "早期慢作用抗风湿达标治疗守住完整关节",
+      "ra_dmard_early_window_remission_preserved_joint_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2106,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ra_dmard_early_window_remission_preserved_joint_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7b6a349ef8c1b0a3ba8c19159bb7b440e4811267f6b60584d4089482aa02c997",
+      "bytes": 274428
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "379cba7bfbd01ea5193c3eab3b3a766951bff50e36a43a677cc59e862819bfe0",
+      "bytes": 66006
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f462668884a5f1235677caca1dc0526423b83a8b041526e0dc8f79b80953cbf5",
+      "bytes": 703
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ecd797174f5b268a0418c928729ad909ee8c7f4e3d50fe540a13b87b381f5334",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ra_dmard_early_window_remission_preserved_joint_papercut_v21@04ff1177706076bd0f90",
+    "source_record_sha256": "29a854d3920555e525558af6d11c577079f5bb4b00334af4d1f5d2433c129228",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f4b428275035ad190fba58fc80408afac79867ca657be45ee3eb47bca63b815d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "73c660d0625d2020518c"
+}

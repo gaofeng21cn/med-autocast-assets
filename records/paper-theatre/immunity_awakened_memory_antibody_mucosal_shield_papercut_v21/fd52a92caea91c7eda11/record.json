@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "immunity_awakened_memory_antibody_mucosal_shield_papercut_v21",
+  "title": "秋冬季前主动唤醒特异性免疫记忆细胞筑牢重症心肺防护盾（1:1 锁轮廓记忆护盾态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "秋冬季前主动唤醒特异性免疫记忆细胞筑牢重症心肺防护盾（1:1 锁轮廓记忆护盾态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "hematology",
+      "primary_nutrition"
+    ],
+    "pair_group_id": "vaccine_waned_adult_immunity_vs_boosted_memory_shield_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Boosted Memory B/T-Cell Protective Shield",
+      "Seasonal Cardiopulmonary Complication Guard",
+      "唤醒特异性免疫记忆抗体盾降低重症心肺风险",
+      "immunity_awakened_memory_antibody_mucosal_shield_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2097,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "immunity_awakened_memory_antibody_mucosal_shield_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "86df3240e9270e8751a7c1dad3d064f906bdcf19514772b2a4f5fc7449d0a433",
+      "bytes": 274910
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "838be5e35d284bc776d2fd4fe63ae9f2ab082ce1b22fc4c70924c6ce57134777",
+      "bytes": 63538
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ace53eb1a076d61daee566baee312b58667a7c379675b8ce782eb398f961ab9e",
+      "bytes": 704
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a73c2215abd30612ab898bc2bd51d8a0eba2cd21e7dc96ab38ca56d1d7a233d9",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:immunity_awakened_memory_antibody_mucosal_shield_papercut_v21@c169120fc862c9343648",
+    "source_record_sha256": "857d6cd43472cea282d6746fe99a6fe613454ccf409ddea540d5c344a580013a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9b08c8807b3fcacf63fc39a996c3345d3f6b91958437e5740ce25e8fb09cad91",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fd52a92caea91c7eda11"
+}

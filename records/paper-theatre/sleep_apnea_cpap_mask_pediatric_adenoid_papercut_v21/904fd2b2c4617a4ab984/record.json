@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "sleep_apnea_cpap_mask_pediatric_adenoid_papercut_v21",
+  "title": "阻塞性睡眠呼吸暂停憋醒难治性晨起高血压CPAP正压撑开气道与儿童腺样体张口呼吸剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "阻塞性睡眠呼吸暂停憋醒难治性晨起高血压CPAP正压撑开气道与儿童腺样体张口呼吸剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "ent_eye_dental",
+      "pediatrics"
+    ],
+    "aliases": [
+      "OSA CPAP Airway Splint & Morning BP Link",
+      "Pediatric Adenoid Mouth-Breathing Triage",
+      "打呼噜突然断气憋醒推高晨峰血压无创正压呼吸机撑开塌陷咽腔",
+      "儿童长期张口呼吸打鼾腺样体扁桃体评估",
+      "sleep_apnea_cpap_mask_pediatric_adenoid_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 458,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "sleep_apnea_cpap_mask_pediatric_adenoid_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e95f49dda99669b7ee45d98e410a77ce420c237edd1f81649ee8f01736737160",
+      "bytes": 123084
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bc6191a71481bf19ae927651a4842f47b477415311eef777a0e83796d64e0300",
+      "bytes": 56780
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d90f0009ec280e191cefaf8b59f1a3bb1c425dfd585986e354b3ea27abf8b26f",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b0d67c4de847b4fa9d8388fb85e2686e9007478e9543cbc7e9e4dbc8105b360d",
+      "bytes": 542
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:sleep_apnea_cpap_mask_pediatric_adenoid_papercut_v21@d5b7020f57932945837f",
+    "source_record_sha256": "ea6de10be65956281233202eabbf9669d6cfee67a4df4a0f4dabae8adf9d2efb",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f4c5ce7c11a4ce7b4fd7efd7baec7899f101f2e38501f33dc04a599445a16e41",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "904fd2b2c4617a4ab984"
+}

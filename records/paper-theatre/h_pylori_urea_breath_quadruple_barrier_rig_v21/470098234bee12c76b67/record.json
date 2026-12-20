@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "h_pylori_urea_breath_quadruple_barrier_rig_v21",
+  "title": "碳十三碳十四尿素呼气试验同位素读数与分餐公筷防护可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "碳十三碳十四尿素呼气试验同位素读数与分餐公筷防护可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "C13/C14 Urea Breath Test Gauge Rig",
+      "H. Pylori Eradication Follow-Up Dial",
+      "幽门螺杆菌呼气试验停药四周复查表盘偶",
+      "四联足疗程根除与家庭公筷防护偶",
+      "h_pylori_urea_breath_quadruple_barrier_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    22,
+    1057,
+    465
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1086,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "transparent_ratio": 0.6683,
+    "opaque_ratio": 0.3018,
+    "translucent_ratio": 0.0207,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "h_pylori_urea_breath_quadruple_barrier_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "571498f204523b89d78069c5081fb586d7a96095f98f3f260ec03a2cd837ca12",
+      "bytes": 125626
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "d5bdf2a8a46665e54542fa158ffc9ed40614d471038ff7f3098936e80396a613",
+      "bytes": 1460
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6e2f5e11557d1ffe917279a264afca034a896b47d88f75ba12179a29136657cb",
+      "bytes": 63290
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "c338850a9ab594ff940c5bff8b593c69706e3cc3e22756d6ff43c65259799717",
+      "bytes": 63354
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ba629f225ab3c76d2db933db1502f641a116f8d5f76a2b146e44ea228ad2b171",
+      "bytes": 579
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b9cfc86e927df26833b09643bd9da461fb8ba3e7d2ca0a8cf0571f917c809a0e",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:h_pylori_urea_breath_quadruple_barrier_rig_v21@07841b9256f182a65b2b",
+    "source_record_sha256": "2af9a65631cb500cc9413a564c72e6661233579bae411fc60c2bc35cc1f79d1f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "af8570b151123846b1bd774f47c446768d0357a001bd224864ce5ecac5fd748f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1086,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "470098234bee12c76b67"
+}

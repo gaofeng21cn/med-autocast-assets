@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "allergy_history_matched_ige_targeted_protection_papercut_v21",
+  "title": "结合发作病史核对特异性IgE精准避开真致敏原与急救预案（1:1 锁轮廓精准防护态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "结合发作病史核对特异性IgE精准避开真致敏原与急救预案（1:1 锁轮廓精准防护态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "hematology",
+      "respiratory_allergy"
+    ],
+    "pair_group_id": "allergy_blind_igg_food_ban_vs_verified_ige_epipen_ready_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Symptom-Matched Specific IgE Triage",
+      "Targeted Allergen Avoidance & Action Plan",
+      "病史结合特异性IgE锁定真凶科学精准防护",
+      "allergy_history_matched_ige_targeted_protection_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "allergy_history_matched_ige_targeted_protection_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8b3c928b95390e103ae23751c35dea18539662dba3daef6043a4741356d6fb1d",
+      "bytes": 272898
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "56cd8f3926e18cb3edbc12a8255964b4b83c6e689ccbfea4425f2054a786ff12",
+      "bytes": 64884
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "675bbb2a44e525c10d6875f8c5b2b91f9c92d64ce8624cc9b1aea1f9e5509d41",
+      "bytes": 703
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d500ed415313ea9f574e71cdc453f0d6b8da0af87293baf47daaafec325fc7ea",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:allergy_history_matched_ige_targeted_protection_papercut_v21@555b6f69f46645de0725",
+    "source_record_sha256": "bc471759ccc1de993bbce5a29a7349de215714f9162efe1178a2e2111c9d5798",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4a2fb672493458df1f8e8c33743d0381b392d1701bac4d7363788e4fba07787a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "618db3dde89cf0c8b704"
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "oa_whole_medication_bag_nsaid_audit_papercut_v21",
+  "title": "选关节止痛药先摊开整个药袋核对感冒药抗凝药护胃肾血压相互作用剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "选关节止痛药先摊开整个药袋核对感冒药抗凝药护胃肾血压相互作用剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "renal_urology",
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "Whole-Medication-Bag NSAID Safety Audit",
+      "GI, Renal & Anticoagulant Interaction Check",
+      "选止痛药先看整个药袋防多种非甾体消炎药叠加伤胃肾",
+      "优先外用凝胶减少全身不良反应核对盒",
+      "oa_whole_medication_bag_nsaid_audit_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 664,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "oa_whole_medication_bag_nsaid_audit_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "6056096c055c514f31a7012c9c0548a05c6f073b17c39fc2f4c77ade8784a06d",
+      "bytes": 171452
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "eb241a45a15cdc71734f6d52479ddb0fa52c88b2b074d9c69a62ef1bef11f89d",
+      "bytes": 61752
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ab138cd1f2c87b50b4fad9db7c9557c8b1f5750c77942925fb96fe505f0b81d6",
+      "bytes": 579
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6888b9acd464d6e8c46f9276a7e17b0608bc59b0f4e1b6b604716b5817bd0242",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:oa_whole_medication_bag_nsaid_audit_papercut_v21@e42fedd6ca7f5f91f729",
+    "source_record_sha256": "d0a4e31b350ae809338d9acb8d4b5e72a5a06e6f3792b44933804b75db0469d4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "55d3b46e19215f2568e3fa9c6f51bd5c7f368a0ff49ecca7c93f76ea75f9ef8c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "137e57952dabb740f620"
+}

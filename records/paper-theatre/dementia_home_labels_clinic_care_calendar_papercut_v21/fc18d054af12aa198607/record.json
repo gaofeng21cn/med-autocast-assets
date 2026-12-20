@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dementia_home_labels_clinic_care_calendar_papercut_v21",
+  "title": "确诊认知障碍后定期神经科复诊防走失名牌与居家防跌倒固定动线图剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "确诊认知障碍后定期神经科复诊防走失名牌与居家防跌倒固定动线图剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "Post-Diagnosis Home Safety & Follow-Up",
+      "Anti-Wandering ID & Fixed Daily Routine",
+      "明确认知问题后复诊与家庭防跌倒防走失照护同步安排",
+      "保留熟悉居家摆设与日间光照节律盘",
+      "dementia_home_labels_clinic_care_calendar_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "dementia_home_labels_clinic_care_calendar_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "64bf42ed7eeb908485b0ba894932ae59c567ab18ff585b340fbc2d44ce27fbcb",
+      "bytes": 172092
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3bb09dedfd73eef794fb4c7a5998fe57884aee84976caddf2e8a623a852caa68",
+      "bytes": 65094
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ffb7c482a619e56a1ba72fde575ac6e2c286e9f403f89bde2097ec4fdc2aede2",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "bf57ff417bf6386e85fe25180a390a5e74312748487a4785b5e8c8ed16c9b70e",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dementia_home_labels_clinic_care_calendar_papercut_v21@97009c8bb6212755d76d",
+    "source_record_sha256": "702f6c471b31ea34084f024df9cf95c8a8ad6848400c84f1ffc0f259e74db293",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6e9bc377fb78faf93ce9e82e86a0094ee0d39a8b39ffb82d5b9099187f949ff1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fc18d054af12aa198607"
+}

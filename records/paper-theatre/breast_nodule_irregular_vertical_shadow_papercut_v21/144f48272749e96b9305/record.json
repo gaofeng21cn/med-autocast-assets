@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "breast_nodule_irregular_vertical_shadow_papercut_v21",
+  "title": "乳腺结节纵横比大于一边缘毛刺微钙化需穿刺活检（1:1 锁轮廓风险态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "乳腺结节纵横比大于一边缘毛刺微钙化需穿刺活检（1:1 锁轮廓风险态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "oncology_screening"
+    ],
+    "pair_group_id": "breast_birads_irregular_vs_smooth_capsule_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Spiculated Taller-Than-Wide Breast Nodule",
+      "BI-RADS 4 Biopsy Threshold Feature",
+      "乳腺超声立着长毛刺结节高危征象",
+      "breast_nodule_irregular_vertical_shadow_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "breast_nodule_irregular_vertical_shadow_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1b22e4b8a3a46c92dc9edc4320a69412b3992f047e2b97df84306b3ea1408486",
+      "bytes": 274418
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4e3818b27863ebb38c456a4448d6c89e59f7551f8e75ad9a8f27cc8591959aa8",
+      "bytes": 64837
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ef58394b19a752840b37dd0c10971c91c72df33568a97c92cb30bfcae1334aeb",
+      "bytes": 695
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0c16a2ce1d93f6c832441c4b8347f690d48d3a2a1dd403c45a66448a0bde6159",
+      "bytes": 533
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:breast_nodule_irregular_vertical_shadow_papercut_v21@d0db1bc836a5be02de9d",
+    "source_record_sha256": "1aaff7fad6c5b24fa995eaf5c7afc2c35b39062479d0fceb2bcdd60407b4692e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ab9e325c00c0d125e48665e3e8dfedfd8bb030df5c394fd5ee3cc25fb9c42f11",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "144f48272749e96b9305"
+}

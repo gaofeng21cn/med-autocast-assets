@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "contrast_ct_multiphase_washin_egfr_rig_v21",
+  "title": "增强CT动静脉多期血流灌注廓清曲线与肾功能水化排泄可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "增强CT动静脉多期血流灌注廓清曲线与肾功能水化排泄可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "renal_urology"
+    ],
+    "aliases": [
+      "Multiphase Contrast Wash-In/Out Rig",
+      "Enhanced CT/MRI Vascular Triage",
+      "平扫与增强CT多期血供显影鉴别血管偶",
+      "造影前后肾小球滤过率评估与饮水水化偶",
+      "contrast_ct_multiphase_washin_egfr_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    24,
+    1154,
+    317
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1176,
+      368
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      24,
+      1154,
+      317
+    ],
+    "transparent_ratio": 0.6361,
+    "opaque_ratio": 0.3054,
+    "translucent_ratio": 0.0424,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 774,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "contrast_ct_multiphase_washin_egfr_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      37,
+      24,
+      1154,
+      317
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "467c42e06d694e21caf8ebda71b9be80461a1c52dcb05bcc8e3846450755fd95",
+      "bytes": 99192
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "60c954c2419d7803f015c7a5a2cd6ccdf1aae5649ec3b58a1428fac5cae0b4d9",
+      "bytes": 1497
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "429f67d001bc22fbbf5a4ea861daec1562390580c0391bc3f353034341554a55",
+      "bytes": 51341
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "dfeced27640c2058418c6c9c8a3c2f2fb204e40350e3c15ee13418762ea95e9d",
+      "bytes": 50135
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "618a712a9bba34d2c29e914713687d13e6d2b9a40bd99df4d03080cde43f1bc8",
+      "bytes": 577
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "14677ac8c5c39459a16bdd2c123bbbeb660af14bed3b4f37cd6093b6d013bc18",
+      "bytes": 513
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:contrast_ct_multiphase_washin_egfr_rig_v21@6c64cbbbde3073676968",
+    "source_record_sha256": "8457dcd4212ac8da3c8ceda632735eb39ef23a9d6fcff2921311b9fc38e720a3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6b56a1d868635736c167476487071be1adb7896c795a56ad17db2408d4695456",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1176,
+        "height": 368,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "700befcbcf72de6e216b"
+}

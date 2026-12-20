@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "first_aid_cool_running_water_burn_dissipation_rig_v21",
+  "title": "烧烫伤流动冷水二十分钟真皮余热导出与湿性创面保护可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "烧烫伤流动冷水二十分钟真皮余热导出与湿性创面保护可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "dermatology"
+    ],
+    "aliases": [
+      "20-Minute Cool Running Water Burn Flush",
+      "Dermal Heat Dissipation First Aid",
+      "烫伤流动冷水冲淋二十分钟导热偶",
+      "动物抓咬伤肥皂水十五分钟冲洗偶",
+      "first_aid_cool_running_water_burn_dissipation_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    26,
+    915,
+    359
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      946,
+      388
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "transparent_ratio": 0.4905,
+    "opaque_ratio": 0.4669,
+    "translucent_ratio": 0.0259,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 517,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "first_aid_cool_running_water_burn_dissipation_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4a4e4487abe39dc4334609688d0d8e7a97482a44358ab2a7b63f04c0293a0b78",
+      "bytes": 112678
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "397d0bd8eede7bb2961233e88c11875a87a1cb67413bc7c6cbf7b45b4234bb5c",
+      "bytes": 1501
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "dab862b7ae60834b29a65d1ce857fb3b6fa0fca455ce85318b6b60fd54a81688",
+      "bytes": 49776
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "5ec08436593f5a46a9f4f8553d1333cf8b913889a00d879ac0aa038e52f54b74",
+      "bytes": 51331
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6b73b31af08fa3813dd68056bb17257ae5ecd2fa9f362d5b0a0f8df264117ad5",
+      "bytes": 586
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e45ed7e6d33a4c4dfc96e566651be0566b903b5d91f7aac8db2e657579260099",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:first_aid_cool_running_water_burn_dissipation_rig_v21@1f388c77216e8e3bd4a6",
+    "source_record_sha256": "99669607a06c677ed6adaa88e303c0c315abc97a37e74a35f5fc33aca47a7926",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6fc4dfa602912112fac889741fd6b75cf5ed01f1159dd84eae9d3010843a49f6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 946,
+        "height": 388,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fee2623a0de7f5dff335"
+}

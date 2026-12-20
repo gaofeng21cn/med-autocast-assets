@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "asthma_inhaler_spacer_technique_check_papercut_v21",
+  "title": "哮喘储雾罐吸入装置口腔贴合深慢吸气屏息十秒动作核验剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "哮喘储雾罐吸入装置口腔贴合深慢吸气屏息十秒动作核验剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "Inhaler & Spacer Technique Check",
+      "10-Second Breath-Hold Coordination",
+      "药没起效先请医生看一遍吸入动作",
+      "定量气雾剂摇匀呼气深吸屏气漱口",
+      "asthma_inhaler_spacer_technique_check_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 474,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "asthma_inhaler_spacer_technique_check_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "440ced2d78240456504abb5a72c1145e4a6bf75cb4d2f03e84f0dd0bef4beeac",
+      "bytes": 121608
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a0fdc87d4aefb70cb6c3862a2e71425c8aa69529ba240cd5839c610073331f39",
+      "bytes": 52122
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9299dc0b18c2eef3f120a477dc74b15d17d6d3f3df6e7e6ac29e8eae74695114",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "02892a168adf30bd83c87272a24e827de76341d4d42ec61b4cfd869e811e13fa",
+      "bytes": 508
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:asthma_inhaler_spacer_technique_check_papercut_v21@c5eff0ab28d57d5bb5d8",
+    "source_record_sha256": "091164e572151a22ed044e4790ecc713481f96d2c2e6d0fa43b1d0a6ce29b173",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f94ab9ba442b4386eb1739a6d177239bc5fbcb44fe53277ba28c12ae82b25457",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c92e924373d8309dc048"
+}

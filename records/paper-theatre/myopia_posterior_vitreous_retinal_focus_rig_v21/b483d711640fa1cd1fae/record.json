@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "myopia_posterior_vitreous_retinal_focus_rig_v21",
+  "title": "玻璃体后脱离视网膜牵拉闪光黑影急诊排查与离焦控轴可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "玻璃体后脱离视网膜牵拉闪光黑影急诊排查与离焦控轴可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "Vitreous Traction & Myopia Defocus Rig",
+      "Axial Length & Retinal Tear Triage",
+      "突发黑影闪光视网膜裂孔散瞳眼底偶",
+      "近视离焦镜片周边成像控眼轴复诊偶",
+      "myopia_posterior_vitreous_retinal_focus_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    31,
+    24,
+    735,
+    417
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      758,
+      448
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      31,
+      24,
+      735,
+      417
+    ],
+    "transparent_ratio": 0.5674,
+    "opaque_ratio": 0.3945,
+    "translucent_ratio": 0.0257,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 411,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "myopia_posterior_vitreous_retinal_focus_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      31,
+      24,
+      735,
+      417
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "6437b2043e05c014ffc41e4766fc9536bd36ea614575cd9cd72dd20062d18e0a",
+      "bytes": 97460
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "7921df583c937fc4eba9d21a7ce97b7fa4f478e0c65af9b303c4d99353ec9305",
+      "bytes": 1454
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a2b925e7e197eeba6778550444b3473e4d6b8417f1e75dfde3a4e466df505239",
+      "bytes": 57952
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "7ecb039b2315d0d3d25001caf6dbf624904727eedebc3275480da18152e26447",
+      "bytes": 53143
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0694bd60d74ce762fcb4e793440345ba9ba67c4a1ad4c7d10cd1a5ab8f9c8c29",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a71f53fb204f94514a713a89a4bad8f6eed499b3d50d51697c4c240d8fae2be0",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:myopia_posterior_vitreous_retinal_focus_rig_v21@18f3594ca2e25ca11ec7",
+    "source_record_sha256": "c7bdc94392d73a4637a6a32e46d38cdba7cf50435706c6be478669625f123419",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "53333b9df4c6e2cd6c28d78bc9209287228a3c34ab7fba07a5d0eb06d5ef5f1e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 758,
+        "height": 448,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b483d711640fa1cd1fae"
+}

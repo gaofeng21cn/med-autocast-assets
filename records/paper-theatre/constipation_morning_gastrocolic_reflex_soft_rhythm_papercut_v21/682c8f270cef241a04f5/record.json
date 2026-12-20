@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "constipation_morning_gastrocolic_reflex_soft_rhythm_papercut_v21",
+  "title": "循序建立晨起胃结肠反射足量膳食纤维软化成形规律排便（1:1 锁轮廓长效节律态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "循序建立晨起胃结肠反射足量膳食纤维软化成形规律排便（1:1 锁轮廓长效节律态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "constipation_one_day_laxative_vs_steady_motility_rhythm_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Sustained Gastrocolic Reflex & Bristol Type-4",
+      "Dietary Fiber Hydration & Pelvic Coordination",
+      "连续跟踪舒适度重建晨起胃结肠反射规律节律",
+      "constipation_morning_gastrocolic_reflex_soft_rhythm_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "constipation_morning_gastrocolic_reflex_soft_rhythm_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "38aff2e41d4eb20b8f135a3d6b584803b5bbb67c20bbb60fda2265d892ffb203",
+      "bytes": 277714
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8552cdc36d8c16260fc6dc010e010133087ab24df8eea9e097aa1ce320deb33e",
+      "bytes": 64285
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4d99a83568e8612b24b6f243022e75c20434bb27483b84db50bf7737647c8977",
+      "bytes": 707
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "34534cd2e3ddc599622d2f586d2d925354d4090b770907de26a7945ac73b0630",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:constipation_morning_gastrocolic_reflex_soft_rhythm_papercut_v21@6624d1263d7d5ebacfff",
+    "source_record_sha256": "6e624c1e66825594527432ce4188d129e640c4d9650074286d5b5c5f97c67354",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "866bf9acccf824b79ab7b2b20eabfee448b616e4a3c7151745e1d94b9856d3c1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "682c8f270cef241a04f5"
+}

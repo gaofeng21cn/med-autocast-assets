@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "chest_ct_bronchiectasis_drainage_bullae_flight_papercut_v21",
+  "title": "支气管扩张体位引流排痰禁盲目强力镇咳与肺大疱严禁深潜气压伤乘机边界剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "支气管扩张体位引流排痰禁盲目强力镇咳与肺大疱严禁深潜气压伤乘机边界剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "Bronchiectasis Postural Drainage & No-Suppress",
+      "Pulmonary Bullae Scuba Ban & Flight Safety",
+      "支气管扩张痰多靠体位引流排痰盲目吃强镇咳药反留脓液肺大疱禁深潜",
+      "胸部CT陈旧纤维条索胸膜增厚安心解读",
+      "chest_ct_bronchiectasis_drainage_bullae_flight_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 453,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "chest_ct_bronchiectasis_drainage_bullae_flight_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9bdfe10b1a534320659ff3cc6d51d675e7301a777f853d6806e89f642f3954ea",
+      "bytes": 121146
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e5916225b6c8051c03138a5d83f146795f38dc898dd4bea1a126fbd8c55339ea",
+      "bytes": 54247
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4494c493a6623d6ad7edb9fc6aa38ee51b9d3e3695cf599236dfabed2ee49814",
+      "bytes": 590
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "740344fa4b2bd9674c6ff727676d146c169d2e6948a9abda921f69deb3534894",
+      "bytes": 532
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:chest_ct_bronchiectasis_drainage_bullae_flight_papercut_v21@45beb25c194baa7275e9",
+    "source_record_sha256": "a612bad919a0b8a40bdd2c79cd5be92d2780587af3e031750b082b5079e5162d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a666311d9075413977475a7d737344f72f4c923cb36a6c9c801243883ef98b06",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "66507c1ca1e86b92f01b"
+}

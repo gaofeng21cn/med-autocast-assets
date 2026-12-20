@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "youth_mental_nonblaming_active_listen_bridge_papercut_v21",
+  "title": "家长放下说教评判用观察加共情开启不责备青少年情绪支持对话桥剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "communication"
+  ],
+  "discovery": {
+    "category": "communication",
+    "display_title": "家长放下说教评判用观察加共情开启不责备青少年情绪支持对话桥剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "pediatrics"
+    ],
+    "aliases": [
+      "Non-Blaming Parent-Teen Dialogue Bridge",
+      "Observation + Empathy Active Listening",
+      "家长想帮忙用不责备不贴标签的倾听开启安全对话",
+      "接住青少年躯体不适与学业情绪求救信号",
+      "youth_mental_nonblaming_active_listen_bridge_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "youth_mental_nonblaming_active_listen_bridge_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4c7ce1dbeb2d0c90b1d4f7cfaeb7206bd5d3ea113764a75e4f653f130e1f6e6d",
+      "bytes": 144260
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d8507c9de9eed7408863527b683835fad0baf985ea48bea3734d2d1810ae9f90",
+      "bytes": 58103
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "469012710c0e2a62ff7b4588dfc955c90f6059d5b049ab1f6682ea3dd8f1e116",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5a4ae4649686a1b733e444038657e3d1eef153ae3cd80f12006b6d77149a1a41",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:youth_mental_nonblaming_active_listen_bridge_papercut_v21@9e8a682a32f593e64efe",
+    "source_record_sha256": "d0c7c4fffce70f5af10e8805e4f95f481c665b32b140f290f89744db7395c24e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "516ba32a410d996c909449d43c8c71ca649906214aa2629c92aa351c56cd104b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "bbd84abecf6cec982f88"
+}

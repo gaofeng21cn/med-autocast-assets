@@ -2,7 +2,7 @@
   "schema_version": "opl.package.v2",
   "identity": {
     "id": "mac-media-assets",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "intent": "extension",
     "name": {
       "zh-CN": "Med Auto Cast Assets",
@@ -13,8 +13,8 @@
       "en-US": "Reusable 2.5D papercut-theatre medical animation cutouts and shared sound resources."
     },
     "description": {
-      "zh-CN": "覆盖 14 大临床系统与全部 138 个医学专题系列：含 989 件纯透明 RGBA 立体剪纸资产（72 套多部件可动器官生理与医疗器械骨骼偶、192 组 1:1 锁轮廓病理-缓解转化对、522 件专科单主体器官/器械剪纸，11 件多图拼盘已隔离防跨科混用）。",
-      "en-US": "Covers 14 clinical systems and all 138 medical specialty series with 989 pure transparent RGBA 2.5D papercut assets (72 multi-part articulated organ/instrument rigs, 192 silhouette-locked 1:1 pathology-to-relieved morph pairs, 522 single-subject specialty organ/device cutouts, and 11 quarantined legacy composite platters)."
+      "zh-CN": "覆盖 14 大临床系统与全部 138 个中英医学专题系列：含 1,204 件纯透明 RGBA 立体剪纸资产（108 套多部件可动器官生理与医疗器械骨骼偶、240 组 1:1 锁轮廓病理-缓解转化对、605 件专科单主体器官/分诊/居家照护剪纸，11 件多图拼盘已隔离防跨科混用）。",
+      "en-US": "Covers 14 clinical systems and all 138 bilingual medical specialty series with 1,204 pure transparent RGBA 2.5D papercut assets (108 multi-part articulated organ/instrument rigs, 240 silhouette-locked 1:1 pathology-to-relieved morph pairs, 605 single-subject specialty organ/triage/care cutouts, and 11 quarantined legacy composite platters)."
     },
     "publisher": "one-person-lab",
     "license": "Apache-2.0",

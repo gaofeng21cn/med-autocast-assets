@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "oral_asymptomatic_annual_probe_bitewing_papercut_v21",
+  "title": "牙齿不疼每年一次口腔探诊与咬翼片早揪隐匿邻面浅龋牙周炎省大钱剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "牙齿不疼每年一次口腔探诊与咬翼片早揪隐匿邻面浅龋牙周炎省大钱剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "Preventive Pain-Free Annual Dental Check",
+      "Early Interproximal Caries & Gum Screen",
+      "牙齿不疼更需定期口腔检查把浅龋牙石拦在伤神经前",
+      "早防早补免根管种牙护天然牙列剪纸",
+      "oral_asymptomatic_annual_probe_bitewing_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    550,
+    573
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      564,
+      587
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      550,
+      573
+    ],
+    "transparent_ratio": 0.224,
+    "opaque_ratio": 0.7433,
+    "translucent_ratio": 0.028,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 659,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "oral_asymptomatic_annual_probe_bitewing_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      550,
+      573
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1c46b83efa7f16f1d6f5ca2006d5e9f7e1e23ba3e23b9955068806f31d9fdd1b",
+      "bytes": 147944
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b88d566baca2b02d1266c9699cdc8f98121e94b0bc64662698e434aab8a852a4",
+      "bytes": 53021
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ca75dd952fbfabe51dd2ce7666178562c142fb083cf7936cafeacbb3890a9e35",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "929a7c575ed05e08ef9fd489576eb555bb17e725ce5bc4170365261d84df2932",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:oral_asymptomatic_annual_probe_bitewing_papercut_v21@9692b236a8fcefb48850",
+    "source_record_sha256": "2147a583579dc07cc495d0f6cf15ae987fafd90dfcb5661cbf68cfde77c8571d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "234cc2d30290c1a7b26a3a8d0253fd335ac0cd22ab2a26ed047aa87f3dc60b3a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 564,
+        "height": 587,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ecc1f2a59407fbdb631d"
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "artery_thick_fibrous_cap_stabilized_lumen_papercut_v21",
+  "title": "长期低密度脂蛋白达标后脂核缩小厚纤维帽稳固斑块（1:1 锁轮廓稳斑态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "长期低密度脂蛋白达标后脂核缩小厚纤维帽稳固斑块（1:1 锁轮廓稳斑态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "lipid_vulnerable_thin_cap_vs_statin_fibrous_cap_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Thick Fibrous-Cap Stabilized Artery Wall",
+      "Sustained LDL Target Plaque Regression",
+      "他汀长期达标厚纤维帽稳定通畅血管",
+      "artery_thick_fibrous_cap_stabilized_lumen_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2172,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "artery_thick_fibrous_cap_stabilized_lumen_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4a9b635c854f1e20b8373b1e1ba6475a9a729ddaf0066a7c2e6dbccf7dc4cece",
+      "bytes": 262464
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "321605e4eee815779eee34b969879961f023c130d476822c212b56d4be5905dd",
+      "bytes": 66445
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "adab38f438283c256633a6c790c774bec008445cbec0e0549dc72db0e0e1ed00",
+      "bytes": 696
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e6a998b8a9b4e04bbfe0b1340f440bbb03af302b8d9c4e5d7bd38b7c59b038e0",
+      "bytes": 536
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:artery_thick_fibrous_cap_stabilized_lumen_papercut_v21@b3d6e6cd6cfa9eff57e9",
+    "source_record_sha256": "3075ff10814986fa877157b8357889abe2a84b189ca01d295f1405d97dc84753",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d2b5365eef2c5ab72620f0d64bea641fcaef8a8328566f48627342a22f23890c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "06645c04c275258d894b"
+}

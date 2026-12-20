@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pediatric_fever_light_clothing_oral_rehydration_calm_papercut_v21",
+  "title": "按体重规范退烧舒适轻薄透气衣物加少量多次口服补液安稳（1:1 锁轮廓舒适降温态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "按体重规范退烧舒适轻薄透气衣物加少量多次口服补液安稳（1:1 锁轮廓舒适降温态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics"
+    ],
+    "pair_group_id": "pediatric_fever_overwrap_trap_vs_comfort_hydration_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Weight-Dosed Comfort Care & Oral Rehydration",
+      "Mental-State Triage & Breathable Cooling",
+      "观察精神状态轻薄散热加口服补液盐舒适护理",
+      "pediatric_fever_light_clothing_oral_rehydration_calm_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2103,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pediatric_fever_light_clothing_oral_rehydration_calm_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8118ea27af152883baae1a567612023e0f579614cdcb7186abb700a8face25b5",
+      "bytes": 275570
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8d3e3c78a708e4babbc08935c727b227e2da1721b42c48b8947b28af04cd9738",
+      "bytes": 66050
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "673bedebe2d0102ea78d2f330986d41e0705bae7417150fb4cc364e8cc6d5e20",
+      "bytes": 708
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e55216c1597932b4148a58c212681132bd3a94716227ac26925db09b5032f6ac",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pediatric_fever_light_clothing_oral_rehydration_calm_papercut_v21@d4c6d561b4279021f553",
+    "source_record_sha256": "78cf43e20849157d99e8bcc6588eefbeabc9d2cebe8982b6e8210c6b21d9cfd5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "75a92d5e80ff12644e56c286a92c66e41eca64ab537899688defbafab1616e42",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7fa883c0dc6f8c853ff7"
+}

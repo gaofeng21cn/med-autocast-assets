@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "kidney_liver_function_alt_creatinine_muscle_papercut_v21",
+  "title": "肝肾功化验单转氨酶胆红素肌酐胱抑素C受剧烈运动高蛋白肌肉量影响解读剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "肝肾功化验单转氨酶胆红素肌酐胱抑素C受剧烈运动高蛋白肌肉量影响解读剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "renal_urology"
+    ],
+    "aliases": [
+      "ALT/Bilirubin & Creatinine/Cystatin-C Map",
+      "Exercise & Muscle-Mass Lab Confounders",
+      "体检肌酐转氨酶轻度波动先看剧烈运动肌肉量与脂肪肝再复查",
+      "胱抑素C联合估算肾小球滤过率精准度",
+      "kidney_liver_function_alt_creatinine_muscle_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    556,
+    534
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      570,
+      548
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      556,
+      534
+    ],
+    "transparent_ratio": 0.4562,
+    "opaque_ratio": 0.4918,
+    "translucent_ratio": 0.0364,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "kidney_liver_function_alt_creatinine_muscle_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      556,
+      534
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "423e7cec1725200b0ea79d35ae6eada3af75a0dcd75096fe81600a8854f21eb5",
+      "bytes": 103970
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ce51cb36938285fa39103b3083b3840c8e8ee3386455443b4becd3096e8149d8",
+      "bytes": 53810
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e6cb4677e4fee8a901af636cf7423d47cc7d1428bacb351941f693a4888fce2a",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f80d8cd27d4332f38ce5792b37ec8fe2850a6860f6a1ee7badff4aa518de873e",
+      "bytes": 530
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:kidney_liver_function_alt_creatinine_muscle_papercut_v21@5390ddb80221dbdec277",
+    "source_record_sha256": "dc4889b8ad21a91c694131af570166db7cba56fc9421f4351c41992a3917fcf5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cd8795cab4481911ac7be01267669eb7d59a883be098a07b9edc7c2e084c5eb4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 570,
+        "height": 548,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9c7906eb8312bac4d85c"
+}

@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "perimenopause_endometrial_thermostat_rig_v21",
+  "title": "围绝经期雌激素体温调节中枢波动钟与异常出血内膜评估可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "围绝经期雌激素体温调节中枢波动钟与异常出血内膜评估可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "Perimenopausal Estrogen Thermostat Rig",
+      "Endometrial Bleeding & GSM Assessment",
+      "更年期潮热盗汗体温调定点与骨量天平偶",
+      "异常子宫出血与泌尿生殖道黏膜呵护偶",
+      "perimenopause_endometrial_thermostat_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 7,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "perimenopause_endometrial_thermostat_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f1b5d024e4a3a90616a9e7acb627a45a1baa8c89456584b305bbc81fd62834a0",
+      "bytes": 106584
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "695f8bc31daa3f289b4a93b5bdb99aa631a5a135152fa4635b6cded81f0975c6",
+      "bytes": 2170
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4ae80d8de3c83b35366f1cffbcf82f76bb0053aa3d4410a8dc7e73d20c39c1ba",
+      "bytes": 62017
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "9ad440fab67b4479402d954222b7acdb87cb842b8e5ae80562e45dbc35e6a32f",
+      "bytes": 56872
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "26216aeedbbd680e92abe5c1a1e727bbdddb0fc3c9acaa85e8615f4deee09a32",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2c7a6142f6890af769135c9d71a1a0ba185c509762d1649a5a8f4f98b8b5aa95",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:perimenopause_endometrial_thermostat_rig_v21@b096bf2bc37decd1195c",
+    "source_record_sha256": "98a1ce852b760d435257bb62d8396f1b7ad002e949911b49fd87d0a7dd36e9a3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1690f24fba428e115034d0dff7dd54ad41c077220fc2aff0e84da11529e30c31",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "adfc04248614097a6caf"
+}

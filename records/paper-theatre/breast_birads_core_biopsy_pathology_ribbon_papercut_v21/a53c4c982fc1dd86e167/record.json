@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "breast_birads_core_biopsy_pathology_ribbon_papercut_v21",
+  "title": "乳腺粗针穿刺组织病理金标准明确良恶性不刺激扩散定心徽章剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "乳腺粗针穿刺组织病理金标准明确良恶性不刺激扩散定心徽章剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "Core-Needle Biopsy Pathology Certainty",
+      "Safe Tissue Diagnosis Guides Right Care",
+      "乳腺穿刺活检是定性金标准不会把良性扎成恶性扩散",
+      "先明确病理分型再定制微创或随访方案",
+      "breast_birads_core_biopsy_pathology_ribbon_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "breast_birads_core_biopsy_pathology_ribbon_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7838bba6e214385279951d7473ceb0044a23c758363d36d0c39fb4461f5419a0",
+      "bytes": 145598
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2ac862e7d5d3081382f6e59679f2848a86b1707ca7a2b870b4d17f08a8d7ff85",
+      "bytes": 55527
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "61bc6eb796bc4cc790b261c2cd244125dff79f4950f543e11e0646dbe2f6ad17",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c49dc66fa0177ef83cdfd4afc996969be16e8ac404a19b3f148eebe0cffde94a",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:breast_birads_core_biopsy_pathology_ribbon_papercut_v21@340dbfb2ec5be97ac26b",
+    "source_record_sha256": "a6603be55f4d705ed9cee7fea529f1e5d7f87dccb41a6c6a8baa6842390d37d0",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "dbd600e6aaa24334000e581af4b4c5df321c5332cb5d024e3280508165222806",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a53c4c982fc1dd86e167"
+}

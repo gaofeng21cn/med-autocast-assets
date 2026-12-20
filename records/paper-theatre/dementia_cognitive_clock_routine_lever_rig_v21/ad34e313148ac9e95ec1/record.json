@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dementia_cognitive_clock_routine_lever_rig_v21",
+  "title": "老年日常认知功能变化记录钟表与睡眠多重用药排查天平可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "老年日常认知功能变化记录钟表与睡眠多重用药排查天平可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "Cognitive Daily Change Clock & Scale",
+      "Reversible Memory Factor Triage Rig",
+      "老人忘事日常功能记录与可逆诱因天平偶",
+      "认知障碍家庭规律作息与照护减负钟偶",
+      "dementia_cognitive_clock_routine_lever_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "dementia_cognitive_clock_routine_lever_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5cd6d2c8e2b50b8da9577dc2931a5f3165a762f57a91eb517137a9dc224f5e3a",
+      "bytes": 105472
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "63b756eb2d5f55ef2be6cea4fe8cdfc9940e2f08ab69e6aafec0af5f0126b832",
+      "bytes": 2177
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "21f929119b88d2afc3b212284a5928661608b570802cb7d03f72df2a05e8daf5",
+      "bytes": 63036
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "42b54bd6129fce93ccc3833b98b1c24689bf3c97811254faf92fe9b35e28f6c0",
+      "bytes": 57558
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "33abb7d7e82ebbd099705b6db131380dccc77682d19de5ee218284a61b8cd867",
+      "bytes": 577
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f6612ad7e07748d4661433a0dbaef5cbe0ad1f0a02d08fa1658781a7c1c846d1",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dementia_cognitive_clock_routine_lever_rig_v21@1b5be5e7756b38b19981",
+    "source_record_sha256": "98ada30d42198a12136be2de067de623a208fd967a68091889bbee2661ff2f60",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "389b277c9e94c641ef8e02f3998f349f21005ff2b1ed702969c2052e66ef48c4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ad34e313148ac9e95ec1"
+}

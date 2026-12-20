@@ -2,9 +2,9 @@
   "schema": "med.autocast_assets.specialty_quarantine.v2",
   "policy": "composite_platters_restricted_to_high_overlap_exact_topic",
   "counts_by_asset_kind": {
-    "articulated_rig": 72,
-    "morph_pair_member": 384,
-    "atomic_cutout": 494,
+    "articulated_rig": 108,
+    "morph_pair_member": 480,
+    "atomic_cutout": 577,
     "composite_platter": 11
   },
   "quarantined_composite_platter_ids": [

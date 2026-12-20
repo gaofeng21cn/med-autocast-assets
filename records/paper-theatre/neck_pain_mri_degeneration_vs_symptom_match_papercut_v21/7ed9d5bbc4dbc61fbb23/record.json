@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "neck_pain_mri_degeneration_vs_symptom_match_papercut_v21",
+  "title": "颈椎影像报告生理退变字样放回本人麻木肌力体征中理性对号核验剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "颈椎影像报告生理退变字样放回本人麻木肌力体征中理性对号核验剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "Imaging Degeneration vs Clinical Context",
+      "Symptom-Matched Cervical Assessment",
+      "颈肩痛不等于全怪影像颈椎退变需结合查体症状判断",
+      "区分肌肉劳损与神经根脊髓压迫红旗征",
+      "neck_pain_mri_degeneration_vs_symptom_match_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    372,
+    557
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      386,
+      571
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "transparent_ratio": 0.1499,
+    "opaque_ratio": 0.7698,
+    "translucent_ratio": 0.0734,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 543,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "neck_pain_mri_degeneration_vs_symptom_match_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "6225c961e62c380d69301122437555c92f2c5bc77ffc071b2095914748c51c82",
+      "bytes": 97276
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ac9f6a46315d564cdf493993368874efaff45062f7a61cd6150c65fddced321b",
+      "bytes": 46831
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1e51c32514c99533d5a3f22974b99f64bb7112108fc448d7d4f136408632497b",
+      "bytes": 587
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "47061a7fafb656104035e43242832f000d516654d1f08099d3a577cf9f8f3e9e",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:neck_pain_mri_degeneration_vs_symptom_match_papercut_v21@a7608b7322f98dbd912a",
+    "source_record_sha256": "9461f06b85c1ff452210787edf7b98e7f946d24bf66750dc1472893694c39798",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "40e46461e09296e54cf57500c221f5843395a43356835514e9792fa2745a347f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 386,
+        "height": 571,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7ed9d5bbc4dbc61fbb23"
+}

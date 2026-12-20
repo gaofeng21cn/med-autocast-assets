@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "stroke_safe_pivot_transfer_gait_belt_rig_v21",
+  "title": "卒中偏瘫照护安全腰带重心支点床椅转移防拽伤肩关节可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "卒中偏瘫照护安全腰带重心支点床椅转移防拽伤肩关节可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "Safe Stroke Bed-to-Chair Pivot Rig",
+      "Hemiplegic Shoulder-Safe Gait Transfer",
+      "卒中床椅转移护患侧肩防半脱位支点偶",
+      "康复期平衡重心前倾安全起身辅助偶",
+      "stroke_safe_pivot_transfer_gait_belt_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    51,
+    32,
+    1271,
+    189
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1290,
+      218
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "transparent_ratio": 0.5915,
+    "opaque_ratio": 0.3466,
+    "translucent_ratio": 0.0429,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "stroke_safe_pivot_transfer_gait_belt_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "69db90bd2b47899b2f9de3dfba9604a636ed782e7ff06462150688cea69271bf",
+      "bytes": 54274
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "aec4eed5be3f4084e69d90622ec2cae56e7b7a9144d0ab0a2b74aee2b29d8481",
+      "bytes": 1820
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "896c9e9eddf8dc28ffbcf510334373671ff13cbae5d0ec05b9295a202e593946",
+      "bytes": 48602
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "61e12630d878aa727768e6675d13029e25cbf4143f829405e26a56ff1b143636",
+      "bytes": 46297
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "eb7c5ce40961d814af586ca2564b49915c295f44744940e1a0efa593a038af9d",
+      "bytes": 577
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "62306560e964acf3b6ce13a65bfd2ab05ec1eded2dee7a4d1c483d4406ddec22",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:stroke_safe_pivot_transfer_gait_belt_rig_v21@5d88a9a292b25d0d7d63",
+    "source_record_sha256": "2f2421abe0a199e0be3eae00da7d25838e34ed7e457ced659877cd90471bc294",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9e021434fbe8a949a796a75e6ea93c31e1581062daef4e8808ce2bb82c4e2e33",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1290,
+        "height": 218,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4fec39050ad10edc74fb"
+}

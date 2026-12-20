@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "copd_air_trapping_hypercapnic_exacerbation_lung_papercut_v21",
+  "title": "慢阻肺急性加重残气潴留二氧化碳升高伴口唇发绀嗜睡（1:1 锁轮廓潴留急症态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "慢阻肺急性加重残气潴留二氧化碳升高伴口唇发绀嗜睡（1:1 锁轮廓潴留急症态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy"
+    ],
+    "pair_group_id": "copd_hypercapnic_air_trapping_vs_cleared_alveolar_exchange_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Hypercapnic Air-Trapping COPD Exacerbation",
+      "Severe Dyspnea Drowsiness & Cyanosis Flag",
+      "慢阻肺急性加重气体陷闭二氧化碳潴留预警",
+      "copd_air_trapping_hypercapnic_exacerbation_lung_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2097,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "copd_air_trapping_hypercapnic_exacerbation_lung_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fc611bce8015b63291ea9e2e77f4c14511b20ac61e030a6eb2a9c9357eaa0196",
+      "bytes": 296570
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a442366d2ddc7efb4100379a6a3fea72ac73c13abc1996ff901857362df3a654",
+      "bytes": 74455
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9a27b39e15531e565e37f5a93a4ec59867f069ed1c508acf3cd2b9e7eddbaac5",
+      "bytes": 703
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3d6a547838538d557abd3473f4b269a5ba389d0af1e13d34d284d4f3c15abf77",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:copd_air_trapping_hypercapnic_exacerbation_lung_papercut_v21@5b1d43cc74874dd4d767",
+    "source_record_sha256": "4f5bf63f2f0179b08d8a11156776a11fb71d2918684c85a40193fc3bd38d554e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7af79d329492787d4af0e32a9058a2be8361a0bbccca88330292e757277e458b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ccfc1ffa7e385bd620ca"
+}

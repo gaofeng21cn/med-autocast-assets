@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hypertension_five_drug_classes_adherence_wheel_papercut_v21",
+  "title": "五大类一线长效降压药协同护心脑肾靶器官禁凭感觉擅自停药盾剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "五大类一线长效降压药协同护心脑肾靶器官禁凭感觉擅自停药盾剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "Five Antihypertensive Classes Wheel",
+      "Target-Organ Protection Without Early Stop",
+      "五大类降压药长效护血管勿血压正常就擅自停药",
+      "个体化联合控压保护心脑肾剪纸徽",
+      "hypertension_five_drug_classes_adherence_wheel_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1669,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hypertension_five_drug_classes_adherence_wheel_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "bbbf7bb47dd301a9a34b76bbd3d758377869c4bd939471cdd1ab3e8e17499685",
+      "bytes": 173804
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "dcda556d78932aba078e49fc91b2c0723d4f9c84296b2ffea9e932d60a8abeb7",
+      "bytes": 65414
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3b34bf680a3cad44482e6e9ddaab08ce07f3d6f26326a940b0f5ac7899b5da02",
+      "bytes": 590
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "da21067113fc3ab695a5059725dde3368fa4f15c4f606ffc99102dc502cca522",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hypertension_five_drug_classes_adherence_wheel_papercut_v21@c4ecb83008417da386a3",
+    "source_record_sha256": "2f1a1c642a3dd963a4e3dd428ff365f30885e8cd2e1c69b4838e996f1f1d0370",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1b7c11efa5d6407c1fb28e7fee3e48b8ec7d8406b46b554fd98a1a8a3e861bb9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2939fa707ecb6b3ab793"
+}

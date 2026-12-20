@@ -1,0 +1,173 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gout_renal_urat1_urate_excretion_pump_rig_v21",
+  "title": "肾小管尿酸转运排泄通道与急性期抗炎降尿酸双工分工可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "肾小管尿酸转运排泄通道与急性期抗炎降尿酸双工分工可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "renal_urology",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "Renal Urate Excretion Nephron Rig",
+      "Uric Acid Target <360 Clearance Pump",
+      "痛风肾脏尿酸排泄与果糖嘌呤负荷泵偶",
+      "止痛消炎与长期达标溶解结晶双工偶",
+      "gout_renal_urat1_urate_excretion_pump_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    28,
+    811,
+    455
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      862,
+      488
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      28,
+      811,
+      455
+    ],
+    "transparent_ratio": 0.6326,
+    "opaque_ratio": 0.3204,
+    "translucent_ratio": 0.0334,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 475,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gout_renal_urat1_urate_excretion_pump_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      41,
+      28,
+      811,
+      455
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "be5fe6f798c294d381bfe7c468c4f116169f4099d2d55bd4e15cede6f7c256f3",
+      "bytes": 101786
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "f300b1694ff9367b1536c7aedb1cb2402ba97f57e3c5418daa54c80d192bce6b",
+      "bytes": 1436
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "03bec059dcbd1f06313fc71ab1ae62203fb0596c4be25f0c07782bc7b343c6f1",
+      "bytes": 56181
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "10c8a27ead8a4bea130f4a462047decbe85e020da0d7f3a66e13f3eadebec898",
+      "bytes": 50865
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "11ec45afcea6ee56418d8293cf38c1632b10cfea30d05eb020db8b377ba4c922",
+      "bytes": 578
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2d643e4a00da0cd74ef0b6a046494dcfc8b50dfae0a30c06415cf9a0900c8b1c",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gout_renal_urat1_urate_excretion_pump_rig_v21@c195c990e4f10ea61136",
+    "source_record_sha256": "0885f3c3cbcb3af8a31cfd796c382cb4825a68da65e801816bacc54110c35562",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ed5c0d2ca1a8f5425eac0ed500def5c158b8ed4c8266c01502fcc3d034fab548",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 862,
+        "height": 488,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "02269234eaeaaed25be3"
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cbc_neutrophil_viral_vs_bacterial_triage_papercut_v21",
+  "title": "血常规白细胞中性粒与淋巴细胞升降应激激素影响不必见箭头就用抗生素剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "血常规白细胞中性粒与淋巴细胞升降应激激素影响不必见箭头就用抗生素剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "hematology",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "WBC Neutrophil vs Lymphocyte Triage",
+      "Avoid Reflex Antibiotic Use on Stress WBC",
+      "血常规白细胞箭头升高未必都是细菌感染无需盲目用消炎点滴",
+      "反应性淋巴结光滑活动与无痛进行性肿大鉴别",
+      "cbc_neutrophil_viral_vs_bacterial_triage_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cbc_neutrophil_viral_vs_bacterial_triage_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5a6850d3d9e820a056f1f026cba3b4947706941786f8f2b639a1e35b4d4aa9b1",
+      "bytes": 144530
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3bc2c24d78bd1a7cff0975ad93415918c973e6905314693f86b018c4de51638a",
+      "bytes": 58530
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "de3532bd1404718078ac8ddbf07e2084c667e8afa1d2b5c52542913055b68396",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "bd37506a55f2836568210fe579838fff390711f38aaaa453db3c992494117f15",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cbc_neutrophil_viral_vs_bacterial_triage_papercut_v21@5b12d7f2c98a0b6449ac",
+    "source_record_sha256": "053c747b34ebc67bc334bb00f8cf16a856675caee065840271831f5445d05f0f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "00d1c87a22fcabfb2c26fed971612278d496ca12e961934b57930766df21ae90",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "040b174216160b45cbb1"
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hpv_transient_clearance_tct_colposcopy_step_papercut_v21",
+  "title": "大多数一过性HPV感染靠自身免疫清除高危十六十八型联合TCT阴道镜阶梯管理剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "大多数一过性HPV感染靠自身免疫清除高危十六十八型联合TCT阴道镜阶梯管理剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "Transient HPV Clearance vs 16/18 Triage",
+      "HPV + TCT Co-Testing Stepwise Pathway",
+      "查出HPV阳性不等于宫颈癌多数两年内免疫清除看分型与TCT阶梯随访",
+      "接种预防后仍需坚持适龄宫颈规律筛查",
+      "hpv_transient_clearance_tct_colposcopy_step_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hpv_transient_clearance_tct_colposcopy_step_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2a6043d2b7a4e517e52b6f4d64a5bf2374e3756069830a09591b4bca5222c125",
+      "bytes": 145554
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4bfd07064dc44f675a9211c0d07d6060045990a818856a0805e2c086af178ec7",
+      "bytes": 57400
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "aa8caab52d35e36e111ba00afdc9d73d8f4a50eff6866a1449191b0c44e78800",
+      "bytes": 584
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "fc30cceddf0c544b394e6a0856ef95aa7895da28ded5f202ef4393e7e07961de",
+      "bytes": 532
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hpv_transient_clearance_tct_colposcopy_step_papercut_v21@45a0568513c8f15fde3b",
+    "source_record_sha256": "9c3abd5873edecc1217eb535be2c180519365caf43674651a99a2b9c8d684758",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "58db8649b5346155b53cad57a3024899e78133280c9e64b02757b0d59a39c0ba",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "92df7e6dc52cef9eaf3b"
+}

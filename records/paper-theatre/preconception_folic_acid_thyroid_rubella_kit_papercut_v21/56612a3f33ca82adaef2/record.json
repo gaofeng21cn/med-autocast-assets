@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "preconception_folic_acid_thyroid_rubella_kit_papercut_v21",
+  "title": "孕前三个月夫妻同补叶酸查甲功TSH风疹乙肝抗体与智齿牙周提前处理清单剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "孕前三个月夫妻同补叶酸查甲功TSH风疹乙肝抗体与智齿牙周提前处理清单剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "3-Month Preconception Folate & TSH Kit",
+      "Pre-Pregnancy Dental & Antibody Readiness",
+      "科学备孕提前三月补叶酸查甲功抗体并处理隐患智齿牙龈炎",
+      "排卵窗口轻松同房避免机械算日子焦虑",
+      "preconception_folic_acid_thyroid_rubella_kit_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    383
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      397
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "transparent_ratio": 0.5814,
+    "opaque_ratio": 0.3555,
+    "translucent_ratio": 0.0454,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 162,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "preconception_folic_acid_thyroid_rubella_kit_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e0533fdf8c38db4a0101f575641e2383136afe881375cd09b69ebb2afb77c743",
+      "bytes": 73086
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c582a9848c8f32433cf000bd1130ce99339c23c8113c45078e41ca95c28453ad",
+      "bytes": 44628
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "690172f2d06358639cd606eb885ac854a5e17ea880ad7baf9b66642152334c41",
+      "bytes": 588
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "659fcf8a2ad303fa317cfb70b9128a43fa1c637415183c480a963795dd588f58",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:preconception_folic_acid_thyroid_rubella_kit_papercut_v21@17b3acdbf7c49c1bc00d",
+    "source_record_sha256": "dc5c82871961b9b2dddb80971988f9653b63092889ffe6cb660c7aa25399b912",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "084a38eeefd094f1a75c16595cb14ab146eea5b6411f63095c04b2f25dec05b2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 397,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "56612a3f33ca82adaef2"
+}

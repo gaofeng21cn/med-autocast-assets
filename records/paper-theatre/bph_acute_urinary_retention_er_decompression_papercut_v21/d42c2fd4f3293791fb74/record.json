@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bph_acute_urinary_retention_er_decompression_papercut_v21",
+  "title": "老年男性突发憋胀排不出尿下腹膨隆及时急诊导尿减压护肾防膀胱损伤剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "老年男性突发憋胀排不出尿下腹膨隆及时急诊导尿减压护肾防膀胱损伤剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "Acute Urinary Retention Prompt Relief",
+      "Bladder Distension & Hydronephrosis Guard",
+      "突然排不出尿切勿硬憋猛喝水及时就医引流护肾",
+      "感冒药止咳药抗胆碱成分诱发尿潴留警示",
+      "bph_acute_urinary_retention_er_decompression_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    556,
+    534
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      570,
+      548
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      556,
+      534
+    ],
+    "transparent_ratio": 0.4562,
+    "opaque_ratio": 0.4918,
+    "translucent_ratio": 0.0364,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "bph_acute_urinary_retention_er_decompression_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      556,
+      534
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3ea37c0c12eaebd5c85c8aee021a748467a0bc26b35a3b0d2b3eaefe866481e4",
+      "bytes": 104670
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "70d5ec05fcdc3dbb76820b6f42406dd478018e2827589054d92d693f24f3a807",
+      "bytes": 54022
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "83147d37b40499cadb0c81a19a3a264e64f24e1584e7d32e8274a3bede791193",
+      "bytes": 586
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b36b66f547dcb2ba9a02d6068c840cd7286e1e04c10a0aed30514e9dba83d10b",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bph_acute_urinary_retention_er_decompression_papercut_v21@c4e355cfd81e7a9a9f37",
+    "source_record_sha256": "4347c34f363ab0e3371653d38378a60b8b20a63271334367acfd3e4b83e4d3db",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6f99dc946f253dec8a3d3d55cd5922b2ea1ccbcc469e436c3ddac4f9c666c6b2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 570,
+        "height": 548,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d42c2fd4f3293791fb74"
+}

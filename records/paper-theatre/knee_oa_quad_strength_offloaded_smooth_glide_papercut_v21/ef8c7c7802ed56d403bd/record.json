@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "knee_oa_quad_strength_offloaded_smooth_glide_papercut_v21",
+  "title": "强化股四头肌肌力减重卸载后关节间隙受力均匀顺滑（1:1 锁轮廓减负稳态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "强化股四头肌肌力减重卸载后关节间隙受力均匀顺滑（1:1 锁轮廓减负稳态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "pair_group_id": "osteoarthritis_cartilage_overload_vs_quad_supported_joint_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Quad-Supported Offloaded Smooth Knee Glide",
+      "Weight Control & Low-Impact Joint Stability",
+      "强化股四头肌与减重卸载守护关节顺滑缓冲",
+      "knee_oa_quad_strength_offloaded_smooth_glide_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2106,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "knee_oa_quad_strength_offloaded_smooth_glide_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7b6a349ef8c1b0a3ba8c19159bb7b440e4811267f6b60584d4089482aa02c997",
+      "bytes": 274428
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "fce528d7aa47f109a6ae1bba83063bcb7f0427ed5c38a1c05ef00fef19fd34ba",
+      "bytes": 65459
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "85eb70eab96737525c7e670b8ff2e4066e3ec67d8e35b5357289410380debb8d",
+      "bytes": 700
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0c3d16d99e2ff4f40960aab84145fa94902f53d377be6e2fd124487baff3866d",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:knee_oa_quad_strength_offloaded_smooth_glide_papercut_v21@18a169be8da1e737c64a",
+    "source_record_sha256": "f487e2973da6cac6dd088ca9b57eeb4590be5dc6f21f8fd631165ce775feabec",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f4b428275035ad190fba58fc80408afac79867ca657be45ee3eb47bca63b815d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ef8c7c7802ed56d403bd"
+}

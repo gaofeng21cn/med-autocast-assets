@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "syncope_leg_cross_counterpressure_return_rig_v21",
+  "title": "血管迷走晕厥前驱期双腿交叉绷紧物理升压促静脉回心泵可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "血管迷走晕厥前驱期双腿交叉绷紧物理升压促静脉回心泵可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "Isometric Counterpressure Venous Pump",
+      "Orthostatic Cerebral Perfusion Rig",
+      "晕厥黑曚前兆双腿交叉握拳物理反压泵偶",
+      "体位性低血压平卧抬腿回心血流偶",
+      "syncope_leg_cross_counterpressure_return_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    30,
+    770,
+    495
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      796,
+      518
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      30,
+      770,
+      495
+    ],
+    "transparent_ratio": 0.6459,
+    "opaque_ratio": 0.3075,
+    "translucent_ratio": 0.0316,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 142,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "syncope_leg_cross_counterpressure_return_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      55,
+      30,
+      770,
+      495
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "00179bbe0c55e85105d4eb0ce6a0e9df7c28550fe8e266fe145a80083bf829e1",
+      "bytes": 94388
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "636a7349b554b144e8aed9cad8c77110fd8e7756a8c4ab01ac665582e99945d1",
+      "bytes": 2232
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f34f18c2031e2dac1b11449959337ab1a8b93c2dde20e795847fdd49d4844e6f",
+      "bytes": 58479
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "93888dc121bd2efc7ca43d3205b0bf6d0c0adbe04d5f6d3338aa9be8d8517da9",
+      "bytes": 55578
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "733e21ceb7a5bc2027c7917916a117cb801b7fe6d7da6cafa684e0451ef02d21",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "07594c670493936f31d80edb10729d2c24e38964600febd5fc189bf14db55fff",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:syncope_leg_cross_counterpressure_return_rig_v21@f78d3a81c9bedd7ad049",
+    "source_record_sha256": "234d03f65a8c29b042bd84ad46e2bbfbff0248388befcb9811289652c33bd0b5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "64de431b35b69e905bc670259781067e7a8e2381f539d5ab264d72d54500c6dd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 796,
+        "height": 518,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "31248af40de10b0b7f25"
+}

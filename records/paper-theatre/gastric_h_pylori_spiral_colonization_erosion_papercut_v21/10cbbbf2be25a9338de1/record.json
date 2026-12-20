@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gastric_h_pylori_spiral_colonization_erosion_papercut_v21",
+  "title": "幽门螺杆菌钻入胃黏液层破坏碳酸氢盐屏障致慢性糜烂（1:1 锁轮廓定植受损态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "幽门螺杆菌钻入胃黏液层破坏碳酸氢盐屏障致慢性糜烂（1:1 锁轮廓定植受损态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "h_pylori_gastric_erosion_vs_intact_mucus_shield_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "H. Pylori Mucosal Erosion & Ulcer Niche",
+      "Incomplete Antibiotic Course Resistance",
+      "幽门螺杆菌穿透胃黏液层致慢性胃炎糜烂",
+      "gastric_h_pylori_spiral_colonization_erosion_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gastric_h_pylori_spiral_colonization_erosion_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5254684dc5b8951d69326c7d6064ecb197dc5c6fdbd02a4d1054071668caacab",
+      "bytes": 273766
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4153ea570a3abf17244da2c783a08444680591b5ea4fd6e3792549ca9b9c0169",
+      "bytes": 64781
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6c02b030745c88fa0b62603dd2c25aa30409cfd85ff1452e0272ba0c7b7fcfd3",
+      "bytes": 700
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "837d578079e69bbe76a364b9b0f177b8afabc8e4dff95903e9890a74ffe60b52",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gastric_h_pylori_spiral_colonization_erosion_papercut_v21@003ba2b358d7edd94afb",
+    "source_record_sha256": "155f352721b0cded176e3db9c1f726d5abfdfedac7d935c28c8db39c62225316",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "71e2b76a32e1a2e340deb9d1c19a449931e14b487c544605eb5026e7b441e06e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "10cbbbf2be25a9338de1"
+}

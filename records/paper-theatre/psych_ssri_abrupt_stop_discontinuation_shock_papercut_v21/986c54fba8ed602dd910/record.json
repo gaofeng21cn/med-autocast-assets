@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "psych_ssri_abrupt_stop_discontinuation_shock_papercut_v21",
+  "title": "刚见好擅自骤停抗抑郁药引发头晕电击感撤药波动（1:1 锁轮廓失稳态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "刚见好擅自骤停抗抑郁药引发头晕电击感撤药波动（1:1 锁轮廓失稳态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "psych_abrupt_stop_rebound_vs_gradual_taper_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Abrupt Discontinuation Rebound & Brain Zaps",
+      "Premature Medication Stop Relapse Risk",
+      "擅自骤停情绪药致突触失衡撤药反应",
+      "psych_ssri_abrupt_stop_discontinuation_shock_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "psych_ssri_abrupt_stop_discontinuation_shock_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5254684dc5b8951d69326c7d6064ecb197dc5c6fdbd02a4d1054071668caacab",
+      "bytes": 273766
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "70011b0936572bef96327222a21155f0aacfc8fa2c7d2cddc7f9caf5c18bff77",
+      "bytes": 63597
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "26d74c4c20fa4521cc306dcf03a003cf52caf4c301116aff1d3db79b2b491db7",
+      "bytes": 700
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f14ccd6957d0f11278f240c0e48fb886406655421a792df52cd38550fb2274e8",
+      "bytes": 533
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:psych_ssri_abrupt_stop_discontinuation_shock_papercut_v21@7a2d49e6583e64b0052d",
+    "source_record_sha256": "589daf199e9bd01f6cb6b1a1c8f4e65ababf5ebd1bad37d1c7f20399f302cac3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "71e2b76a32e1a2e340deb9d1c19a449931e14b487c544605eb5026e7b441e06e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "986c54fba8ed602dd910"
+}

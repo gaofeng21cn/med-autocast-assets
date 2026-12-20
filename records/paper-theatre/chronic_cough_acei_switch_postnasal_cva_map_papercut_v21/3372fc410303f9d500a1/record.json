@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "chronic_cough_acei_switch_postnasal_cva_map_papercut_v21",
+  "title": "超八周慢性干咳排查普利类降压药咳嗽变异性哮喘上气道综合征与胃食管反流四联图剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "超八周慢性干咳排查普利类降压药咳嗽变异性哮喘上气道综合征与胃食管反流四联图剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "cardiovascular",
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "8-Week Chronic Cough 4-Cause Triage Map",
+      "ACE-Inhibitor Dry Cough & CVA Airway Check",
+      "干咳超八周胸部片正常重点查普利类降压药鼻后滴漏咳嗽变异性哮喘与反流",
+      "找准病因换药控炎替代盲目止咳抗生素",
+      "chronic_cough_acei_switch_postnasal_cva_map_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 473,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "chronic_cough_acei_switch_postnasal_cva_map_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "439df040f9bab5f74fe53aea270dd62ec7ee6420ff6bb47ca3665b26785ca020",
+      "bytes": 121846
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0e7f297081c46555b68770a165e198134bfa0db375e149fc9e353da5e73bf932",
+      "bytes": 55473
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "bc2171a3b1d4865774eadc5130933b32e8bee33a5714fee7df9409a1829e9448",
+      "bytes": 587
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "cacc999cb270f8bf416e8e52f20ba97f5c6752e1cfa31a4c04c17c65c83a5668",
+      "bytes": 544
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:chronic_cough_acei_switch_postnasal_cva_map_papercut_v21@3b8bc3f2286cf50555c2",
+    "source_record_sha256": "9164586bf5e58965893369de0cc55523c86c5ecc8db1b17c13b760510f9fcf73",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "854dcd124c25d5397dc68c12ea1b5e99944f05f2be5c36284895e7804697235d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3372fc410303f9d500a1"
+}

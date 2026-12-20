@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "heb_shared_dining_safe_blood_route_clarity_papercut_v21",
+  "title": "乙肝经血液母婴性传播日常同桌吃饭拥抱不传染消除歧视共餐安心盘剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "乙肝经血液母婴性传播日常同桌吃饭拥抱不传染消除歧视共餐安心盘剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "Safe Shared Dining & True HBV Routes",
+      "Zero Transmission via Casual Meals",
+      "家人有乙肝一起吃饭无需躲开明确血液母婴传播边界",
+      "不共用剃须刀牙刷科学防传染剪纸",
+      "heb_shared_dining_safe_blood_route_clarity_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 874,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "heb_shared_dining_safe_blood_route_clarity_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "daacc5daf758c5a8f99513f7dffc724de4ef6d07a392d5ec983312f5f9d88c6f",
+      "bytes": 179224
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8eaa8713a9d59cc25258c4e82fc73533fcd1407e8724db0fd3a7268b3b42f31d",
+      "bytes": 58005
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "bb2b9e332e9563784913d98eb333aee1aedfdc2120e4d2235221f61b4f70b5f4",
+      "bytes": 586
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c5d65757080d6b80020280c4bd4a389d8eed72eabbc3b331394d40da8e0c7447",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:heb_shared_dining_safe_blood_route_clarity_papercut_v21@2642b73cad4cee55df4a",
+    "source_record_sha256": "869b3a9f7a06751ad7f84796171ff75b920957d45a0a9e821363bb6a19e839a8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5ca7e55702978c00d8083f15db95af226480b954ff0e8d9cd8ef25a41b803a17",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1a813aed9efa8aa5902a"
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "heart_failure_lvef_hfpef_diastolic_weight_papercut_v21",
+  "title": "心超射血分数保留舒张功能减退解读与心衰居家每日晨起空腹体重秤预警剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "心超射血分数保留舒张功能减退解读与心衰居家每日晨起空腹体重秤预警剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "LVEF & Diastolic Heart-Failure Morning Scale",
+      "2-kg 3-Day Fluid Retention Early Alert",
+      "射血分数正常也可能舒张性心衰居家每天晨起称体重防隐性水肿",
+      "卵圆孔未闭PFO规范干预指征边界徽",
+      "heart_failure_lvef_hfpef_diastolic_weight_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1674,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "heart_failure_lvef_hfpef_diastolic_weight_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b0865709f86661caf7b0df8aefea96a8493c283effaf5448a08293a4d2de2851",
+      "bytes": 176574
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ba2de4a84079ac895c4bbee2ca2ee810f5e62557ac2aa75916cbf213c32e3582",
+      "bytes": 66722
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b9132385bda0dee10c774578af9218aa05059e82dea65ce25990b14d5b13d8fb",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7b6a385754199a1681780dbabe8fd31efdf912b0cfe8643e62ee0f13d208adba",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:heart_failure_lvef_hfpef_diastolic_weight_papercut_v21@3a5c1dbe23fa8dfbcaa4",
+    "source_record_sha256": "7f239906bc2703d96fa3c49e697f3262ea056cffe8596548c27d2d6fabb57bee",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6028deb34a5750b03a86768e3e9ee59040ab5f477d1373843def5b0d4fc80bbb",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a2a4d74ff674c633a263"
+}

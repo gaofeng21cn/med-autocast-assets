@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pelvic_metabolic_balanced_regular_endometrium_papercut_v21",
+  "title": "改善胰岛素敏感性定期保护子宫内膜与前列腺素提前阻断（1:1 锁轮廓规律周期态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "改善胰岛素敏感性定期保护子宫内膜与前列腺素提前阻断（1:1 锁轮廓规律周期态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "pcos_dysmenorrhea_prostaglandin_cramp_vs_ovulatory_calm_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Protected Endometrium & Calm Uterine Tone",
+      "Insulin-Sensitized Ovulatory Rhythm",
+      "改善代谢规律保护子宫内膜与舒缓盆腔",
+      "pelvic_metabolic_balanced_regular_endometrium_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2103,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pelvic_metabolic_balanced_regular_endometrium_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8858bb9857776c5182399afd4841eea348f99ba39ca17f6b8f1f5c16a48f9be0",
+      "bytes": 286402
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d6b5a4af24044aa1c17109bb783a00b43702fad140df2b793652896bf464efd8",
+      "bytes": 69365
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5a584f37feb5f96047e677a69fcdf942562dd47574bea5611c9a8020bcc1db53",
+      "bytes": 701
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c88ef734b7dba0f10eec39164b9a954e3ebac0a524c589b1f5175112824bef7b",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pelvic_metabolic_balanced_regular_endometrium_papercut_v21@8b65b4925304d98da451",
+    "source_record_sha256": "6b1a0e2f81abedb6664271558d91378977be110cec89298633787f1b6e640775",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "00e5be5ec5981c878aa3a208ed15d533c46f409b05b92a987d952c5a2b363928",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "eec356e4feaa68938f18"
+}

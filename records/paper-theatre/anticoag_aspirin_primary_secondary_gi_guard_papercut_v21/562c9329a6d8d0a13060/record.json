@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "anticoag_aspirin_primary_secondary_gi_guard_papercut_v21",
+  "title": "阿司匹林一级与二级预防严格分界柏油黑便出血识别及围术期桥接核对剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "阿司匹林一级与二级预防严格分界柏油黑便出血识别及围术期桥接核对剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "hematology"
+    ],
+    "aliases": [
+      "Aspirin Primary vs Secondary Boundary",
+      "Anticoagulant GI-Bleed Tarry-Stool Alert",
+      "没得冠心病脑梗别乱吃阿司匹林二级预防切勿擅停留意黑便牙龈血",
+      "凝血四项D二聚体静脉血栓排查盘",
+      "anticoag_aspirin_primary_secondary_gi_guard_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1667,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "anticoag_aspirin_primary_secondary_gi_guard_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0e3f8b0ef8ecdca00eb32243e4c284fdaab900fc1cc43d9dfb41f5e5273cd8d5",
+      "bytes": 175434
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "88df106dd2c5322760af5978721a1342c4830f87fce66d5d7c85284c7ca1e361",
+      "bytes": 66023
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b571819a2c1fc963db3cc5bffb27d79ac892f0f54cbe60457b65c271f70c03ee",
+      "bytes": 587
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ae18e9357f408e230bc96f6a76cb0190737cc3ff1e874a6e2ff59fd26fcaf552",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:anticoag_aspirin_primary_secondary_gi_guard_papercut_v21@3297c81582fd4b818925",
+    "source_record_sha256": "9a56a09186953aeb847549007184d5289ce506ef74083b5618d5ae1a84970aaf",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9d3f834b8e6de778a0ed2945d39ec6acb8cd4455ec99af9550c479f3fc212c46",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "562c9329a6d8d0a13060"
+}

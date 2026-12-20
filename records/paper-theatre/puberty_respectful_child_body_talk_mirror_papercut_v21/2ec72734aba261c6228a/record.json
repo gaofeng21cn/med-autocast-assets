@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "puberty_respectful_child_body_talk_mirror_papercut_v21",
+  "title": "孩子发育身体变化保护隐私先倾听困惑再温和科普自然成长对话盾剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "communication"
+  ],
+  "discovery": {
+    "category": "communication",
+    "display_title": "孩子发育身体变化保护隐私先倾听困惑再温和科普自然成长对话盾剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "Privacy-Respecting Puberty Dialogue",
+      "Calm Parent-Child Body-Change Support",
+      "和孩子谈身体发育先保护隐私倾听感受再温和解释",
+      "消除发育羞耻焦虑家庭安全陪伴剪纸",
+      "puberty_respectful_child_body_talk_mirror_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "puberty_respectful_child_body_talk_mirror_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fd1ccd06f2982f169313b8c98bfc50ed3668f8ef585b669469158751c360c9c6",
+      "bytes": 146694
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "157e8d76a3818a11d6571c875b0f156c8db0524818d8b55c63584eb812b71e61",
+      "bytes": 56113
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6868beaf0ceabc932dbbf7a6d1b0a9bf4413c105c31a09b484bb9fccd8cb8600",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "462b8aceab80ec01780cbbd6ab52fc75030e992b0684ca65e511f2148f1e8787",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:puberty_respectful_child_body_talk_mirror_papercut_v21@dac45fa42328018eb87b",
+    "source_record_sha256": "54c27c4dd9987bf6e8cd565030dee98b45fe3a2d68074bb03d92bb3b16a35720",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "60fd916dd34cdf5a76cb32bce1c25bd42532787d549dca2949ac4e59b18de689",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2ec72734aba261c6228a"
+}

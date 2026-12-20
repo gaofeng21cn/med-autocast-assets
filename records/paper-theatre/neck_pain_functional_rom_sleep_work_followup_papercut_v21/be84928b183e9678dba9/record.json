@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "neck_pain_functional_rom_sleep_work_followup_papercut_v21",
+  "title": "颈痛复诊不只看疼痛分数同步评估转头幅度整夜睡眠与案头工作恢复度剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "颈痛复诊不只看疼痛分数同步评估转头幅度整夜睡眠与案头工作恢复度剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "Functional Recovery & Neck ROM Log",
+      "Sleep, Desk Work & Head-Turn Progress",
+      "颈痛复诊观察转头睡眠工作与日常活动功能改善",
+      "屏幕齐眼高度与肩胛后缩耐力复盘徽",
+      "neck_pain_functional_rom_sleep_work_followup_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    372,
+    557
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      386,
+      571
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "transparent_ratio": 0.1499,
+    "opaque_ratio": 0.7698,
+    "translucent_ratio": 0.0734,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1801,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "neck_pain_functional_rom_sleep_work_followup_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8b12df8d3019b4d9aec93bc3d2aca4f0f6aff0d12fd6650057c92b1f593fd1d1",
+      "bytes": 97826
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9f4f300e105e6a52826a57c47c6d33a6e8a93a1792b06863c8c233628ee281eb",
+      "bytes": 48383
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "73f7aeadad0a5b7fc23c86231b9d52f9564fdd92128e69a5c4d1bb49098e74d0",
+      "bytes": 589
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2c29ea7b9f3a2f4ea7202858209d819e5f043e422fbd4752fff984d6149f7b85",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:neck_pain_functional_rom_sleep_work_followup_papercut_v21@0a2be11282016037e49f",
+    "source_record_sha256": "a6e3cf44e28be5c6cc0d7fbc19840bccdc4bf6c745c1539e83a1154e6de3d438",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6855c349185d4cce5d45357f8bea64db0a47da6b92eda8ae20c25adf6b44daa5",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 386,
+        "height": 571,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "be84928b183e9678dba9"
+}

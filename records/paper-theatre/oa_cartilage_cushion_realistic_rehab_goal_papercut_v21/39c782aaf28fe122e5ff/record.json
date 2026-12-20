@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "oa_cartilage_cushion_realistic_rehab_goal_papercut_v21",
+  "title": "骨关节炎局部消炎润滑缓解期配合股四头肌力量训练科学管理预期剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "骨关节炎局部消炎润滑缓解期配合股四头肌力量训练科学管理预期剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "Realistic Joint Relief & Muscle Cushion",
+      "Symptom Window Used for Active Quad Rehab",
+      "理性看待关节腔干预不迷信长出新软骨趁缓解期练肌力",
+      "软骨保护与体重肌力长期基石剪纸",
+      "oa_cartilage_cushion_realistic_rehab_goal_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    372,
+    557
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      386,
+      571
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "transparent_ratio": 0.1499,
+    "opaque_ratio": 0.7698,
+    "translucent_ratio": 0.0734,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 534,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "oa_cartilage_cushion_realistic_rehab_goal_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ad3e882d6eff6d906278c0710a080e6f7f0f3c95b7f2c99e0d61848f3dd51125",
+      "bytes": 97076
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c1a54a57cd1122e55f39c1c954c49b3d7e63df0b30f235a1b12ccb29072244d9",
+      "bytes": 46970
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "96739cff754dcc687af6181380902b2ad38a3b67f7cb036ce8071a8d14378012",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b8377827358811f85fec6d4de759bca9b9db5b512da97784d37877716e782fde",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:oa_cartilage_cushion_realistic_rehab_goal_papercut_v21@e4d8b25663f10552fa73",
+    "source_record_sha256": "d3f26e108a05caaf14174202058075bfda01cfde0535336ee2a1fd2634b0db21",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b932d11e4d7c8cd917897f0d21224fbbef5a4c983fa003b115a33ef6f8824a7a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 386,
+        "height": 571,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "39c782aaf28fe122e5ff"
+}

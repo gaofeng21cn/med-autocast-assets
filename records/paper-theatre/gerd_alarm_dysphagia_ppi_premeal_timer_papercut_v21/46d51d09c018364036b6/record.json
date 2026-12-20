@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gerd_alarm_dysphagia_ppi_premeal_timer_papercut_v21",
+  "title": "吞咽梗阻黑便消瘦报警征象排查与质子泵抑制剂早餐前半小时服药计时器剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "吞咽梗阻黑便消瘦报警征象排查与质子泵抑制剂早餐前半小时服药计时器剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "GERD Alarm Flags & 30-Min Pre-Meal PPI",
+      "Step-Down Acid Suppression Without Rebound",
+      "反流伴吞咽困难黑便消瘦必先查胃镜抑酸药早饭前半小时吃",
+      "症状稳控后阶梯减量防胃酸反弹计时盘",
+      "gerd_alarm_dysphagia_ppi_premeal_timer_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 886,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gerd_alarm_dysphagia_ppi_premeal_timer_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "295875eb7c4750dfd53ee100357dce9e33d066cc04ecd4fbf7239307021a6104",
+      "bytes": 179288
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5ad7e31135cdd35833a479bc8b48a2ba1b6cf63be0b266c85fc5b4971582e5c4",
+      "bytes": 58694
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3467e86bfb2fdb26446e231f364724eaab9280cda86a8dff2f0f339728ef2601",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4482bcd467bf6f5574d1bb50da85e280cf80833677be788ea5db5e5bb308a8fc",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gerd_alarm_dysphagia_ppi_premeal_timer_papercut_v21@ec28cda00ace36a4973b",
+    "source_record_sha256": "0b5f2d9cd4c686f267625ee181cfcde1b13e976cac2eca88bc4fce3c4bc32b28",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0122801ec1d29b5c7891486ffbb9c567d354898dff1f58d34cdac30cb8c00a55",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "46d51d09c018364036b6"
+}

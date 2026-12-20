@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "perimenopause_ultrasound_verified_healthy_pelvis_papercut_v21",
+  "title": "经阴道超声排查内膜厚度并规范局部保湿护骨平稳过渡（1:1 锁轮廓健康稳态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "经阴道超声排查内膜厚度并规范局部保湿护骨平稳过渡（1:1 锁轮廓健康稳态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "pair_group_id": "perimenopause_unassessed_bleeding_vs_checked_endometrium_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Ultrasound-Verified Healthy Endometrium",
+      "Comfortable Mucosal & Bone Perimenopause",
+      "超声核实内膜安全与个体化黏膜骨骼守护",
+      "perimenopause_ultrasound_verified_healthy_pelvis_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2103,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "perimenopause_ultrasound_verified_healthy_pelvis_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8858bb9857776c5182399afd4841eea348f99ba39ca17f6b8f1f5c16a48f9be0",
+      "bytes": 286402
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "06ee662ca864985be9adcd065bcc4dfa8dd8fe3d57f0f872058e3ac9029eaa7e",
+      "bytes": 68906
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4976162852c09080e8e0c76eaaf69d9d032c44dd26e5e80908c0a271abcf6459",
+      "bytes": 704
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7c36529bcb3c2ca22df312d2c4f20232625dcfa856d3818650a1df694383dc79",
+      "bytes": 542
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:perimenopause_ultrasound_verified_healthy_pelvis_papercut_v21@55661dba74df5190bc4f",
+    "source_record_sha256": "8213221db7204551f1567e51de97e1bf60b5288493ff7f1e7ae03e69c7cea508",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "00e5be5ec5981c878aa3a208ed15d533c46f409b05b92a987d952c5a2b363928",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9995fe18dafbdc35e662"
+}

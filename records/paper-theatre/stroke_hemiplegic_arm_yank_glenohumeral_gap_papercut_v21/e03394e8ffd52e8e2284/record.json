@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "stroke_hemiplegic_arm_yank_glenohumeral_gap_papercut_v21",
+  "title": "照护起身强拽患侧手臂致弛缓肩关节半脱位韧带撕裂剧痛（1:1 锁轮廓牵拉损伤态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "照护起身强拽患侧手臂致弛缓肩关节半脱位韧带撕裂剧痛（1:1 锁轮廓牵拉损伤态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ortho_rheum"
+    ],
+    "pair_group_id": "stroke_shoulder_pull_subluxation_vs_supported_gait_belt_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Pulled Hemiplegic Arm Shoulder Subluxation",
+      "Unsafe Bed-to-Chair Arm-Yank Injury",
+      "硬拽偏瘫侧胳膊起身致肩关节半脱位损伤",
+      "stroke_hemiplegic_arm_yank_glenohumeral_gap_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "stroke_hemiplegic_arm_yank_glenohumeral_gap_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "33499ef3d30645568695feb1b17b435d49106506f4b09938d81f0f53ee5393ba",
+      "bytes": 289042
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1e98799aa91342ce5c849ac1da065ceaaa4abc6e7af6815c7b94639a5229df8c",
+      "bytes": 68015
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "15aeac1717c657ea8aa78f9acc3bc704325f3a93a85abf9eefe7f78c0315b644",
+      "bytes": 699
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "735902dc7f61b8b0042ef6b406437389c40e9feef9d769e4fc583bd25b9ea542",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:stroke_hemiplegic_arm_yank_glenohumeral_gap_papercut_v21@cf94bda4cb548d4df03d",
+    "source_record_sha256": "8d6492b35e50d5ce377d5ce2d277b5af29944fd801e0d801432d4122be6714e4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "be0ccb803abc2af6d5c5e3550ffb77943d4a8abb69f142bcedb386937e9f7ec7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e03394e8ffd52e8e2284"
+}

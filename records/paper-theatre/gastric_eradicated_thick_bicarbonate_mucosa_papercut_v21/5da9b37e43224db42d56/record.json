@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gastric_eradicated_thick_bicarbonate_mucosa_papercut_v21",
+  "title": "规范十四天足量根除并复查转阴后胃黏膜屏障致密完整（1:1 锁轮廓愈合态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "规范十四天足量根除并复查转阴后胃黏膜屏障致密完整（1:1 锁轮廓愈合态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "h_pylori_gastric_erosion_vs_intact_mucus_shield_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Eradicated H. Pylori & Intact Mucus Barrier",
+      "Verified Negative Breath Test Mucosal Heal",
+      "规范根除转阴后胃黏膜致密保护层完整",
+      "gastric_eradicated_thick_bicarbonate_mucosa_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gastric_eradicated_thick_bicarbonate_mucosa_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "38aff2e41d4eb20b8f135a3d6b584803b5bbb67c20bbb60fda2265d892ffb203",
+      "bytes": 277714
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f8b3634f6782183e4bff0b44e9a703c58776c260525ea0210d31dfbd7062cf02",
+      "bytes": 63455
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0abc089fbaa73cca4bca3d1d18dd2e885175ff8ad37e7188fc5dadf82f3110dc",
+      "bytes": 699
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "1c57cdef90c355969dc1e1be49a28495c7008a525a7d9435534f41c9e153e103",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gastric_eradicated_thick_bicarbonate_mucosa_papercut_v21@37e7e8c81836ea8861e7",
+    "source_record_sha256": "fb77f267d3f95b9c79d257b0ec45214c25809d3a6d23fb9d45f8aa8f8d7810b5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "866bf9acccf824b79ab7b2b20eabfee448b616e4a3c7151745e1d94b9856d3c1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5da9b37e43224db42d56"
+}

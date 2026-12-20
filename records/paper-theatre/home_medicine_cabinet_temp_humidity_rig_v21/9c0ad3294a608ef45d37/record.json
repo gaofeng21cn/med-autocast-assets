@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "home_medicine_cabinet_temp_humidity_rig_v21",
+  "title": "家庭药箱避光防潮常温分级储药盒与重复成分核对翻盖可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "家庭药箱避光防潮常温分级储药盒与重复成分核对翻盖可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "Home Medication Storage & Audit Box",
+      "Duplicate Active-Ingredient Pill Check",
+      "药品常温避光存放防冰箱受潮储药盒偶",
+      "止痛感冒药看通用名防重复过量核对偶",
+      "home_medicine_cabinet_temp_humidity_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    35,
+    26,
+    839,
+    279
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      308
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      35,
+      26,
+      839,
+      279
+    ],
+    "transparent_ratio": 0.5872,
+    "opaque_ratio": 0.3577,
+    "translucent_ratio": 0.0381,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 57,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "home_medicine_cabinet_temp_humidity_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      35,
+      26,
+      839,
+      279
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "eaea5dd6201aec3c8022302d34118e18272eb038d7084c0493bf413ed41e0c00",
+      "bytes": 65762
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "370882e9434c8db13be7d9a941f29c9730f19f4b3b2ae9e6a08bae550fd02c9b",
+      "bytes": 1497
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d8cb675cecc8599ca0f3b68bea8921d7acc400d316e0f397453b640463cb43fb",
+      "bytes": 48697
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "4cb66009dba2f73081547e71956ad893099b9ad0b2a0cb239fcb03b91127efe5",
+      "bytes": 43875
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "188bbd5c7b43a5ab92a19e2e9b309e7fe48e438b635b894ea88887aedba67a58",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "bd20a4950a341fa5c31b8d7428ae9da9b19f7504274b99e9bd01fe833ee005d4",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:home_medicine_cabinet_temp_humidity_rig_v21@0ab69b40ce71909c8734",
+    "source_record_sha256": "7bc6680460852dbbf57230e258bf8359ea8ef2dd30d6aa6bfed1975bc032c837",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "375346fd9498ba5b4d72aa83890b5ae3e0e2e2a1d7ae615575f01251bf962e5f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 308,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9c0ad3294a608ef45d37"
+}

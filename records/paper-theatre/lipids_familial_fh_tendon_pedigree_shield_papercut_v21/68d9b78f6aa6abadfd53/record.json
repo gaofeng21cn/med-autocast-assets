@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lipids_familial_fh_tendon_pedigree_shield_papercut_v21",
+  "title": "瘦人吃素仍极高胆固醇警惕家族性高胆固醇血症亲属级联早筛盾剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "瘦人吃素仍极高胆固醇警惕家族性高胆固醇血症亲属级联早筛盾剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "Familial Hypercholesterolemia Pedigree",
+      "Genetic LDL Elevation Cascade Screening",
+      "不胖吃素血脂仍高排查家族性遗传线索亲属同查",
+      "早发冠心病家族史胆固醇早筛徽",
+      "lipids_familial_fh_tendon_pedigree_shield_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "lipids_familial_fh_tendon_pedigree_shield_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "185f0efe5141d46e3d13148d738d2464a97ef1e79bac55bdcc59323f6778038a",
+      "bytes": 144418
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0fe1ecf3fec1a8ce7f473b9576b0b88093343a634691c56086692b5b62630267",
+      "bytes": 57386
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "89e9225996dd0d2d74fd7f9711fdeca903e159ac69bd077e051ef4911a56abd3",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4aac4c68a9776623c2b028d8ae19e827fb621f82e13f10ac7b31929ea77834ad",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lipids_familial_fh_tendon_pedigree_shield_papercut_v21@f117e21d0521d8ea4588",
+    "source_record_sha256": "b31ead2244a79be0add486d85ff32a52ad7d8bf3e277be7e2ff9b3a47463cb3f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a4a95db013f63e0053cb263be9a74900ba35987052e9b783155a3cc7b74ea1ad",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "68d9b78f6aa6abadfd53"
+}

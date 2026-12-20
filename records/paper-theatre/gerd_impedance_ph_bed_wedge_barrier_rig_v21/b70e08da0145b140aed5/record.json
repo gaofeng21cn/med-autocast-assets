@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gerd_impedance_ph_bed_wedge_barrier_rig_v21",
+  "title": "食管二十四小时阻抗酸监测与睡前抬高床头抗夜间反流阀可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "食管二十四小时阻抗酸监测与睡前抬高床头抗夜间反流阀可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "Esophageal pH-Impedance LES Valve",
+      "Nocturnal Reflux Wedge Barrier Rig",
+      "胃食管反流睡前三小时空腹与抗反流阀偶",
+      "餐前半小时抑酸激活质子泵偶",
+      "gerd_impedance_ph_bed_wedge_barrier_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    78,
+    24,
+    765,
+    476
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      780,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      78,
+      24,
+      765,
+      476
+    ],
+    "transparent_ratio": 0.7398,
+    "opaque_ratio": 0.2292,
+    "translucent_ratio": 0.0214,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 54,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gerd_impedance_ph_bed_wedge_barrier_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      78,
+      24,
+      765,
+      476
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c2f6e36e3802c0fc8e3e02647f8310e5ee48237901ff457efc85dc7d80371eaa",
+      "bytes": 64884
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "14f27b3f997a5a1c6b60c3711cf00d6e97ea7c0bbb134d3f1c954ce5fd2ca8e3",
+      "bytes": 1868
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c90301ea24af8680e3ab19d043f9df377d89123ddeb47f999369cf77dad5704d",
+      "bytes": 44998
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "b64fcc7f49599dc60f35da434e31b36d364f128756f1dfca848ed96d1f991e6b",
+      "bytes": 41278
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d3159967c070b2a990aa84150df8272ee4bb687eaa6159c6ecea28f7ca32a10f",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "15d879d00300be248061d9c30ab6dd6d19c2969bd0ca6d539b24b1e7db651a86",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gerd_impedance_ph_bed_wedge_barrier_rig_v21@6522b5bba8831795a2a0",
+    "source_record_sha256": "e57c8270c05f11ae8f62e12b4e06e35a0c3b7655780448c7bccc40727b91b01f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e8203c92419d731b7a6d27b21e3cddd354ba115e4f3ba5cafcacaf4ff6346e38",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 780,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b70e08da0145b140aed5"
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ra_synovial_pannus_morning_stiffness_bone_erosion_papercut_v21",
+  "title": "类风湿血管翳增生侵蚀软骨边缘致晨僵超过一小时变形（1:1 锁轮廓侵蚀活动态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "类风湿血管翳增生侵蚀软骨边缘致晨僵超过一小时变形（1:1 锁轮廓侵蚀活动态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "pair_group_id": "ra_lupus_synovial_pannus_erosion_vs_remission_joint_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Synovial Pannus & Marginal Bone Erosion",
+      "Prolonged Morning Stiffness Active Flare",
+      "滑膜血管翳爬行侵蚀关节软骨与骨质",
+      "ra_synovial_pannus_morning_stiffness_bone_erosion_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ra_synovial_pannus_morning_stiffness_bone_erosion_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "33499ef3d30645568695feb1b17b435d49106506f4b09938d81f0f53ee5393ba",
+      "bytes": 289042
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1f12c56fe5d91eb63f6d704066fa4493412fe21bf5d024939db991a8303ad27f",
+      "bytes": 67566
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "86d7ae157117c39fb8e8ea83094cfe1a0ae64ae738247c44306a1932eb953980",
+      "bytes": 705
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2fd99bcac12ea320dd783080c0338455dd7c9df15419dc0dfa96fd0e30bb21ae",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ra_synovial_pannus_morning_stiffness_bone_erosion_papercut_v21@14ea8050a7433ac5aa26",
+    "source_record_sha256": "73de19fd17485d9f5b88c4b3d5098ff6e6973a47852fb1e35a7ee43fe48b521f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "be0ccb803abc2af6d5c5e3550ffb77943d4a8abb69f142bcedb386937e9f7ec7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cc9173068495f1bd5fce"
+}

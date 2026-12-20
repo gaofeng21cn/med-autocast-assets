@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "thyroid_euthyroid_balanced_follicle_steady_rate_papercut_v21",
+  "title": "规范足疗程调理促甲状腺受体抗体转阴恢复平稳心率代谢（1:1 锁轮廓甲功正常态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "规范足疗程调理促甲状腺受体抗体转阴恢复平稳心率代谢（1:1 锁轮廓甲功正常态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "graves_hypermetabolic_storm_vs_euthyroid_calm_gland_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Euthyroid Calm Gland & Normal Heart Rate",
+      "TRAb Normalization & Stable Metabolism",
+      "甲功与抗体平稳达标腺体血流恢复柔和",
+      "thyroid_euthyroid_balanced_follicle_steady_rate_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2097,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "thyroid_euthyroid_balanced_follicle_steady_rate_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "aa7353f7285897169fdaed5ae5d10d4a7aabfc042526c82070be70e3b26b5267",
+      "bytes": 280426
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4e4bd60662a63f89259aa72291de619a0480d37449cad690f533023d8482720f",
+      "bytes": 64713
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3bf28160c58b89836d120d659c8510e856915b191bef83c7590f65a5083bdeb1",
+      "bytes": 703
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "15e8fdd4cf7e3c2d7ad4cd6d146b143ab5f14b7ed9dfffe012c29e693d3045fa",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:thyroid_euthyroid_balanced_follicle_steady_rate_papercut_v21@e9de1b73940ee04c2e71",
+    "source_record_sha256": "16dff02ef93a3343bed89f55cf02fd13832ffcd6f35445a4e6947e9d564f8e5f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f861164464f32e626da386685d90cf9a3b6eca53652321bfaed3bdc136c927ce",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b0a9b505c944cb673e84"
+}

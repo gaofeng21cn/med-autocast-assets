@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ckd_albuminuria_egfr_twodimension_rig_v21",
+  "title": "慢性肾病尿白蛋白肌酐比与肾小球滤过率三月复查双维筛网可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "慢性肾病尿白蛋白肌酐比与肾小球滤过率三月复查双维筛网可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "aliases": [
+      "eGFR & Urine ACR Dual-Filter Nephron",
+      "Three-Month Chronicity Renal Check Rig",
+      "单次化验异常与满三个月慢性肾病确认偶",
+      "足细胞筛网保蛋白降球内高压护肾偶",
+      "ckd_albuminuria_egfr_twodimension_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    28,
+    811,
+    455
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      862,
+      488
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      28,
+      811,
+      455
+    ],
+    "transparent_ratio": 0.6326,
+    "opaque_ratio": 0.3204,
+    "translucent_ratio": 0.0334,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 475,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ckd_albuminuria_egfr_twodimension_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      41,
+      28,
+      811,
+      455
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a7ba74121920efbf334c48d364aa5c07a6a919daa59d0af70ad751cd8bee9c41",
+      "bytes": 101456
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "0d2553d3bc2117fd080e54ddc1c4017c3bc2249f3bcd88a7e72a29cf64cc00e9",
+      "bytes": 1428
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e82abb48f6af9848342a018a8905b4c75a665558ce881ccb869205f6ee45fd38",
+      "bytes": 56748
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "cf151e492b192d29555b7735428b41ed29568b2d226e3cea92e1c2dc9148db77",
+      "bytes": 50868
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "edc56af19a172369f0ee2ab96c5d0af4c247fdc6000bbd7c4b4be4910c7322b0",
+      "bytes": 574
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "27a1d6748e075220931aef38f35b413621d37a6cf9c5d9c75edcca28cdbf84e6",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ckd_albuminuria_egfr_twodimension_rig_v21@011aad7d308fdb7dae55",
+    "source_record_sha256": "6b6c861252ecd01554449e0ca8cbe16b38b4e8b3fe40e626b17e6370084904ea",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7a055dd3131f386b820cc88c8975ce24c9a9ee3fdf65f021889b3b155e005dab",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 862,
+        "height": 488,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "36ad74c72fd5efe232d0"
+}

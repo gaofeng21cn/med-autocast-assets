@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "colon_adenoma_vs_hyperplastic_surveillance_papercut_v21",
+  "title": "肠镜病理报告管状绒毛状腺瘤与炎性增生性息肉不同复查年限对照盘剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "肠镜病理报告管状绒毛状腺瘤与炎性增生性息肉不同复查年限对照盘剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "Adenomatous vs Hyperplastic Polyp Interval",
+      "Pathology-Guided Colonoscopy Recall Schedule",
+      "肠镜切完息肉必须拿病理报告按腺瘤大小数目定复查间隔",
+      "憩室黏膜下隆起超声内镜精细鉴别盘",
+      "colon_adenoma_vs_hyperplastic_surveillance_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 886,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "colon_adenoma_vs_hyperplastic_surveillance_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c92e51fc68aa8327ca550d4a7b85aad88aa3cd92e2ba55b32dc61738a4c56ae6",
+      "bytes": 178906
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "80c517f803e08d1cc8c150de07503d44fe52805a78fbe21239ab336166501f17",
+      "bytes": 57954
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "42459d7a2414ae908587609e93968b9287d4e28d45978e10bf332df2a0973dea",
+      "bytes": 586
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6a8253ec09d430bd7495d881a2873903d1bc91281f3aa4e61f617ba9cfa5a447",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:colon_adenoma_vs_hyperplastic_surveillance_papercut_v21@a15f1b80e94165a22d29",
+    "source_record_sha256": "17f4072c695cfb1fd7fe2a5e89abd1850f46dd76b7d50ac8069b0edf8f242a14",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cacdf17fb7a38c4252560e31bd7b2c680e5aac696a3ec074e2a869c4cc588c9b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "995adf2d4cf7d64706ac"
+}

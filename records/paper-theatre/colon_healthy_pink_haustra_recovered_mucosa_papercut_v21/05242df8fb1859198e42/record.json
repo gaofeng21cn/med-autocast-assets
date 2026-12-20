@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "colon_healthy_pink_haustra_recovered_mucosa_papercut_v21",
+  "title": "停用刺激性泻剂科学渗透通便后红润健康结肠黏膜（1:1 锁轮廓恢复态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "停用刺激性泻剂科学渗透通便后红润健康结肠黏膜（1:1 锁轮廓恢复态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "colon_melanosis_anthraquinone_vs_pink_mucosa_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Healthy Pink Colonic Haustral Mucosa",
+      "Restored Natural Gut Motility Lining",
+      "停用蒽醌茶后恢复红润光滑结肠黏膜",
+      "colon_healthy_pink_haustra_recovered_mucosa_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "colon_healthy_pink_haustra_recovered_mucosa_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "38aff2e41d4eb20b8f135a3d6b584803b5bbb67c20bbb60fda2265d892ffb203",
+      "bytes": 277714
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "532c450c8e08d280ca49c8f819a46782c6cf7e4b2590faa59cd713d68f43f7f3",
+      "bytes": 63016
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "24b2ed158737482151c523a73c5d8b0eaa75addef4706dd7687a3619b7e1a624",
+      "bytes": 699
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "42ff00dba10e19294d4d6751a01d30b1c559bcb70e0ac9134197a7e86135d760",
+      "bytes": 533
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:colon_healthy_pink_haustra_recovered_mucosa_papercut_v21@366612c91e752673e31c",
+    "source_record_sha256": "2be15b43b243dbcb046601a94e6090ab66356f1974ee6d4ee6731a164498eacc",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "866bf9acccf824b79ab7b2b20eabfee448b616e4a3c7151745e1d94b9856d3c1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "05242df8fb1859198e42"
+}

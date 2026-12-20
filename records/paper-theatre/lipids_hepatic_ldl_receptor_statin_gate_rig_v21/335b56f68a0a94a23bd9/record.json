@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lipids_hepatic_ldl_receptor_statin_gate_rig_v21",
+  "title": "肝细胞低密度脂蛋白受体回收清除胆固醇与他汀稳斑闸门可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "肝细胞低密度脂蛋白受体回收清除胆固醇与他汀稳斑闸门可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "Hepatic LDL Receptor Clearance Gate",
+      "Statin Plaque Stabilization Rig",
+      "肝脏LDL受体抓取坏胆固醇稳斑闸门偶",
+      "家族性高胆固醇血症受体循环偶",
+      "lipids_hepatic_ldl_receptor_statin_gate_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    31,
+    26,
+    994,
+    246
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1018,
+      288
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "transparent_ratio": 0.6029,
+    "opaque_ratio": 0.33,
+    "translucent_ratio": 0.0453,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 345,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "lipids_hepatic_ldl_receptor_statin_gate_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "54af621a6bc1edf51d66402c69d1a32f2683aa7e87600db7b4970dda2bf52fe1",
+      "bytes": 84108
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "1407f8d84a77e2c6affba18d8c7583f6ccfef417a137d0bdc5d71e47630beb48",
+      "bytes": 2228
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1b73d1a99d88f12febd5278ae8f8b528fe97f820f8cd309f261d51ad810bbc83",
+      "bytes": 47920
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "f802ba8c595ea8c8ff5137380da0d5dcf6e285f0af2ea99add078345dfe91b65",
+      "bytes": 49109
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "31a5ac0ad9434da73f27eb95a56a1e7bf311666db94005e8d1101cfbfe7541ac",
+      "bytes": 579
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7e1c9f890cd2070779d457620d6fd9ded57743461ae3b1d51b9b43ae77979028",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lipids_hepatic_ldl_receptor_statin_gate_rig_v21@7fc3100ce8d012b8b991",
+    "source_record_sha256": "4af2a74c8d37724c355e5a4175cd4df5d05617aa6bc8177e6f8c5bf581540826",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b59b40e78a4112265df2b7d339d22284278cb7cd4fe6680cd98e14160145a0e5",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1018,
+        "height": 288,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "335b56f68a0a94a23bd9"
+}

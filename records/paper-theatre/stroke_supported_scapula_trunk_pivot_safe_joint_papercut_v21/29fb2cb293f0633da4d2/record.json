@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "stroke_supported_scapula_trunk_pivot_safe_joint_papercut_v21",
+  "title": "托扶躯干腰带借健侧支点平稳转椅完好保护患侧盂肱关节（1:1 锁轮廓护肩安全态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "托扶躯干腰带借健侧支点平稳转椅完好保护患侧盂肱关节（1:1 锁轮廓护肩安全态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ortho_rheum"
+    ],
+    "pair_group_id": "stroke_shoulder_pull_subluxation_vs_supported_gait_belt_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Trunk-Supported Safe Shoulder Alignment",
+      "Protected Glenohumeral Capsule in Rehab",
+      "托扶躯干重心转移稳护偏瘫侧肩关节完好",
+      "stroke_supported_scapula_trunk_pivot_safe_joint_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2097,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "stroke_supported_scapula_trunk_pivot_safe_joint_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9cd8399731155d1fdb545789c24cf71e6ab604c6e13e74d3523ff74886a690d6",
+      "bytes": 271860
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0f0352f2c2ea773b1b6eeba1339969f4a60441b2bd6839c74d18ef2722e83563",
+      "bytes": 64176
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d9768f2619989810c056863ea1cb8015a364c46f8df122a6be230c3f6a3cacf9",
+      "bytes": 703
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d7b228c6559bcb9879347d7b3c6eddc6903965e976ec9163338a6d8112fc87bf",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:stroke_supported_scapula_trunk_pivot_safe_joint_papercut_v21@86ef81b37481975157ec",
+    "source_record_sha256": "76efa1103ec22502da36072344dd8ae0529909d28690fb2bd780c21eef3b08ea",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b1ed910e7f5421559cb6d6baf4f2145d06c78ade7f50d8f642e8d36accae6f95",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "29fb2cb293f0633da4d2"
+}

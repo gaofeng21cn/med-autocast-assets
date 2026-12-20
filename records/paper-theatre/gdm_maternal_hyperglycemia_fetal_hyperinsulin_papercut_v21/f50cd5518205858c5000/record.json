@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gdm_maternal_hyperglycemia_fetal_hyperinsulin_papercut_v21",
+  "title": "孕期高血糖透过胎盘刺激胎儿高胰岛素分泌致巨大儿风险（1:1 锁轮廓高糖负荷态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "孕期高血糖透过胎盘刺激胎儿高胰岛素分泌致巨大儿风险（1:1 锁轮廓高糖负荷态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "gdm_uncontrolled_macrosomia_vs_euglycemic_placenta_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Placental Glucose Excess & Macrosomia Risk",
+      "Uncontrolled GDM Maternal-Fetal Glycemia",
+      "孕期血糖超标经胎盘致胎儿高胰岛素巨大儿",
+      "gdm_maternal_hyperglycemia_fetal_hyperinsulin_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gdm_maternal_hyperglycemia_fetal_hyperinsulin_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1b22e4b8a3a46c92dc9edc4320a69412b3992f047e2b97df84306b3ea1408486",
+      "bytes": 274418
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "60ff9897237fcb614ca44345916473ab91fd166064bbfefe85f421e5277250e5",
+      "bytes": 66296
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0dc4ec32e26bd5ef1a410678bcf4f7ec01d8d95583378d96cafd0859185131c3",
+      "bytes": 701
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d4da68c0f96ff25d2c568c9b4acd82801776b39b08beeaef6b3480a181fc8ca8",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gdm_maternal_hyperglycemia_fetal_hyperinsulin_papercut_v21@f28cd6e4c6e68d89218a",
+    "source_record_sha256": "4f8ae74b9d1b6d2d123c76bd3adc4590d37d1a459ec9c2e16a6a3f3cea239469",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ab9e325c00c0d125e48665e3e8dfedfd8bb030df5c394fd5ee3cc25fb9c42f11",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f50cd5518205858c5000"
+}

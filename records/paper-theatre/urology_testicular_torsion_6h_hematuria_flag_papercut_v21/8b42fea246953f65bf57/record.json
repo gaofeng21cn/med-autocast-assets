@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "urology_testicular_torsion_6h_hematuria_flag_papercut_v21",
+  "title": "青少年突发阴囊剧痛睾丸扭转黄金六小时急诊与中老年无痛肉眼血尿必查膀胱镜剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "青少年突发阴囊剧痛睾丸扭转黄金六小时急诊与中老年无痛肉眼血尿必查膀胱镜剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "6-Hour Testicular Torsion & Painless Hematuria",
+      "PSA Gray-Zone Free/Total Ratio Triage",
+      "阴囊剧痛黄金六小时抢救睾丸哪怕一次无痛肉眼血尿也必须查到底",
+      "前列腺特异性抗原PSA灰区游离比解读",
+      "urology_testicular_torsion_6h_hematuria_flag_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    556,
+    534
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      570,
+      548
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      556,
+      534
+    ],
+    "transparent_ratio": 0.4562,
+    "opaque_ratio": 0.4918,
+    "translucent_ratio": 0.0364,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "urology_testicular_torsion_6h_hematuria_flag_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      556,
+      534
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "528f47223f0aacd14046c044f8c7366acc607cce3e575ce66b6d979d6c28709e",
+      "bytes": 104362
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ef7aede98f66f422e47bac8e80bab5e0bec547e2457cc7bae2ec3b24306b9771",
+      "bytes": 55354
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "50326d77e91ce385fa01d1d045189d4b1f566ff07c8b9d194454b98c53b77ef0",
+      "bytes": 586
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "bf3bf9732ac68e2706c69be047c7ec1bbde42c6e25fcf63df0b557c06a7627ce",
+      "bytes": 538
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:urology_testicular_torsion_6h_hematuria_flag_papercut_v21@45d6205c803bf2bcb165",
+    "source_record_sha256": "03e74b4ff50c838dba2d6316cbd66c1062711ac6f4e39881f22876b478559ed7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "bf1c8cd2147b5dfdf95237a6e6005f9e2f4691b6e8c7231d9b2427be3b537260",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 570,
+        "height": 548,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8b42fea246953f65bf57"
+}

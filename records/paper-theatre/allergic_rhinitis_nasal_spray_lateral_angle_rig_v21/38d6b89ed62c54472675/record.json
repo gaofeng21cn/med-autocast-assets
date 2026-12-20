@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "allergic_rhinitis_nasal_spray_lateral_angle_rig_v21",
+  "title": "鼻喷雾剂外侧偏角避开鼻中隔雾化均匀覆盖鼻甲可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "鼻喷雾剂外侧偏角避开鼻中隔雾化均匀覆盖鼻甲可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "Lateral Angle Nasal Spray Nozzle",
+      "Turbinate Mist Delivery Rig",
+      "鼻喷药左手喷右鼻避开鼻中隔角度偶",
+      "鼻腔黏膜规范喷雾动作核对偶",
+      "allergic_rhinitis_nasal_spray_lateral_angle_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    51,
+    22,
+    843,
+    331
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      864,
+      368
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      51,
+      22,
+      843,
+      331
+    ],
+    "transparent_ratio": 0.7252,
+    "opaque_ratio": 0.231,
+    "translucent_ratio": 0.0302,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "allergic_rhinitis_nasal_spray_lateral_angle_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      51,
+      22,
+      843,
+      331
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "eba87eba0cc940e4c74bda3fe697e8c5457faaddbb9e149aa7c8aa3c19daafb8",
+      "bytes": 53364
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "edcf2fd08fa1ba5e9b0cc30ccdc3f580b58f0c7de9cbc864740b4caa71cd411b",
+      "bytes": 1868
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8a2a6c69ea8286ea58152b02d7c0916c3d87be367f0376d6ffbe3025252f913d",
+      "bytes": 44019
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "01ef282e0518f00b1e43d70c013589a24e0bc033a1afb6046e9bd289e9d00464",
+      "bytes": 37773
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9ea847fd400d4779d5d0bcac44b41d310cf584ee4bbaa1aab60ab2db8cbae610",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e51ebc8b0a7a05a5bf6f9486a75ac5cbbf29cde34be7251014cfc806acef6169",
+      "bytes": 505
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:allergic_rhinitis_nasal_spray_lateral_angle_rig_v21@4e9bce16b6cfb2636850",
+    "source_record_sha256": "5bb17c11d217be30dc608984d6c16f3afbe4f5a9dd9b4776c6b6a92255932ee8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "30c18468c283f67a180e52b2d5032f49084199d376cf5881e215a39877b0dac8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 864,
+        "height": 368,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "38d6b89ed62c54472675"
+}

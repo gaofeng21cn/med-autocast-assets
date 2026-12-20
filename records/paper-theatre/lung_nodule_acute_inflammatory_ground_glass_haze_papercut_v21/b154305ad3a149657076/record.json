@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lung_nodule_acute_inflammatory_ground_glass_haze_papercut_v21",
+  "title": "肺部一过性微发炎磨玻璃淡影与实性密度增长预警对照（1:1 锁轮廓待鉴别态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "肺部一过性微发炎磨玻璃淡影与实性密度增长预警对照（1:1 锁轮廓待鉴别态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "oncology_screening"
+    ],
+    "pair_group_id": "lung_ggn_panic_overresection_vs_calm_ct_stability_v21_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "Subcentimeter Pure Ground-Glass Lung Haze",
+      "Solid Component Growth Threshold Watch",
+      "肺微小磨玻璃影与实性成分随访观察态",
+      "lung_nodule_acute_inflammatory_ground_glass_haze_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2097,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "lung_nodule_acute_inflammatory_ground_glass_haze_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fc611bce8015b63291ea9e2e77f4c14511b20ac61e030a6eb2a9c9357eaa0196",
+      "bytes": 296570
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f2c66dbfeaae6eda780c2126e25f36f03ad1e2b6c6de0baf6f77e3f38b586b69",
+      "bytes": 74319
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3492520b693b355fbd480f51f8e0f746cf5a6857d34b79859ee24d085a181329",
+      "bytes": 704
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b9d729eee9d8f0c7c702cc0755a3277cb5307cd4c518562e231cec34bd034f82",
+      "bytes": 542
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lung_nodule_acute_inflammatory_ground_glass_haze_papercut_v21@1a54727532a5a6af9641",
+    "source_record_sha256": "c2d1c053aa7527f5693f2097decf90e5a9c2828a1e5888f4d9faf2d7d2294bcc",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7af79d329492787d4af0e32a9058a2be8361a0bbccca88330292e757277e458b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b154305ad3a149657076"
+}

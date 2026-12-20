@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "heb_household_hbsab_screening_protection_papercut_v21",
+  "title": "乙肝家庭成员查两对半确认表面抗体滴度达标筑起全家免疫保护盾剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "乙肝家庭成员查两对半确认表面抗体滴度达标筑起全家免疫保护盾剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "hematology"
+    ],
+    "aliases": [
+      "Household HBsAg/Anti-HBs Screening Shield",
+      "Family Antibody Titer >=10 mIU/mL Guard",
+      "家人有序安排乙肝两对半检测与表面抗体补强防护",
+      "阻断母婴家庭内传播全员抗体护盾",
+      "heb_household_hbsab_screening_protection_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "heb_household_hbsab_screening_protection_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "92c4b259a90a820ebf75ef65bdc92228338b29fb84705118e1ee7851ab4a5cd4",
+      "bytes": 143846
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9994655495a98c9c743dddce35521fb42523818be0a630bfc38b723abd4aee64",
+      "bytes": 57772
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0526f3017ebac0b623cbde0a7abf6b0452373dacd1848bdfb25561a817ced871",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e16800f0548138bb54a74df962f21eec98f74638383398082d67dddc61b40893",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:heb_household_hbsab_screening_protection_papercut_v21@581dc9c4fe84c615849a",
+    "source_record_sha256": "242051555ccee00e28b6f253a37f1f94958d03e3ce268a765bc30bb64366d63a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ccf3beb3de62881655bbe8118c4291cd50e21152abd960f0ed5bb4709a4df077",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "69fb0bc215e1850a158b"
+}

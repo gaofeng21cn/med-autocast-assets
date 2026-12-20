@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gerd_bedtime_fast_elevated_wedge_sealed_les_papercut_v21",
+  "title": "睡前三小时禁食配合斜坡垫左侧卧稳固食管屏障（1:1 锁轮廓平静态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "睡前三小时禁食配合斜坡垫左侧卧稳固食管屏障（1:1 锁轮廓平静态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "gerd_supine_night_reflux_vs_elevated_wedge_calm_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Bed-Wedge Incline & Intact LES Barrier",
+      "3-Hour Pre-Bedtime Empty Stomach Calm",
+      "睡前空腹抬高床头左侧卧稳固贲门",
+      "gerd_bedtime_fast_elevated_wedge_sealed_les_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gerd_bedtime_fast_elevated_wedge_sealed_les_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "38aff2e41d4eb20b8f135a3d6b584803b5bbb67c20bbb60fda2265d892ffb203",
+      "bytes": 277714
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "934dec7b7058a6145d1220245638f781c4c5485ad794cd235fef226ab60c092e",
+      "bytes": 62579
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ac02a9c373e564e3875ab6ba3960bc17bfd54440d8dbb5d4a0eb6a034776ebe9",
+      "bytes": 699
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "56d31cc9834a70b2a3ebca063e46ff227d6d96be70537cc6096570f624171063",
+      "bytes": 530
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gerd_bedtime_fast_elevated_wedge_sealed_les_papercut_v21@cd2b57884a6642e2cb84",
+    "source_record_sha256": "8b7a30c45c42408ee1c9c12a1f7b4a0e601be1f6f276b550937a5ba6136d2e0d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "866bf9acccf824b79ab7b2b20eabfee448b616e4a3c7151745e1d94b9856d3c1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4ba5fa35ee5591b40f2c"
+}

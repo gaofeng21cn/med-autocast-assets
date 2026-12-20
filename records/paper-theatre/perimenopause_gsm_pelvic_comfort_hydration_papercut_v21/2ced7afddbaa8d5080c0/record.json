@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "perimenopause_gsm_pelvic_comfort_hydration_papercut_v21",
+  "title": "更年期泌尿生殖道综合征干涩灼痛反复尿频大大方方妇科就诊局部保湿剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "更年期泌尿生殖道综合征干涩灼痛反复尿频大大方方妇科就诊局部保湿剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "renal_urology"
+    ],
+    "aliases": [
+      "Genitourinary Syndrome of Menopause Care",
+      "Mucosal Hydration & Pelvic Floor Comfort",
+      "干涩疼痛反复尿路不适属激素下降常见表现大胆科学求助",
+      "非激素保湿润滑与局部低剂量护黏膜盾",
+      "perimenopause_gsm_pelvic_comfort_hydration_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    383
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      397
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "transparent_ratio": 0.5814,
+    "opaque_ratio": 0.3555,
+    "translucent_ratio": 0.0454,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 162,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "perimenopause_gsm_pelvic_comfort_hydration_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e0533fdf8c38db4a0101f575641e2383136afe881375cd09b69ebb2afb77c743",
+      "bytes": 73086
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d7ee67a5debd485751a27c49d573490a05fd9d12cd7d5c79f2f6068915985a46",
+      "bytes": 44220
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7427a60de438abe674a5be15da6ef6a24fa058266a5e78f75e33a567c38ff323",
+      "bytes": 586
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4ae79ad90a51ca7282973754aac7baa7150296079389c0ede7f2652f762e18f6",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:perimenopause_gsm_pelvic_comfort_hydration_papercut_v21@202e16620dfcf84f3cef",
+    "source_record_sha256": "bb07041c348f9e6f40826b725dec2830f8ce36b9c36ddbd85a2def93582b9d63",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "084a38eeefd094f1a75c16595cb14ab146eea5b6411f63095c04b2f25dec05b2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 397,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2ced7afddbaa8d5080c0"
+}

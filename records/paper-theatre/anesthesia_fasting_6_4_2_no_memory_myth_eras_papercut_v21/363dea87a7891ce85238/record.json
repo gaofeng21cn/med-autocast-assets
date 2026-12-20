@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "anesthesia_fasting_6_4_2_no_memory_myth_eras_papercut_v21",
+  "title": "术前六四二小时禁食禁水防反流误吸全麻可逆代谢不伤记忆智力与术后早期下床ERAS剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "术前六四二小时禁食禁水防反流误吸全麻可逆代谢不伤记忆智力与术后早期下床ERAS剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "6-4-2 Pre-Op Fasting Aspiration Guard",
+      "Reversible General Anesthesia & ERAS Mobility",
+      "术前禁食禁水防麻醉误吸肺炎现代短效全麻药快速代谢不会把人麻傻",
+      "加速康复外科多模式镇痛尽早下床防血栓",
+      "anesthesia_fasting_6_4_2_no_memory_myth_eras_papercut_v21"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "anesthesia_fasting_6_4_2_no_memory_myth_eras_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8bb67e20d0d8c41d3fd60863c7f337fa38542c2ddffd65b194cd45ff97ad65d1",
+      "bytes": 144020
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "80670808c291b85676671bc92d73ee41579220b563817f313dac67ae8dca782e",
+      "bytes": 59823
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "efced23f5377be1aff56bf3242f0f971823b08ca4bd0e5b0bbedf756009e1e60",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c62030863a484988c9874ca2c3b3c353706740f9c2de7b1648b54dea297dc7a6",
+      "bytes": 542
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:anesthesia_fasting_6_4_2_no_memory_myth_eras_papercut_v21@54d61f41fd6b7728f748",
+    "source_record_sha256": "59172db62675dc952e911d0d3e38ccd01c931ba20795f1bbb727ea5692168970",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "afe34be902e9365820c8d7de039a5856865cd7e85f64b707e4e28f143c8133c6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "363dea87a7891ce85238"
+}

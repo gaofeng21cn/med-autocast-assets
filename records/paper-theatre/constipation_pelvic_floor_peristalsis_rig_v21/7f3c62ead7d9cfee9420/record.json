@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "constipation_pelvic_floor_peristalsis_rig_v21",
+  "title": "结肠节律推进蠕动波与踩脚凳耻骨直肠肌放松排便角可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "结肠节律推进蠕动波与踩脚凳耻骨直肠肌放松排便角可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "Colonic Peristalsis & Footstool Angle",
+      "Long-Term Bowel Motility Rhythm Rig",
+      "便秘踩脚凳直肠肛管顺畅角与蠕动偶",
+      "长期膳食纤维饮水肠道动力节律偶",
+      "constipation_pelvic_floor_peristalsis_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    33,
+    28,
+    1019,
+    347
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1036,
+      388
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      33,
+      28,
+      1019,
+      347
+    ],
+    "transparent_ratio": 0.5889,
+    "opaque_ratio": 0.3678,
+    "translucent_ratio": 0.0302,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 217,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "constipation_pelvic_floor_peristalsis_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      33,
+      28,
+      1019,
+      347
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "243668b2aa7385585807eb144db21588590c79016dd80e5860c20cf24418c308",
+      "bytes": 97426
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "4f2e4a7766f62aa57d7e567502026b739d2fef500c20b76b0267c8767be8da47",
+      "bytes": 1500
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f72330422259c380486a4990acdab422adcc553ffd5947d8095e4619258e454f",
+      "bytes": 52678
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "36b8f328937ba46ee67672966783dc3e7495b90c2fd325d2b1e8572fd8a33201",
+      "bytes": 52805
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4f4588940f9f6112eb1816d16fbb90efe44caff7134faae3e909f42795acc704",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d8da13d28e8008d9f3e0de885b4d2b653498ac6238c1eb8acca0e5e838c14db6",
+      "bytes": 511
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:constipation_pelvic_floor_peristalsis_rig_v21@c5d0f508f4da1d626c51",
+    "source_record_sha256": "13abbf348ca12dc4b824de970ecd06173da9cdac7a78e55d9738c234264cb1a4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ace343cba0f6a2b9518adcec8d9d0bd18d523a4a6567f5c5bba705ffa954ff48",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1036,
+        "height": 388,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7f3c62ead7d9cfee9420"
+}

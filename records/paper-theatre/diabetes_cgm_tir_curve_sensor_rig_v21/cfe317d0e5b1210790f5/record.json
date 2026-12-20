@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "diabetes_cgm_tir_curve_sensor_rig_v21",
+  "title": "动态血糖监测传感器与全天血糖达标曲线对比表盘可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "动态血糖监测传感器与全天血糖达标曲线对比表盘可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine",
+      "metabolic"
+    ],
+    "aliases": [
+      "24-Hour CGM Glucose Trend Dial",
+      "Time in Range Sensor Gauge",
+      "动态血糖曲线与指尖血糖互补读数仪",
+      "CGM血糖波动趋势监测偶",
+      "diabetes_cgm_tir_curve_sensor_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    22,
+    1057,
+    465
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1086,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "transparent_ratio": 0.6683,
+    "opaque_ratio": 0.3018,
+    "translucent_ratio": 0.0207,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "diabetes_cgm_tir_curve_sensor_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c8a92855d40861bfacdae94a479bea63006b6d46f5f85cb8f200d44f51153078",
+      "bytes": 127972
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "3e63fc8a58425d26629314574953cdd355bd51507cda957686b3846e9551662d",
+      "bytes": 1442
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e4c67e2c677ba7501c8d481eba8406a6ab5a42b3b15dfaefcc7fd74c9efb9fa5",
+      "bytes": 64065
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "687034f3d3a1de3c902119121579d862d1a1a180292f2de105cf5168e359480a",
+      "bytes": 64524
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "88143aa3acfca69efc3be454aafb941ff22ad646a1b60d9f42a8436a974f551e",
+      "bytes": 570
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "76758733fd016931091d3fa5d46d1be257029853b1c48373fb5ab5ef1976d8f2",
+      "bytes": 508
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:diabetes_cgm_tir_curve_sensor_rig_v21@a6e3348b617cad363f4c",
+    "source_record_sha256": "6225c6998ad2710b2cb7825677d6f3ca5fd330509c4150ba740e4971e07a89d3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5eb4cdb6a4ff136ce33e4f6a5f150888ef77f6548352fa1411a2be0bc52cbf34",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1086,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cfe317d0e5b1210790f5"
+}

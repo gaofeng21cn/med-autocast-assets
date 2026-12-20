@@ -1,0 +1,152 @@
+{
+  "schema": "animation_element/v1",
+  "id": "puberty_monitored_open_growth_plate_steady_curve_papercut_v21",
+  "title": "生长曲线骨龄动态评估配合充足睡眠运动守护敞开生长板（1:1 锁轮廓潜能守护态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "生长曲线骨龄动态评估配合充足睡眠运动守护敞开生长板（1:1 锁轮廓潜能守护态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "child_growth_puberty_late_bone_age_vs_timely_epiphyseal_v21_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "Healthy Open Growth Plate & Steady Percentile",
+      "Tracked Growth Chart & Supportive Guidance",
+      "科学监测生长曲线与骨龄守护骨骺生长空间",
+      "puberty_monitored_open_growth_plate_steady_curve_papercut_v21"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2097,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "puberty_monitored_open_growth_plate_steady_curve_papercut_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fcbdd1430b3464b845d32d2135c2c99f23b996b403fdf65d5ee0080b4d7e3a94",
+      "bytes": 274700
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0a7f3f02cabcfa35cbf1139d8caea1c8bf68676f3f4bda552bc91bcee22ad3ff",
+      "bytes": 65818
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4f9de22fdd76246dfa45f4929fddb29a294964ed635fc955e755af212174381c",
+      "bytes": 704
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f72a2196c239928f2c9abad5eb59861e9cba7e0abe1e79b7339add943c592ebb",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:puberty_monitored_open_growth_plate_steady_curve_papercut_v21@b160fb149c69659d5c84",
+    "source_record_sha256": "a601d103224af69ca2006873b736c7f5fe04102ad6326bc0566d62bd9a88d9f2",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ece3636d17d931acdabe4badb9386f4965fae5c29b0223d4e5134605a79efaa2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "246643b08d553341b5d9"
+}

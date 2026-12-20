@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hepatitis_b_antiviral_cccdna_shield_rig_v21",
+  "title": "乙肝肝细胞抗病毒抑制复制保护门与家庭抗体免疫屏障可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "乙肝肝细胞抗病毒抑制复制保护门与家庭抗体免疫屏障可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "HBV Antiviral Suppression & Shield Rig",
+      "Household Hepatitis B Antibody Gate",
+      "乙肝日常共餐不传染与表面抗体保护门偶",
+      "规律抗病毒抑制病毒DNA护肝纤维化偶",
+      "hepatitis_b_antiviral_cccdna_shield_rig_v21"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    31,
+    26,
+    994,
+    246
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1018,
+      288
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "transparent_ratio": 0.6029,
+    "opaque_ratio": 0.33,
+    "translucent_ratio": 0.0453,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 346,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hepatitis_b_antiviral_cccdna_shield_rig_v21",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "46263cf97a84c83068bf83ed89d7e91ec1b232b90990268cb852f4e816ab80f1",
+      "bytes": 83204
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "677f9027a4f465df6ee795d2149beda6baf11ca49e11487e3fc027085702d2b6",
+      "bytes": 2220
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "af2c1ded6969d33bb932ab32b374a52f0fd22684eb1f02b8f4edee6a67209682",
+      "bytes": 46824
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "d78350319cb4f9659dfea9b014d3f9eddbd7bddba3f2ee82cd58ccc7c4f28983",
+      "bytes": 47893
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fc5765aaf2f830a787b63639ea7ba8bdac0d53b7d5ee8ec7200c03e111c0f26e",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "139bf5648ea74252d702881d22f01569abb666f9a98a87aa148dba3f5e8d1bb7",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hepatitis_b_antiviral_cccdna_shield_rig_v21@ebcc45864b4391a73e71",
+    "source_record_sha256": "7b5cb7cb6ec774e6d1ac1894e6c0e7a384887a307d96467f9b37cd0604b2b877",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a012e15befc85b97894384f820ff0fb1d36f9ad53d9311e41e7072aadbecc6ac",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1018,
+        "height": 288,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e38660525a1774456bba"
+}
