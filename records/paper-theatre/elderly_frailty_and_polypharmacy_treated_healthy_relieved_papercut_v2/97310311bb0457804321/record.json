@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "elderly_frailty_and_polypharmacy_treated_healthy_relieved_papercut_v2",
+  "title": "老年衰弱与多重用药安全科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "老年衰弱与多重用药安全科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition",
+      "ortho_rheum"
+    ],
+    "pair_group_id": "elderly_frailty_and_polypharmacy_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "老年衰弱与多重用药安全规范治疗健康恢复对照",
+      "定期带齐全部药盒保健品找老年科药师做药物重整减掉重复风险药",
+      "elderly_frailty_and_polypharmacy_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2138,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "elderly_frailty_and_polypharmacy_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "bbbe16b4ae416fc8ef470e3c7164caf5e095ff94fdde638c9dd9783d6af10832",
+      "bytes": 274122
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2848b09328f28127ba08fe9ea070a6525b5d3d941605973bcaae6cc61762d544",
+      "bytes": 66153
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a16b00ef4aa5ed663bbec11dfa3539957d1b63dba28910c365f4e141cbb1db20",
+      "bytes": 711
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c7c4443c4f1c52bd7f7092b3f8c2a1c900ca935a52a18c57726477ab83b33722",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:elderly_frailty_and_polypharmacy_treated_healthy_relieved_papercut_v2@20b9a6c8511066abf10d",
+    "source_record_sha256": "548eeccf6fce7a42bcaac7f8c12c04a1fc90fa061a3fcf21e2030fd15578f35e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7ce3853c11c7cccf25865d202d6dbae52995cce93f952a64ac28f8be3cbbe5a7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "97310311bb0457804321"
+}

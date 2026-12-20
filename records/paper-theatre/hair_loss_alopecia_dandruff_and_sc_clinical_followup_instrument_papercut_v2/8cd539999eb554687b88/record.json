@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hair_loss_alopecia_dandruff_and_sc_clinical_followup_instrument_papercut_v2",
+  "title": "脱发斑秃与头皮护理避坑专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "脱发斑秃与头皮护理避坑专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "脱发斑秃与头皮护理避坑门诊随访指标核验道具",
+      "生姜擦头皮不仅不生发反而抑制毛囊生长6-姜酚致接触性皮炎",
+      "hair_loss_alopecia_dandruff_and_sc_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "transparent_ratio": 0.276,
+    "opaque_ratio": 0.6945,
+    "translucent_ratio": 0.0215,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1709,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hair_loss_alopecia_dandruff_and_sc_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0e2e6c921700864d7bd155ea99aa6ae59eaf1ce1d4e2cb3544184bcc467f99d8",
+      "bytes": 157548
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "01175c8eb54361cdaa296180d6f650f8a18c893885c43c14fc2c6d9090b88653",
+      "bytes": 52880
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "25bcbcc844f485c6ac16910ad88f0033f9b9592c8cb00837af09f6af92c51155",
+      "bytes": 605
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "8d9e9a30a5b7a0cc82b05d4c57b0a96ab59a6711a629b423ba8e122fedc61597",
+      "bytes": 532
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hair_loss_alopecia_dandruff_and_sc_clinical_followup_instrument_papercut_v2@2e89bb4229e334e3b781",
+    "source_record_sha256": "c4b5818f1ca8d0f2d2ac971bb33d462fc9fee6cfa3bb5b4b2be673d60e4a8bf5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "58d5fd0f7f9652b079797d8ea94c80c3876bd76d4c9af68a2f43d0e43eb16c0c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8cd539999eb554687b88"
+}

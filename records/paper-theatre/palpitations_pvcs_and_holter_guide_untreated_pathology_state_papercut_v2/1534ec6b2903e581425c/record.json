@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "palpitations_pvcs_and_holter_guide_untreated_pathology_state_papercut_v2",
+  "title": "心悸早搏与心电图解读未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "心悸早搏与心电图解读未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "palpitations_pvcs_and_holter_guide_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "心悸早搏与心电图解读高危病理状态切面",
+      "健康人熬夜浓茶焦虑也会有几百次良性早搏硬吃强抗心律失常药反而有致心律失常风险",
+      "palpitations_pvcs_and_holter_guide_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2130,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "palpitations_pvcs_and_holter_guide_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "bc9930c3e672ea1fa3576f833bd08738ca530d7750fac53ede1d1ecfd4109dba",
+      "bytes": 258498
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "56cb06750b2b4859347e57bc2af5e4695822c374b558f13fca55e2bc770c3988",
+      "bytes": 67522
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "47e8ee849bc6b096ab2c42ddbb7560100460c16a1a4b6183c77efb1d86ff5219",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "66d11b030202d238fd5ec05494169ba66911f96af92d0dadb5da75c7098b768e",
+      "bytes": 533
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:palpitations_pvcs_and_holter_guide_untreated_pathology_state_papercut_v2@a05e5b0209882b93a3a1",
+    "source_record_sha256": "6f85ac89c178913054974272d477afa10d6bb86160e67a7e5df6e4d5c030c5bb",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a536e12915ad08ddd6a27fe804061ab8e339ee1bfc97d9f74190649f3492e414",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1534ec6b2903e581425c"
+}

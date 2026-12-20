@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cardia_lax_acid_splash_reflux_esophagitis_papercut_v2",
+  "title": "食管下括约肌松弛敞开致黄绿胃酸胆汁逆流灼伤远端食管黏膜糜烂立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "食管下括约肌松弛敞开致黄绿胃酸胆汁逆流灼伤远端食管黏膜糜烂立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "esophageal_reflux_erosive_cardia_vs_competent_les_barrier_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "胃食管反流病烧心反酸咽喉异物感贲门失守",
+      "反流性食管炎LA分级黏膜条状破损",
+      "cardia_lax_acid_splash_reflux_esophagitis_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2091,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cardia_lax_acid_splash_reflux_esophagitis_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "36ed6ce831ce03bd7b9442a5e5e6797fcf193bb3f069a0b6d043fb9bd0b8ae74",
+      "bytes": 273934
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7d7b3e78f187885548c1b3af32326add45ab667f9438da221ec0f7072bc8c2fa",
+      "bytes": 62607
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "741bebcc9f181289de0dd9bc45af5a45a7113ebd7b4f8ca4739ffcfc91a9a399",
+      "bytes": 695
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c17a5b026285bfc16b5e43ab0d372df923375db61fff4d633a4066d68d0ecda6",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cardia_lax_acid_splash_reflux_esophagitis_papercut_v2@5c2e8a40ddb4a261ddc0",
+    "source_record_sha256": "79f01ec1a801f7d1faa43183438038990cf0c5ddfc45198577c03e89ef71b827",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "43d3892a75ebb167e4118be69a8e04745385d21b3b1b1e071f380b7868b10ac9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "09a9be0e26abc37b59d0"
+}

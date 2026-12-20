@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "resistant_hypertension_abpm_and_se_treated_healthy_relieved_papercut_v2",
+  "title": "血压波动、动态血压与继发性高血压排查科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "血压波动、动态血压与继发性高血压排查科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "resistant_hypertension_abpm_and_se_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "血压波动、动态血压与继发性高血压排查规范治疗健康恢复对照",
+      "长效平稳降压药T/P比达标配合24小时ABPM识别夜间隐匿高压",
+      "resistant_hypertension_abpm_and_se_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2103,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "resistant_hypertension_abpm_and_se_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d0e780f9fbd23bd4f5bb436438750d564fd895f60b6e3ec1b570c8477a4c7c31",
+      "bytes": 275012
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ec7b4c92db0ad783ebebd04bdf7d03ff8642199630b2389c13d0d46d6d094e07",
+      "bytes": 64562
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7001f21c25b2214a0dc2835a723701452e325b964e860a9824010e1b88e89726",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ba7e7051c6e6be9e4c065455d91c4c37cd17b613e25f07afb8456ad40c295fe1",
+      "bytes": 566
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:resistant_hypertension_abpm_and_se_treated_healthy_relieved_papercut_v2@fac713164770561f4e60",
+    "source_record_sha256": "b96ee2a7185dd15f164843ffed64489c9b2b73ba86ff0473f0f775176d36b913",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d2c1047fd2227b91a403a2551c35fa13838376f88fe1d7b097b6655c4d6e9fdc",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "27295e98b36c90f79ca9"
+}

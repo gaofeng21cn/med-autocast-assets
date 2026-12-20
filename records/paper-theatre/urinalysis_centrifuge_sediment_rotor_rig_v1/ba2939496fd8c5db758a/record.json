@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "urinalysis_centrifuge_sediment_rotor_rig_v1",
+  "title": "清洁中段尿沉渣离心转盘与红细胞变形率管型相差镜检可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "清洁中段尿沉渣离心转盘与红细胞变形率管型相差镜检可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "aliases": [
+      "体检尿潜血阳性鉴别真性血尿肾小球源性与泌尿感染",
+      "中段尿留取防污染与Bosniak肾囊肿分级随访",
+      "尿常规镜检转盘可动剪纸",
+      "urinalysis_centrifuge_sediment_rotor_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 106,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "urinalysis_centrifuge_sediment_rotor_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a251180836efc933ca1347434560e6b8fb14d165ead038ef6d20aea183e41c8f",
+      "bytes": 104486
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "d5c705924b8339c6a0c5a8e49cde132b1b422567984d19a788788d0d0b728f37",
+      "bytes": 2165
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8e462ec9c1a76ca9a1b7a372d466255192bb68129874008fef6cdeca17a54a9a",
+      "bytes": 60426
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "518acd204540fcdeb180a98aa6175ed5e212cd0090760340d4cbbea75b0a5690",
+      "bytes": 56507
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "826182414fc493cd277ea5aeb9518d6b5355f01fb44ccf68ef4d53b3e2be351d",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e7a73e085d619e8e29b9ebd8f1f26c9e2f4bf2a218f6cef8c82077f61d270386",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:urinalysis_centrifuge_sediment_rotor_rig_v1@64ea3776bac263fcd68e",
+    "source_record_sha256": "1895d7ee7da42f0309cd149013931c4cedc1cd6206baac98a0c43a5925fb34de",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b0a666d1dd4c394f978f929a6f2838a7fb7fa688c67cab8ccc674b690a38a768",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ba2939496fd8c5db758a"
+}

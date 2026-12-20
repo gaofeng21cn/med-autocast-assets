@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "rabies_15min_soap_flush_tick_vertical_tweezer_papercut_v2",
+  "title": "抓咬伤肥皂水冲15分钟狂犬分级处置与尖头镊贴皮肤垂直拔蜱虫禁烟烫拍死立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "抓咬伤肥皂水冲15分钟狂犬分级处置与尖头镊贴皮肤垂直拔蜱虫禁烟烫拍死立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "dermatology"
+    ],
+    "aliases": [
+      "狂犬病一旦发病致死率近100%暴露后疫苗无任何禁忌症孕哺均应接种",
+      "深窄生锈污染钉扎伤打破伤风抗毒素或免疫球蛋白加疫苗",
+      "rabies_15min_soap_flush_tick_vertical_tweezer_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    589,
+    590
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      603,
+      604
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      589,
+      590
+    ],
+    "transparent_ratio": 0.2176,
+    "opaque_ratio": 0.7461,
+    "translucent_ratio": 0.032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "rabies_15min_soap_flush_tick_vertical_tweezer_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      589,
+      590
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "07ee928fb0b3f153f1f57388531c4801962014e93f786df0e85f21fb0ed46bb6",
+      "bytes": 142370
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "20bbbf18dc3250efd338cb5e039a727952acd80d801f43358632046afa2f54f0",
+      "bytes": 52060
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e9f036a7681da5b9cf442004a885aaff97d3bd82535b2026fc0c347386e90174",
+      "bytes": 584
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "aac2879afad1718c0868b542bde1ab289713ef23b333ac5254c47fcdb5c74a4a",
+      "bytes": 537
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:rabies_15min_soap_flush_tick_vertical_tweezer_papercut_v2@eedce210ef49d261cf15",
+    "source_record_sha256": "81c078ca17616e40689e674f89ec02763f8547cc33666dd6076db3176a48a0ae",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "360366d630cd5c7c9241912db39d489e334bca5ad39794851f2d974ee1871359",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 603,
+        "height": 604,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7942cd7075f5c4ae6ab6"
+}

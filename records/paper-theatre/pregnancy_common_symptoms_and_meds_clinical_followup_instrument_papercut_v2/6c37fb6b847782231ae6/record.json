@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pregnancy_common_symptoms_and_meds_clinical_followup_instrument_papercut_v2",
+  "title": "孕期不适与安全用药专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "孕期不适与安全用药专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "孕期不适与安全用药门诊随访指标核验道具",
+      "孕期高烧硬扛不退对胚胎神经管心脏危害远大于安全分级退烧药",
+      "pregnancy_common_symptoms_and_meds_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pregnancy_common_symptoms_and_meds_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b5ed95d2ef488402213f6f50ca1274766786354ed51ff860d4c6cb7ec4ecaba9",
+      "bytes": 146828
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2d04a3c2b0afdab458b01ce34f8cc9b12f6463c87702f2540c9c96d1d6de9463",
+      "bytes": 56555
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "cb5132799e7e8e6c4fa4b2b7093057311210dfeabb33d86517dc29bcd477aa7f",
+      "bytes": 602
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6241c4c2ac99cb5f0296a82c2379e55bc4ab31566a5cbd49bfe9d8f840f7867f",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pregnancy_common_symptoms_and_meds_clinical_followup_instrument_papercut_v2@d1aa85f7fd82130ad0b8",
+    "source_record_sha256": "ed03329ab16a8819786f84c85b9d27fb18f8fa4dbdc55f10431d7692b0039ee1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1d520345826d366c301b8819daf14b56955e82d1503c1d0e829107aa77bc8cf3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6c37fb6b847782231ae6"
+}

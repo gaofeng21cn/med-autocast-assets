@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "home_medicine_treated_healthy_relieved_papercut_v2",
+  "title": "家庭药箱与用药防雷科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "家庭药箱与用药防雷科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition"
+    ],
+    "pair_group_id": "home_medicine_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "家庭药箱与用药防雷规范治疗健康恢复对照",
+      "滴眼液开封4周丢弃缓控释片不可掰碎嚼服",
+      "home_medicine_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2100,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "home_medicine_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "64d72743a730f0beac15dc0eca47edea4a17f139c5602850d98b7ceea16761c9",
+      "bytes": 275124
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0beb74acc66f7c567238cad05abde8fc8e1aad4d71e5ed098bc29e4b33d9e66a",
+      "bytes": 62527
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0a00dfe70c93617377b2215917bcf5c1d8e6f61dd958e9cff887c40d0c25455b",
+      "bytes": 692
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7e10579a67f65625a006074208802c3a297de6884779a39b64b99a42b05c10d3",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:home_medicine_treated_healthy_relieved_papercut_v2@e30d51990f677c53bf35",
+    "source_record_sha256": "218a40379bce991e40405ad7942529d2adab4ff5fdafed9590ea30fa50af2489",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "197c30f77ef5448887d0f3c81f12285dbe47f805a246a2998b10c12153cdd3ca",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6728f852233a32c9e6e5"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "chronic_hepatitis_b_clinical_followup_instrument_papercut_v2",
+  "title": "慢性乙肝两对半与抗病毒防雷专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "慢性乙肝两对半与抗病毒防雷专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "慢性乙肝两对半与抗病毒防雷门诊随访指标核验道具",
+      "慢乙肝每半年甲胎蛋白肝脏彩超随访",
+      "chronic_hepatitis_b_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "chronic_hepatitis_b_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f5ebc5ff32197ade5799c33455a7ea76bac0fd58b662d1c891b4926fb884a3ad",
+      "bytes": 143144
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7381a46a569ca6c8dd317a51defb8e51fa0c09c6542012c418f9d35cefd9a44f",
+      "bytes": 57469
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "114749ef01a8fae79e02be1a39ce14f0f73a9a8b0748c385b42a84b884207220",
+      "bytes": 587
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "93030bfe8b3e77a49e347421593f23f31fc866ce3fe2e9b7ea25c3e5279c8b91",
+      "bytes": 538
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:chronic_hepatitis_b_clinical_followup_instrument_papercut_v2@a2945b94f1382333d9a2",
+    "source_record_sha256": "f84d7197d4a4de81c517ff98d530ced65ec05b77fa3fa2efb6b7135757790ff3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ed9c35b6f35e4c121d91a233281a71ff36c7f03ae30dd3657666575f54fe4343",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ada21699475c24068926"
+}

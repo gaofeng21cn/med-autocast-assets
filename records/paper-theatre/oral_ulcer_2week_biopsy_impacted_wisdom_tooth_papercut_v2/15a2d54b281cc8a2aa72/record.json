@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "oral_ulcer_2week_biopsy_impacted_wisdom_tooth_papercut_v2",
+  "title": "普通复发性阿弗他溃疡7至10天自愈对比固定位置超2周菜花硬边无痛溃疡活检红旗牙模立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "普通复发性阿弗他溃疡7至10天自愈对比固定位置超2周菜花硬边无痛溃疡活检红旗牙模立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "口腔溃疡绝大多数不是缺维生素更别拿维C片大蒜粉直接贴创面化学灼伤黏膜",
+      "备孕前拍全景片拔除反复发炎或前倾顶坏第二磨牙的阻生智齿",
+      "oral_ulcer_2week_biopsy_impacted_wisdom_tooth_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    550,
+    573
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      564,
+      587
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      550,
+      573
+    ],
+    "transparent_ratio": 0.224,
+    "opaque_ratio": 0.7433,
+    "translucent_ratio": 0.028,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 670,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "oral_ulcer_2week_biopsy_impacted_wisdom_tooth_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      550,
+      573
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a37dc2f8c57ef001a7cf426446d3614a5dd111043a18ba77cc737a33ab01c8da",
+      "bytes": 147160
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ff90a5eacc66d7e561dba37cbcb4b46cd7a996450e4d276939d7eacae083fb1a",
+      "bytes": 56260
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "670f23b61614727abd4fe8fdcaa62fa8c4423f1b54bd33c4ffb7b2bbdee4acf5",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9535ddad3189cd545b560f33b49a64ad77b33d8db990fd386fdcb468d5aabd48",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:oral_ulcer_2week_biopsy_impacted_wisdom_tooth_papercut_v2@ac2367b9eb7deca30c88",
+    "source_record_sha256": "8d5edaeb1ef2d3311a8b665bc0add6a3e5ee0bbd49d0de7aff82968b2b980938",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fda61e02ef0113ce8723ff83361dfa4afec947a3630c5d3cd07abba197cc8ddd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 564,
+        "height": 587,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "15a2d54b281cc8a2aa72"
+}

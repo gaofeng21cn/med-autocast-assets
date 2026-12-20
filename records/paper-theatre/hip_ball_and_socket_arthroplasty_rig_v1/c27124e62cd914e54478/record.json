@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hip_ball_and_socket_arthroplasty_rig_v1",
+  "title": "髋臼杯与人工股骨头球窝关节安全活动角防脱位铰链可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "髋臼杯与人工股骨头球窝关节安全活动角防脱位铰链可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "髋膝关节置换术后防过度屈髋内收脱位安全角",
+      "老年髋部骨折复位固定与早期下床防血栓康复",
+      "球窝人工关节精密配合可动剪纸",
+      "hip_ball_and_socket_arthroplasty_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    51,
+    32,
+    1271,
+    189
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1290,
+      218
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "transparent_ratio": 0.5915,
+    "opaque_ratio": 0.3466,
+    "translucent_ratio": 0.0429,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 146,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hip_ball_and_socket_arthroplasty_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d9441bde1b43b57a8e37983c6ee9f394fd62623a4bea7fa6aca7fcddf5be1454",
+      "bytes": 55754
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "8ffb42adcbf9e0b695d7cb64bfcd32e96e232bba62ca28ffc36800d6af307481",
+      "bytes": 1810
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "044f454241f3f86eda9d0d18c7136d5878c794cf64134900a1a2ae813ec61ac2",
+      "bytes": 45017
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "ac3c33b98bd0256c4df9bebfd0c158ff3c6b1e66e293bb52c616fc427bf06433",
+      "bytes": 43141
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "40bd0293aa7819103453a642018662e0d706c760d983cc0c6165f438c5ff9b21",
+      "bytes": 573
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5e224ecdd771b50bbeadd0a7165562602398234a8aac99fd07fe3aae3d7c3760",
+      "bytes": 511
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hip_ball_and_socket_arthroplasty_rig_v1@52c2a89bf605071c5af5",
+    "source_record_sha256": "9dd0ad7ca91ac05e48229a174a46447c736509f366c1be6cd3b668d2054e1ea3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cc926afa672aa66e0a6082cbb21bc8e3c8682b43d854b9a5deb878c0377d1ec9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1290,
+        "height": 218,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c27124e62cd914e54478"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "urinalysis_proteinuria_hematuria_a_clinical_followup_instrument_papercut_v2",
+  "title": "体检尿常规、泡沫尿潜血与肾囊肿解读专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "体检尿常规、泡沫尿潜血与肾囊肿解读专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "aliases": [
+      "体检尿常规、泡沫尿潜血与肾囊肿解读门诊随访指标核验道具",
+      "尿常规潜血几个加号但镜检红细胞0至2个多为检验试纸假阳性或肌红蛋白不必恐慌肾炎",
+      "urinalysis_proteinuria_hematuria_a_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "urinalysis_proteinuria_hematuria_a_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f630084909c9917522e24eb3d0bb641473ccae0df93cddbe7268f1ca587bd696",
+      "bytes": 170368
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d296291cef47cf2a96f34d0a81bc7db2301519236fc18a32d9c37cab71ee9d6c",
+      "bytes": 67455
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "156892a6b42188f11dac76747bb878041af25f0058d1c621a16e2be9c9d42b67",
+      "bytes": 603
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "74748fb9f48633f19b115e3aa61594f055a67fd6b9b58b682bca59c8e1fa71d8",
+      "bytes": 550
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:urinalysis_proteinuria_hematuria_a_clinical_followup_instrument_papercut_v2@f9a0af55b41454593c60",
+    "source_record_sha256": "b9f366c2b637b416b53625571182b6f082400beefb3aa8c57f7dc6126c7cb766",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ba720e8466aa63193a614ad68c7c3549c7531de588b76309d015f0c2baa21ec9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "be837daff7708c5ec8c4"
+}

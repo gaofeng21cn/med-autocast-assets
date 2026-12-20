@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "contrast_ct_renal_hydration_clearance_rig_v1",
+  "title": "增强CT造影评估通道与前后充分水化肾脏排泄表盘可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "增强CT造影评估通道与前后充分水化肾脏排泄表盘可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "renal_urology"
+    ],
+    "aliases": [
+      "体检肿瘤标志物单次轻度升高动态复查对比盲目恐慌PET-CT",
+      "增强CT核磁造影剂eGFR肾功能评估二甲双胍停药与水化排泄",
+      "精准体检影像分层筛查机关",
+      "contrast_ct_renal_hydration_clearance_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    22,
+    1057,
+    465
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1086,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "transparent_ratio": 0.6683,
+    "opaque_ratio": 0.3018,
+    "translucent_ratio": 0.0207,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "contrast_ct_renal_hydration_clearance_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c7adf8a8cdb0e5a4bf3fdfbe092bf45254049c445e0148ab4552a978fbeb4976",
+      "bytes": 125972
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "66fc3a2f0101716fc40e222bc8823df0a86b534aadebd0b5d04c3e0a33677145",
+      "bytes": 1456
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5cafefc6e4adef9d62cb5b5ef50906d9d11505dabb71c589fec06da28b442e88",
+      "bytes": 63798
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "6373c119470538c49aea9d796c909ee413f7e36d59ea994834fa1993a62bca8a",
+      "bytes": 64327
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f349cdb38c5cb803f6d226c311ea19361a43243687d175e45bbfc23a24454443",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "81d824bfd17a766a85c349a588ba4d146e92b3465cd1f5be0254c931b60d5fab",
+      "bytes": 507
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:contrast_ct_renal_hydration_clearance_rig_v1@5cdbf1ef9b46c95599c9",
+    "source_record_sha256": "50b1ea4a277b716950ec03d2b4caafac7cd6c61984d2637bfeedd87fa7779680",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fab5d98c3da47768c614dcd630c71661c8cd1588c2fbce90ee4a071a6d54bf22",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1086,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f6257b400e2ddc1bddac"
+}

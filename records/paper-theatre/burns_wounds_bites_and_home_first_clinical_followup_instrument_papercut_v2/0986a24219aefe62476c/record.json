@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "burns_wounds_bites_and_home_first_clinical_followup_instrument_papercut_v2",
+  "title": "烧烫伤割伤咬伤与家庭急救避坑专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "烧烫伤割伤咬伤与家庭急救避坑专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "烧烫伤割伤咬伤与家庭急救避坑门诊随访指标核验道具",
+      "小水疱完整保留天然无菌生物敷料大水疱医院无菌抽液保皮",
+      "burns_wounds_bites_and_home_first_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "burns_wounds_bites_and_home_first_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7374a1d1df2fe3113e8ca42ac0299e5e698f943ba31afcd5dc66c1d6526310e7",
+      "bytes": 144092
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c9aba8c04a330003f5cfbafbf9a7d03fffa043588ca5ce4eb08d724771b24b0e",
+      "bytes": 56483
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7b13aa6ef64cb656dcd49b0e58062162ec169e9af7bd3394ed2a023e8d4389ab",
+      "bytes": 601
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6d547617157ff2813d728027d24c0977ca13bbcc8647bbf5cc596755ef5e4cd1",
+      "bytes": 541
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:burns_wounds_bites_and_home_first_clinical_followup_instrument_papercut_v2@d91740359ae4dac246f3",
+    "source_record_sha256": "46081266095c81855686c162bc38d8abf1628abce0cc89185973f647d5a782c5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "87ca11410c3b6a610b7c26840d83dfbbddcc0ced71b6c65cfbf9e5c3e68a38ac",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0986a24219aefe62476c"
+}

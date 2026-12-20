@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hpv_prevention_untreated_pathology_state_papercut_v2",
+  "title": "HPV感染、疫苗与宫颈健康未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "HPV感染、疫苗与宫颈健康未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "oncology_screening"
+    ],
+    "pair_group_id": "hpv_prevention_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "HPV感染、疫苗与宫颈健康高危病理状态切面",
+      "感染某型HPV后打疫苗仍能保护其余未感染高危亚型",
+      "hpv_prevention_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2109,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hpv_prevention_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "21667dd8355ea86dd6bf2a2c888f2f811ed4d860c5fa54e1283cc2995bb5f235",
+      "bytes": 274010
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "df26d450f8c88f3d4d59e419bd2b0e318d05a640a58a7a6d8d394b7218eb99cb",
+      "bytes": 64100
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "59790402dfa6c422566c4ddf0c9e9f00297185967106ad37bce7fdd82b917ea3",
+      "bytes": 694
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a0f7da16c20bad24a6bababbc6f542281ee17ed29d31c153ed9ae2f8558fc95e",
+      "bytes": 536
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hpv_prevention_untreated_pathology_state_papercut_v2@d55abdc30c32e7813ea2",
+    "source_record_sha256": "a7f11b816f5b69692bf4945a53d2afe260c00e09c88e6a408bbcb27712e4cdef",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b35df7ec3a01aeb258d8542980265da7c098a29c8703501e50772e1524210f26",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d6f93a7327a4b942e0d0"
+}

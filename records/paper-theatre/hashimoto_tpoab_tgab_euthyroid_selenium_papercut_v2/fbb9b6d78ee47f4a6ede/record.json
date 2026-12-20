@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hashimoto_tpoab_tgab_euthyroid_selenium_papercut_v2",
+  "title": "桥本甲状腺炎TPOAb抗体高但TSH甲功正常无需吃药每年复查守护卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "桥本甲状腺炎TPOAb抗体高但TSH甲功正常无需吃药每年复查守护卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "抗体高低不代表病情重轻不用执着把抗体降成零",
+      "桥本告别极端无麸质苦行僧只需避开长期高碘海带紫菜",
+      "hashimoto_tpoab_tgab_euthyroid_selenium_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    530,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      544,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      530,
+      611
+    ],
+    "transparent_ratio": 0.3939,
+    "opaque_ratio": 0.5664,
+    "translucent_ratio": 0.0291,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 754,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hashimoto_tpoab_tgab_euthyroid_selenium_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      530,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "23b1d124d11908d1a296bcff3c1e2a0fbf0809a313efa08b58603ddf1866c30c",
+      "bytes": 129132
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ed714056544ebeeec49e97298041b0d645171020bce73c79032f80f4922bab68",
+      "bytes": 50656
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "40175d7dd7d96f29b59af718a85819786771f3a6d6301a34145313df67bc69be",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a85adadd70befa3c011b5f95712e96a2b313dfea19d90ddecbbd6e5891c24481",
+      "bytes": 522
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hashimoto_tpoab_tgab_euthyroid_selenium_papercut_v2@2635647458b4f4d308bb",
+    "source_record_sha256": "3424d6e51ca9fce11e96426dc1d8447a4962f7f6a4c486e17c4b0a2cee9cdf4a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "099df7cf128c56db25697741475fbccd00e2f35a438e780b365eaa1e004e8f63",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 544,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fbb9b6d78ee47f4a6ede"
+}

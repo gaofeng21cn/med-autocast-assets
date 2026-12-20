@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hemorrhoid_fistula_surgery_and_wou_clinical_followup_instrument_papercut_v2",
+  "title": "痔疮肛瘘手术决策与换药防假愈合专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "痔疮肛瘘手术决策与换药防假愈合专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "痔疮肛瘘手术决策与换药防假愈合门诊随访指标核验道具",
+      "肛瘘内口感染无法靠药膏自愈需手术处理内口",
+      "hemorrhoid_fistula_surgery_and_wou_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hemorrhoid_fistula_surgery_and_wou_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ccb7ee04b0aac989fb7153ed6f6b491a808758a74d65c1b3c96f908c14f6161e",
+      "bytes": 142634
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9f23d20afe2899b09eebdd4886af7f9323443516f5e0426602755c369682357e",
+      "bytes": 58179
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "83a578581a5f67acbb37ede2153cc9c2d3d1c864126cf378397a107c774c12a7",
+      "bytes": 602
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "bff6681090a622f43c95eadc8b565f202ce88b91284d75983da01815f97bf4ef",
+      "bytes": 544
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hemorrhoid_fistula_surgery_and_wou_clinical_followup_instrument_papercut_v2@c1ae3b4a3fe6a3a92d41",
+    "source_record_sha256": "68c3defa37989e427465f51b75141e6f1f353877293a0f553424d22aa09fe5fe",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "93e50ed62ac381a4b92a769285a99d62c1bc34c8e3f98f108aa3a7750d83892e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2c1eebd264826aa3f8b0"
+}

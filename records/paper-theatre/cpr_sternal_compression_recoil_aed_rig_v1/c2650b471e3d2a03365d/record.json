@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cpr_sternal_compression_recoil_aed_rig_v1",
+  "title": "心肺复苏胸骨中下段5至6厘米垂直按压完全回弹与AED除颤放电可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "心肺复苏胸骨中下段5至6厘米垂直按压完全回弹与AED除颤放电可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "心脏骤停黄金4分钟每分钟100至120次高质量胸外按压与AED开机听语音",
+      "院外急救按压回弹泵血维持脑灌注动态机关",
+      "CPR与AED联动急救可动剪纸",
+      "cpr_sternal_compression_recoil_aed_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    35,
+    26,
+    839,
+    279
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      308
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      35,
+      26,
+      839,
+      279
+    ],
+    "transparent_ratio": 0.5872,
+    "opaque_ratio": 0.3577,
+    "translucent_ratio": 0.0381,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cpr_sternal_compression_recoil_aed_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      35,
+      26,
+      839,
+      279
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4a867f052ba5f336efa32da1421bb0a077a20f5275c88f0466a71787b0c742fb",
+      "bytes": 66312
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "9ee280b1a4e0c996876eb35df5f6a73af8457d3c32980df6d054ddad01ced213",
+      "bytes": 1493
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "aefc6a7603947dc855f8bf0b0cb69f34f44cbc0e5dfc4f430a010faeae4d94f8",
+      "bytes": 50571
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "14fa228e041073241f22fecb3ed6c6f125b2d0eabf072dc32cda6c4a306bc431",
+      "bytes": 45100
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ccf78cffc8af7cce56c6488d565a790fefccae6574c587ea0188ac426821d9ca",
+      "bytes": 571
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2108e68d48f92fd948120920c37d81bae7a4ca2aa1e61dc8b7228129c5486608",
+      "bytes": 522
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cpr_sternal_compression_recoil_aed_rig_v1@9b23170e09f6b78c6eb9",
+    "source_record_sha256": "a657daffbe8c1c86c2592fb766defa9bbd9296005eaf4d410e927b868a7bd0f7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9eb4af44ed3f26dcfac23aee17d3e45c3b40abb86f8dd0970fa93dbe1239c4c3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 308,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c2650b471e3d2a03365d"
+}

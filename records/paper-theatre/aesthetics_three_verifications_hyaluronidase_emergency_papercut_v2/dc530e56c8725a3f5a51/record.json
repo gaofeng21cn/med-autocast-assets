@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "aesthetics_three_verifications_hyaluronidase_emergency_papercut_v2",
+  "title": "医美合规机构执业医师药械扫码三核验与玻尿酸注射突发剧痛皮肤发白视物模糊栓塞急救盾立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "医美合规机构执业医师药械扫码三核验与玻尿酸注射突发剧痛皮肤发白视物模糊栓塞急救盾立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "生活美容院美甲店工作室打肉毒玻尿酸破皮填充项目均属非法行医肉毒假药中毒可致呼吸肌麻痹",
+      "光电术后严格温和保湿硬防晒不撕结痂防炎症后色素沉着反黑",
+      "aesthetics_three_verifications_hyaluronidase_emergency_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    589,
+    590
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      603,
+      604
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      589,
+      590
+    ],
+    "transparent_ratio": 0.2176,
+    "opaque_ratio": 0.7461,
+    "translucent_ratio": 0.032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "aesthetics_three_verifications_hyaluronidase_emergency_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      589,
+      590
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3ff1a87402eb28dbcf96277f35deab9bafac4e33dd712fcd47ac5035d801e507",
+      "bytes": 141700
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4e12610fac37d938d0854da359ac7cbdb856db72e93227d34383526ff452c1ce",
+      "bytes": 54017
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0c2bf955e31223c28f76e561badd6c27033b92f13bc744731fe0a36d31e55509",
+      "bytes": 593
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5e999f480cbcfa92633cf3fe5304d3998128211fe683282857d63f9f2f87e411",
+      "bytes": 559
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:aesthetics_three_verifications_hyaluronidase_emergency_papercut_v2@c333060f77169084aa21",
+    "source_record_sha256": "cf2f970195517a9305c5588256f337f88099e54f6f5a2bf3f18e29635a4a9628",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c67520349f09c90790efcc48e50eab1522ab70550e9bcdb082f0edf55ca5679e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 603,
+        "height": 604,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "dc530e56c8725a3f5a51"
+}

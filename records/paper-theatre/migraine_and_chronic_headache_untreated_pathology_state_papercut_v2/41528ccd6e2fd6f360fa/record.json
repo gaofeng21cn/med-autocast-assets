@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "migraine_and_chronic_headache_untreated_pathology_state_papercut_v2",
+  "title": "偏头痛预警与止痛药防成瘾未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "偏头痛预警与止痛药防成瘾未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "migraine_and_chronic_headache_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "偏头痛预警与止痛药防成瘾高危病理状态切面",
+      "搏动性偏头痛怕光怕吵发作早期吃曲普坦或NSAIDs",
+      "migraine_and_chronic_headache_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "migraine_and_chronic_headache_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "229de8740779ed62a7b7881ce4dc033596c3ea7f3738d6135eed113876b777bc",
+      "bytes": 274134
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2180fed173c4ea0495473d28f6d9c5889b351f0499f0c7eb3886a61f1d9d20a6",
+      "bytes": 64277
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9789ce1a3b937841da251f13c8ca53ccaa59e05fb1c45a0079b9d33124b05bed",
+      "bytes": 709
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5354c476f4e2d24175f40e9300df22abd779fa8f7b01d3706700289b97fbddcd",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:migraine_and_chronic_headache_untreated_pathology_state_papercut_v2@9e082dc59e66217ff57d",
+    "source_record_sha256": "839120752772dee852251e9cffb8dacbe402719e3dff384e8d697fb0596d8f18",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "038f659d401b9586e96f967da82c1d963ed3c4d5dbf54100bfd01ff1876cece2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "41528ccd6e2fd6f360fa"
+}

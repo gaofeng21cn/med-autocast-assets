@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hypothyroidism_levothyroxine_and_p_clinical_followup_instrument_papercut_v2",
+  "title": "甲减终身调药、优甲乐细节与甲状腺术后照护专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "甲减终身调药、优甲乐细节与甲状腺术后照护专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "甲减终身调药、优甲乐细节与甲状腺术后照护门诊随访指标核验道具",
+      "确认怀孕切勿停优甲乐需立即查TSH通常加量20%至30%护胎儿脑发育",
+      "hypothyroidism_levothyroxine_and_p_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hypothyroidism_levothyroxine_and_p_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "acafb96907ffef63753f267657562746ba7fb1ef8b6d5bb14937c79f40f5762c",
+      "bytes": 146868
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "caae21a4662ac348e2dcbffeb0c984e65519f0673bd71e6ef2b8f803f1c43636",
+      "bytes": 58844
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "cf164caa87f3844981aaa21bcd5ee115bc0d2a7f566d303fc9962e6767f5eadf",
+      "bytes": 602
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "02d4a9f42f936dec56d3917bc6357585b4cd0f8e9a4cabf7709e56ec3c04fbb5",
+      "bytes": 559
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hypothyroidism_levothyroxine_and_p_clinical_followup_instrument_papercut_v2@65f3a61fbf8719f19504",
+    "source_record_sha256": "4a84c174be8e11703b55fa46c0291ca3071af6931d72fa2a700441af19b0f0c1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4c933e8c34ce8f9126812efce993ede312bc61f4d8378c8da67ede7642fb2254",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "191a7d14054506a0910e"
+}

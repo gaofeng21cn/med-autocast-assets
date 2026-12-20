@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "liver_hbv_undetectable_regressed_soft_parenchyma_papercut_v2",
+  "title": "一线口服抗病毒药长期抑制HBV-DNA低于检测线后肝纤维化逆转质地柔软立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "一线口服抗病毒药长期抑制HBV-DNA低于检测线后肝纤维化逆转质地柔软立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "hepatic_hbv_viral_fibrosis_vs_antiviral_suppressed_soft_liver_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "恩替卡韦替诺福韦坚持服药肝脏炎症平息逆转纤维化",
+      "定期甲胎蛋白彩超随访健康肝实质对照",
+      "liver_hbv_undetectable_regressed_soft_parenchyma_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2088,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "liver_hbv_undetectable_regressed_soft_parenchyma_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7205039f31fbb9a7f79c8ebd229fea674b345e1e1595fe4a36b42d786dc4fa58",
+      "bytes": 275172
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "89e22c562c5289bbe6c747e1173888c1367fd2a297caa32de24aecec6dc16900",
+      "bytes": 64483
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "374f7e13c73675ebf3b220b776b43a0f70ef1d3a6f90558f17a4f9bddc22a439",
+      "bytes": 702
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "87cb0756c152040b0ba5dc8644579eb09935af278662d29901f1fbd0b3e7e347",
+      "bytes": 530
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:liver_hbv_undetectable_regressed_soft_parenchyma_papercut_v2@9162753f304b04fb6b84",
+    "source_record_sha256": "aee442a2ef4c5b69450dab8c52ee1ced82f8358b0041a3eae675f3d7b245241b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "38df572c40b28ce93d4713585733242b100f22971fa269722c298712cfc67739",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "bad20663f36928998d8b"
+}

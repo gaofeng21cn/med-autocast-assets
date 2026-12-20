@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "neonatal_bilirubin_phototherapy_cradle_rig_v1",
+  "title": "新生儿仰卧安全婴儿床与医用蓝光光疗灯罩降解胆红素护眼罩可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "新生儿仰卧安全婴儿床与医用蓝光光疗灯罩降解胆红素护眼罩可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics"
+    ],
+    "aliases": [
+      "新生儿生理性与病理性黄疸小时龄曲线蓝光治疗",
+      "充足喂养促胎便排泄对比晒太阳退黄误区",
+      "婴儿仰卧硬床垫防窒息SIDS安全摇篮剪纸",
+      "neonatal_bilirubin_phototherapy_cradle_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    26,
+    915,
+    359
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      946,
+      388
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "transparent_ratio": 0.4905,
+    "opaque_ratio": 0.4669,
+    "translucent_ratio": 0.0259,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 516,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "neonatal_bilirubin_phototherapy_cradle_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "64ff63c8580a34b6c1639eb267a26ae25821ab4b1b34086f5ac56ecf8685b3df",
+      "bytes": 111616
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "15b460ef4fcb12d994a234dcd6cc9b7a2b885856344dfc51cfbd8b6f538c53f8",
+      "bytes": 1485
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c2033dd983cad5d57514fb93a4b41051655ba946185402a157233e7f13383f7e",
+      "bytes": 50813
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "6469572a855045721e8994354ac1de9b42d9baf8c56413048b87b359d5457ed9",
+      "bytes": 51398
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3c0e1bc1c469ba03f042f9cbe8a3a89994a2d9bd1c594a1d81bd1b4a2e9cfbb3",
+      "bytes": 577
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "12f1c7149f437f063e7037382c94412e1262b05a6ca809f40f641909d12901fc",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:neonatal_bilirubin_phototherapy_cradle_rig_v1@ed69ba1a6e287a22ba7d",
+    "source_record_sha256": "6cf780264bd4df47620a06e51d7505b28b302c0806ec604fba03c9a94542aeaf",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9f0da6458b8059f734e82666b90f99478cd8e792c9649463538ee70cbca0eae1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 946,
+        "height": 388,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9334b678529ae2056207"
+}

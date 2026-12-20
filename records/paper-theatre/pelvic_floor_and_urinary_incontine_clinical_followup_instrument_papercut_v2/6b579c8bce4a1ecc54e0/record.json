@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pelvic_floor_and_urinary_incontine_clinical_followup_instrument_papercut_v2",
+  "title": "产后盆底漏尿与脱垂专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "产后盆底漏尿与脱垂专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology",
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "产后盆底漏尿与脱垂门诊随访指标核验道具",
+      "切忌在小便中途反复刻意中断排尿练凯格尔防尿路感染残余尿",
+      "pelvic_floor_and_urinary_incontine_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pelvic_floor_and_urinary_incontine_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "26b743ef979d1fb3c16c0d4a80101ed7147d3b5dd4f54f52b0387a08b391724f",
+      "bytes": 145996
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9e50d8c013ebcb0b43cdf159c27b78517f46fcdf7ddde158f84cb57badd6f0c2",
+      "bytes": 56617
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0a88356ca0afb6c2fd7c69a1ab6b5d09167d88b8b1953e0db12afbe75a224d56",
+      "bytes": 602
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4a28b1ae562acad49cebe2b5b2a285d02ba597d106ac4ffb6dee6ae813df9b00",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pelvic_floor_and_urinary_incontine_clinical_followup_instrument_papercut_v2@7f0134246db73813c7d3",
+    "source_record_sha256": "227c10e14de3f6bb17cea20b284522739f13af96bdde2058bb38d099c1d5c39e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7b125439afa69d3be1680100d13212ebd39066ebf661d090b32e3e8ba7f3380e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6b579c8bce4a1ecc54e0"
+}

@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pediatric_kawasaki_hsp_tics_and_de_clinical_followup_instrument_papercut_v2",
+  "title": "儿童川崎病、过敏性紫癜、抽动与发育迟缓识别专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "儿童川崎病、过敏性紫癜、抽动与发育迟缓识别专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "儿童川崎病、过敏性紫癜、抽动与发育迟缓识别门诊随访指标核验道具",
+      "过敏性紫癜双下肢对称紫红斑伴腹痛关节痛需定期复查尿常规半年防紫癜肾",
+      "pediatric_kawasaki_hsp_tics_and_de_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pediatric_kawasaki_hsp_tics_and_de_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "140f576e032ac6dd305840f5e98fbbae525003e0957c305c31dc23fd3d3ca21f",
+      "bytes": 144740
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "08cd245f94bd3448afcc45a95b3cbc2d6959895d905cddfeefb1666368ff70f3",
+      "bytes": 61038
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "93c3f2ec3f33be45b27e6058a7332d19d1f8a7234577d0b61b672ff65804acc4",
+      "bytes": 602
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6e50e23c58106bf4bc352a21b97772371254c6a1717ed29903874f55e6f1b1be",
+      "bytes": 562
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pediatric_kawasaki_hsp_tics_and_de_clinical_followup_instrument_papercut_v2@778be78545d7dc1d9539",
+    "source_record_sha256": "98bf176d411a7cd90fa1f23a3519c4cf00b7ba405d5c3a549fd2b2dcdc462fe5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "eeb394128424e60f5bca4b3b89c34acf723293bb291cbbbea8372bccf8cea4dd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "079aacb96c86bb00fdfe"
+}

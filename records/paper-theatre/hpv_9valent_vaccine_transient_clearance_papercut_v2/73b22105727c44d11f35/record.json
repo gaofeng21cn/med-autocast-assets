@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hpv_9valent_vaccine_transient_clearance_papercut_v2",
+  "title": "9至45岁尽早接种HPV疫苗防护盾与80%一过性HPV感染靠自身免疫力清除模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "9至45岁尽早接种HPV疫苗防护盾与80%一过性HPV感染靠自身免疫力清除模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "感染某型HPV后打疫苗仍能保护其余未感染高危亚型",
+      "没有任何昂贵网红凝胶能直接杀灭HPV核心盯紧持续高危16/18型阴道镜",
+      "hpv_9valent_vaccine_transient_clearance_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hpv_9valent_vaccine_transient_clearance_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fb78f665ad508537cdf7187aa18379b5431873c3de519de04e1d3c10af219eee",
+      "bytes": 146388
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bb2039eef32ce4e124d318738c556fe8da2ca738aa6888544919c899c2f4b619",
+      "bytes": 58035
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8dad910118e4e41edec3e560f165941eeaf62bd2767b7d08495430b20ed27030",
+      "bytes": 578
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5739d72f27bc634f68951bae3bf4bb6f29794640fe41d344c1f52d1101607f9c",
+      "bytes": 532
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hpv_9valent_vaccine_transient_clearance_papercut_v2@cc241f0df52da0462e69",
+    "source_record_sha256": "e4e548dbc935a3278a329975df1a9c2947c49d0838a3b9edaa38bbd87f9e7c5c",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a536e05892cf35655af1c62e8ac589087f030a26ea538681715db0359f1e33eb",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "73b22105727c44d11f35"
+}

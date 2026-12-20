@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hashimoto_clinical_followup_instrument_papercut_v2",
+  "title": "桥本甲状腺炎专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "桥本甲状腺炎专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "桥本甲状腺炎门诊随访指标核验道具",
+      "抗体高低不代表病情重轻不用执着把抗体降成零",
+      "hashimoto_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hashimoto_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5501f6fee2e48f68b24fc4ff43d8b7b4c5ea8d83f1afde0ea6f5243f8d66a5ec",
+      "bytes": 171422
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4c5752b442b1cf41e2fa48463b921bcd105ce53102cd0d92e5fc281fde974d03",
+      "bytes": 64273
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "63c859860e437d3ac2bdf2cf8dd2183fa52e794a760760dc2f65dfefae3a7a74",
+      "bytes": 578
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4ea1ccc37bec019fd9539c828ecaa535679f8c56c36f7759815be8cf61e94bbe",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hashimoto_clinical_followup_instrument_papercut_v2@f845483b191202c7374c",
+    "source_record_sha256": "17dc99f06175104788ba281c97b8f23b6ccf032007c9afdeb213014540ea8b4f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "04cba5929f6a5b8c98f70bf3db8fe86d4d3845cc465540dcbeb1fc6d4e897914",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8046b1ca1ac34fd2038a"
+}

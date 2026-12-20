@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "upper_airway_cpap_splint_palate_rig_v1",
+  "title": "睡眠呼吸机CPAP柔和正压气流支架撑开塌陷软腭舌根气道可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "睡眠呼吸机CPAP柔和正压气流支架撑开塌陷软腭舌根气道可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "neuro_sleep_mental",
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "阻塞性睡眠呼吸暂停OSA打呼噜气道塌陷对比正压撑开",
+      "家用无创呼吸机鼻面罩气流夹板原理",
+      "夜间缺氧憋醒气道通畅动态剪纸",
+      "upper_airway_cpap_splint_palate_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    51,
+    22,
+    843,
+    331
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      864,
+      368
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      51,
+      22,
+      843,
+      331
+    ],
+    "transparent_ratio": 0.7252,
+    "opaque_ratio": 0.231,
+    "translucent_ratio": 0.0302,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "upper_airway_cpap_splint_palate_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      51,
+      22,
+      843,
+      331
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d23b67bab086df2a6aec9e461eadee0d5ef789efb687d569ce0242e90b4b5dc8",
+      "bytes": 52926
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "6c5839644f809333150e713bc813047d2b4f70cbf395a429dcd4fb08ff962031",
+      "bytes": 1842
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9f2c747041a7219a513f244be295bd52983509371c679beae9a668d18f552fc7",
+      "bytes": 44613
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "28d297c3042a134e8a19060b833ce3bb9062763aedc8b2d5c2745176e8a91e5d",
+      "bytes": 37362
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "adff69078d51f2c7146118e13f6b45a600d536703aa53de251c7a8c700085ed3",
+      "bytes": 567
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2e435103f8a526a827ebc3c484e4aef166c81ceac3dbd51f3d1d4cd5f7084113",
+      "bytes": 515
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:upper_airway_cpap_splint_palate_rig_v1@67c26cf95ffbb7ba6371",
+    "source_record_sha256": "22acd97f61d73441f3744b2a1823f4773d3f595f7ed14b0970f7109b35e6a3ce",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7a218f4ede6e5368a76f5555855a253348286c54de73834ac4baae3bf21d999e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 864,
+        "height": 368,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "59da83fe9ba27325936a"
+}

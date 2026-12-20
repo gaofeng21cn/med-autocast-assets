@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bph_ipss_evening_fluid_bladder_diary_papercut_v2",
+  "title": "前列腺增生睡前控水防感冒药伪麻黄碱憋尿急性尿潴留警示卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "前列腺增生睡前控水防感冒药伪麻黄碱憋尿急性尿潴留警示卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "aliases": [
+      "含扑尔敏伪麻黄碱复方感冒药会锁死前列腺尿道致尿不出",
+      "α受体阻滞剂坦索罗辛防首剂体位性低血压慢起身",
+      "bph_ipss_evening_fluid_bladder_diary_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    556,
+    534
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      570,
+      548
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      556,
+      534
+    ],
+    "transparent_ratio": 0.4562,
+    "opaque_ratio": 0.4918,
+    "translucent_ratio": 0.0364,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "bph_ipss_evening_fluid_bladder_diary_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      556,
+      534
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "dc78d3f9ee6953f0001b960984f11e4049c4c8c433c6489ab708570914befca4",
+      "bytes": 104828
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "99e95e02abcfe2a71516c6224616cce667d0d73d6dd6c46465ef1528e3a611a4",
+      "bytes": 53322
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "59c60286cc490cd801b382bec8a6db1bff81beaaeb7305a2400ccd89792e41d7",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4885536f39299b22d38315995ad4578ad80be0cf2e25e545c79bc25613616b21",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bph_ipss_evening_fluid_bladder_diary_papercut_v2@ecaef8bdede78bf654c0",
+    "source_record_sha256": "991a5e5bb02be63993f4e703c85dab0c099b6e62a8d92efc66eda767d8c9114d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "bef0a204592528c1e2edc85ab6159566a8e587f4cf2dfdb2129076798297d14e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 570,
+        "height": 548,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f24244e0d244b7922f2e"
+}

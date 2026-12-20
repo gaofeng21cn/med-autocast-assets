@@ -1,0 +1,23 @@
+{
+  "schema": "med.autocast_assets.specialty_quarantine.v2",
+  "policy": "composite_platters_restricted_to_high_overlap_exact_topic",
+  "counts_by_asset_kind": {
+    "articulated_rig": 72,
+    "morph_pair_member": 384,
+    "atomic_cutout": 494,
+    "composite_platter": 11
+  },
+  "quarantined_composite_platter_ids": [
+    "abdomen_five_zone_triage_map_papercut_v1",
+    "acne_mark_pie_pih_atrophic_scar_trio_card_papercut_v1",
+    "acute_abdomen_three_donts_shield_papercut_v1",
+    "amh_egg_basket_vs_age_chromosome_card_papercut_v1",
+    "crystalline_lens_cataract_vs_clear_iol_card_papercut_v1",
+    "dental_implant_bridge_denture_trio_card_papercut_v1",
+    "dipstick_occult_blood_vs_microscopy_rbc_card_papercut_v1",
+    "foamy_urine_vs_uacr_dual_cup_card_papercut_v1",
+    "newborn_golden_vs_acholic_pale_clay_stool_card_papercut_v1",
+    "urea_breath_test_active_vs_antibody_memory_card_papercut_v1",
+    "vascular_stand_vs_spinal_lean_claudication_card_papercut_v1"
+  ]
+}

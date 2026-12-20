@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "skin_barrier_fissured_tewl_allergen_invasion_papercut_v2",
+  "title": "过度清洁干冷致角质层砖墙开裂水分蒸发流失且尘螨刺激物长驱直入红痒立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "过度清洁干冷致角质层砖墙开裂水分蒸发流失且尘螨刺激物长驱直入红痒立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "pediatrics"
+    ],
+    "pair_group_id": "eczematic_cracked_stratum_corneum_allergen_vs_sealed_ceramide_skin_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "湿疹特应性皮炎干裂脱屑越抓越痒恶性循环",
+      "激素脸玫瑰痤疮表皮变薄毛细血管扩张发烫",
+      "skin_barrier_fissured_tewl_allergen_invasion_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2067,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "skin_barrier_fissured_tewl_allergen_invasion_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d2d2b1cb643766d04b85d074f8f68f7991ef1e047e8f30af3f2d3d3444ce17ff",
+      "bytes": 273484
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "dddef701c2d0692b097947396dd949bc893be7b8939d3c4d46fe3ad115146aa1",
+      "bytes": 64248
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "827c7f721f6aaf845abf9b66f6f75d8bdbae9b6e439f54a38f4239d2398ed791",
+      "bytes": 698
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2d0f787c93e0eb7822a35bbb4aa769af82001882ec3c46e34ad205f43f9ddd15",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:skin_barrier_fissured_tewl_allergen_invasion_papercut_v2@5f66c9f1c0021bdeafd5",
+    "source_record_sha256": "d1ef56b9e531c7db18397c4f3c640272f55a95ec6367ce01f62fc7e56388d3c1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b081a361ea481774b24aec2795166b4cdd0d9da575739f9b04f4046487cd8b31",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f94722fc472f60317349"
+}

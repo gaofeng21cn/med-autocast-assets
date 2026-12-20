@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hypothyroidism_levothyroxine_and_p_untreated_pathology_state_papercut_v2",
+  "title": "甲减终身调药、优甲乐细节与甲状腺术后照护未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "甲减终身调药、优甲乐细节与甲状腺术后照护未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "hypothyroidism_levothyroxine_and_p_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "甲减终身调药、优甲乐细节与甲状腺术后照护高危病理状态切面",
+      "确认怀孕切勿停优甲乐需立即查TSH通常加量20%至30%护胎儿脑发育",
+      "hypothyroidism_levothyroxine_and_p_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2093,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hypothyroidism_levothyroxine_and_p_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "70e8275ee5edc12af3e6d650fd7b96a114b930c0d5f65f23e37889ce8d361a84",
+      "bytes": 273948
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2f9a9070147a80e3a3cdc0ca8d6eea90d3220487bd0dd9ff8adc0e67c0982f5a",
+      "bytes": 67233
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "2940f40ffd64d56333cdfc7069df5ae0767b40790b71834cf53af2ceedb0258b",
+      "bytes": 714
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5663c6ce1fe529cb774eb615132ea3ce5ba81a07c7de1b05ccd60c96fcf18852",
+      "bytes": 563
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hypothyroidism_levothyroxine_and_p_untreated_pathology_state_papercut_v2@8635e9a181b230f3c11b",
+    "source_record_sha256": "4185408571990488bbb461a34b8f1a313b878b79334fe698bac07ab3585d9f0e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "07908ab33fc3371ecb6d142bf32aaa1513afccb3bffbf43347d4d30a2b1ae6cd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "adb0faadd24d9381934c"
+}

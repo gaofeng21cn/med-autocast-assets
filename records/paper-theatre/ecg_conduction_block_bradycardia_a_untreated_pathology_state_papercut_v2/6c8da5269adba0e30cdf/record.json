@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ecg_conduction_block_bradycardia_a_untreated_pathology_state_papercut_v2",
+  "title": "心电图窦缓传导阻滞与起搏器防雷未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "心电图窦缓传导阻滞与起搏器防雷未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "ecg_conduction_block_bradycardia_a_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "心电图窦缓传导阻滞与起搏器防雷高危病理状态切面",
+      "心率50多次无头晕乏力活动能升上去多为良性生理性窦缓",
+      "ecg_conduction_block_bradycardia_a_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2145,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ecg_conduction_block_bradycardia_a_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0da2443b1d0d3e93bfc284d2c576976a7c10ee28f7d6e25d7d27ca96a6ea7256",
+      "bytes": 259006
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "731c1bfc3aa414a8398fb2ab21f3276a4d2e7066c781455dd53b4c8643d144c8",
+      "bytes": 68993
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4ef1bc0273e9e47993f544f528d3eb54e93c4b69f9b137a6422dc40d4848796b",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3bc4ff7b72b50879e57331c3a49a47df452f182e38575d88c1de7a35815441f1",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ecg_conduction_block_bradycardia_a_untreated_pathology_state_papercut_v2@8684e9153bbc958a838b",
+    "source_record_sha256": "a578394f5f66c9f05fab880bcf2ab8deaced8f19e87cf8d55573610ebd714682",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d89eb655f009ab99942f1ab3dfe6e4cbdbfa2a417c05d1bcf3cfa617545b8aee",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6c8da5269adba0e30cdf"
+}

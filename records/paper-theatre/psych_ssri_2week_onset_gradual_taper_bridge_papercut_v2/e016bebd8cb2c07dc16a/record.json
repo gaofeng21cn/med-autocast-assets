@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "psych_ssri_2week_onset_gradual_taper_bridge_papercut_v2",
+  "title": "抗抑郁药2至4周起效期耐心跨桥足疗程巩固防复发与医生指导下缓坡撤药防撤药反应立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "抗抑郁药2至4周起效期耐心跨桥足疗程巩固防复发与医生指导下缓坡撤药防撤药反应立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "抑郁症不是意志薄弱大脑神经环路生病可治可控切勿好转一周就自行停药",
+      "成人ADHD执行启动困难规范诊断行为结构化加药物干预",
+      "psych_ssri_2week_onset_gradual_taper_bridge_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "psych_ssri_2week_onset_gradual_taper_bridge_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c6913f30dadcc197887335f495ecf70ad794d233472dc4a7c54b5dba6d5254b6",
+      "bytes": 144092
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c1e879379e464c3cb484435b14b0c71cf882a57e92385220eb57a37b5df3df17",
+      "bytes": 61120
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9422e6ae1b5f728815a483532ed1e1cead58021c6ff561da5aafc93b0b3bb0a9",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "88db5971171a67d6dfddc2e3909febf0276bbc0ff048863d3f777a9aee9e4314",
+      "bytes": 549
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:psych_ssri_2week_onset_gradual_taper_bridge_papercut_v2@e67efb7fbd79f4decafb",
+    "source_record_sha256": "df9bad9f2c785da8553f94f1c4ee67a40314888ae34ed914d1b381d2a1666df6",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "74593c3dee37a7757aa0324fa792c2b115736b5a33e7ecc0629136c0875705f1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e016bebd8cb2c07dc16a"
+}

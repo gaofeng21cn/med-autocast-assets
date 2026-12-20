@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "osa_apnea_hypopnea_ahi_lateral_cpap_mask_papercut_v2",
+  "title": "打呼噜突然静音几十秒再猛喘一口气睡眠监测AHI分度与减重侧卧CPAP护心脑呼吸面罩立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "打呼噜突然静音几十秒再猛喘一口气睡眠监测AHI分度与减重侧卧CPAP护心脑呼吸面罩立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "震天响且断断续续的呼噜不是睡得香而是夜间反复窒息引发晨起高血压房颤猝死元凶",
+      "儿童长期张口打呼噜腺样体扁桃体肥大及时耳鼻喉评估防颌面发育与注意力受损",
+      "osa_apnea_hypopnea_ahi_lateral_cpap_mask_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 471,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "osa_apnea_hypopnea_ahi_lateral_cpap_mask_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "609db5e05c77847772d08264847b5e741812ca9f5b4b6de85a4883398f0c11fd",
+      "bytes": 122494
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "46d067953bfcf86378ca21c3f4181409d4f9c3ad5bbf2773ad6e082e9c2664ef",
+      "bytes": 57299
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "eb2eb7e59543d151b1f91539b441c109ee6e216ba98d885a6dae2c75408ee09b",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a2d1bef1ba1da0296f18636f185916e99c52cc624ef2244e92b0a50cbb0520ea",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:osa_apnea_hypopnea_ahi_lateral_cpap_mask_papercut_v2@6301722605215fb90cc2",
+    "source_record_sha256": "fca7b4c9ce1c754262c0e8056ae4529d012c1bc40b82560cf168c0ab4634bea0",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f0f4f03f7ed379720df4cafa2122c5436ed716c028024c2fd51cfac19e3f9764",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5bcb9bcdacb3c5732272"
+}

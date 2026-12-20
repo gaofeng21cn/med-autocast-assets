@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hypothalamic_pituitary_endocrine_axis_rig_v1",
+  "title": "下丘脑-垂体靶腺轴激素负反馈联动摆锤与节律转盘可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "下丘脑-垂体靶腺轴激素负反馈联动摆锤与节律转盘可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "垂体瘤泌乳素生长激素ACTH轴负反馈",
+      "甲功TSH与游离T4反向跷跷板调节",
+      "内分泌性腺轴肾上腺轴动态反馈机关",
+      "hypothalamic_pituitary_endocrine_axis_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hypothalamic_pituitary_endocrine_axis_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "92f1553f1311edb481fbd6b01abe66b68299cbf5fc1491c19f3fc002b1b2e74a",
+      "bytes": 103750
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "fc5ad968798fe021a7377ab9a86beaf94d4666b48de421a24c4a92326b0cebba",
+      "bytes": 2170
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e8b373984f93bdb79de7ef5e73998f6464485b5b06b7706da4d66809628f410d",
+      "bytes": 61769
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "0b48cf6891e2ed9a1e543d7ba2f6522cb660ec35c0432e2e3d9b2e9fbe714d27",
+      "bytes": 56481
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a6424a73adff38e63415d0f222731cd2f4fd2a36ef88c63eb8c42c82eaa67312",
+      "bytes": 574
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ff14e51bca6daf6a344112e57c2b6c2e688aa9ce0ea2671445cde86d0a25f311",
+      "bytes": 509
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hypothalamic_pituitary_endocrine_axis_rig_v1@3f79ee7629cdabb00ee4",
+    "source_record_sha256": "6caf2d44d2069d2770b93f9d420415a6687ddbdd5fedf4dca6793f1166b279a9",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "dd919e1f416e2037049330b5c6ea5fd910c569c2e44356b963a37ad6f87a45f8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "002048c4e47a2a2ad509"
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hip_knee_replacement_and_spine_pos_untreated_pathology_state_papercut_v2",
+  "title": "髋膝关节置换与腰椎术后防脱位康复未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "髋膝关节置换与腰椎术后防脱位康复未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "pair_group_id": "hip_knee_replacement_and_spine_pos_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "髋膝关节置换与腰椎术后防脱位康复高危病理状态切面",
+      "人工膝关节术后前6周黄金康复期伸直0度与屈曲达标同等关键",
+      "hip_knee_replacement_and_spine_pos_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2092,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hip_knee_replacement_and_spine_pos_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0c4c8166cd348568323fe304ef5bf40c4fe7bb7566b931a3f831f61b32a7c810",
+      "bytes": 289704
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ea9268e08d9f600868879eec107484f2d387f40ebde8352bce16ed3eaa24b083",
+      "bytes": 68392
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "950db160f22565fb4f594a75cf70ea4adebdc836964d37c25404525a9089114e",
+      "bytes": 714
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "197b73f26edd3ad531bdb6c01165c45f9b0327951e15f5a60f911a041cf781b1",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hip_knee_replacement_and_spine_pos_untreated_pathology_state_papercut_v2@6df4ba8b6d74f0a224aa",
+    "source_record_sha256": "cc2cb50732b7c93e4f99e1952ceb041d5e99165b5b5232d7bef8449082bedacd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e64dc894fbdc7623e457346842756749b5152a2270ecd4f009811d51fbff1d77",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3633ac3906a83a9cd8b7"
+}

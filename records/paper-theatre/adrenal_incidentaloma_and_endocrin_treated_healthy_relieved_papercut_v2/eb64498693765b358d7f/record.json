@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "adrenal_incidentaloma_and_endocrin_treated_healthy_relieved_papercut_v2",
+  "title": "体检肾上腺结节偶发瘤与醛固酮排查科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "体检肾上腺结节偶发瘤与醛固酮排查科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "cardiovascular"
+    ],
+    "pair_group_id": "adrenal_incidentaloma_and_endocrin_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "体检肾上腺结节偶发瘤与醛固酮排查规范治疗健康恢复对照",
+      "年轻重度难治高血压排查原醛嗜铬细胞瘤库欣综合征可根治病因",
+      "adrenal_incidentaloma_and_endocrin_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2137,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "adrenal_incidentaloma_and_endocrin_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a2d7717a78206c6357b08539f71706979243b127e5d2663add0d4f6bcbab89d1",
+      "bytes": 245294
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a770036036e0977e6ab21bc55fe52526a1c7f5eb883250e7e6544ed21e03b597",
+      "bytes": 62460
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b4872138c6ccac0d599cf6113c2641d8123f017c8012fbb8f16d9383c2e7523f",
+      "bytes": 712
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e419ac0e35b3001cd6d8295fc5384fabe5835b2c5f4baa3795097bf3da5c4675",
+      "bytes": 560
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:adrenal_incidentaloma_and_endocrin_treated_healthy_relieved_papercut_v2@2357eb211e618bd82f23",
+    "source_record_sha256": "e7cdbd6f6cabfc4fe955877c9cef172292400a0ef2c93b7bc6843d717188bc01",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ba02845976d9900af0d64c729d99731571f567bf85bf624ecb183d4224eebd48",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "eb64498693765b358d7f"
+}

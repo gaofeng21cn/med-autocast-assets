@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "sleep_apnea_snoring_and_cpap_care_treated_healthy_relieved_papercut_v2",
+  "title": "打呼噜、睡眠呼吸暂停与家用呼吸机指南科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "打呼噜、睡眠呼吸暂停与家用呼吸机指南科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "sleep_apnea_snoring_and_cpap_care_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "打呼噜、睡眠呼吸暂停与家用呼吸机指南规范治疗健康恢复对照",
+      "儿童长期张口打呼噜腺样体扁桃体肥大及时耳鼻喉评估防颌面发育与注意力受损",
+      "sleep_apnea_snoring_and_cpap_care_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2082,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "sleep_apnea_snoring_and_cpap_care_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "54f8b465761dfbe8f6ff1434c2c2d4bacd89b62152d9e06f0d1ff8daf543bebf",
+      "bytes": 272292
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c2a4f488db1302f0587de889fc06d16de85af9acb2d3a63a507b9084c3cd0fed",
+      "bytes": 68915
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f2addbf5d7c4d179a8be49572b874bb33f5b7417b144a21af4057355db14e4ec",
+      "bytes": 712
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ffdb7cc97cb7196a04dd69564d30281c3b19c0cca6c53710b47b4e2fcbca48c3",
+      "bytes": 566
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:sleep_apnea_snoring_and_cpap_care_treated_healthy_relieved_papercut_v2@a4863810b6645069c96a",
+    "source_record_sha256": "f0acac30998445fb153b072fe4eb990a4a22ce3ed5b3eed2275ff4d1e6cfb8bd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5c1e537252d3954f5a00a7e06b77d1d619ee52195ee798dd62da7e5642c99125",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1c30c26cdc8ebdb33146"
+}

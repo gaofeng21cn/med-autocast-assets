@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ocular_axial_accommodation_ciliary_rig_v1",
+  "title": "眼球睫状肌调节晶状体曲率与眼轴拉长视网膜焦点前后滑移可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "眼球睫状肌调节晶状体曲率与眼轴拉长视网膜焦点前后滑移可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "儿童真假近视散瞳验光眼轴生物测量与户外大太阳防控",
+      "离焦镜OK镜低浓度阿托品延缓眼轴过快增长",
+      "屈光成像焦点移动可动剪纸",
+      "ocular_axial_accommodation_ciliary_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    31,
+    24,
+    735,
+    417
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      758,
+      448
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      31,
+      24,
+      735,
+      417
+    ],
+    "transparent_ratio": 0.5674,
+    "opaque_ratio": 0.3945,
+    "translucent_ratio": 0.0257,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 409,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ocular_axial_accommodation_ciliary_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      31,
+      24,
+      735,
+      417
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ed5805dbc484d5671a0b0ab80db37a8399b621bf981a48c3f48b8e0a83c57620",
+      "bytes": 96878
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "9929fa81b84ff32b4bff4ae1ae63656d74ea60f1299249873fd2c60750fb3eea",
+      "bytes": 1442
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "206ffac7ce8c1745f8a6804b4d03c370c48163c946fe7bc5c33dbc638914a96b",
+      "bytes": 58510
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "347cc710f4d673cc7a2a9c9ec469cd5e1bd9be1133ae4d141015c414f5aba3b4",
+      "bytes": 53189
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "dae67e82b8fc79957691a4502cc4546ff3d961a13e50dba07d8c9b7f464f5b9e",
+      "bytes": 573
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2ccf35784d12dce6f72a2cad67e42eb5f1df1c4bd54ebea0a3bb78e63ef6d7dc",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ocular_axial_accommodation_ciliary_rig_v1@c70fade2ebf3f95c3e04",
+    "source_record_sha256": "93bcb034316644aff6b947a50aeb8e1119d3bf4ef39b01bbb301afb465029074",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fe80d87912ddcf459e76658457919e2c1072c571585da36f6f5be8657a393675",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 758,
+        "height": 448,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4e71f95fc12d932e5618"
+}

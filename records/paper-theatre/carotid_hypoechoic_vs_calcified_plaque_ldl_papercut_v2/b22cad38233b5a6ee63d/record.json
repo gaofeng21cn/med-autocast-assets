@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "carotid_hypoechoic_vs_calcified_plaque_ldl_papercut_v2",
+  "title": "颈动脉超声低回声软斑易破高危对比强回声钙化硬斑稳定与狭窄小于50%评估他汀指征模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "颈动脉超声低回声软斑易破高危对比强回声钙化硬斑稳定与狭窄小于50%评估他汀指征模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "发现毫米级小扁平颈动脉斑块没有脑缺血且LDL达标并非人人要终身吃阿司匹林",
+      "按摩椅颈部滚轮严禁大力碾压颈动脉分叉处防斑块脱落脑梗",
+      "carotid_hypoechoic_vs_calcified_plaque_ldl_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1665,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "carotid_hypoechoic_vs_calcified_plaque_ldl_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4d6f42f555041d8d77a7465136564112d8d47d808791ae479e22b4e161714873",
+      "bytes": 176488
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "325678792cdd500199e646291324dbc822f60b0cb2d061d483fbf60d0ec3c120",
+      "bytes": 69180
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0c9c30c2e4a728074854f85e0dc5b78e8779d5ba6f1e2eff12eea26726757535",
+      "bytes": 584
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f3436f7392b4c1130f7e57438f2ce70c9951881136baeb13d57b43aac320c0fc",
+      "bytes": 556
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:carotid_hypoechoic_vs_calcified_plaque_ldl_papercut_v2@3093b8c10f621970da18",
+    "source_record_sha256": "47a5d692467bee80dd76c52125f9c44ad5ce8c85677ded414765bc6e495d244a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "961e192abafeddc823115b5563d3e1cb5aaed254b816b0234f6d405937fe9c71",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b22cad38233b5a6ee63d"
+}

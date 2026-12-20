@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "kidney_stone_2500ml_pale_urine_flask_strainer_papercut_v2",
+  "title": "每日2.5升分次饮水淡黄尿液比色瓶与收集结石成分红外分析筛网立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "每日2.5升分次饮水淡黄尿液比色瓶与收集结石成分红外分析筛网立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "aliases": [
+      "焯水去菠菜草酸正常吃高钙奶防草酸吸收",
+      "肾结石不痛更要警惕慢性肾积水毁肾",
+      "kidney_stone_2500ml_pale_urine_flask_strainer_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    556,
+    534
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      570,
+      548
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      556,
+      534
+    ],
+    "transparent_ratio": 0.4562,
+    "opaque_ratio": 0.4918,
+    "translucent_ratio": 0.0364,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "kidney_stone_2500ml_pale_urine_flask_strainer_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      556,
+      534
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9fba7e18802073d0abe25215ca9371ed0d5287b5bb38447ae3c55c2740d335a8",
+      "bytes": 104806
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6603ee5605bf007857ed14ff70e466c109fc56519f3df8060d446911680d9486",
+      "bytes": 53556
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0a3f5d7eab1ecaf5ab84858b3fc75e59c8457ac0d3fdeed732c1b33b252f381c",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "92425f00629d2592e10ec8ec25e7e2a8c6ce45384fc714f0733b0a3045424214",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:kidney_stone_2500ml_pale_urine_flask_strainer_papercut_v2@3ef38c0eea2d8c758939",
+    "source_record_sha256": "9c37e36696d2e0245770782eb20bb77dc80e9a50c481ef0625b7914435507747",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d4d0e7fd543aceebd64699c44d11fadead5cda3dd2b8886085a0ec548ba0ccbb",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 570,
+        "height": 548,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "395d9c89199b23bc7dea"
+}

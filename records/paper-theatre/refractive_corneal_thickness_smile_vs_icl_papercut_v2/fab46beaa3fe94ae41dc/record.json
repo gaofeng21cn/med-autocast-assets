@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "refractive_corneal_thickness_smile_vs_icl_papercut_v2",
+  "title": "近视度数稳定两年角膜地形图厚度充足激光切削对比超高度薄角膜可逆ICL晶体植入模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "近视度数稳定两年角膜地形图厚度充足激光切削对比超高度薄角膜可逆ICL晶体植入模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "近视手术相当于把眼镜雕刻在角膜或放入眼内并未缩短长眼轴术后仍需每年散瞳查眼底",
+      "20-20-20护眼法则每看屏幕20分钟远眺6米外20秒有意识完整眨眼",
+      "refractive_corneal_thickness_smile_vs_icl_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    586,
+    467
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      600,
+      481
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      586,
+      467
+    ],
+    "transparent_ratio": 0.2861,
+    "opaque_ratio": 0.6795,
+    "translucent_ratio": 0.0254,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1427,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "refractive_corneal_thickness_smile_vs_icl_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      586,
+      467
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2aa0327d7dcf790e164d89fbe025fd965e5c46333b97418e17259d74ae319db8",
+      "bytes": 124758
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4e76f7895c3794865fbf5495847b01086ed6fb6089034a93aa1910edce9057eb",
+      "bytes": 53716
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "18460e7db5dfd616d381bad19ef655c1d79b344bfeab41f09d90c876623e05de",
+      "bytes": 584
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "291a7d8a8508f758516ffac040975af56ffa3025d1cd3bb73ee9ee30b80444f8",
+      "bytes": 553
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:refractive_corneal_thickness_smile_vs_icl_papercut_v2@2c1dbe2abfabb6d50d00",
+    "source_record_sha256": "185997276e0462ac9a12b20c54ee31470654e4dde173f711c5d8985a7566763f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "10d339c11d0fc3e9f35b58ca0b4e181ea8ded54329a8f9cd17ba90ffdc37519e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 600,
+        "height": 481,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fab46beaa3fe94ae41dc"
+}

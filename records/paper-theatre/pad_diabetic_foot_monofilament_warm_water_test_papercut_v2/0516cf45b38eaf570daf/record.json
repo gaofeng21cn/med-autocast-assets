@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pad_diabetic_foot_monofilament_warm_water_test_papercut_v2",
+  "title": "糖尿病足10克尼龙丝保护性痛温觉测试手肘试水温37度严禁热水袋烫脚防截肢护足靴立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "糖尿病足10克尼龙丝保护性痛温觉测试手肘试水温37度严禁热水袋烫脚防截肢护足靴立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "走几百米小腿酸胀停下休息几分钟又能走警惕下肢动脉硬化闭塞间歇性跛行",
+      "糖友剪趾甲平剪不掏甲沟不赤脚走路每天白袜子检查鞋内异物",
+      "pad_diabetic_foot_monofilament_warm_water_test_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1683,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pad_diabetic_foot_monofilament_warm_water_test_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5a45419a62c82dbc164e118613e9f1eefe9d76da4b2d622853a7ec33cd2fc647",
+      "bytes": 176728
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d16e166f4b6a125056675bb5d2404b165d54c846ca3136aed02d59434261a9c4",
+      "bytes": 68597
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f7f56bc0d9e8610b2ee00c4489a53d59d7384ca324f93163b039595c1a306c1e",
+      "bytes": 588
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0d365a5c9a6e2dee07221f9cc3adf696c0bec56f12be2bf70300adf6cf5ae91a",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pad_diabetic_foot_monofilament_warm_water_test_papercut_v2@e83ce52466737b32c389",
+    "source_record_sha256": "a17967af80703b68626043f0077668897737cb4acc33fb41a4c997bfc4ba5227",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0157683e1c39c226dba425a56f9340ef3229b8f459fd51ac2aeb32dd9fd3eb96",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0516cf45b38eaf570daf"
+}

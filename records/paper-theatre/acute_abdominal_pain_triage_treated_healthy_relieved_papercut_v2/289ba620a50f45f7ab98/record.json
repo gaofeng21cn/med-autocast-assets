@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "acute_abdominal_pain_triage_treated_healthy_relieved_papercut_v2",
+  "title": "常见急腹症家庭分诊地图科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "常见急腹症家庭分诊地图科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "cardiovascular"
+    ],
+    "pair_group_id": "acute_abdominal_pain_triage_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "常见急腹症家庭分诊地图规范治疗健康恢复对照",
+      "中老年上腹剑突下痛恶心冒冷汗必须先做一份心电图排除下壁心肌梗死",
+      "acute_abdominal_pain_triage_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2093,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "acute_abdominal_pain_triage_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7a7649579eebb8a9d6f90e63818c83b9e6004fe1ee4d0bc70fe21ae0cb43f863",
+      "bytes": 282594
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4d89e1e877d2426c64bd580724cdd6f6fb0db224e5c51a1143f3aef1a4221606",
+      "bytes": 64000
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "29c43ec1ed7619412437f7902caa7d3a179d2ab3b882c446f2169d062075c1df",
+      "bytes": 706
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9ff4134e8b612ea39f23b851b1e288fa09cf255978b716878d75d333ec7eaf6d",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:acute_abdominal_pain_triage_treated_healthy_relieved_papercut_v2@caab93161039126d5166",
+    "source_record_sha256": "9aff3eafd4cab963e71d514205861bcc7e52f64b62b9f01189f757127ea7e9d4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "3fbc89e264ba33b6cc755dd1ce85851dac29bb4d786b617e7e9fe50b616a9d14",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "289ba620a50f45f7ab98"
+}

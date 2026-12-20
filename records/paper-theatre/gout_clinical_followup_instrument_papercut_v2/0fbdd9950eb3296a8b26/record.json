@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gout_clinical_followup_instrument_papercut_v2",
+  "title": "高尿酸与痛风专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "高尿酸与痛风专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "高尿酸与痛风门诊随访指标核验道具",
+      "急性发作期不新加降尿酸药防溶晶痛",
+      "gout_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "transparent_ratio": 0.276,
+    "opaque_ratio": 0.6945,
+    "translucent_ratio": 0.0215,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1762,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gout_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "be65089a883eb4b3f6725cc671c62c0f5fbe9a7d494bf1639f9c15ad05c0764d",
+      "bytes": 157688
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5c0ee1a4c65b038057bbb3831306e2a9cd75da655cd45de0aa74efc921499087",
+      "bytes": 51382
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7012cd065f3139327d4f5a98b2149e8b8471f9e6caa216a66510c319ecf042de",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "fa64855c4fa9c2f6db6f82d1def428ca118b1ef05e7fe5d5d41f064fc8003309",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gout_clinical_followup_instrument_papercut_v2@c2d17bc5476d167b0392",
+    "source_record_sha256": "92230d53c3a56d5500a78e369b3c98059538813c494e8c3abbbd419008e81ac1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "850db5b4d9c5709e426f795a305aea12f5759534738552aae09060f27efce568",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0fbdd9950eb3296a8b26"
+}

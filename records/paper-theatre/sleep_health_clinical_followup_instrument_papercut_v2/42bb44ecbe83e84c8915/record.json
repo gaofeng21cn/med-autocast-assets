@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "sleep_health_clinical_followup_instrument_papercut_v2",
+  "title": "睡眠健康与慢性失眠专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "睡眠健康与慢性失眠专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "睡眠健康与慢性失眠门诊随访指标核验道具",
+      "睡不着超20分钟离床昏暗放松不躺床刷手机",
+      "sleep_health_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "transparent_ratio": 0.276,
+    "opaque_ratio": 0.6945,
+    "translucent_ratio": 0.0215,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1732,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "sleep_health_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "60ca5f54849283b0d0aa259a23a18554ad5cdda5a95222e5b33fe551f55a074f",
+      "bytes": 157970
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "762a9b45da4cd1cd2ec5a47956ebdc1b624d1183e67b1a811386eb90f8845387",
+      "bytes": 52348
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "272f6a01feb53b925757ac7ab669832c38baffcf8530a3f1e7bb82ddf361b98e",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a490c0d29d4c3dde9d48dd8250f1ba9a94942ee0b62b6812e87ee13646540213",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:sleep_health_clinical_followup_instrument_papercut_v2@9f3653c455da6efd79b8",
+    "source_record_sha256": "a9dd4cdef6b221eb97ec21a030b1c593c34df33a42faa1f441111d6ae6185180",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "86cbec5c320678b09d56e6795a8670316fcd9b2a241ccae39a0627403f03304c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "42bb44ecbe83e84c8915"
+}

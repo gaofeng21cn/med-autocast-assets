@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "foot_skin_nail_fungus_and_paronych_clinical_followup_instrument_papercut_v2",
+  "title": "灰指甲甲沟炎与足部皮肤避坑专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "灰指甲甲沟炎与足部皮肤避坑专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "灰指甲甲沟炎与足部皮肤避坑门诊随访指标核验道具",
+      "指甲增厚变白分层仅一半是灰指甲另一半可能是银屑病甲扁平苔藓外伤先查真菌别乱买亮甲",
+      "foot_skin_nail_fungus_and_paronych_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "foot_skin_nail_fungus_and_paronych_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0ce71f4fdafb82d7e7a7062bae9a5b26a2e098ea95a991b4b01a8e6140dac417",
+      "bytes": 144436
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "06c202cd22354ece09b585a654378d72b492b3141580391a79d4593cc5cf3af7",
+      "bytes": 55640
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "71828ce01e53320c2833c1677c7b0cdc844c1c43584b73c95de45be439d51bde",
+      "bytes": 602
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "fbee3757eb1e6d93b687e91e641b5a9025df01f3aa99aa621be15d393a8ca4b6",
+      "bytes": 538
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:foot_skin_nail_fungus_and_paronych_clinical_followup_instrument_papercut_v2@43317e1a7273a07286ad",
+    "source_record_sha256": "47cdc569fa7c64e8e8610a6c1c4d5462ff017319999b29c613c3d809a4573ebc",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "223f5be5071094646b62f28cd2d8f2c3b417ea4bc66a951c78fd1b1ac1e8f62f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ae9fae54398c482cad10"
+}

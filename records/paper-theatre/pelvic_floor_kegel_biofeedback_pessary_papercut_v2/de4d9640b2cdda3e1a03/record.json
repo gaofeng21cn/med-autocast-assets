@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pelvic_floor_kegel_biofeedback_pessary_papercut_v2",
+  "title": "凯格尔提肛收缩3至5秒不憋气不夹腿发力点与产后42天盆底评估模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "凯格尔提肛收缩3至5秒不憋气不夹腿发力点与产后42天盆底评估模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology",
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "切忌在小便中途反复刻意中断排尿练凯格尔防尿路感染残余尿",
+      "重度压力性尿失禁微创吊带术高治愈率无需隐忍一生",
+      "pelvic_floor_kegel_biofeedback_pessary_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    383
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      397
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "transparent_ratio": 0.5814,
+    "opaque_ratio": 0.3555,
+    "translucent_ratio": 0.0454,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 190,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pelvic_floor_kegel_biofeedback_pessary_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "921b6524e94613dccfeb5ecfce48aec01175de37e6d66ce3d2eb63b056fbb451",
+      "bytes": 72950
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1e64215cb82368a7bcfd7338e1469678ca52c9f4deac538aa6eb06e18d1ff32f",
+      "bytes": 44453
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "31bbccb9fce1f8f163b9180c3ed786821bffb4743920bec7f3329f1f78ecc0c3",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "da40a9a6b86ec72a93b9932a38ba16e0ca2ea1536acc9ba5b7b4ca3872a4cf54",
+      "bytes": 527
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pelvic_floor_kegel_biofeedback_pessary_papercut_v2@e6f78c42aa2d42ef1b84",
+    "source_record_sha256": "f0c2104ecd9851c0818f15d5f740042bc184de978672017a8c2304a116ea869d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "07245047fac78a39b1ae2c9aefa5381f3a85d5aead67f872f5abc77a28051f1c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 397,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "de4d9640b2cdda3e1a03"
+}

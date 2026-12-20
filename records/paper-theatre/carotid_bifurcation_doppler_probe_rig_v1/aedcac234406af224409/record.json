@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "carotid_bifurcation_doppler_probe_rig_v1",
+  "title": "颈动脉Y型分叉处高频血管超声探头扫查内膜斑块可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "颈动脉Y型分叉处高频血管超声探头扫查内膜斑块可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "颈动脉彩超IMT增厚与软硬斑块扫查",
+      "血管超声多普勒评估斑块稳定性动态",
+      "血脂异常动脉粥样硬化超声监测",
+      "carotid_bifurcation_doppler_probe_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    26,
+    915,
+    359
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      946,
+      388
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "transparent_ratio": 0.4905,
+    "opaque_ratio": 0.4669,
+    "translucent_ratio": 0.0259,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 512,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "carotid_bifurcation_doppler_probe_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d4db367cab5dd172a821fb6fed4d64daf3c874ab5bcb5ff7af591abe66bf846a",
+      "bytes": 112760
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "f2b94170cb22e4ef7d5934ee2319cab839b8ef370d4a4448cffcddfac200623b",
+      "bytes": 1475
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "73168b91179bffb4e5d785fd2e717cce63901a429b536cd388ce8e2850b57db3",
+      "bytes": 49753
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "0b56c711b7e58483df2106d19571200568be349d2a52ac6cd65a6692cac8c7c4",
+      "bytes": 51409
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "db155fd1274e1d8c6922b1a10c167008f0a83adff74202263fc159cfd44f438a",
+      "bytes": 572
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2611daee083d873e247bffdc448f20cff0bb5e301ad423d16105bcb3180d5711",
+      "bytes": 506
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:carotid_bifurcation_doppler_probe_rig_v1@103c875125708581691b",
+    "source_record_sha256": "75f45d653bda2d58ca73505ecb4512b6030c432b38b5ff1bc2a55055455e90aa",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9f4b52fb3e4982c9e7da992cd0ac99beffe7a8b139445707115fd46174df5bd7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 946,
+        "height": 388,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "aedcac234406af224409"
+}

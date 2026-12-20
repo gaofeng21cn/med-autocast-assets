@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "anemia_vitamin_c_iron_absorption_tea_gap_papercut_v2",
+  "title": "红肉血红素铁配维C促吸收远离浓茶咖啡鞣酸与铁蛋白补足3至6个月库存瓶立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "红肉血红素铁配维C促吸收远离浓茶咖啡鞣酸与铁蛋白补足3至6个月库存瓶立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "hematology",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "红枣红糖菠菜补铁效率极低真补铁靠瘦红肉动物血与口服铁剂",
+      "中老年男性或绝经女性突发缺铁贫血必查胃肠镜排消化道肿瘤",
+      "anemia_vitamin_c_iron_absorption_tea_gap_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "anemia_vitamin_c_iron_absorption_tea_gap_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2ab741e3e79e4ebd18fe85a9eb6185826c3ca562e28042d6a4814c28ca93021a",
+      "bytes": 144516
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c318a7f92c9e3492893744511a4e8605524ac3c7f4c5dee7bb92689e922156d8",
+      "bytes": 59367
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "bc173a11e393a4f5707d1a79b5e240da1883a14fb3c72cfe8ba6c2681eea6b34",
+      "bytes": 579
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0cfb3404f64476b7aef3c08b7f56451838952d74a9b5399cc835ab20a5acddbd",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:anemia_vitamin_c_iron_absorption_tea_gap_papercut_v2@3218b51ef9064833686f",
+    "source_record_sha256": "ea51192f5187d6b210b21be844dfe256c87ae320afa42761de892c15a869cab5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "74868160d8a2f1a8bc8c41b4b987e4a27c300cae257a306d626ed90cbebeb9ee",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2f14634abfeeb440df67"
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "oral_ulcers_wisdom_teeth_and_tmj_untreated_pathology_state_papercut_v2",
+  "title": "口腔溃疡智齿与下巴弹响未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "口腔溃疡智齿与下巴弹响未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "oral_ulcers_wisdom_teeth_and_tmj_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "口腔溃疡智齿与下巴弹响高危病理状态切面",
+      "口腔溃疡绝大多数不是缺维生素更别拿维C片大蒜粉直接贴创面化学灼伤黏膜",
+      "oral_ulcers_wisdom_teeth_and_tmj_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2112,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "oral_ulcers_wisdom_teeth_and_tmj_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3e424355fc1409d2e5d2954a820b864ddda7559576710bf46a44ba845a9f9b2b",
+      "bytes": 276556
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2abc9d5909288bcdec0ec35a3c68238ff78c05a15947a0451e1850286375995e",
+      "bytes": 63282
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "aefb5a8d54019a419be91602b431d2c791ab381bb1961ae62b56b3f3b86da3bd",
+      "bytes": 712
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "742edcb362c3cbd3dc65a70dfe01c368282cd5463fd33936548b53b33e4c40f7",
+      "bytes": 536
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:oral_ulcers_wisdom_teeth_and_tmj_untreated_pathology_state_papercut_v2@08cf4c52969c34ddab09",
+    "source_record_sha256": "0092b21c39771b9f1faf65f6a08c5e17b5ab92d76fd3dbe19ee2f2a8d78da37f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "41bbf06770a93cca1c8dcc10c01aa060d60fc247bbf2ac1d88c08dc9e739d915",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a02e6268c7fb3ef6f8dd"
+}

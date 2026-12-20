@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "infant_airway_back_blow_heimlich_rig_v1",
+  "title": "气道异物梗阻胸腹冲击正压气流脉冲顶出声门卡顿异物可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "气道异物梗阻胸腹冲击正压气流脉冲顶出声门卡顿异物可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "海姆立克急救法腹部快速向内向上冲击与1岁内婴儿5次拍背5次压胸",
+      "剪刀石头布定位脐上两横指冲击气流驱出异物",
+      "窒息急救正压冲击可动剪纸",
+      "infant_airway_back_blow_heimlich_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    35,
+    26,
+    839,
+    279
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      308
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      35,
+      26,
+      839,
+      279
+    ],
+    "transparent_ratio": 0.5872,
+    "opaque_ratio": 0.3577,
+    "translucent_ratio": 0.0381,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "infant_airway_back_blow_heimlich_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      35,
+      26,
+      839,
+      279
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "345e9c5cc52bf93ec06d0f3df02d58e811de3054a7151a42193e26177509e5dc",
+      "bytes": 66260
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "e2ba073281e752ae6d55d14633205a5d2ed7e56166f874198c84b9fc7ab44843",
+      "bytes": 1489
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f573035088b77d3fd2b433086825bf6ae04fb8751c7c45dc6cdec2f1f6a60a77",
+      "bytes": 49360
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "6d062b3d768bb463e149d1789719cae4cee26fa4752831c7434502b004ce8727",
+      "bytes": 45122
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7983f3ba9b7a1fd50b2049dbb33e68d2429aa9f3010872fecb3ceca9781ff30e",
+      "bytes": 569
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "8872d9769b340244a36f36ecf839cf49241da234b8c3161d38b76a6e5fdab860",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:infant_airway_back_blow_heimlich_rig_v1@995da6a4d740cf7e017f",
+    "source_record_sha256": "6aefaefabfb1e5b23b60a8bb534041ed9bc285001e6d7d9c4607aa1911220fa2",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4aaae49d881ca6704cf3fc90fdf468d834d5740b3b807cb2e90225002caed848",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 308,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d7aeeed79d36c88a23f7"
+}

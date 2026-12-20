@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "anesthesia_preop_fasting_and_eras_untreated_pathology_state_papercut_v2",
+  "title": "全麻半麻真相、术前禁食停药与术后康复未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "全麻半麻真相、术前禁食停药与术后康复未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition"
+    ],
+    "pair_group_id": "anesthesia_preop_fasting_and_eras_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "全麻半麻真相、术前禁食停药与术后康复高危病理状态切面",
+      "现代短效全麻药数小时完全代谢排出成年人正常手术全麻不会把脑子麻傻变笨",
+      "anesthesia_preop_fasting_and_eras_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2087,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "anesthesia_preop_fasting_and_eras_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "09ad325931471cf2c90f18a39fa40423cab0e37f33f9148747f382375641eb44",
+      "bytes": 273448
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c459d62429638b565de8c2c07a356cd9ba6140d2e572a3f061a8d467079835f6",
+      "bytes": 65526
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "40f8bbe7606e6fd0e1c3b14077c87ef551985146e9279afbf8a80009bb01ea24",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "21b43759289ba6e214632c97acdd43c4a978a08df4539a3b73f2444b93e7333a",
+      "bytes": 557
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:anesthesia_preop_fasting_and_eras_untreated_pathology_state_papercut_v2@6c5648b4f9bdf9b786f6",
+    "source_record_sha256": "b2b86cba5cbec8f07f470741f3b3e0427b05f1e50a3ba143449d430f33863bb2",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "661a9cfa0da2419d10833bd9a46c06e8b4b7b39b33cd7b836c1ff3e86b908fbe",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c41c8945aceb1a7af6bd"
+}

@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "rotator_cuff_glenohumeral_abduction_rig_v1",
+  "title": "肩峰下间隙冈上肌肩袖肌腱牵引肱骨头外展滑动防撞击可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "肩峰下间隙冈上肌肩袖肌腱牵引肱骨头外展滑动防撞击可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "肩袖损伤对比冻结肩五十肩主动被动抬臂鉴别",
+      "肩峰撞击综合征爬墙康复训练角度控制",
+      "肩关节外展生物力学可动剪纸",
+      "rotator_cuff_glenohumeral_abduction_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    51,
+    32,
+    1271,
+    189
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1290,
+      218
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "transparent_ratio": 0.5915,
+    "opaque_ratio": 0.3466,
+    "translucent_ratio": 0.0429,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 144,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "rotator_cuff_glenohumeral_abduction_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8ae3105bfbd81b0e3db0238461791bd7a4818aede827cb4dc4db0ad7247e21ef",
+      "bytes": 56698
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "04655baffdf52ac5972cf99c9c4d1a6b38cb1310c0a325ed997b3a286cde9ad0",
+      "bytes": 1813
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "05c1857dcd8e4c3e4181c1e1c8fcb11d9530763e3a005d9e2ec0ff1440e4fdd9",
+      "bytes": 45134
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "e3e237385de5967695dc2ca7e7d6c6ea6c403c1ca7c2132dbf8b2a62dfe1fb50",
+      "bytes": 42994
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a1d8ac947f00723ca866a52cee90c67b5e7f3cba747e5380cb8533efb8c5f819",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0f886b37a8f87d1f5f5495caf9724f12662b41084bf64df6190e3f5cff3c349f",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:rotator_cuff_glenohumeral_abduction_rig_v1@d14cb3202205ef57b74f",
+    "source_record_sha256": "cc89e8b6a765f5f66dacbc39b76600b220819c4546dc035600098b4124a031b7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a2d4e98ccef624fdc76cf4bf9e17bc7f0ca40e2b4252f4d0d2f41483e6393968",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1290,
+        "height": 218,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9d48f94b9b978fb5f652"
+}

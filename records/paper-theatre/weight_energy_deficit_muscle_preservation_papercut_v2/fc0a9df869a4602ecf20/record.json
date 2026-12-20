@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "weight_energy_deficit_muscle_preservation_papercut_v2",
+  "title": "温和热量缺口保留骨骼肌基础代谢率与内脏减脂身体成分模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "温和热量缺口保留骨骼肌基础代谢率与内脏减脂身体成分模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "拒绝极端断碳节食防基础代谢暴跌反弹",
+      "GLP-1减重配合足量蛋白抗阻训练",
+      "weight_energy_deficit_muscle_preservation_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "transparent_ratio": 0.276,
+    "opaque_ratio": 0.6945,
+    "translucent_ratio": 0.0215,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1762,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "weight_energy_deficit_muscle_preservation_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "270b2b674a2158d0840a37254c8a15a57aac75b50385c415e889dde938186c0a",
+      "bytes": 163192
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e35ef6e30d463e1c050b7b3261daf757be61ad85e289a765a97724bb6dbf7154",
+      "bytes": 54297
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "45ffc699f1b72226d88447f66b8c1172a91739e660481cbe2bc2c14b3d4bacba",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f10dd40d1d43c5751779556c40b5a204f64d71d7b882f7e6581b38b5a2e1cac0",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:weight_energy_deficit_muscle_preservation_papercut_v2@7bc516283cd9c08ccfb6",
+    "source_record_sha256": "9bc15a4c74ad3b3d254655c3a27b4b300fad38ec42d1a05c043c5b5cf4b70bd8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ac91a8f0348a9a611d1430332f87333a936c789d452861968106da75c6e0c993",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fc0a9df869a4602ecf20"
+}

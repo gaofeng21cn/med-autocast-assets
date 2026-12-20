@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "foot_skin_nail_fungus_and_paronych_untreated_pathology_state_papercut_v2",
+  "title": "灰指甲甲沟炎与足部皮肤避坑未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "灰指甲甲沟炎与足部皮肤避坑未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "pair_group_id": "foot_skin_nail_fungus_and_paronych_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "灰指甲甲沟炎与足部皮肤避坑高危病理状态切面",
+      "指甲增厚变白分层仅一半是灰指甲另一半可能是银屑病甲扁平苔藓外伤先查真菌别乱买亮甲",
+      "foot_skin_nail_fungus_and_paronych_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2088,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "foot_skin_nail_fungus_and_paronych_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3df92653ccb625fcd4e33f53d7a24efe51727c27b2c4628827a5fa79bbd231ac",
+      "bytes": 273734
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ebc310d36f8e96ed2050bcabdfd76432935dedb167cb4856b90fd9e9f04f017e",
+      "bytes": 64458
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "05073ed67b607c4bb1f2a51d25ce6ce3b7058e18a267cbd66ea45c5c577c07c8",
+      "bytes": 714
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d16dde5782cc4747851521e301104d2ea54742ea5b816a0355bdb5ebcc44c5ab",
+      "bytes": 542
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:foot_skin_nail_fungus_and_paronych_untreated_pathology_state_papercut_v2@2c398168301f97460439",
+    "source_record_sha256": "2b2d42980a8cbf5b245a4a0d00fc3503d2fd166d3354d966cf3ec1008463b18d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cfe8971d7dd0be1b5b85758f9c068b9bffa1a5376d86ac47dbcffd97214f4255",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "620726079ee73d9683f2"
+}

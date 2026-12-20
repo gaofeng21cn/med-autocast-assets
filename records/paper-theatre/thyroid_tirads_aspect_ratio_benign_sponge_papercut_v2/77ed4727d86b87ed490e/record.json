@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "thyroid_tirads_aspect_ratio_benign_sponge_papercut_v2",
+  "title": "甲状腺良性海绵状胶质结节对比纵横比大于1细针穿刺评估模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "甲状腺良性海绵状胶质结节对比纵横比大于1细针穿刺评估模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "90%以上甲状腺结节良性只需定期彩超",
+      "不盲目忌碘除非合并甲亢",
+      "thyroid_tirads_aspect_ratio_benign_sponge_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    530,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      544,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      530,
+      611
+    ],
+    "transparent_ratio": 0.3939,
+    "opaque_ratio": 0.5664,
+    "translucent_ratio": 0.0291,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 723,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "thyroid_tirads_aspect_ratio_benign_sponge_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      530,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "bdb027eef8a0d5f232307fa81b47076ce1bcf02db24b5cf8d201f90e01e0d18a",
+      "bytes": 129278
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "22441ffb45973f20ab1e728611a42aeb6016e130acc6c160964afe6b894b7c58",
+      "bytes": 50077
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b1ae4346ac3588f723bda1ca91b99d188c1775421d22abf6fd52d332021d8e9f",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4a946ed174267f31b4718551ee3fbafc7e00aaefb02957d3b84126bff31e5a48",
+      "bytes": 521
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:thyroid_tirads_aspect_ratio_benign_sponge_papercut_v2@6d68e8bc76ccb54ce031",
+    "source_record_sha256": "4c8971e440933d6db153454e5ac857e1c2ae2488a9389218a4f69f66f623b0f0",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "87c2d67491e25f654e341755f9b2364efdc4c3e43159e44ca159bb6ba0f6f2e7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 544,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "77ed4727d86b87ed490e"
+}

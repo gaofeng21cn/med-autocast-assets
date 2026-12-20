@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "youth_diabetes_family_clinical_followup_instrument_papercut_v2",
+  "title": "儿童1型糖尿病家庭管理专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "儿童1型糖尿病家庭管理专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "pediatrics"
+    ],
+    "aliases": [
+      "儿童1型糖尿病家庭管理门诊随访指标核验道具",
+      "1型糖尿病胰岛β细胞自身免疫受损需终身胰岛素绝不能停药试偏方",
+      "youth_diabetes_family_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "youth_diabetes_family_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "eb6096f73b3de1d4ac9a061a51ebb1d6697ac5314422f3283fa299b9e0d9f983",
+      "bytes": 144380
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d62091e7b8d02bc56f7b4cddfebd72646c855b9d9aa0e5cbbf7adb0e876b43d7",
+      "bytes": 58875
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5e1b877384b9a2a7c8e5d1c0c7c57a13521f4a72c536d009a0eeab35b3a8ba87",
+      "bytes": 589
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "854d4104a68c5ed915dd83280409865345a4179736229a5aff52e374c0778e18",
+      "bytes": 530
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:youth_diabetes_family_clinical_followup_instrument_papercut_v2@9538d29fb201d0e8b0f0",
+    "source_record_sha256": "681adfdde8173326f8c5d39545c8698e5fdc74d301e09b41f226f23fb282cc36",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e64e59abd822d93dae2478e855bfd774c5f72aaf9a10491fc97e3ebc4f6ea21d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f75f0ad8517d6802b32a"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "rheumatoid_arthritis_clinical_followup_instrument_papercut_v2",
+  "title": "类风湿抗CCP与强直指标解读专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "类风湿抗CCP与强直指标解读专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "类风湿抗CCP与强直指标解读门诊随访指标核验道具",
+      "鉴别远端指间骨关节炎赫伯登结节",
+      "rheumatoid_arthritis_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "rheumatoid_arthritis_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "927c3b6551f8c0638dca8eaa20338ae2225f970d88ef67a6ef63571bb6bfc53b",
+      "bytes": 170760
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ff66ec7040fd4d6f1d9d0841b5b4a99203dfe1f714486fa1927ec432af302256",
+      "bytes": 66424
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6324168bc5971a0354f878fda12c1e4992e2df9f800a99cadf87497fd8d06ce0",
+      "bytes": 589
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "cd72b0d5c105ceec2ab5bac515c8789596d609dd21628ae8b8906994680c7291",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:rheumatoid_arthritis_clinical_followup_instrument_papercut_v2@6bbe6328b108a7013fc7",
+    "source_record_sha256": "6c279ab2d7b85d48eb895dde7f1e4e5dfab164b2ea62f4a7af79417a79e76960",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8f46185e62d12c53447b7de4526675cffa85861e6d03c6ce6b1e3be53c1ed8fe",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "63a751dc6546722c8210"
+}

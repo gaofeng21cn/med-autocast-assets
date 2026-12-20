@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gi_postop_dumping_dry_wet_separation_b12_papercut_v2",
+  "title": "胃术后少食多餐干湿分离餐后30分钟再喝水防倾倒综合征心慌低血糖与终身监测铁B12餐盘立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "胃术后少食多餐干湿分离餐后30分钟再喝水防倾倒综合征心慌低血糖与终身监测铁B12餐盘立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "胆囊切除术后前1至3个月胆总管代偿适应期低脂蒸煮逐步过渡正常均衡饮食无需终身吃素",
+      "胃大部或全切缺乏内因子必须定期查补充维生素B12和铁剂",
+      "gi_postop_dumping_dry_wet_separation_b12_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 894,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gi_postop_dumping_dry_wet_separation_b12_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2a22acd88344bcd6046951953006ce6fec378de6b08dc9f30d0041ea5c9f4c99",
+      "bytes": 179630
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5fa32564549d18f09f5d4b7d7d2ea358156fad2ac3cab2e0aa5b67df3cb4470d",
+      "bytes": 61268
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a74bf669fb9b94e793e7b1454b3bcde12ecdc18717c9100f57a27cb1beb04ca8",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d7665ec851a8a11285505cc07cadcfb92530e6a9060aca1dac6b1c3a0744177b",
+      "bytes": 555
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gi_postop_dumping_dry_wet_separation_b12_papercut_v2@90f1e5f89719af655413",
+    "source_record_sha256": "e20d8547ec2b098fdba861ff7ace1599ced737fb38849f2b4167e6f49bb246b7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "047d2c9f2152657bcab607f107068406c21a3336be6c89f3e178aa9a4b40fc10",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b451ac09e87a1e3f8174"
+}

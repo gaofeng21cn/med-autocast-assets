@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "left_atrial_appendage_afib_stasis_thrombus_papercut_v2",
+  "title": "房颤心房每分钟350次乱颤失去有效收缩致左心耳涡流淤血凝成附壁血栓高危脱落卒中立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "房颤心房每分钟350次乱颤失去有效收缩致左心耳涡流淤血凝成附壁血栓高危脱落卒中立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "atrial_appendage_fibrillation_eddy_clot_vs_sinus_rhythm_protected_atrium_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "心房颤动左心耳长血栓脱落致大面积脑梗死",
+      "房颤无症状仍高卒中风险病理切面",
+      "left_atrial_appendage_afib_stasis_thrombus_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "left_atrial_appendage_afib_stasis_thrombus_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "10a3fd94a83c1068af84f5e3c9cfea0c353672115817e860044cb17bb930d849",
+      "bytes": 273924
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3954fb76dc324047f40a8695fcede6c0524895d6ee237185b9796dbf351d4893",
+      "bytes": 65538
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "624bf957f0088a174670fa20afda177912d47946c129863de84cf2cd62ce884c",
+      "bytes": 696
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c1d043ed02aa4dfdff72dde9f08dc347b5caa4422a05fc8d23e02fd80d50bc6c",
+      "bytes": 550
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:left_atrial_appendage_afib_stasis_thrombus_papercut_v2@9ef32c5022373799d64f",
+    "source_record_sha256": "9e22cae5e262684d3e407a4736cae3c154a3acb7e1db13fe2c3c5b2ce6bd269c",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2d01193abbb185c66cc8d6f29d43731e0df72c2c060262e2c15853b50e1af678",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f0ab4c046750928d6529"
+}

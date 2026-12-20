@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "vein_valve_incompetent_tortuous_reflux_stasis_papercut_v2",
+  "title": "下肢静脉瓣膜关不拢血液重力倒流淤积致静脉迂曲扩张蚯蚓腿踝部色素沉着立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "下肢静脉瓣膜关不拢血液重力倒流淤积致静脉迂曲扩张蚯蚓腿踝部色素沉着立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "varicose_incompetent_valve_venous_reflux_vs_competent_valve_compression_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "下肢静脉曲张瓣膜反流傍晚脚肿皮肤靴区发黑溃疡",
+      "静脉高压血液淤滞血栓风险切面",
+      "vein_valve_incompetent_tortuous_reflux_stasis_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2215,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "vein_valve_incompetent_tortuous_reflux_stasis_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fd906f48184a37e81a8d4830c71578ea5e926f196a107c84241ffe17bf3a230f",
+      "bytes": 259816
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "37d28f9b5496744aa5593a2b52164e6fbe626b5d1db6f325ee2b1cf9a2d511ef",
+      "bytes": 67404
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "10e23ba48abe3a449ddaf2eabd2a4862870bdf005d820d6fe05cb243b434a248",
+      "bytes": 698
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0496f9bca886fdc56f82e7409eda48e574d2b2a32a799c4851fa674695eb1dd6",
+      "bytes": 538
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:vein_valve_incompetent_tortuous_reflux_stasis_papercut_v2@0be1330b3e913bcc5e9e",
+    "source_record_sha256": "080a9d66c50a107c39a8dcecf02f018caa85d14289e39f7f7f646e39576954ff",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0640e55690d8b42ec0f1a8c5af293befdbe845ac8f0df25b29fc36e457ca9925",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ac887b67279515a38bce"
+}

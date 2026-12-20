@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "breast_axillary_lymphedema_arm_guard_exercise_papercut_v2",
+  "title": "乳腺腋窝清扫术后患侧手臂防抽血测压破皮感染与循序爬墙防淋巴水肿护袖立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "乳腺腋窝清扫术后患侧手臂防抽血测压破皮感染与循序爬墙防淋巴水肿护袖立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "前哨淋巴结活检阴性免除腋窝大清扫大幅降低上肢水肿",
+      "保乳手术加全乳放疗长期生存率与全切相当",
+      "breast_axillary_lymphedema_arm_guard_exercise_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    383
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      397
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "transparent_ratio": 0.5814,
+    "opaque_ratio": 0.3555,
+    "translucent_ratio": 0.0454,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 180,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "breast_axillary_lymphedema_arm_guard_exercise_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a2fb384b136c7de5940dc26c23a6ea2e258aeb99d1a1da165bd35f4aaca11ae0",
+      "bytes": 73138
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e1ab34913bd2dfbfa93f16bf6241883f5646e27d96b2758fa273b279d58bcac7",
+      "bytes": 45279
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "36a434bc39b3b35a06be10ae90b0387ccb2d5fa6cb3f7cdb5c56dd160f4d1362",
+      "bytes": 587
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b15ded4296d65f24751b8a8f913bcd8b47120b5211a98a958e0dcd17cb854284",
+      "bytes": 538
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:breast_axillary_lymphedema_arm_guard_exercise_papercut_v2@da08bf1510d677632f84",
+    "source_record_sha256": "f9075fbbbb43d6eeebf2479a57803ae52def79024f055fad4ee126fc64350ee8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fd9feee9a25d4d25b021fe4ccca1fa3f3322dd558591365e17cee5da88f44268",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 397,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "45137c2308a50b2e7f17"
+}

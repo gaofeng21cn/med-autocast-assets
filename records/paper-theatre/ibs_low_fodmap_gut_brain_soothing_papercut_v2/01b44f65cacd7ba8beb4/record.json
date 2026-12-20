@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ibs_low_fodmap_gut_brain_soothing_papercut_v2",
+  "title": "肠易激综合征脑肠轴减压调适与短期低FODMAP饮食排查产气食物账本立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "肠易激综合征脑肠轴减压调适与短期低FODMAP饮食排查产气食物账本立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "排查夜间痛醒便血体重下降报警征象后再诊IBS",
+      "乳糖不耐受发酵糖类分步复引入防营养不良",
+      "ibs_low_fodmap_gut_brain_soothing_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 883,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ibs_low_fodmap_gut_brain_soothing_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "91d695c77f31ff19a8456384808844525aee945fb795b57d5d592c3f7787b9b1",
+      "bytes": 179210
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "395771c8e46f12aa19bb236412f038b0f8a516c1c42aabf1d9c5cf83b6489d63",
+      "bytes": 58999
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c7d20d972fab5b6965b87873ab42af033674d796d7876d554a843da2cd73ffca",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e354e50c9ca9d5a80b368e7614e4e9a75999933cadf5b93d733a5d03ba36858c",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ibs_low_fodmap_gut_brain_soothing_papercut_v2@53e3b0647f1e01b79b0b",
+    "source_record_sha256": "65f46e08cd52c446d25d06bbb2b09e215e319795f58a294434bd990d6e868e21",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "106e4255d4e8f69025e44df57fd27d633434d59a52a70f183f8c657613cbb319",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "01b44f65cacd7ba8beb4"
+}

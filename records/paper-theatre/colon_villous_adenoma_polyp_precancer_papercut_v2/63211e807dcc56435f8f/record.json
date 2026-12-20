@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "colon_villous_adenoma_polyp_precancer_papercut_v2",
+  "title": "结肠黏膜隆起绒毛管状腺瘤性息肉伴高级别上皮内瘤变即将突破黏膜肌层立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "结肠黏膜隆起绒毛管状腺瘤性息肉伴高级别上皮内瘤变即将突破黏膜肌层立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening"
+    ],
+    "pair_group_id": "colonic_sessile_adenoma_dysplasia_vs_cold_snare_healed_mucosa_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "肠癌前病变高危进展期腺瘤息肉便潜血阳性",
+      "10年息肉变肠癌窗口期拦截靶点",
+      "colon_villous_adenoma_polyp_precancer_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "colon_villous_adenoma_polyp_precancer_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9d4a785694fb77e57588967920fe39cff6d2ee2549f806d47ab8f11eeb6c373d",
+      "bytes": 273834
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "beeb81f740ea5256364506e97fbfefbb03fd4270d7a7aed0155af870b675fbd0",
+      "bytes": 64238
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4e8c34e3c900096dc89e5937bf61203941b4ddf099fc70ed0c0c455bafa5b64a",
+      "bytes": 691
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f8c70547138ed59de31391db4e4ddd3e8a79ba4f6747fc110ef572860069dd3c",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:colon_villous_adenoma_polyp_precancer_papercut_v2@1aa16f633581dfbc790e",
+    "source_record_sha256": "63ff3d2876af2dce456a6eb27c3b49ad41814d414e8113b16636c6890c440f1a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "eed20266171a529b9eb43af61aa1b2a1015983c474f2cef389f7e3b5ccda97a4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "63211e807dcc56435f8f"
+}

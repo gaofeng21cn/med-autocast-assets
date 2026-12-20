@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "rabies_tetanus_and_tick_bite_expos_untreated_pathology_state_papercut_v2",
+  "title": "猫狗抓咬狂犬暴露分级破伤风与蜱虫急救未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "猫狗抓咬狂犬暴露分级破伤风与蜱虫急救未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "dermatology"
+    ],
+    "pair_group_id": "rabies_tetanus_and_tick_bite_expos_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "猫狗抓咬狂犬暴露分级破伤风与蜱虫急救高危病理状态切面",
+      "狂犬病一旦发病致死率近100%暴露后疫苗无任何禁忌症孕哺均应接种",
+      "rabies_tetanus_and_tick_bite_expos_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2069,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "rabies_tetanus_and_tick_bite_expos_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0d098d158526f691a0b766285121e6a15c3c4b292c7e812e740b6e023bf1f165",
+      "bytes": 274032
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e4abd29af3829be2ea5da8a3741f0579997a309529189ad00194be33ae97651e",
+      "bytes": 66053
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3a9bc220f67a5c3c0deb582201ddcf4551ccc34b8ca2f4af3d6eab6a9c89bd06",
+      "bytes": 714
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "cbfed55542a965574666a57e90abe1e9c137d5ff74d8fe7ec3e22400abdc2842",
+      "bytes": 557
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:rabies_tetanus_and_tick_bite_expos_untreated_pathology_state_papercut_v2@390dff7c274c965157f1",
+    "source_record_sha256": "a5e090afb720e9c331611d0b4bd0c2b271d7c5a781c1282a588fca64eebf99fc",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a6ac3be0af4cce8fb8dde7ceae658736d91bcebb2e25a1b7397dc889f982d87e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5b9b97a8ae058e761f6b"
+}

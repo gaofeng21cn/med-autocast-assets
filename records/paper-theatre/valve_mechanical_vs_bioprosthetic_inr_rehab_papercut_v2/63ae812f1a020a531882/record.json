@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "valve_mechanical_vs_bioprosthetic_inr_rehab_papercut_v2",
+  "title": "人工机械瓣终身华法林严禁换利伐沙班对比搭桥术后双抗他汀心肺康复模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "人工机械瓣终身华法林严禁换利伐沙班对比搭桥术后双抗他汀心肺康复模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "机械瓣膜置换必须终身吃华法林测INR绝不可擅自换成新型口服抗凝药",
+      "冠脉搭桥术后6至8周胸骨愈合抱枕咳嗽与循序渐进心脏康复",
+      "valve_mechanical_vs_bioprosthetic_inr_rehab_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1645,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "valve_mechanical_vs_bioprosthetic_inr_rehab_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "90567bb9f1d80acba9e2c225c43e8c5fa2d6f8a225cbd03a364da3280d69c54b",
+      "bytes": 176554
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5329240b365e573fbfa1d29a96ab515d8c539edc6ff16897af2de61d3b4cd3ca",
+      "bytes": 67117
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "875ba590f7dba02e64a7f3a05041694366e3ec1489801262f4c89c926a9f5273",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "412482b0af79f549d3f23b1544b9fe7baac8e989455c9cb0dd1f3c6bb9799fd1",
+      "bytes": 538
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:valve_mechanical_vs_bioprosthetic_inr_rehab_papercut_v2@38a263a5a4b45ca8a5f5",
+    "source_record_sha256": "889cd417df05983f2ede56aec424989f110e91b6ef3a8ccb9e67649bb81ed054",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1007a52ac4690d47654686b9265043520b4a709273c3654a299c26153fcc895f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "63ae812f1a020a531882"
+}

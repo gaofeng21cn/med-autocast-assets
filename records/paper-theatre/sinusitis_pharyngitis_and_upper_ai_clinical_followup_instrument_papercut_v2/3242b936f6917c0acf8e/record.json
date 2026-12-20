@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "sinusitis_pharyngitis_and_upper_ai_clinical_followup_instrument_papercut_v2",
+  "title": "鼻窦炎咽喉痛与洗鼻护嗓专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "鼻窦炎咽喉痛与洗鼻护嗓专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "鼻窦炎咽喉痛与洗鼻护嗓门诊随访指标核验道具",
+      "突发剧烈咽痛吞口水像吞刀片呼吸不畅流口水警惕凶险急性会厌炎分秒必争急诊",
+      "sinusitis_pharyngitis_and_upper_ai_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "transparent_ratio": 0.276,
+    "opaque_ratio": 0.6945,
+    "translucent_ratio": 0.0215,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1754,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "sinusitis_pharyngitis_and_upper_ai_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "21f1e1cfc3f41c209b95533537d8c2aac5f2fb238404ee12cbb50de462f63f1f",
+      "bytes": 157828
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9946eaf70d84212313516f3d0a647182d551c39b1105998f9461a126ba941517",
+      "bytes": 52921
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "137e1b493cb6ce909b6527f336560db33d9643fa30c8deffc06a718895cb9b2b",
+      "bytes": 605
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5877d1126244c27c4b8bebfba1d03a472f962a72334bb1ebdf9d942aeb79b591",
+      "bytes": 532
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:sinusitis_pharyngitis_and_upper_ai_clinical_followup_instrument_papercut_v2@3942a7e2689d2917ce3e",
+    "source_record_sha256": "7468c504d56c71a56e3ea04294bed688e463a5d1fd70745c5e5e66ac03e2048e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "30a32fd6b423d1b71f6f32d9e933a451becba0f08aca135f074921c46906b842",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3242b936f6917c0acf8e"
+}

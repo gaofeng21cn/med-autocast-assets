@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "allergy_anaphylaxis_and_testing_treated_healthy_relieved_papercut_v2",
+  "title": "严重过敏与检测避坑科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "严重过敏与检测避坑科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "pediatrics"
+    ],
+    "pair_group_id": "allergy_anaphylaxis_and_testing_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "严重过敏与检测避坑规范治疗健康恢复对照",
+      "呼吸困难喉头水肿血压下降严重过敏反应立即平卧抬腿打肾上腺素笔叫120",
+      "allergy_anaphylaxis_and_testing_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2086,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "allergy_anaphylaxis_and_testing_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "13bef43750b8501c2c0b2722e401a0c52c86caf983c1f04496c3c773b25e153d",
+      "bytes": 273602
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "91d2127d83ff987f5058c24030d7e68664666f2fe15f90b05bcf1f922e059a10",
+      "bytes": 62507
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e029c06c2b6ffd17120c66342f0dde1bfebb48d6b15b48dc5b2b97f56142dea0",
+      "bytes": 710
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9a89fbcb41a3e7a8a0d50d5cabf503eeff5cc22001e565b84d2e1d01eb9ef3de",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:allergy_anaphylaxis_and_testing_treated_healthy_relieved_papercut_v2@e9baa4153cdf6cffd3e4",
+    "source_record_sha256": "e4a7b4914fe451f3bc4085e911ac04ec3293e8b87e4e0348de3282f7acf345a5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5c41115c64bfb4c4467631646bb73f7f4e3546e0fa9fdd0d1027998e0b2ce6f7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f618eaca279519464ed0"
+}

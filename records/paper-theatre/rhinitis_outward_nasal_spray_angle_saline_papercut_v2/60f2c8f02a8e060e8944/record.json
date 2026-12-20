@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "rhinitis_outward_nasal_spray_angle_saline_papercut_v2",
+  "title": "鼻用糖皮质激素左手喷右鼻朝同侧外眼角防喷伤鼻中隔出血标准姿势立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "鼻用糖皮质激素左手喷右鼻朝同侧外眼角防喷伤鼻中隔出血标准姿势立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "鼻喷激素局部微克级极安全花粉季提前2周用满疗程",
+      "羟甲唑啉减充血剂连用绝不超7天防药物性鼻炎",
+      "rhinitis_outward_nasal_spray_angle_saline_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 443,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "rhinitis_outward_nasal_spray_angle_saline_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ca730f5dc089be788eb1337dc2c97e9abc265bde3a2a1cd5b03d91466634b26b",
+      "bytes": 122052
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bf6e87e2a2692d7ff35347a244310bd73824984e66f1293b311fb574cffd0b24",
+      "bytes": 54131
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "34f8fba037dd6630ae2f89e34cae83e1521a0a422a0f5cbce726ba58667d921b",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "bc23beb5c3ed625aad447a2ec96cabb8c00ecfeedb3b6b05870ce6334111bb17",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:rhinitis_outward_nasal_spray_angle_saline_papercut_v2@e1455211f7a2a8b955f1",
+    "source_record_sha256": "1f52328a15920312664c494dd1a02d147bfdd3d610183d9d69b79561eabb39fd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "12faf2360f6b3807456dba11a41a1c757140b367bc8d88fadb7a497b104de8ef",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "60f2c8f02a8e060e8944"
+}

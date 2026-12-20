@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "colon_polyp_resected_titanium_clip_healed_papercut_v2",
+  "title": "肠镜早筛内镜下完整切除腺瘤钛夹闭合创面后黏膜平滑再生彻底阻断癌变立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "肠镜早筛内镜下完整切除腺瘤钛夹闭合创面后黏膜平滑再生彻底阻断癌变立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening"
+    ],
+    "pair_group_id": "colonic_sessile_adenoma_dysplasia_vs_cold_snare_healed_mucosa_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "肠息肉镜下摘除痊愈光滑结肠壁",
+      "40至45岁首次肠镜早筛清零息肉隐患对照",
+      "colon_polyp_resected_titanium_clip_healed_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "colon_polyp_resected_titanium_clip_healed_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4a09b50c3ce2262d3e424d7ca35e10d5e6dceb43598358a5020eebf6f56a2e49",
+      "bytes": 277264
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1ec02cd8e2afc464366adecfadb2684d15e47687f851571d45edde0a8a714225",
+      "bytes": 63330
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "85fe9c8bc035f13867be537f3c58353fff6a83cc3a64b8fd4d9764837711bfd2",
+      "bytes": 695
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "69ec933d2aa0f520bdad8fb811efd1b3e1d54cd6036720f5f2d65efbb9ab4b7c",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:colon_polyp_resected_titanium_clip_healed_papercut_v2@4028e731ef79ea7cba4a",
+    "source_record_sha256": "81195afe71ae932ecbada7bdeb71c98af25b348f1b009bd3229cb96e31853150",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1b220236f35cd2a94fdb4bd5493e476fc633cd2eaf8879631497c969475cb26d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ca75d4735778e6be0ee3"
+}

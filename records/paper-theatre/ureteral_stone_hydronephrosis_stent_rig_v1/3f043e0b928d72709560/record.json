@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ureteral_stone_hydronephrosis_stent_rig_v1",
+  "title": "肾盂输尿管狭窄处双J猪尾支架管引流解除肾积水高压可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "肾盂输尿管狭窄处双J猪尾支架管引流解除肾积水高压可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "aliases": [
+      "肾结石卡顿输尿管致肾积水剧痛与碎石置管引流",
+      "术后带双J管防憋尿反流与按期拔管提醒机关",
+      "泌尿系结石梗阻解除动态剪纸",
+      "ureteral_stone_hydronephrosis_stent_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    24,
+    1154,
+    317
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1176,
+      368
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      24,
+      1154,
+      317
+    ],
+    "transparent_ratio": 0.6361,
+    "opaque_ratio": 0.3054,
+    "translucent_ratio": 0.0424,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 706,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ureteral_stone_hydronephrosis_stent_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      37,
+      24,
+      1154,
+      317
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "80cffbea773fe9545541e1d5d592eaffb67f0f32a94468ae7f0a982a999376e1",
+      "bytes": 100230
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "22142addda3dedd9f24e36220ad2e5ae61a4b5a99ed630fbce35ab8a304fad80",
+      "bytes": 1497
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4baaf2ba120b1a187578fbde8124dcd19dbce74108f804757442ebb67133c3ee",
+      "bytes": 52486
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "683bb543892cde5608c4051c0c87aa13f70da03f42f0264205ca91b03315ee54",
+      "bytes": 51405
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "334f9f434d184b8825903a8be23786adeb81190371444218193c46ea3879d3ef",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "cc6aeb1bb05642f0a4d3aded3379889348db3cc6a10b68f7fab80070494e9066",
+      "bytes": 512
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ureteral_stone_hydronephrosis_stent_rig_v1@12be408e5f42e8d4bbd0",
+    "source_record_sha256": "2e9068e4730e01e54f75e5730bbe277e254d750b02cf87b7f4157faf09efb0ee",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4ad86c47961f662d99a38bf5b4a0593da85675c14f4c674c2fc67a952b3d1806",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1176,
+        "height": 368,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3f043e0b928d72709560"
+}

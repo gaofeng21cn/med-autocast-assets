@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "balanced_harvard_plate_glycemic_dial_rig_v1",
+  "title": "211均衡餐盘蔬果优质蛋白全谷物配比与餐后平稳血糖指针可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "211均衡餐盘蔬果优质蛋白全谷物配比与餐后平稳血糖指针可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "成人营养补剂科学按缺补充对比保健品智商税护肝肾",
+      "先吃蔬菜蛋白后吃主食平稳餐后血糖胰岛素峰值",
+      "科学膳食营养平衡盘可动剪纸",
+      "balanced_harvard_plate_glycemic_dial_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "balanced_harvard_plate_glycemic_dial_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "29348c4b611f3e2b5ea3c3fb3b4721760d1f4dbda8de4168a9888cf285e815d8",
+      "bytes": 103754
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "828c87997b0e7054a7aba4c201a912a5e9cd96e88bb5ede9b45074a61d71b97b",
+      "bytes": 2165
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c6e228f5c33c9fb9d91898b7a249961ece327ad83fe782ab4dfc0923ecfe196c",
+      "bytes": 60906
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "53afb7e0735bf21167fe35c90b8c2c54eebcf017345f0d3693746befab883e3c",
+      "bytes": 56177
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c12856043c77e153f9dcdf898c4a1881fb0732aaa4a42d11714a8628fe0e7a0f",
+      "bytes": 573
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0c47cccb40e8d22be78f721a84178420c6fa714111331e36f1fbc40ff2d06768",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:balanced_harvard_plate_glycemic_dial_rig_v1@daf6ffddbff7ed933439",
+    "source_record_sha256": "b7b836230150d517306f7db363ea5427db637224c38e01037408d4b2895af31a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7ff1fd795988fb607850175b6be6a2e09b83b67fe8bc2d32b1938c082eca12a9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0b82ee3d2e1d7e5781ba"
+}

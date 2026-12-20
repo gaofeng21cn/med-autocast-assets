@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gallstones_and_pancreatitis_preven_treated_healthy_relieved_papercut_v2",
+  "title": "胆结石息肉与胰腺炎科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "胆结石息肉与胰腺炎科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "gallstones_and_pancreatitis_preven_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "胆结石息肉与胰腺炎规范治疗健康恢复对照",
+      "胆囊真性腺瘤息肉超10毫米或合并结石评估腹腔镜保命切胆",
+      "gallstones_and_pancreatitis_preven_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2132,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gallstones_and_pancreatitis_preven_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "374f47fa5fb9c2976a0167361a8513dff55420b7a3cbb5982ddafc48d13c7bfc",
+      "bytes": 275418
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3f4de49a07991a08e88f4d6481c6e1a56da8a2f53fe7f83100d9529cef5b03c5",
+      "bytes": 65117
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3960c808dc3c4cbcd694929c9b1b5e1c2ca80bc376d8597027e7a89234bdc78d",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2c2c2f6e735e05a2229e3cd6cbd69a5c7a54ba0e561508d1a7ab8118b4cd0c11",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gallstones_and_pancreatitis_preven_treated_healthy_relieved_papercut_v2@b26fdb643fc3f9f78cfa",
+    "source_record_sha256": "32c3a43b5bbe9d0b37aedbc6ec83608cae390d0ad9152b2f512cd14b3f516188",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "319f0c71b3af3465ef9a5dfe2e106d0cdde6230a1348d2a76e4640a2366d34b4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fea8208fdb42ba7e8674"
+}

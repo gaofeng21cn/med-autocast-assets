@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cervical_eye_level_monitor_lordosis_curve_papercut_v2",
+  "title": "颈椎C型生理前凸曲度支撑与平视高度桌面护颈支架立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "颈椎C型生理前凸曲度支撑与平视高度桌面护颈支架立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "告别低头60度颈椎承受27公斤压力",
+      "神经根型与脊髓型颈椎病踩棉花感禁盲目正骨",
+      "cervical_eye_level_monitor_lordosis_curve_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    372,
+    557
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      386,
+      571
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "transparent_ratio": 0.1499,
+    "opaque_ratio": 0.7698,
+    "translucent_ratio": 0.0734,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 528,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cervical_eye_level_monitor_lordosis_curve_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2798952ea61c1a4445006609c5df9394ccc80046c940db1382e4450a2ac95684",
+      "bytes": 97064
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ca2e7c9d9eb7b5287d69a8847a4d35bc1422a67f645e04697aea683d0022ccb0",
+      "bytes": 45691
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f3a1cc47606c1b4753722c22ce5b17aecccc5fc10750a3b2134dc8d461f1cc7c",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "07e678275f09675e6af1d0c5f54054092243e98f215112712d709a33756b654d",
+      "bytes": 506
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cervical_eye_level_monitor_lordosis_curve_papercut_v2@47bf7a64206411b29f20",
+    "source_record_sha256": "30086e059d15b39c6c22936eb16f2d3910458e497cd6819eec7855a0fe72bc46",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "013f2495dfe1331bb3e7221057f6e78eb904289f5b332c69136dda5c640f01c3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 386,
+        "height": 571,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "29879dc4b48323dc74c2"
+}

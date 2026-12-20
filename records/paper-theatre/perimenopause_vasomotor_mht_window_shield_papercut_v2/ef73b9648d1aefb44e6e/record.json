@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "perimenopause_vasomotor_mht_window_shield_papercut_v2",
+  "title": "围绝经期潮热盗汗失眠骨流失绝经10年内小于60岁MHT激素补充评估窗立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "围绝经期潮热盗汗失眠骨流失绝经10年内小于60岁MHT激素补充评估窗立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "排除乳腺癌血栓禁忌后规范绝经激素治疗护骨护血管",
+      "拒绝成分不明卵巢保养精油胎盘素",
+      "perimenopause_vasomotor_mht_window_shield_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    383
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      397
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "transparent_ratio": 0.5814,
+    "opaque_ratio": 0.3555,
+    "translucent_ratio": 0.0454,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 180,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "perimenopause_vasomotor_mht_window_shield_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a2fb384b136c7de5940dc26c23a6ea2e258aeb99d1a1da165bd35f4aaca11ae0",
+      "bytes": 73138
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e5d4f29d8a14ee05c0578ba22b05177bdf0c4949e7c26030f6d11d975e58904c",
+      "bytes": 44963
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9775ca6f82d50aac48cbe2faf5905a20a8ef5ed96430c0401246ba4481d2ff99",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "894ac8017be07ddc39512f67c4cd6b60808f632266da8c5698a7e2edfa3d002c",
+      "bytes": 527
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:perimenopause_vasomotor_mht_window_shield_papercut_v2@eeb05d2abdc0b794b450",
+    "source_record_sha256": "19c29c692580bcf01f9f5276a9a8192a087ac8b31d971e4863f519d2ed3d8133",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fd9feee9a25d4d25b021fe4ccca1fa3f3322dd558591365e17cee5da88f44268",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 397,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ef73b9648d1aefb44e6e"
+}

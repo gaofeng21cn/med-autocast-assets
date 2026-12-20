@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "arthroplasty_90deg_hip_cushion_ankle_pump_papercut_v2",
+  "title": "髋关节置换防坐矮凳跷二郎腿双膝外展枕与膝置换冰敷压直弯腿黄金康复窗立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "髋关节置换防坐矮凳跷二郎腿双膝外展枕与膝置换冰敷压直弯腿黄金康复窗立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "人工膝关节术后前6周黄金康复期伸直0度与屈曲达标同等关键",
+      "拔牙内镜感染前告知关节置换史防血源性假体周围感染",
+      "arthroplasty_90deg_hip_cushion_ankle_pump_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    372,
+    557
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      386,
+      571
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "transparent_ratio": 0.1499,
+    "opaque_ratio": 0.7698,
+    "translucent_ratio": 0.0734,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 532,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "arthroplasty_90deg_hip_cushion_ankle_pump_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0d54c201994bb02ab4aab0ed1d9071827e8f17967453e755c5b8449b1b381639",
+      "bytes": 97332
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "39898dc356716c885b4f26cd1facedcfb434ab1101010a7d65340a932f77da11",
+      "bytes": 48781
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4615c113f1e52cf1e219e1c14664cd31e407d8f97c4c452de34ce93551e61064",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3016feee93a5ec51d6e430fbf27a146b3d4459fbd877a1e3968df402349b21c6",
+      "bytes": 538
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:arthroplasty_90deg_hip_cushion_ankle_pump_papercut_v2@6dad802c7e6cbcd81d11",
+    "source_record_sha256": "0afb72920dd37e9c29d236d1576f51fc2687833278bf88c448f2bc01f664a9cd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "befc85d31c1b654b4d962d85727a9d1b42e2ed18d9eef6497561b09d5cdf57c6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 386,
+        "height": 571,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "55c6b1e3877bae1ef222"
+}

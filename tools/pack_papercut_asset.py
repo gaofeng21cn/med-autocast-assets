@@ -1100,6 +1100,136 @@ def render_puppet_assembly_check_jpg(
     return {"path": str(out_path), "bytes": len(data), "quality": 65}
 
 
+
+def evaluate_articulated_rig_pose(rig_doc: dict[str, Any], t_sec: float) -> dict[str, tuple[float, float, float, float]]:
+    """Solve hierarchical `(world_x, world_y, world_rot_rad, world_scale)` for every node at `t_sec`."""
+    nodes = {n["id"]: n for n in rig_doc["nodes"]}
+    solved: dict[str, tuple[float, float, float, float]] = {}
+
+    def solve_node(nid: str) -> tuple[float, float, float, float]:
+        if nid in solved:
+            return solved[nid]
+        node = nodes[nid]
+        motion = node.get("motion") or {"kind": "static"}
+        kind = motion.get("kind", "static")
+        speed = float(motion.get("speed", 1.0))
+        amp = float(motion.get("amplitude", 0.18))
+        phase = float(motion.get("phase", 0.0))
+
+        d_rot = 0.0
+        dx = 0.0
+        dy = 0.0
+        pulse_scale = 1.0
+        if kind == "rotate_continuous":
+            d_rot = t_sec * speed + phase
+        elif kind in ("oscillate", "wave_tentacle", "flap_wing"):
+            d_rot = math.sin(t_sec * speed * 2.0 * math.pi + phase) * amp
+        elif kind == "pendulum_damped":
+            d_rot = math.exp(-0.32 * t_sec) * math.cos(t_sec * speed * 2.0 * math.pi + phase) * amp
+        elif kind == "hinge_open":
+            u = min(1.0, max(0.0, (t_sec - float(motion.get("startAt", 0.2))) / max(0.1, float(motion.get("duration", 0.9)))))
+            d_rot = (0.5 - 0.5 * math.cos(u * math.pi)) * amp
+        elif kind == "slide":
+            u = 0.5 - 0.5 * math.cos(min(1.0, max(0.0, t_sec * speed)) * math.pi)
+            dx = float(motion.get("dx", 0.0)) * u
+            dy = float(motion.get("dy", 0.0)) * u
+        elif kind == "oscillate_slide":
+            wv = math.sin(t_sec * speed * 2.0 * math.pi + phase)
+            dx = float(motion.get("dx", 0.0)) * wv
+            dy = float(motion.get("dy", 0.0)) * wv
+            if motion.get("amplitude"):
+                d_rot = wv * float(motion["amplitude"])
+        elif kind == "pulse_scale":
+            wv = math.sin(t_sec * speed * 2.0 * math.pi + phase)
+            pulse_scale = max(0.55, 1.0 + wv * amp)
+            dx = float(motion.get("dx", 0.0)) * wv
+            dy = float(motion.get("dy", 0.0)) * wv
+
+        lx = float(node["x"]) + dx
+        ly = float(node["y"]) + dy
+        lrot = float(node.get("restRot", 0.0)) + d_rot
+        lscale = float(node.get("scale", 1.0)) * pulse_scale
+
+        parent_id = node.get("parentId")
+        if parent_id and parent_id in nodes:
+            px, py, prot, pscale = solve_node(parent_id)
+            pnode = nodes[parent_id]
+            rx = (lx - float(pnode["x"])) * pscale
+            ry = (ly - float(pnode["y"])) * pscale
+            c, s = math.cos(prot), math.sin(prot)
+            wx = px + rx * c - ry * s
+            wy = py + rx * s + ry * c
+            res = (wx, wy, prot + lrot, pscale * lscale)
+        else:
+            res = (lx, ly, lrot, lscale)
+        solved[nid] = res
+        return res
+
+    for nid in nodes:
+        solve_node(nid)
+    return solved
+
+
+def compose_articulated_rig_pose_rgba(
+    atlas: Image.Image,
+    rig_doc: dict[str, Any],
+    t_sec: float,
+    *,
+    draw_pivots: bool = False,
+) -> Image.Image:
+    lw = int(rig_doc.get("logical_width", 640))
+    lh = int(rig_doc.get("logical_height", 640))
+    pose = evaluate_articulated_rig_pose(rig_doc, t_sec)
+    ordered_nodes = sorted(rig_doc["nodes"], key=lambda n: int(n.get("zIndex", 0)))
+    tile = Image.new("RGBA", (lw, lh), (0, 0, 0, 0))
+    for node in ordered_nodes:
+        part = rig_doc["parts"][node["part"]]
+        px, py, pw, ph = int(part["x"]), int(part["y"]), int(part["w"]), int(part["h"])
+        pvx, pvy = float(part["pivotX"]), float(part["pivotY"])
+        sub = atlas.crop((px, py, px + pw, py + ph))
+        wx, wy, wrot, wscale = pose[node["id"]]
+        if abs(wscale - 1.0) > 1e-3:
+            sub = sub.resize((max(1, int(round(pw * wscale))), max(1, int(round(ph * wscale)))), Image.Resampling.BICUBIC)
+        pad = int(math.hypot(sub.width, sub.height)) + 8
+        rot_canvas = Image.new("RGBA", (pad * 2, pad * 2), (0, 0, 0, 0))
+        paste_x = int(round(pad - sub.width * pvx))
+        paste_y = int(round(pad - sub.height * pvy))
+        rot_canvas.paste(sub, (paste_x, paste_y))
+        rotated = rot_canvas.rotate(-math.degrees(wrot), resample=Image.Resampling.BICUBIC, center=(pad, pad))
+        tile.alpha_composite(rotated, (int(round(wx - pad)), int(round(wy - pad))))
+    if draw_pivots:
+        td = ImageDraw.Draw(tile)
+        for nid, (wx, wy, _, _) in pose.items():
+            td.ellipse([wx - 5, wy - 5, wx + 5, wy + 5], fill=(220, 48, 38, 235), outline=(255, 255, 255, 255), width=2)
+    return tile
+
+
+def render_articulated_rig_four_poses_jpg(atlas: Image.Image, rig_doc: dict[str, Any], out_jpg: Path) -> None:
+    poses = [
+        ("t = 0.0s (Initial Baseline / Ivory Mat)", 0.0, (246, 240, 226)),
+        ("t = 0.75s (Physiologic Cycle / Deep Pine)", 0.75, (24, 58, 52)),
+        ("t = 1.45s (Peak Articulation + Joint Pivots)", 1.45, (238, 232, 216)),
+        ("t = 2.20s (Counter-Phase / Dark Walnut)", 2.20, (46, 38, 42)),
+    ]
+    cell_w, cell_h = 460, 390
+    board = Image.new("RGB", (cell_w * 2, cell_h * 2), (246, 240, 226))
+    draw = ImageDraw.Draw(board)
+    font = load_font(15)
+    for p_idx, (label, t_sec, bg) in enumerate(poses):
+        cx0 = (p_idx % 2) * cell_w
+        cy0 = (p_idx // 2) * cell_h
+        draw.rectangle([cx0, cy0, cx0 + cell_w, cy0 + cell_h], fill=bg)
+        tile = compose_articulated_rig_pose_rgba(atlas, rig_doc, t_sec, draw_pivots=(p_idx == 2))
+        tile.thumbnail((cell_w - 48, cell_h - 60), Image.Resampling.LANCZOS)
+        ox = cx0 + (cell_w - tile.width) // 2
+        oy = cy0 + 28 + (cell_h - 36 - tile.height) // 2
+        board.paste(tile, (ox, oy), tile)
+        tc = (44, 34, 26) if bg[0] > 140 else (238, 230, 214)
+        draw.text((cx0 + 14, cy0 + 10), label, fill=tc, font=font)
+    out_jpg.parent.mkdir(parents=True, exist_ok=True)
+    board.save(out_jpg, format="JPEG", quality=84, optimize=True)
+
+
 def refresh_papercut_coverage(root: Path) -> dict[str, Any]:
     """Synchronize `collections/papercut-coverage.json` slot statuses against active catalog rows."""
     cov_path = root / "collections/papercut-coverage.json"
@@ -1155,7 +1285,7 @@ def refresh_papercut_coverage(root: Path) -> dict[str, Any]:
     return cov["summary"]
 
 
-def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> dict[str, Any]:
+def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, defer_catalog_flush: bool = False) -> dict[str, Any]:
     """Pack one `papercut_theatre` asset (single, bundle, or puppet_rig) directly into `root`."""
     root = root.resolve()
     identifier = item["id"]
@@ -1169,7 +1299,7 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
     is_medical = bool(item.get("medical", kind == "medical_cutout"))
     discovery = dict(item["discovery"])
     discovery["style"] = ["papercut_theatre"]
-    for field in ("pack_tier", "medical_systems", "pair_group_id", "state_role", "aliases"):
+    for field in ("pack_tier", "medical_systems", "pair_group_id", "state_role", "aliases", "asset_kind", "reuse_policy", "rig_family"):
         if field in item and field not in discovery:
             discovery[field] = item[field]
     if not discovery.get("pack_tier"):
@@ -1453,6 +1583,93 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
                 "content_bounds": content_bounds,
                 "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
             }
+        elif mode == "articulated_rig":
+            parts_raw: dict[str, Image.Image] = {}
+            pivots_map: dict[str, tuple[float, float]] = {}
+            for p_cfg in item["parts"]:
+                pid = p_cfg["part_id"]
+                p_src = Path(p_cfg["source"])
+                if not p_src.is_absolute():
+                    p_src = (base_dir / p_src).resolve()
+                if p_cfg.get("pretrimmed_rgba"):
+                    p_im = clamp_stray_alpha(Image.open(p_src).convert("RGBA"))
+                else:
+                    p_im = extract_clean_cutout(
+                        p_src,
+                        trim_px=int(p_cfg.get("trim_px", 0)),
+                        pad=int(p_cfg.get("pad", 6)),
+                        keep_all_components=bool(p_cfg.get("keep_all_components", True)),
+                        min_area=int(p_cfg.get("min_area", 120)),
+                        clear_interior_magenta=bool(p_cfg.get("clear_interior_magenta", False)),
+                        target_max_side=p_cfg.get("target_max_side", 640),
+                    )
+                parts_raw[pid] = p_im
+                pv = p_cfg.get("pivot", [0.5, 0.5])
+                pivots_map[pid] = (float(pv[0]), float(pv[1]))
+            atlas_im, rects = pack_atlas(parts_raw, max_width=int(item.get("max_atlas_width", 1440)), padding=14)
+            payload_desc, alpha_meta = add_png_as_webp("files/payload.png", atlas_im, "payload")
+            entry_rel = payload_desc["path"]
+            content_bounds = alpha_meta["visible_bbox_alpha_ge_25"]
+
+            rig_parts_doc = {
+                pid: {
+                    "x": rects[pid][0],
+                    "y": rects[pid][1],
+                    "w": rects[pid][2],
+                    "h": rects[pid][3],
+                    "pivotX": pivots_map[pid][0],
+                    "pivotY": pivots_map[pid][1],
+                }
+                for pid in parts_raw
+            }
+            lw = int(item.get("logical_width", 640))
+            lh = int(item.get("logical_height", 640))
+            rig_doc = {
+                "schema": "opl.autocast_assets.articulated_rig.v1",
+                "rig_id": identifier,
+                "rig_family": item.get("rig_family", "organ_physiology_rig"),
+                "atlas_asset_id": identifier,
+                "logical_width": lw,
+                "logical_height": lh,
+                "origin": item.get("origin", [lw // 2, lh // 2]),
+                "parts": rig_parts_doc,
+                "nodes": item["nodes"],
+            }
+            rig_file = stage_dir / "files/rig.json"
+            rig_file.parent.mkdir(parents=True, exist_ok=True)
+            rig_file.write_text(json.dumps(rig_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            add_file("files/rig.json", rig_file, "evidence")
+
+            assembled_t0 = compose_articulated_rig_pose_rgba(atlas_im, rig_doc, 0.0)
+            three_bg_file = stage_dir / "samples/three-backgrounds.jpg"
+            render_three_backgrounds_jpg([(item.get("short_label", identifier), assembled_t0)], three_bg_file, title=discovery.get("display_title", item["title"]))
+            add_file("samples/three-backgrounds.jpg", three_bg_file, "sample")
+
+            four_poses_file = stage_dir / "samples/four-poses.jpg"
+            render_articulated_rig_four_poses_jpg(atlas_im, rig_doc, four_poses_file)
+            add_file("samples/four-poses.jpg", four_poses_file, "sample")
+
+            discovery["asset_kind"] = "articulated_rig"
+            discovery["reuse_policy"] = "composable_rig"
+            discovery["rig_family"] = rig_doc["rig_family"]
+            registration = {
+                "pivot": {"x": 0.5, "y": 0.5},
+                "rig_path": "files/rig.json",
+                "pose_board_path": "samples/four-poses.jpg",
+            }
+            asset_obj = {
+                "asset_id": identifier,
+                "path": entry_rel,
+                "visual_layer": "articulated_rig",
+                "medical": is_medical,
+                "requires_alpha": True,
+                "must_not_imply": item.get(
+                    "must_not_imply",
+                    "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+                ),
+                "content_bounds": content_bounds,
+                "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+            }
         else:
             raise ValueError(f"不支持的打包模式: {mode}")
 
@@ -1602,9 +1819,22 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path) -> d
                 "policy": POLICY,
                 "source_asset_id": source_asset_id,
             },
-            "series_ids": [],
-            "canonical_series_id": None,
+            "series_ids": list(item.get("series_ids") or []),
+            "canonical_series_id": item.get("canonical_series_id"),
         }
+        if defer_catalog_flush:
+            return {
+                "id": exact_id,
+                "source_id": identifier,
+                "revision": revision,
+                "record": str(record_rel),
+                "record_abs": str((root / record_rel).resolve()),
+                "record_sha256": rec_sha,
+                "source_asset_id": source_asset_id,
+                "payload_files": len(row_payload),
+                "catalog_row": catalog_row,
+                "discovery": discovery,
+            }
 
         # Update catalog/assets.jsonl (supports keep_history=True to mark prior revisions superseded)
         from query_assets import all_catalog_rows, effective_row, load_curation
@@ -1727,17 +1957,76 @@ def prepare_pair_joint_crops(items: list[dict[str, Any]], base_dir: Path) -> Non
             it["fixed_source_crop_box"] = list(joint_box)
 
 
+def flush_deferred_registrations(root: Path, deferred: list[dict[str, Any]]) -> dict[str, Any]:
+    if not deferred:
+        return refresh_papercut_coverage(root)
+    from query_assets import all_catalog_rows, effective_row, load_curation
+
+    curation = load_curation(root)
+    replacing_sids = {d["source_id"] for d in deferred}
+    existing_rows = [r for r in all_catalog_rows(root) if r.get("source_id") not in replacing_sids]
+    for d in deferred:
+        existing_rows.append(effective_row(d["catalog_row"], curation))
+    existing_rows.sort(key=lambda r: r["id"])
+
+    jsonl_path = root / "catalog/assets.jsonl"
+    tmp_jsonl = jsonl_path.with_suffix(".jsonl.tmp")
+    with open(tmp_jsonl, "w", encoding="utf-8") as fh:
+        for r in existing_rows:
+            fh.write(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n")
+        fh.flush()
+        os.fsync(fh.fileno())
+    os.replace(tmp_jsonl, jsonl_path)
+
+    disc_path = root / "collections/discovery.json"
+    disc_cfg = json.loads(disc_path.read_text(encoding="utf-8")) if disc_path.is_file() else {"schema": "mac_asset_discovery/v1", "assets": {}}
+    for d in deferred:
+        disc_cfg.setdefault("assets", {})[d["source_id"]] = d["discovery"]
+    write(disc_path, disc_cfg)
+
+    report_path = root / "catalog/delivery-report.json"
+    report = json.loads(report_path.read_text(encoding="utf-8")) if report_path.is_file() else {"policy": POLICY, "aliases": {}}
+    for d in deferred:
+        report.setdefault("aliases", {})[d["source_asset_id"]] = d["id"]
+    report["registered_versions"] = len(existing_rows)
+    write(report_path, report)
+
+    base_obj = repository_media.object_root(root)
+    intake_path = base_obj / "libraries" / hashlib.sha256(str(root).encode()).hexdigest() / "intake.json"
+    intake = json.loads(intake_path.read_text(encoding="utf-8")) if intake_path.is_file() else {"processed": {}}
+    for d in deferred:
+        intake.setdefault("processed", {})[d["record_abs"]] = {
+            "source_record_sha256": d["record_sha256"],
+            "asset_id": d["id"],
+        }
+    write(intake_path, intake)
+
+    cov_summary = refresh_papercut_coverage(root)
+    from materialize_package import materialize
+
+    materialize(root)
+    return cov_summary
+
+
 def pack_batch(root: Path, spec_path: Path) -> dict[str, Any]:
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
     items = [dict(it) for it in spec.get("assets", [spec])]
     prepare_pair_joint_crops(items, spec_path.parent)
-    packed = []
+    deferred = []
     for item in items:
-        packed.append(register_packed_asset(root, item, spec_path.parent))
-    from materialize_package import materialize
-
-    materialize(root)
-    return {"schema": "papercut_batch_pack/v1", "packed": packed}
+        deferred.append(register_packed_asset(root, item, spec_path.parent, defer_catalog_flush=True))
+    cov_summary = flush_deferred_registrations(root, deferred)
+    packed = [
+        {
+            "id": d["id"],
+            "source_id": d["source_id"],
+            "revision": d["revision"],
+            "record": d["record"],
+            "payload_files": d["payload_files"],
+        }
+        for d in deferred
+    ]
+    return {"schema": "papercut_batch_pack/v1", "packed": packed, "coverage_summary": cov_summary}
 
 
 def main() -> None:

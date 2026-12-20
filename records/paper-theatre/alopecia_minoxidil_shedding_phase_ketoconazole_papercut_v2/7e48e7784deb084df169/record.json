@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "alopecia_minoxidil_shedding_phase_ketoconazole_papercut_v2",
+  "title": "雄脱米诺地尔初期狂脱期旧休止期毛发退场迎新生发耐心坚持3至6个月时间轴立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "雄脱米诺地尔初期狂脱期旧休止期毛发退场迎新生发耐心坚持3至6个月时间轴立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "生姜擦头皮不仅不生发反而抑制毛囊生长6-姜酚致接触性皮炎",
+      "每天掉发50至100根属正常新陈代谢洗头不是脱发元凶",
+      "alopecia_minoxidil_shedding_phase_ketoconazole_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    589,
+    590
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      603,
+      604
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      589,
+      590
+    ],
+    "transparent_ratio": 0.2176,
+    "opaque_ratio": 0.7461,
+    "translucent_ratio": 0.032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "alopecia_minoxidil_shedding_phase_ketoconazole_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      589,
+      590
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4b85d544859d25d837e2b716756738931b906531eb20c03453bada05de36a8af",
+      "bytes": 141710
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "383d1a035c1a07dfb85cc4382b8b38271e3a91a4a3c099d0c08a64fc371808b3",
+      "bytes": 52370
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6c3a644a1e50010eedaef59bce79c265c9c2add15d94596757f3d3149aeddee0",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5e276a7765486de66bf480b37a592f2d39967c86ca4c3eae2648d3f4f66017b4",
+      "bytes": 540
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:alopecia_minoxidil_shedding_phase_ketoconazole_papercut_v2@87812cef8063896371e2",
+    "source_record_sha256": "f9ff87a45e3bb7879b973d1ea5f8e2c39de049ee9dd9bc3cba095a915c966e0e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a6ba1140571264f15e6b69ea361a3efdff2ee48388e174cb96e743f17eeaf3af",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 603,
+        "height": 604,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7e48e7784deb084df169"
+}

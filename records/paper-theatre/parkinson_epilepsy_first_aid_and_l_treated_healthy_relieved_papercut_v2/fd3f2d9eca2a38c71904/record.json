@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "parkinson_epilepsy_first_aid_and_l_treated_healthy_relieved_papercut_v2",
+  "title": "帕金森病居家管理与癫痫发作急救科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "帕金森病居家管理与癫痫发作急救科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "parkinson_epilepsy_first_aid_and_l_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "帕金森病居家管理与癫痫发作急救规范治疗健康恢复对照",
+      "帕金森美多芭餐前1小时或餐后1.5小时避开高蛋白抢吸收通道居家防滑防跌",
+      "parkinson_epilepsy_first_aid_and_l_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2123,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "parkinson_epilepsy_first_aid_and_l_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2b48c0531fb4a23d3f03b467aab73605be29071b855530eb397257eca734a39b",
+      "bytes": 274306
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7407c6aa042f03cf5c54b61e18202c2148e44be92660a95898ece47c4b235cb9",
+      "bytes": 64186
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0af2d2f89b93eaf20e8046f2db85928f7f3ff59a02d1f52b0796d8150359fc2d",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b1b3a6d813816787017f40c228d8b1a58bb0006fe3b2693fe3b3cb187d9cdb4e",
+      "bytes": 557
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:parkinson_epilepsy_first_aid_and_l_treated_healthy_relieved_papercut_v2@06538b743d322eca6dae",
+    "source_record_sha256": "d7440596e2bfec252c6dc66740fab1905ca1a38e5ec8432f6da05838f3f63222",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "568453c5f354a5ceecdb53afd02a5cca9dd3e6bbe9a205fb228d78bd07b2bc88",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fd3f2d9eca2a38c71904"
+}

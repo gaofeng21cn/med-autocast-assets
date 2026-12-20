@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "medical_aesthetics_laser_injectabl_treated_healthy_relieved_papercut_v2",
+  "title": "科学医美、光电抗衰与注射安全防雷科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "科学医美、光电抗衰与注射安全防雷科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "medical_aesthetics_laser_injectabl_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "科学医美、光电抗衰与注射安全防雷规范治疗健康恢复对照",
+      "光电术后严格温和保湿硬防晒不撕结痂防炎症后色素沉着反黑",
+      "medical_aesthetics_laser_injectabl_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2135,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "medical_aesthetics_laser_injectabl_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "51f0d31f93f6710483f7dc6eb23cb1c3628018dda76de85da711051d4a70afe8",
+      "bytes": 282536
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "52b4dd216a317a20d77b90fa6bc87a757cc70a60c6b6703153889397a8e4da0f",
+      "bytes": 65820
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "27363e48ed311ee3c326a456eb5d6b4383afb80dd995f8344584d0d0e81713d6",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "acf859badd3b5f4a64be62a6244ce1d1d07a22d7b7e10c08f99cd746d11b6bd0",
+      "bytes": 560
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:medical_aesthetics_laser_injectabl_treated_healthy_relieved_papercut_v2@3a07c4a578a5e3271338",
+    "source_record_sha256": "f979f0049d9f0b7af2855f926b706cc4fa94260584a79aa59b116753fecd3e7c",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "dbaf4ca189974fd1f2828bb5a252ba9fc1638ac0db40542371eea9e6a384edfb",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d1909a6d6b86ac5e8d17"
+}

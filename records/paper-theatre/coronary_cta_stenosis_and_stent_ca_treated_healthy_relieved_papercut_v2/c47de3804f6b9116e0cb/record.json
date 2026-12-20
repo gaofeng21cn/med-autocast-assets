@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "coronary_cta_stenosis_and_stent_ca_treated_healthy_relieved_papercut_v2",
+  "title": "冠脉CTA狭窄分级与支架术后防雷科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "冠脉CTA狭窄分级与支架术后防雷科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "coronary_cta_stenosis_and_stent_ca_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "冠脉CTA狭窄分级与支架术后防雷规范治疗健康恢复对照",
+      "钙化积分过高伪影重时CTA会高估狭窄程度需结合症状负荷试验或造影FFR",
+      "coronary_cta_stenosis_and_stent_ca_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2172,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "coronary_cta_stenosis_and_stent_ca_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "570a870d421933c44d733c38d67a6d3fabda7e631a06a1c9a1af648b8ec01e46",
+      "bytes": 261814
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "13549affb0de430ee71a3a1a141d2e12b5cfcd2408299f2a7ab37325c506fc07",
+      "bytes": 68146
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ba173d3b4d172b7c47ef866948b485cd267ec45e39c9df3bf62df72e15ad02e3",
+      "bytes": 712
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "04e838b9284321b5aee2792f09a11b2a4c03aca759721a5d0ae2eed70ff636de",
+      "bytes": 554
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:coronary_cta_stenosis_and_stent_ca_treated_healthy_relieved_papercut_v2@b9d2bc1119a2896270b6",
+    "source_record_sha256": "e80f409a5e016ddc945ceee140f4f91c9eb48de17945bd3a1eb76e9ef95dd36f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "161beb7339981b66612a840cdaa0e761d4632c7b9c09633f2fad8bd32d9b4a17",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c47de3804f6b9116e0cb"
+}

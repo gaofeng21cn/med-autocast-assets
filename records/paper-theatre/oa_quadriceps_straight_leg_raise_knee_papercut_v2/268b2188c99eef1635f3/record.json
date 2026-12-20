@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "oa_quadriceps_straight_leg_raise_knee_papercut_v2",
+  "title": "坐位直腿抬高绷紧股四头肌天然护膝减震与少爬山少深蹲护软骨模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "坐位直腿抬高绷紧股四头肌天然护膝减震与少爬山少深蹲护软骨模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "吃骨头汤补不了软骨减重1公斤膝盖每步少承受4公斤冲击",
+      "氨糖因人而异疼痛核心靠肌力训练外用NSAIDs与阶梯手术",
+      "oa_quadriceps_straight_leg_raise_knee_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    372,
+    557
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      386,
+      571
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "transparent_ratio": 0.1499,
+    "opaque_ratio": 0.7698,
+    "translucent_ratio": 0.0734,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 534,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "oa_quadriceps_straight_leg_raise_knee_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "145c8bf9384ee585997abf318cbe0b0e55284dddd457e3926501b07256a09422",
+      "bytes": 97064
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "faf56236bdb516c022c52919f20939caaeeae25c226981cd6eda17ebb412409a",
+      "bytes": 47786
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f0539250815a6d94c5d99b32ceaae6869193e5ee3a4b8e2f475d39909540dd83",
+      "bytes": 579
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "36f84303cb115836ba4177f876d59a8e1cce93601c4382dfe1ae734f98197425",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:oa_quadriceps_straight_leg_raise_knee_papercut_v2@646f5a5288c42400f580",
+    "source_record_sha256": "62d168c392c0554e552f7f5fd4e4aaf0c0be80f47606b21f3db07253a16a9e3f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2dd0d71e2c08bd229fb42a27776bd5ff04932523a8802c8e554596e5f5244556",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 386,
+        "height": 571,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "268b2188c99eef1635f3"
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "colon_soluble_fiber_gel_pink_mucosa_transit_papercut_v2",
+  "title": "可溶性膳食纤维聚乙二醇锁水软化粪便配粉润健康结肠黏膜顺畅排空立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "可溶性膳食纤维聚乙二醇锁水软化粪便配粉润健康结肠黏膜顺畅排空立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "colonic_impacted_dry_stool_vs_hydrated_fiber_smooth_transit_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "布里斯托4型香蕉软便粉红健康结肠黏膜",
+      "停用蒽醌泻药结肠黑变逆转正常黏膜对照",
+      "colon_soluble_fiber_gel_pink_mucosa_transit_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2094,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "colon_soluble_fiber_gel_pink_mucosa_transit_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "35c947dd526c62aabd4e1eae7cf4e40ba9de428a8f8dc7aa177d6ffa911d7d21",
+      "bytes": 276750
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "76cb8b60d3dc3e3fdece383c9f6947a27b251b75a04ed298ba0d6d0cd7e533da",
+      "bytes": 62811
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7993a4f57a6ea4dc1c5ad610a1f48e9882f1e2b1b448283dd15860ea5fcd74b9",
+      "bytes": 697
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4b0f18f088fec128abac6b788720a8c3e11c3348739390b824e1e31abc07096f",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:colon_soluble_fiber_gel_pink_mucosa_transit_papercut_v2@fbcb83e84c9f1d18008f",
+    "source_record_sha256": "e679c7789afbc2bbfc8a9bc0eb310d1375e51bdd5fd412524169418d72d66b2f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e63eae0305b6179260881a0a002ab4e8592aeffad5341623372b5bd53e099017",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "72d225a59f0ddf80dc2d"
+}

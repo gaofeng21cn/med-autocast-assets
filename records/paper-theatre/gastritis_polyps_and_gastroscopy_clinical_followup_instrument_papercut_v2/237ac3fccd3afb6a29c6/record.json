@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gastritis_polyps_and_gastroscopy_clinical_followup_instrument_papercut_v2",
+  "title": "胃镜报告与胃息肉解读专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "胃镜报告与胃息肉解读专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "胃镜报告与胃息肉解读门诊随访指标核验道具",
+      "几乎每个成年人胃镜都会写慢性非萎缩性浅表性胃炎无症状无需长期吃胃药",
+      "gastritis_polyps_and_gastroscopy_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "transparent_ratio": 0.276,
+    "opaque_ratio": 0.6945,
+    "translucent_ratio": 0.0215,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1729,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gastritis_polyps_and_gastroscopy_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "858f750b62bc92693554fcf313320d2ed02c2b6998b0716e07c4c2ec2243496e",
+      "bytes": 158012
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3a73ee396792866e748ff69d87ad320748c1b1d414abce1686617a04529bfb83",
+      "bytes": 52577
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "192ba22b03a8cbde4465eaf00892ae797fa57b6e521f788f02665d297634f1d7",
+      "bytes": 603
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "90464b45e63ca31b629bb0e3892c0866be84ca6db1c2ceb791d1113263d6e4b6",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gastritis_polyps_and_gastroscopy_clinical_followup_instrument_papercut_v2@eff9c7ef77c7b7b14d03",
+    "source_record_sha256": "2b7a03b9d38674c265dbbc47bc73bce62dc8f71f655d31ce365624abd9030d16",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "298ecf6de8e6bba6229ee4e1553bd3792523e122fdccd0a1bdd7bbc4ad9940d5",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "237ac3fccd3afb6a29c6"
+}

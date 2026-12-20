@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "graves_orbitopathy_selenium_methimazole_papercut_v2",
+  "title": "Graves甲亢严格无碘盐禁海带紫菜戒烟护突眼与血常规肝功初筛卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "Graves甲亢严格无碘盐禁海带紫菜戒烟护突眼与血常规肝功初筛卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "抗甲亢药前3个月查白细胞防粒细胞缺乏发热咽痛急诊",
+      "甲亢突眼高枕仰卧人工泪液戒烟",
+      "graves_orbitopathy_selenium_methimazole_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    530,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      544,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      530,
+      611
+    ],
+    "transparent_ratio": 0.3939,
+    "opaque_ratio": 0.5664,
+    "translucent_ratio": 0.0291,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 741,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "graves_orbitopathy_selenium_methimazole_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      530,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "312d02277003fc15ea4076cec5a27246c38dd0234bf63d0c4785e255daf50be8",
+      "bytes": 129044
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2d4c4b3934eaf3d4622ae560489531fa22dc045084e82de59c12aa95431262de",
+      "bytes": 50420
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9e4e4bccc4c40b1fd2e5edd514e9ff55931d55c14232cf2f3988265d73990300",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "179db4d65c87293c18c95bef78fd60281838bdd6725833638e598e4db3b8612b",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:graves_orbitopathy_selenium_methimazole_papercut_v2@f2b2fca9d744e79be7e0",
+    "source_record_sha256": "aed0e2e04ea7446917e0375bb21fce416b4dd619bfc414495496149daf4ba295",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "25fd986a40ac7de501d843e18cc5c181922a001e8991232c4d311b7bd120ae23",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 544,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4be77aa6756d720b4051"
+}

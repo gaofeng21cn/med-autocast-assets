@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "foodborne_illness_heatstroke_and_t_treated_healthy_relieved_papercut_v2",
+  "title": "食物中毒、急性胃肠炎、中暑与高原急救科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "食物中毒、急性胃肠炎、中暑与高原急救科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition",
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "foodborne_illness_heatstroke_and_t_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "食物中毒、急性胃肠炎、中暑与高原急救规范治疗健康恢复对照",
+      "剩饭菜冷藏超6小时蜡样芽孢杆菌耐热毒素即使彻底加热也会呕吐腹泻",
+      "foodborne_illness_heatstroke_and_t_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2093,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "foodborne_illness_heatstroke_and_t_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "93e8f0fac972d3ea4b2f159f70d70075a4669199dcb2af9fa9c14aeba97f8897",
+      "bytes": 274746
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "173cc7906c802da97c7176ca1c0c5f4eb047489283c2e787ffe88e93288d0211",
+      "bytes": 64575
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "60bdbb42bebd8c44d64f14a8a774e7c6fa3e6e8d7a21c440a8f0a743a84215b1",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9cdb14b03ec10f4989c42213b9d9a32f5cc43a5ea3c52242edc578a41c11e7a4",
+      "bytes": 566
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:foodborne_illness_heatstroke_and_t_treated_healthy_relieved_papercut_v2@80741cd30ce8e0bc22e5",
+    "source_record_sha256": "2a4d8ff6810eb4947f6fe2c184a0ee6ce31d17ae4b8743447986bc5073b5f57e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0b4d21f15316e06644372bc39e45a9e2958a55593817b468668ac57285f2eba1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e397fc8ab4b697a34a99"
+}

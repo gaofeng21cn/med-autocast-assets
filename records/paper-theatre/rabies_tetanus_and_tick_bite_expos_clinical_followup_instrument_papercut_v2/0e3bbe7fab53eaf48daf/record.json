@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "rabies_tetanus_and_tick_bite_expos_clinical_followup_instrument_papercut_v2",
+  "title": "猫狗抓咬狂犬暴露分级破伤风与蜱虫急救专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "猫狗抓咬狂犬暴露分级破伤风与蜱虫急救专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "dermatology"
+    ],
+    "aliases": [
+      "猫狗抓咬狂犬暴露分级破伤风与蜱虫急救门诊随访指标核验道具",
+      "狂犬病一旦发病致死率近100%暴露后疫苗无任何禁忌症孕哺均应接种",
+      "rabies_tetanus_and_tick_bite_expos_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "rabies_tetanus_and_tick_bite_expos_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a2ddfcedee7081dcfd0e8b612d555731a71dde49c3d95258e186139f0f695329",
+      "bytes": 171156
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a2c9003e1eb932f7b9cdddc139f8d4bffff02b5fc4cf6e0612dd3c884f3cdebe",
+      "bytes": 67930
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "efb782cc07208ba6a81e8b77fe04a2023ce0e750f701b3436fe3b1d2834723d4",
+      "bytes": 603
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "bcf3114fcfae1f833d8d376a5b39daa69b1c0532e04412c32cbadd39b899fec3",
+      "bytes": 553
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:rabies_tetanus_and_tick_bite_expos_clinical_followup_instrument_papercut_v2@f8d31540da0bbb878988",
+    "source_record_sha256": "0b158dd1c27cd44be6a457697ae243e3ca5fa71494aa816520ef32cda6304413",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "99c5da8260f7f4e4f2acdd9910e38c85e7ce33132af027467e6f114a38e59bc9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0e3bbe7fab53eaf48daf"
+}

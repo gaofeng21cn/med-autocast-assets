@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hypothyroidism_levothyroxine_and_p_treated_healthy_relieved_papercut_v2",
+  "title": "甲减终身调药、优甲乐细节与甲状腺术后照护科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "甲减终身调药、优甲乐细节与甲状腺术后照护科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "hypothyroidism_levothyroxine_and_p_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "甲减终身调药、优甲乐细节与甲状腺术后照护规范治疗健康恢复对照",
+      "分化型甲癌术后TSH抑制目标依复发风险分层个体化设定",
+      "hypothyroidism_levothyroxine_and_p_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2117,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hypothyroidism_levothyroxine_and_p_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9df7526457ec6c0e7cb85629ccacbb3d938d0f0393478b4610ab9e40bc4d9514",
+      "bytes": 279708
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8cf7d17f825c185bc32d17b02918243a59728ae1fc37b14af917264dc00a4aac",
+      "bytes": 66404
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6f148f5f73f5921a8a9cd754258e162f23eef61a7cea2e88e05f247708c71610",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "52228a3d47d9f61dbb94f43de3b52df1e86cbe0e9ee7a7639b35098c9d6f5fb2",
+      "bytes": 572
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hypothyroidism_levothyroxine_and_p_treated_healthy_relieved_papercut_v2@c087707b467bee35731b",
+    "source_record_sha256": "7de5a2fca4e73034e6733ce9bcb55f9d53af02a18c8816766282436ae67668ec",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a550e4f3b32fd74db2b20fecd7bd5b262ab8e19254b9df0fd3a28eb1511744ea",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9087a57bf2a75cd235ec"
+}

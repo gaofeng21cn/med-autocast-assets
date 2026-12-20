@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "psoriasis_biologic_noncontagious_atopic_care_papercut_v2",
+  "title": "银屑病白癜风绝非传染病科学靶向生物制剂光疗与严禁含砷汞偏方诱发脓疱红皮病护盾立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "银屑病白癜风绝非传染病科学靶向生物制剂光疗与严禁含砷汞偏方诱发脓疱红皮病护盾立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "银屑病免疫介导可泳池同游日常拥抱不传染需同步关注银屑病关节炎与代谢护心",
+      "白癜风进展期先稳免疫防暴晒同形反应",
+      "psoriasis_biologic_noncontagious_atopic_care_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    589,
+    590
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      603,
+      604
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      589,
+      590
+    ],
+    "transparent_ratio": 0.2176,
+    "opaque_ratio": 0.7461,
+    "translucent_ratio": 0.032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "psoriasis_biologic_noncontagious_atopic_care_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      589,
+      590
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "57bb88720e24346fc75fab31a7906803c8818eb1b12c92be268604eb6ce174be",
+      "bytes": 141792
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "dc38ffa47933f6c2e0e282c05413620597273caf5c8bf9c4a90ce09bd75a6dca",
+      "bytes": 53538
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ed02f47c4d598bb9933a5915ccc2603e038091a90fcc4d4b20bc2dcdb50e7938",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2e6fa07ac14983f87aea51554f49c79cbd1e8273c85d37074ecc24e81f4a42bf",
+      "bytes": 553
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:psoriasis_biologic_noncontagious_atopic_care_papercut_v2@f1f5f825a678214a1b9c",
+    "source_record_sha256": "d26dcd1143f02a1526f904916dab4608d4a1ba0ede398fac50d2dddd11b8b5fb",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "806b1b85937ad1aae4ee4da73f52c9057d996e2737f036470582ccb783605fc2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 603,
+        "height": 604,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d5800b2d5465575d1ab2"
+}

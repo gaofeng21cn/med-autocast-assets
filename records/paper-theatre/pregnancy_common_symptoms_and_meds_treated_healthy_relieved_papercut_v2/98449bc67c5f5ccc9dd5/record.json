@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pregnancy_common_symptoms_and_meds_treated_healthy_relieved_papercut_v2",
+  "title": "孕期不适与安全用药科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "孕期不适与安全用药科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "pair_group_id": "pregnancy_common_symptoms_and_meds_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "孕期不适与安全用药规范治疗健康恢复对照",
+      "孕吐少量多餐维生素B6若尿酮体阳性体重掉超5%妊娠剧吐需静脉补液补B1防脑病",
+      "pregnancy_common_symptoms_and_meds_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2117,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pregnancy_common_symptoms_and_meds_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "924ef574ba984d56e9f49e1a5ff3fb9a8ab82f29db1008e79d4d0681346ecc23",
+      "bytes": 285322
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "57f942f9c99b6762e008d1fe42f6172d653bc8f4f4849fa4103f70b0ab9158ac",
+      "bytes": 68544
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3d3c81b9bb716cf3266726fe8f12569e2e6df95e9c0e6bfcb41f67949797c056",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "189af83db3ff9c2048f8f6f7c28919bbe3c41c5e8e77cbcd53bd4444d8ff8dae",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pregnancy_common_symptoms_and_meds_treated_healthy_relieved_papercut_v2@537185859e954e4cd3cc",
+    "source_record_sha256": "b72f52701a41b0a50aaacaa3701f1bc86d9981508bc5ab02de8fbb6d262e668b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "aa5d3e9dcf52d03daf851b3f01c68d299d67f70589f5f0cdd2eda87d5adcf8b4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "98449bc67c5f5ccc9dd5"
+}

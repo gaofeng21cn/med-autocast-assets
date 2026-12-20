@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "mcrc_ras_braf_msi_biomarker_mdt_target_papercut_v2",
+  "title": "转移性结直肠癌RAS/BRAF/MSI-H分子分型精准靶向免疫联合MDT转化模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "转移性结直肠癌RAS/BRAF/MSI-H分子分型精准靶向免疫联合MDT转化模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "肠癌肝肺寡转移并非放弃治疗MDT转化切除获长期生存",
+      "MSI-H微卫星高度不稳定免疫治疗高获益",
+      "mcrc_ras_braf_msi_biomarker_mdt_target_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 901,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "mcrc_ras_braf_msi_biomarker_mdt_target_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d40f7f9bf19227235af4fbbddc29e9f98849d3515c91a9512aa2ffdf752a95d2",
+      "bytes": 178530
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e1749b316de454dffe0c399851a6043c03f4059e8f058779412985dede904070",
+      "bytes": 62209
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "458c2991f02361ffe1b59e57c134fe9782fe9f089bce496f3b9b6ca4e7ff2929",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4cb357b875318c01a642f341856797163dec74cf725502eb51a81cbdb85cd045",
+      "bytes": 525
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:mcrc_ras_braf_msi_biomarker_mdt_target_papercut_v2@28d2c10b5f4800927789",
+    "source_record_sha256": "a732721cee645d331234d53ec276e688e2ff028556a25205a45ae3ee59124174",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f090bb39c76219cbdeb7a54a6108c023bca61f52b84681089290826af17a6985",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "419ebb7da0b53cea52e1"
+}

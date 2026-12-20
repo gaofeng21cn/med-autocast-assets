@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "syncope_sit_pause_stand_hydration_ecg_papercut_v2",
+  "title": "起床三个30秒醒后躺坐站分段缓冲防体位性低血压跌倒与运动中心源性晕厥急诊排查卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "起床三个30秒醒后躺坐站分段缓冲防体位性低血压跌倒与运动中心源性晕厥急诊排查卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "排尿咳嗽闷热久站前驱出冷汗多为反射性晕厥立即蹲下或平躺抬腿防摔伤",
+      "运动跑步途中无预兆突然晕倒或有猝死家族史必须彻底排查肥厚心肌病长QT",
+      "syncope_sit_pause_stand_hydration_ecg_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1680,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "syncope_sit_pause_stand_hydration_ecg_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "34d5a45822a8bd1aabdf786ef1d532420f1369bd721c7dceab7202d928867e2d",
+      "bytes": 175882
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1f964dc56902c7f2f464dfb756acc60d7bf87cb609ad6c4677bd60dfbf93ed97",
+      "bytes": 69336
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5c7c9254794f482331310aa38a8f748c187b8022888cac33ac8f24ab3595ede3",
+      "bytes": 579
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "29526cd20f32db6d22d9f78ca238902a0c04e1e41913d5e501e91375d834ef6f",
+      "bytes": 552
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:syncope_sit_pause_stand_hydration_ecg_papercut_v2@0d319c5eda772c6e6a2e",
+    "source_record_sha256": "87bd8d584a4a55f4a084d0a9d7bb691a905f9d4688c160f616a8b1a22077f993",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d6214c7f9bcd5a15d79b988b77cdc47a41e68710336cebc4cf976d32197c4deb",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e9ed44250334720ada4a"
+}

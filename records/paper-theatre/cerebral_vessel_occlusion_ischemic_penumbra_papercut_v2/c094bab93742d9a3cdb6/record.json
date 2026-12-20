@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cerebral_vessel_occlusion_ischemic_penumbra_papercut_v2",
+  "title": "脑动脉血栓闭塞致中心坏死核周围大片濒危缺血半暗带急需抢救立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "脑动脉血栓闭塞致中心坏死核周围大片濒危缺血半暗带急需抢救立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "cardiovascular"
+    ],
+    "pair_group_id": "cerebral_mca_ischemic_penumbra_vs_timely_reperfused_cortex_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "急性脑梗死4.5小时黄金窗濒死脑组织半暗带",
+      "房颤心源性脑栓塞大脑中动脉断流",
+      "cerebral_vessel_occlusion_ischemic_penumbra_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2123,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cerebral_vessel_occlusion_ischemic_penumbra_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c6fbb911add261300506bb7b169d6bfa3d7611d258f68d6a41d04a0c54de945e",
+      "bytes": 274234
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8d0cbe00bf360d743a2d03e70b3231d8406bc67469dc2a0c862a28b14fdae6bc",
+      "bytes": 62819
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d63d33aca7763f61e7c85cc3d5de00431287869b45b222d870b806f2e7b3048c",
+      "bytes": 697
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4b8389a227e627e40b5fc046b98043175c1eea353c3dacc97a55836ebd5388ff",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cerebral_vessel_occlusion_ischemic_penumbra_papercut_v2@be25ba59eb4363e6c597",
+    "source_record_sha256": "cae5d3edf5067627b706c98a22a2ee290dce98c5b56546149ab6e5a9b3a9e38a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ec3cce26601dc6738fc16ad7520509525435dff97b51aa30084c3fbf32b11838",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c094bab93742d9a3cdb6"
+}

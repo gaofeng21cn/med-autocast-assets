@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "postpartum_lochia_timeline_cold_compress_lactmed_papercut_v2",
+  "title": "产后恶露红浆白三阶段42天恢复色卡摆脱闷热捂月子中暑血栓与堵奶卷心菜冷敷护乳盘立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "产后恶露红浆白三阶段42天恢复色卡摆脱闷热捂月子中暑血栓与堵奶卷心菜冷敷护乳盘立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "科学坐月子开窗通风刷牙温水淋浴早下床走动防产后最凶险肺栓塞",
+      "产后情绪低落哭泣持续超2周主动筛查爱丁堡量表家人分担夜间育儿",
+      "postpartum_lochia_timeline_cold_compress_lactmed_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    383
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      397
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "transparent_ratio": 0.5814,
+    "opaque_ratio": 0.3555,
+    "translucent_ratio": 0.0454,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 171,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "postpartum_lochia_timeline_cold_compress_lactmed_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "559ea9fa6ed45f2492874b7d5433e9dadc67fd87cdc30c934c2f095929db462a",
+      "bytes": 72984
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9ae125222dc7aa81f981b355bc0d3f89f0e1b15c0e10bc23cd595144e04639c6",
+      "bytes": 46606
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "440037a2ec4b2960f19e1776fb6067def8f93f68b89edbf4bec6fd6db03738c4",
+      "bytes": 590
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "675bacb52e6a1d38a41da8c79a14b1b0db3360748e99e7da4824d8dadaf7f626",
+      "bytes": 552
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:postpartum_lochia_timeline_cold_compress_lactmed_papercut_v2@da6149053ec4aa364ee1",
+    "source_record_sha256": "c83b879b8e359cf834e83b28cf295a41f5bb8d635360b9aed5005510d73e3780",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b058d9944c9503eda34fc8141edef7149e6f3b5e0a141194318dfaee716aad8d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 397,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "222169d5c2bf98ab3c97"
+}

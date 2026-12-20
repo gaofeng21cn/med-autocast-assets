@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "coronary_cta_50_70_ffr_dapt_stent_shield_papercut_v2",
+  "title": "冠脉CTA轻中度狭窄50%以下药物稳斑对比重度超70%缺血评估及支架术后双抗护航盾立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "冠脉CTA轻中度狭窄50%以下药物稳斑对比重度超70%缺血评估及支架术后双抗护航盾立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "放完心脏支架只是疏通了一处最堵路段并非一劳永逸擅自停双抗他汀极易急性支架内血栓",
+      "钙化积分过高伪影重时CTA会高估狭窄程度需结合症状负荷试验或造影FFR",
+      "coronary_cta_50_70_ffr_dapt_stent_shield_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1654,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "coronary_cta_50_70_ffr_dapt_stent_shield_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3f3a2b2404acd7b80deffed98eea7335578a57e479b0a9268d794c2b13147bb5",
+      "bytes": 176210
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "016660fe2b6e8cb6833b42a7bc601528bb23154337a0151f02f0134eb09af573",
+      "bytes": 68944
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b3fb7cfa2a6f14eb829d28e5da2b061484de70a8699fea8a0a763e5c40237d72",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "df07ef020ed231cddc2b88ce0f799a86c9cbc32ff345e6d49252cb6885d434db",
+      "bytes": 544
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:coronary_cta_50_70_ffr_dapt_stent_shield_papercut_v2@fecf1c2c0af216458ea8",
+    "source_record_sha256": "eeb1a894300f60ffe06b1b9d9b0c56e9751671452babcd2e9399f0322c7ca9af",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "85aa6090925c7889421a0544fb32faa7ce1bc58fd95f4c75d47e4f27d89896ce",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "59be7676309718d7060c"
+}

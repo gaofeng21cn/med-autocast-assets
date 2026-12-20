@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "median_nerve_carpal_tendon_glide_rig_v1",
+  "title": "腕横韧带骨纤维隧道内正中神经与屈指肌腱顺滑滑动减压可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "腕横韧带骨纤维隧道内正中神经与屈指肌腱顺滑滑动减压可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "手脚发麻腕管综合征正中神经卡压与神经滑动操",
+      "周围神经髓鞘传导与疱疹后神经痛修复示意",
+      "外周神经通道滑动可动剪纸",
+      "median_nerve_carpal_tendon_glide_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    51,
+    32,
+    1271,
+    189
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1290,
+      218
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "transparent_ratio": 0.5915,
+    "opaque_ratio": 0.3466,
+    "translucent_ratio": 0.0429,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 118,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "median_nerve_carpal_tendon_glide_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "71bc6568c58c46efa884722ef6f532cdd0fcb4540543f960d31b7b71284a366e",
+      "bytes": 57074
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "105bb58dc16cd004fcfd281719e0f13f282bb62850c62b24220688cc189c4e91",
+      "bytes": 1807
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2ce8a089ca3242d4ffdc6dde3288f552eb11cc063e78d129c449223f49a09830",
+      "bytes": 45782
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "0e05aee13be1b584fc46fe313b7e7c0a29b107b8b8eb3497dfc10417f07d0102",
+      "bytes": 43164
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7adfd3cb311dcc83ad4d3fde9b824b430fd563145f4ffa3e1f5ac666f500dde4",
+      "bytes": 573
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "77e144593a1a43b5ad92c461e2e69bfdd3466f35db8753f96e5bc0a573f749a2",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:median_nerve_carpal_tendon_glide_rig_v1@20af82eb3ef0a9811208",
+    "source_record_sha256": "5555f9b8edcf15d7ef9414907ecee5594b2cce807b66a0c6f7c638581761c75f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5568539d5410c3d0bd2f219aa3cbc0cb4d7df2de9444b97d28360de0315d6189",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1290,
+        "height": 218,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cd373746f3b20b59a6da"
+}

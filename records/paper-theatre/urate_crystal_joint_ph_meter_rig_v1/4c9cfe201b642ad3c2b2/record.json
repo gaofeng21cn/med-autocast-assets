@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "urate_crystal_joint_ph_meter_rig_v1",
+  "title": "第一跖趾关节尿酸盐420饱和析出溶解双阈值表盘可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "第一跖趾关节尿酸盐420饱和析出溶解双阈值表盘可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "痛风血尿酸360与300溶晶达标指针",
+      "尿酸盐针状结晶沉积与降尿酸溶晶动态",
+      "高尿酸血症痛风发作关节监测机关",
+      "urate_crystal_joint_ph_meter_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    22,
+    1057,
+    465
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1086,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "transparent_ratio": 0.6683,
+    "opaque_ratio": 0.3018,
+    "translucent_ratio": 0.0207,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 56,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "urate_crystal_joint_ph_meter_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f41cd28af8d766fb10dd7458bea5fa5270e14b3db7f758809d23954053ae1350",
+      "bytes": 127666
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "3310be593d361b276e0baffa969446990b9f6b62bb5d66795b1c9c81da3b5ba6",
+      "bytes": 1435
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1d9f4ef8572df1fc5cd430b0664ffaf62588b53a8c47c19ea17b246865a827e7",
+      "bytes": 63838
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "27e297b454a55a8c1689adbf920ce4c39af2181f74a98937e06dc95cfdd4a722",
+      "bytes": 64146
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1f13ad0420870895d4b20df58ec0db895410ecf8841f56b6d73f63fc18c10f26",
+      "bytes": 568
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "36d506ea0e1a4b7e3ca99b41d622c2094910b50074d365acec3d0184ffd7c01e",
+      "bytes": 505
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:urate_crystal_joint_ph_meter_rig_v1@9ff1b318e47831423350",
+    "source_record_sha256": "a34990393b9c8f240914be0951ab09a88b270820b6efc2700e5d08ca0fcd8de1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a36155b3ae4640c8b67985a910112b1011ca853c04d3eed37a44a3b80282a312",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1086,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4c9cfe201b642ad3c2b2"
+}

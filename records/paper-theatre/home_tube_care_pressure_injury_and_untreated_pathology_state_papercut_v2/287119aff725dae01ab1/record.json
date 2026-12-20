@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "home_tube_care_pressure_injury_and_untreated_pathology_state_papercut_v2",
+  "title": "出院带管护理、防压疮与卧床防误吸指南未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "出院带管护理、防压疮与卧床防误吸指南未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition"
+    ],
+    "pair_group_id": "home_tube_care_pressure_injury_and_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "出院带管护理、防压疮与卧床防误吸指南高危病理状态切面",
+      "皮肤受压发红按压不褪色已是1期压疮严禁用力按摩揉搓破损微血管",
+      "home_tube_care_pressure_injury_and_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2085,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "home_tube_care_pressure_injury_and_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c373898341b38183fae037f1ab9fb63ebedaa4752046a2ae23688ef9683f1ee5",
+      "bytes": 274230
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "77b44abd1c29dfb66d5df02372a52a28f26601f7241a89a47f853c3d1936ff3f",
+      "bytes": 65881
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "472f44db1d9c939e697518f55cdd8b7848236ad92772945e1ed61c6f04a22078",
+      "bytes": 714
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4471a991e73767e8cc0dda851376854bb3b1fb2c1a133df0c0ae64870dbd01b7",
+      "bytes": 557
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:home_tube_care_pressure_injury_and_untreated_pathology_state_papercut_v2@31c2b140b0b5e90d6479",
+    "source_record_sha256": "6f8cc3e3afad67d355e629eff48110949ce9cd5c44323c188db9235d16a0b0d3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "75c13bc4b2d5a1204cdd10b355a0da99547ab03e2f0c79a34cd7a2deed6ac37a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "287119aff725dae01ab1"
+}

@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "acute_abdomen_five_red_flags_no_painkiller_papercut_v2",
+  "title": "突发板状腹转移性右下腹痛呕血黑便停经腹痛上腹痛查心电排心梗急腹症分诊盾立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "突发板状腹转移性右下腹痛呕血黑便停经腹痛上腹痛查心电排心梗急腹症分诊盾立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "未明确病因剧烈腹痛就医前禁擅自吃强效止痛药灌肠热敷防掩盖穿孔体征",
+      "中老年上腹剑突下痛恶心冒冷汗必须先做一份心电图排除下壁心肌梗死",
+      "acute_abdomen_five_red_flags_no_painkiller_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 888,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "acute_abdomen_five_red_flags_no_painkiller_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ab38c43af662565348af19da2ad57dc13962302c91ccb0efae52d606a546ddef",
+      "bytes": 180938
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7e19d44909736d9ff7020505a8b021f20eb40492abf5356b37941197754058f9",
+      "bytes": 62038
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "340fd30a786175251722a0501e1ddeb985ae38fbde5227e904ab0ef2899ea059",
+      "bytes": 584
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "cbadd567142ff2769f05071947872a06066fda983022340d07f8d520d4ee3cb5",
+      "bytes": 544
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:acute_abdomen_five_red_flags_no_painkiller_papercut_v2@4e49d1ae0458c76aa509",
+    "source_record_sha256": "9fdb9619347c4beaffe72f072faf67ab6b5264f8e8be906c008dd77be4429db3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "bcf046cdb81584920597dfad67ef426fd50fe8cb7202cbf216a9c169c4208d70",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "17968c921a8067fb7f36"
+}

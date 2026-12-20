@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "sphygmomanometer_cuff_aneroid_dial_rig_v1",
+  "title": "上臂袖带脉搏搏动与精密血压表盘指针摆动可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "上臂袖带脉搏搏动与精密血压表盘指针摆动可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "家庭规范测血压袖带与压力表盘",
+      "24小时动态血压与清晨高血压监测机关",
+      "收缩压舒张压脉压差动态表盘",
+      "sphygmomanometer_cuff_aneroid_dial_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    22,
+    1057,
+    465
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1086,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "transparent_ratio": 0.6683,
+    "opaque_ratio": 0.3018,
+    "translucent_ratio": 0.0207,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "sphygmomanometer_cuff_aneroid_dial_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f4f67959a515f704511deebdbb6e0ae6befdebb79c18ddc885dc64c39d1f01c8",
+      "bytes": 125988
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "102ae072a8890425f23d41e5c8dd1b4aa3ae2132a1024bb17532343d3881848f",
+      "bytes": 1450
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "73afe8536c6ae0d45f83360c82f614d4e0936e341a4cdfe6cfede2620398b352",
+      "bytes": 62731
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "fb491d8c0a3092b1c1494c9b473b41d9a8ebcd78e916074af4039aeedb6eb36c",
+      "bytes": 64102
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9c3f419f8845987c585edd37cecf6cc17bc653c05b06843d26d3b1cdce20b2c3",
+      "bytes": 573
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "63707621549221a53f719a74c76bef612797b6687f88f05b6e832e5c3b5de49a",
+      "bytes": 499
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:sphygmomanometer_cuff_aneroid_dial_rig_v1@e3901049f7cf1520c5f3",
+    "source_record_sha256": "1e42453426d046fb5a9e24ee439689cfabff78adbac3fac8eefe7578205b0d99",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "295b5989554d3d6d521eec0621b0d45294efb1109bd61ef523812af75250098d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1086,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5a21195188d982d4287a"
+}

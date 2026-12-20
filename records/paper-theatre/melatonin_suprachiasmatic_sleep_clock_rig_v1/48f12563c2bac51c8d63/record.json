@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "melatonin_suprachiasmatic_sleep_clock_rig_v1",
+  "title": "腺苷睡眠压力积累与视交叉上核褪黑素昼夜双环生物钟可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "腺苷睡眠压力积累与视交叉上核褪黑素昼夜双环生物钟可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "慢性失眠CBT-I固定起床锚点与睡眠驱动力双过程模型",
+      "晨光校准生物钟与夜间蓝光抑制褪黑素转盘",
+      "深睡眠脑脊液类淋巴清除节律钟",
+      "melatonin_suprachiasmatic_sleep_clock_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "melatonin_suprachiasmatic_sleep_clock_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a63c31083d354deee792c359d73a06b777ccabf93f26176dcf7c8faa20ac36c9",
+      "bytes": 105610
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "7b8ddcc72b6cee38495cf01e896065c02a1f681e65cbcce3cce9496614d2f359",
+      "bytes": 2170
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "979b3918005cc5f0a16eab7276da371a67fe4ca9a232db9f439845000fc0e205",
+      "bytes": 62837
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "2581059119bddc2e6865b834f0cd60bb52525149899c29310aca96f45c115e8a",
+      "bytes": 57635
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1db365e0274e27a3295e469515e8587f4909af37e1fa79af904385fa03832740",
+      "bytes": 574
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "207532b772c8e0806d4e6ee4305bd3453bf752c6f66ad38e069889723f19876f",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:melatonin_suprachiasmatic_sleep_clock_rig_v1@b04dfeb106b4e9821930",
+    "source_record_sha256": "bb15779c66a6653f121b5683666f6b774d368192b62a871e1c3a848527d23a1c",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4bad48da7ad7fa083992675c8e223387829ed94c465b0aa2c7af77c29fd2ee50",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "48f12563c2bac51c8d63"
+}

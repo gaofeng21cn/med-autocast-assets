@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "eyeball_axial_elongated_focus_in_front_retina_papercut_v2",
+  "title": "眼轴不可逆拉长如气球吹大致平行光线焦点落在视网膜前方视远模糊高度近视眼底变薄立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "眼轴不可逆拉长如气球吹大致平行光线焦点落在视网膜前方视远模糊高度近视眼底变薄立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "myopic_elongated_axial_front_focus_vs_emmetropic_retinal_sharp_focus_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "真性近视眼轴超标视网膜牵拉豹纹状眼底风险",
+      "远视离焦促眼轴疯长屈光剖面",
+      "eyeball_axial_elongated_focus_in_front_retina_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2149,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "eyeball_axial_elongated_focus_in_front_retina_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d6bef8f70db168be815c5fb720cf9306e6a19474b4fd61b19703274e6245a43f",
+      "bytes": 261062
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0cdbd0c409b5148f046a6e99d717e6978067162d845eb762e62697dd8b797355",
+      "bytes": 72612
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e471f05058142e63f357f0530ff9ff8805336c1e98051d7f6cb0f44b23d31b77",
+      "bytes": 698
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2ce41b1b082e2669d05e360da1922f3d94a5a6693250d1823412a688b812834b",
+      "bytes": 553
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:eyeball_axial_elongated_focus_in_front_retina_papercut_v2@42d8a0b6f4eaec0acb45",
+    "source_record_sha256": "68e3b390db11a01a22494dfd131606f870eb5f1ff74f1af8131f64e85b157e8e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8a10240cbe9f3e5e19bc9c6aae422a4a54ce323e5e209ecc75500b519f1e3c1f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5355b22cbd5fac84bf70"
+}

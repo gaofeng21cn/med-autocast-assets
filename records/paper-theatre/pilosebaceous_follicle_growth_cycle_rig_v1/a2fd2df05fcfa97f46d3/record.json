@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pilosebaceous_follicle_growth_cycle_rig_v1",
+  "title": "毛囊真皮毛乳头生长期退行期休止期周期转盘与DHT微小化逆转可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "毛囊真皮毛乳头生长期退行期休止期周期转盘与DHT微小化逆转可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "雄激素性脱发毛囊微小化早期干预与斑秃休止期脱发鉴别",
+      "脂溢性皮炎马拉色菌控油抗真菌洗剂与甲真菌病足疗程",
+      "毛囊生长周期轮盘可动剪纸",
+      "pilosebaceous_follicle_growth_cycle_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pilosebaceous_follicle_growth_cycle_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d540e480a06d28d797e49affc65c07cb0161051613299481e010212738f0050b",
+      "bytes": 105398
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "2c6d115711c52c94308fea15834360cbcd0fc51144bd7aeade2dc1d412a077a6",
+      "bytes": 2166
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ae11091fe03b3d813d7c50f7368e9efb68fdead56b2a487873f2d7a1f9470dc4",
+      "bytes": 63486
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "10bfec529765dd25813b4e66724688e352034d3d680d7e2ba124064285e0f5c5",
+      "bytes": 57149
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b1ebbd01e6d1cd3a6feff6b2a18cc956752cdd5d03003b46edb30fb0bbb5a90a",
+      "bytes": 572
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6a7e126da22124f8a804089f4b92ed19456ec1a6df5fcc4af3660083ccee3427",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pilosebaceous_follicle_growth_cycle_rig_v1@38f856b7491c8674998c",
+    "source_record_sha256": "1f4db0b1e10f9d391a0fbc4a4de1cb4b47a34f768463c540adba57aae0275fd4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d460ea792b4e9f236f23fbbb06b1690973219a4286dfd5a2249bf9540bf836d6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a2fd2df05fcfa97f46d3"
+}

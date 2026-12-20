@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pvc_benign_burden_holter_24h_percent_papercut_v2",
+  "title": "心脏彩超结构正常偶发早搏良性漏跳感安心脱敏对比24小时早搏负荷超10%评估立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "心脏彩超结构正常偶发早搏良性漏跳感安心脱敏对比24小时早搏负荷超10%评估立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "健康人熬夜浓茶焦虑也会有几百次良性早搏硬吃强抗心律失常药反而有致心律失常风险",
+      "运动时早搏反而减少心脏结构正常大多预后极好",
+      "pvc_benign_burden_holter_24h_percent_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1677,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pvc_benign_burden_holter_24h_percent_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "47888bfb1434ebd6bde457742f6919be942e97fa38b9a9deb5fc1470bb43cdae",
+      "bytes": 177616
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c3abbffdad06c09927aea63fcff0f8b2efe71edac0f4ff72321f4e84e0c5fba5",
+      "bytes": 68081
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "10f76c7df7a022f47275708fa382203d6196eb445caff8bc05cfc1d620b7b733",
+      "bytes": 578
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f912bb50ad1a1711edc87de20c4b329502590fe198935be5be3436d52913b6e5",
+      "bytes": 540
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pvc_benign_burden_holter_24h_percent_papercut_v2@a1b3994ffd926b6ac9ff",
+    "source_record_sha256": "30a7a534f930f36498698dfc65c4250c460d334cc8abf589a3ade507b35a972d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "20450f0f7e8374fcddf3e2b2dec8453a7c930e0fcfd94fe057afbe4a73698f34",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e7d28fd520167d921b5a"
+}

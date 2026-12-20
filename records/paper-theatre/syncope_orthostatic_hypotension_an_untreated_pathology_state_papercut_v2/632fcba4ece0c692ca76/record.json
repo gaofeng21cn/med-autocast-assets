@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "syncope_orthostatic_hypotension_an_untreated_pathology_state_papercut_v2",
+  "title": "晕厥、体位性低血压与眼前发黑排查未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "晕厥、体位性低血压与眼前发黑排查未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "syncope_orthostatic_hypotension_an_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "晕厥、体位性低血压与眼前发黑排查高危病理状态切面",
+      "排尿咳嗽闷热久站前驱出冷汗多为反射性晕厥立即蹲下或平躺抬腿防摔伤",
+      "syncope_orthostatic_hypotension_an_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2128,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "syncope_orthostatic_hypotension_an_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c7d5cd79c0c5384e5293c570337480fd7edd6406c6f5fc5802f4a184d31b7a06",
+      "bytes": 258102
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4ebafd5601f8a37e937d65acc3e8bf168e97d5e097c76d8552fbead4f6bc4525",
+      "bytes": 68977
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9df711363361ef36055922810554e84c9fad44c417f9697e511ef1db0deeabf9",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c1127f4160c8a5dc6c9d2ced7aa4730ff87d27c96d78b04eccfc3f51e53b827b",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:syncope_orthostatic_hypotension_an_untreated_pathology_state_papercut_v2@274c6a38462dae5b593e",
+    "source_record_sha256": "72c810ffe274e7a2d45f8d7f2e1291eb32e9964fcd9a2f604f4c92f2bcacdcbe",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a6c0f9c7b76fbe556b6e519b6f72c67faf5e048623ee42853d464b4c06943cd5",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "632fcba4ece0c692ca76"
+}

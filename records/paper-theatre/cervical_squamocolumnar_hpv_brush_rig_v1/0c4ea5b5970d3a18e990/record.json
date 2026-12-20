@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cervical_squamocolumnar_hpv_brush_rig_v1",
+  "title": "宫颈鳞柱交界转化区TCT软毛刷360度轻柔旋转取样筛查可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "宫颈鳞柱交界转化区TCT软毛刷360度轻柔旋转取样筛查可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "HPV联合TCT宫颈癌规范筛查与宫颈柱状上皮异位非糜烂",
+      "九价HPV疫苗预防与CIN锥切术后随访",
+      "宫颈细胞学采样刷旋转可动剪纸",
+      "cervical_squamocolumnar_hpv_brush_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    33,
+    28,
+    1019,
+    347
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1036,
+      388
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      33,
+      28,
+      1019,
+      347
+    ],
+    "transparent_ratio": 0.5889,
+    "opaque_ratio": 0.3678,
+    "translucent_ratio": 0.0302,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 223,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cervical_squamocolumnar_hpv_brush_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      33,
+      28,
+      1019,
+      347
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c7e488215a688e51ef9fb8ca66edc1fc5d10dc693dbf6c077ea83a8263d6ddd9",
+      "bytes": 97046
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "1742a76ded6053daaf8d887580f60b3b52bc23143705f2d813ef5903e67b81ed",
+      "bytes": 1493
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b83d3cbccef34168cb2b3fa2c62e6d0aa59ec59197340e6fbc74f4f7f203ec70",
+      "bytes": 52295
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "45c6dc0e475795e6b69f1cf0055279afe6215b37c9b89bbfb42d51f8d6c5e4fa",
+      "bytes": 51685
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e7cdddfc91db3eabb78978cb2ebb882aefc7a5744b9b39ac63ecce48dd6ac8f1",
+      "bytes": 574
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "06c2c226a1633b902a54622dad940ffc5517fb05687550c4c5257c4946003c28",
+      "bytes": 511
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cervical_squamocolumnar_hpv_brush_rig_v1@d1b788efa37f2e7b1200",
+    "source_record_sha256": "13719bdc54e5dc8dc73933c9f74004b71e27e9a3f1132ce5c11356700e41be9a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "226e1b7c54e4141280f3e1e8a57d035d0a30f1de7fd12898645c509635c914d9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1036,
+        "height": 388,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0c4ea5b5970d3a18e990"
+}

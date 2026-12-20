@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "synaptic_neurotransmitter_reuptake_gate_rig_v1",
+  "title": "神经元突触间隙五羟色胺多巴胺递质释放与再摄取泵调节闸门可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "神经元突触间隙五羟色胺多巴胺递质释放与再摄取泵调节闸门可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "抑郁焦虑神经递质稳态修复与足疗程巩固机制",
+      "帕金森多巴胺与偏头痛CGRP突触受体调节",
+      "突触间隙神经信号传递可动立体剪纸",
+      "synaptic_neurotransmitter_reuptake_gate_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    31,
+    26,
+    994,
+    246
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1018,
+      288
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "transparent_ratio": 0.6029,
+    "opaque_ratio": 0.33,
+    "translucent_ratio": 0.0453,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 351,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "synaptic_neurotransmitter_reuptake_gate_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ea1f3afd86410cf5340737fa97be0398abd377c50411be7c273914fa55f25bda",
+      "bytes": 83938
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "b3613fa9c1f42c07e330417677879cf5211d1992c38176073ef0ae83819dfdb5",
+      "bytes": 2226
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "afb581fff982684e03e75144460afe2205db094cc6b4e4768f657e26d2c58bc7",
+      "bytes": 47564
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "e48bde380ae48200a0827dc259e4b7869edc9187b64e45c1c5f55c668c2389f6",
+      "bytes": 47677
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "59dfaa052918aa5780ea216403ddb009887326fb5346ddba19043452a76ab156",
+      "bytes": 577
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4efffa7514efc747e191c50b1d50037d9fcc7443e581907a845c46b256b1595c",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:synaptic_neurotransmitter_reuptake_gate_rig_v1@c3ef2d6e6bfee2d1bc24",
+    "source_record_sha256": "19464798f61c02556bca1923724d376a350647413b431491ba9c66ff0b4c26e1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "89f1a03d6daf4489255e17fa36610cb07e9d30d10a34c845d01ad50f05cf5388",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1018,
+        "height": 288,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ebd39e05ea2ae7f30284"
+}

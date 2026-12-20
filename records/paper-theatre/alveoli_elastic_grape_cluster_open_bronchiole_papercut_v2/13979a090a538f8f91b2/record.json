@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "alveoli_elastic_grape_cluster_open_bronchiole_papercut_v2",
+  "title": "戒烟长效双支扩剂联合缩唇呼气维持气道背压后细支气管畅通弹性肺泡簇立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "戒烟长效双支扩剂联合缩唇呼气维持气道背压后细支气管畅通弹性肺泡簇立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy"
+    ],
+    "pair_group_id": "copd_emphysema_collapsed_bronchiole_vs_pursed_lip_stented_alveoli_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "健康葡萄串样丰富毛细血管肺泡氧气交换",
+      "规范吸入治疗气道通畅呼吸省力对照",
+      "alveoli_elastic_grape_cluster_open_bronchiole_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2132,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "alveoli_elastic_grape_cluster_open_bronchiole_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9f6fc92640ca359f8c6477317b8bcdefaf4801b9a310944a8194b17e84f887e5",
+      "bytes": 272818
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e73535438ab550e62508f94d2dd6d5ed27b51b69a0668bcab0a0debe1da1aa5f",
+      "bytes": 66998
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0df85f03d5f8dcca485fd90b995e911a3c4d09a6979dd4123c662f9f84cfefb5",
+      "bytes": 699
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ce44347313d00179a818299bd6fcaaabb3ed70af2b00035cbc12fed64250bcab",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:alveoli_elastic_grape_cluster_open_bronchiole_papercut_v2@155188a8b4ae7f0e120e",
+    "source_record_sha256": "e95ddf79d60bb725425d2a7d76717bf1c43f9d8e992dda1561eb526ebb641503",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "dd0c6d06a18e6feb18238f60e81b201ba11e9f16d07aa52b92e43b989b7e4137",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "13979a090a538f8f91b2"
+}

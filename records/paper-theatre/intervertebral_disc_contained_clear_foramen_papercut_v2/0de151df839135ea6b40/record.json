@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "intervertebral_disc_contained_clear_foramen_papercut_v2",
+  "title": "保守康复髓核脱水回缩重吸收后纤维环完整且神经根通道宽敞无压迫立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "保守康复髓核脱水回缩重吸收后纤维环完整且神经根通道宽敞无压迫立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "cervical_lumbar_disc_extrusion_nerve_pinch_vs_resorbed_decompressed_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "腰椎间盘突出自然重吸收核心肌群稳定后",
+      "正常椎间盘同心纤维环与通畅椎间孔对照",
+      "intervertebral_disc_contained_clear_foramen_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2127,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "intervertebral_disc_contained_clear_foramen_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2bd30e8a73c1bf49690c5d37f940d0a0a19ddc451a28a69d3b67bdd49b01b1a5",
+      "bytes": 274630
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "fcc065799fb5b3423970b2cd7900f92afc3fcb57203cb1553aeb20d31b59f6ee",
+      "bytes": 65098
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "988aa6cf55c409e6c3d2d8cba315665ffb29ab956f66ca9e7c26ad56e0a7d0a9",
+      "bytes": 697
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e4e6b6e5a127e1c66e93fb2e25130be362a50d60e9e502ac9071100fa499e217",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:intervertebral_disc_contained_clear_foramen_papercut_v2@3ad78142bdd577c951c2",
+    "source_record_sha256": "ea216631011e77297a245aecdb0c6f49cd3d3bb3816a3c16684a01a2bd1a465d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7d9d5f7474ff2878f6c543cf6e4a613a9ea4af55224d8d7c158228c937b78546",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0de151df839135ea6b40"
+}

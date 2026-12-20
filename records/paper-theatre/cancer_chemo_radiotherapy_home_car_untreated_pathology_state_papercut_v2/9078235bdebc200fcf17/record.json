@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cancer_chemo_radiotherapy_home_car_untreated_pathology_state_papercut_v2",
+  "title": "肿瘤放化疗与靶向免疫居家照护未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "肿瘤放化疗与靶向免疫居家照护未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "hematology"
+    ],
+    "pair_group_id": "cancer_chemo_radiotherapy_home_car_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "肿瘤放化疗与靶向免疫居家照护高危病理状态切面",
+      "放化疗不是不能吃发物鸡鸭鱼蛋高蛋白充足热量才是扛住疗程本钱",
+      "cancer_chemo_radiotherapy_home_car_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2093,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cancer_chemo_radiotherapy_home_car_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d201fe1ca2e4ceeb1088da575e116d82148b456d2c61925d38f50aad09fe3a62",
+      "bytes": 273932
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f5c514f1601380d10ac01273088152187e3ba20dee8d7b2aee933d390c6f2d44",
+      "bytes": 64642
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8bf59e0f45ed869c506a64181c8954fc6526019dc8539e15010de5d1d9bb979c",
+      "bytes": 714
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e45a80da4c6303b07edaa8fea8152d7bd27f8e9fdb17c443cb94a27d1cc09ce9",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cancer_chemo_radiotherapy_home_car_untreated_pathology_state_papercut_v2@87aaf4d41d26743da502",
+    "source_record_sha256": "c9daf448c4a47d79fd3e51532c4cab2e0b1d4730de51402c0c6fe3bf141d98ff",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e59953f6f4ec14ecb964abaa1b01fdbffd79c9b7bce520493033e1e40e918061",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9078235bdebc200fcf17"
+}

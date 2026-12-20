@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "thoracic_diaphragm_alveolar_bellows_rig_v1",
+  "title": "双肺支气管树呼吸舒缩与膈肌穹窿上下升降风箱联动可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "双肺支气管树呼吸舒缩与膈肌穹窿上下升降风箱联动可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "慢阻肺腹式呼吸缩唇呼气膈肌锻炼动态",
+      "肺功能FEV1用力呼气通气风箱原理",
+      "胸腔负压吸气呼气生理可动剪纸",
+      "thoracic_diaphragm_alveolar_bellows_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    56,
+    32,
+    1224,
+    322
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1250,
+      348
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      56,
+      32,
+      1224,
+      322
+    ],
+    "transparent_ratio": 0.6979,
+    "opaque_ratio": 0.2542,
+    "translucent_ratio": 0.0323,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 130,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "thoracic_diaphragm_alveolar_bellows_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      56,
+      32,
+      1224,
+      322
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d1dea5b6bf89363d1b74875a57b32acfaf99c557603197c4e03dd72962a68feb",
+      "bytes": 81558
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "cd70adcc3cf59a5aef2a5b16d032cf742dfd4f3a9ac914f98b9e8b964ad168a4",
+      "bytes": 1821
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bf93d5d09bd671ba5e4ca0e07d2e36266766437d1cd9b4ddc070f98ece10fe4a",
+      "bytes": 53973
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "9c5a7d915bbb9c47983e08846b332871b082bfa5fc78858bf4ca045d7a2da336",
+      "bytes": 50535
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "644ec504c22b06d7c30c0317477c01e124a20674d786874f20b3cdd74bf2e81e",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "2d7837d0a1c1bcec3ba967bd7ae8b8c8ebe53c7e27ca4495dbf335ec2a5892cb",
+      "bytes": 511
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:thoracic_diaphragm_alveolar_bellows_rig_v1@738c35a9f6b6feb18315",
+    "source_record_sha256": "58d2a746f5e2c1b4fcbc52e9a40f06277661d5f37c2c677462fa5fea3f729a8e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "dc328fb3d7a68116f2200775cae9238fdd4cf6276f00a43b6cf76bad5bd9f913",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1250,
+        "height": 348,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5c63f7efbd1aa6d430c3"
+}

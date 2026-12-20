@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gyne_postop_conization_myomectomy_scar_wait_papercut_v2",
+  "title": "宫颈锥切术后脱痂少量渗血识别与深部肌瘤剔除子宫瘢痕严格避孕期日历立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "宫颈锥切术后脱痂少量渗血识别与深部肌瘤剔除子宫瘢痕严格避孕期日历立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "全子宫切除保留卵巢仍正常分泌雌激素不会一夜变老长胡子",
+      "锥切术后1至2周结痂脱落若鲜红出血超月经量立即返院止血",
+      "gyne_postop_conization_myomectomy_scar_wait_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    383
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      397
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "transparent_ratio": 0.5814,
+    "opaque_ratio": 0.3555,
+    "translucent_ratio": 0.0454,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 204,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gyne_postop_conization_myomectomy_scar_wait_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "27178501d9f88f5655d8c4b9c97c271360d4bb8fdcd3be1b85605648fa9f9063",
+      "bytes": 72992
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "42d121dced8d03aac0713e39adeb325db26996883b8b23cf4f89dbf3b0edaa61",
+      "bytes": 44886
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "545dcfec027cad2896797013fc04e532b01c173bb36133b2f58d528f4feb0a48",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "cea673d6065b2c23640e6f8e192bd1a082f7bb23e774cbc5cede8162bc6c63e9",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gyne_postop_conization_myomectomy_scar_wait_papercut_v2@e6cf79869dfead0c936d",
+    "source_record_sha256": "2ac6eca103dc738f6a72efeb969b52642313a33f845b3fa31cf5afd2f325a317",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1e6340aec71ce09a6b9878a261e31523b518d768dc3c0b7f5ee82902ef8d00d1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 397,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7cbbf4d28087f9dac59e"
+}

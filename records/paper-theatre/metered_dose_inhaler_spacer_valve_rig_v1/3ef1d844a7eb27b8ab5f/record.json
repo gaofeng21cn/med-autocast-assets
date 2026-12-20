@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "metered_dose_inhaler_spacer_valve_rig_v1",
+  "title": "定量吸入气雾剂按压喷雾经储雾罐单向活瓣沉降深肺可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "定量吸入气雾剂按压喷雾经储雾罐单向活瓣沉降深肺可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "pediatrics"
+    ],
+    "aliases": [
+      "哮喘ICS吸入装置规范按压协同吸气与漱口",
+      "儿童与老人储雾罐单向阀门开启示意",
+      "支气管舒张与抗炎吸入给药动态道具",
+      "metered_dose_inhaler_spacer_valve_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    51,
+    22,
+    843,
+    331
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      864,
+      368
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      51,
+      22,
+      843,
+      331
+    ],
+    "transparent_ratio": 0.7252,
+    "opaque_ratio": 0.231,
+    "translucent_ratio": 0.0302,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "metered_dose_inhaler_spacer_valve_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      51,
+      22,
+      843,
+      331
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0c74c428baf1e2f6ab0baf8b735a67b014da385ff998647d3b54560fe6add235",
+      "bytes": 53312
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "ea5b513a0eb0c5fff1d062d81e482ebaf4e85d496df6148e90c7b9bcc90e73bf",
+      "bytes": 1846
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8ae5f5acd3700540a315e9a8786a0c8dc006c809976c31f7295d440221a6b455",
+      "bytes": 44786
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "de72f6e524a761f0f710ea994b61540652a2e0a35780f044ce4f41a7495b8ce1",
+      "bytes": 37790
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ab2c5f42f4a3a6324e46fc8cb9cf37ab43eabeaf5aa903f5e62a0ece8390ed40",
+      "bytes": 569
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7d41b65cc4f8f354c189969c50e71c39709b5f787c347d5a22e296e824946cd2",
+      "bytes": 511
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:metered_dose_inhaler_spacer_valve_rig_v1@1efb8db2d9d11464491a",
+    "source_record_sha256": "9bf8f11933cf0d9a2d37a052a8d14883cf5efb2353b5e1fffa82a94deb64a78b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e1bf2456e9dbbb52b0f237ebdb35569e54ce1602616793568283bc514b4c535a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 864,
+        "height": 368,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3ef1d844a7eb27b8ab5f"
+}

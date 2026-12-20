@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "synovial_thin_remission_intact_cartilage_papercut_v2",
+  "title": "早期达标抗风湿治疗后滑膜血管翳消退软骨面完整关节间隙清晰立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "早期达标抗风湿治疗后滑膜血管翳消退软骨面完整关节间隙清晰立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "pair_group_id": "rheumatoid_synovial_pannus_erosion_vs_remission_healthy_joint_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "类风湿临床缓解滑膜薄润软骨完好",
+      "健康透明软骨滑液关节腔对照",
+      "synovial_thin_remission_intact_cartilage_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2100,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "synovial_thin_remission_intact_cartilage_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7dfba92c1a5f160fd7abd8de9c241ef1df51e4e2df4b8abdee5e57577000dc30",
+      "bytes": 274272
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "754267ef90cd1b1a9340fa0a948424e4c1efc08ba14d16ee1516654f659a46aa",
+      "bytes": 64637
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ee038b31ac4eba415406e5d91f8d7f98f7b0efb1463d7491600207c5dab7444d",
+      "bytes": 694
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "cda61c427bfaa9ddf9d7ae61b115c22e3b3ec28d109a2cf815da566ee3c4a21d",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:synovial_thin_remission_intact_cartilage_papercut_v2@de812b110ada9113283b",
+    "source_record_sha256": "e2ef59182429dad7c0e20fd17a0a27a89608d9c804aea48ee2f6c12d322af832",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "99ca98f9bbea7a4dc19f568f90619c79985f318f3eed4364785938001c6e0eee",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "eb92ae552442b6d0988a"
+}

@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "colonoscopy_split_dose_peg_clear_yellow_water_papercut_v2",
+  "title": "肠镜前一天低渣白粥蒸蛋加分次喝泻药排至清亮淡黄水样无渣金标准比色杯立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "肠镜前一天低渣白粥蒸蛋加分次喝泻药排至清亮淡黄水样无渣金标准比色杯立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "火龙果猕猴桃西瓜籽芝麻海带紫菜肠镜前3天禁吃否则糊满镜头漏诊小息肉",
+      "增生性炎性小息肉癌变率极低而管状绒毛状腺瘤锯齿状病变必须切除按期复查",
+      "colonoscopy_split_dose_peg_clear_yellow_water_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 856,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "colonoscopy_split_dose_peg_clear_yellow_water_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e998ee62fd8da623dd5605d8bb49a8a5eafe42742ce3b8bdc7b8e42412887ee4",
+      "bytes": 180044
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5f1578a9517a11cb18c77fb4bd15d61b26ccf4f285be63f1db60e8909836c081",
+      "bytes": 59473
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5095cc795aac3cfa8623cbf3809611beb283b1dc2e3ebdc0bfef4b0ec28d9118",
+      "bytes": 587
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "812570c5a3335dc0026b7f1c1654f206079f1a83518ccbf05e7c2bf4f04dd27a",
+      "bytes": 538
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:colonoscopy_split_dose_peg_clear_yellow_water_papercut_v2@2c9e8ed735e34ae5e704",
+    "source_record_sha256": "00df8917618c70515ebac485bfd20dc62a91897eb373f2acd5c4b8df3a3c29dc",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "330d295555be1d072d209da1989778d354ff029642555e1a998ac5d50e74f5b0",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b167862a90864c88c2a2"
+}

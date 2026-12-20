@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mac-media-assets",
-  "version": "0.16.0",
+  "version": "1.0.0",
   "description": "Med Auto Cast reusable medical animation media and craft library.",
   "author": {
     "name": "Med Auto Cast"

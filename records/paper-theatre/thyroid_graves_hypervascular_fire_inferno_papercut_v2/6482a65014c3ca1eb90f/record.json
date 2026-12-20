@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "thyroid_graves_hypervascular_fire_inferno_papercut_v2",
+  "title": "Graves甲亢TRAb刺激致蝴蝶甲状腺弥漫肿大呈火海征高血流亢进立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "Graves甲亢TRAb刺激致蝴蝶甲状腺弥漫肿大呈火海征高血流亢进立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "graves_diffuse_hypervascular_goiter_vs_euthyroid_calm_thyroid_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "甲亢心慌手抖消瘦甲状腺弥漫充血肿大",
+      "TRAb阳性甲状腺激素过量合成病理",
+      "thyroid_graves_hypervascular_fire_inferno_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2070,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "thyroid_graves_hypervascular_fire_inferno_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4450a739035a73e373940f864a1a426653133d9dc62489c3c96dacf14ddfbc77",
+      "bytes": 273674
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5dbfe8df4c0cb20f50d6b3039a0d4489ceb7f9c68ad88ef97dc3294d4dd49130",
+      "bytes": 64383
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7399d46c7383836cc69ad4ff267d7dd1bfed4dd2effd797d8a2ee45e68aa7458",
+      "bytes": 695
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7833e06827ad1dfe0782d2e3749b91275f63f50145f097219105e9280959ff6c",
+      "bytes": 518
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:thyroid_graves_hypervascular_fire_inferno_papercut_v2@f63824ab84a959b131c7",
+    "source_record_sha256": "7eba6735f48d3209be3f26e58bd58dc8d8c6e76221bc9100a56a08cfddced6bd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "61a87a7ba664ba214ca7520d1cb016adbf14806287e28cf41682e3e984897cf1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6482a65014c3ca1eb90f"
+}

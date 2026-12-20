@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "vaccine_antigen_memory_bcell_antibody_rig_v1",
+  "title": "疫苗抗原演练激活记忆B细胞生发中心轮盘持续释放Y型中和抗体可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "疫苗抗原演练激活记忆B细胞生发中心轮盘持续释放Y型中和抗体可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "中老年流感肺炎球菌带状疱疹疫苗主动免疫防重症",
+      "记忆免疫应答快速拉升中和抗体滴度动态轮盘",
+      "免疫预防演练可动立体剪纸",
+      "vaccine_antigen_memory_bcell_antibody_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "vaccine_antigen_memory_bcell_antibody_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "da6b42cc8069dbf8e1c2249d898d67997281e8d93dd6dcba2ac9b5b71d130629",
+      "bytes": 105034
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "6279cf23c45a7766457c40e5ee016ee2df8b65ada3cc8ba975a8755c9a58171e",
+      "bytes": 2170
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ad989ac484324253e9e130169840df9c30676dd4d39475cb5fd15e14687d84e5",
+      "bytes": 64274
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "2fad8c92ea7bc134dc11e7b7d29fbacbe7b7b23e24239d8055271c489ba8df8d",
+      "bytes": 57571
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "2d2005043e16fd3c098287b1980b1aa7453ac1c72b3f27402708e9a931823b2b",
+      "bytes": 574
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "1433357784958aceeb837a3fc13058bd78e1f48cc16e3712cf6cce19a0febaa4",
+      "bytes": 525
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:vaccine_antigen_memory_bcell_antibody_rig_v1@b2237af33fabea71bd13",
+    "source_record_sha256": "da4e890b8ce4a3520f84a97fb24a11830da672ceadafa9cb4d2bd3761a25f474",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6fb2ed00ed0022bc1187c979d718996f77be73cea4445eeec57697b71db42a96",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7e9bcd719977e9b6fd16"
+}

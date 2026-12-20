@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "shingles_herpes_and_neuralgia_wind_untreated_pathology_state_papercut_v2",
+  "title": "带状疱疹与神经痛抢救窗未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "带状疱疹与神经痛抢救窗未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "shingles_herpes_and_neuralgia_wind_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "带状疱疹与神经痛抢救窗高危病理状态切面",
+      "缠腰龙长满一圈就死是谣言但眼周鼻尖带状疱疹必须急诊看眼科防角膜炎失明",
+      "shingles_herpes_and_neuralgia_wind_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2079,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "shingles_herpes_and_neuralgia_wind_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "808975efce4a9e7c48b5f2597fcd73d25f8070228e23119de7a99dcbc601f70b",
+      "bytes": 273558
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7b032e855c58b10b47bb57e2f7a6e5ebac17e6749b6a849f7b44a73ff91c98fa",
+      "bytes": 63774
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8c952301cf93d627bbb9f68f80cf0272e941e5d82d63d64ac2a0fbe5d49ff29e",
+      "bytes": 714
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "edad0ce15075a39cb95f164c0bb5b78797096996ddf8896eff28ad084c1cf0a0",
+      "bytes": 536
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:shingles_herpes_and_neuralgia_wind_untreated_pathology_state_papercut_v2@e443114d289170c7bff1",
+    "source_record_sha256": "3c1ff650d4557cf1ed599be353374f504766e32df828c53b68b27e9b3e2fce2b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5d12af965c62af2fb594ba5f48f26fc99c6183bc1e8caaa02da744d57f238008",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4ae3ce9b372fd7602d95"
+}

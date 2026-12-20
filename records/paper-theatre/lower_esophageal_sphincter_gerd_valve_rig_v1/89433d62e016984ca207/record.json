@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lower_esophageal_sphincter_gerd_valve_rig_v1",
+  "title": "食管下括约肌LES贲门单向防反流活门与膈肌脚夹角可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "食管下括约肌LES贲门单向防反流活门与膈肌脚夹角可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "胃食管反流烧心反酸贲门松弛阀门",
+      "饱餐平躺胃酸冲开食管括约肌动态",
+      "抗反流屏障可动立体剪纸",
+      "lower_esophageal_sphincter_gerd_valve_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    78,
+    24,
+    765,
+    476
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      780,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      78,
+      24,
+      765,
+      476
+    ],
+    "transparent_ratio": 0.7398,
+    "opaque_ratio": 0.2292,
+    "translucent_ratio": 0.0214,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 53,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "lower_esophageal_sphincter_gerd_valve_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      78,
+      24,
+      765,
+      476
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "25995a65a4c350fec46c8361e5f8acc6bc475bf586b58b0da2d4b5e5f559cfd2",
+      "bytes": 64868
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "abf6350bfd9c73d74cfbc2c085e56fe4e78a92f11090d8e11b1593265b25bc00",
+      "bytes": 1870
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6eaa314b348c75e13bb577ed866d1e224b0606342d5a70986fcf1f5a1045570d",
+      "bytes": 44271
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "b4707f7fc4caf0cd02ca8dfac0570ef08d872f2031af8f45fd577389bdf79cfd",
+      "bytes": 41267
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "239462e593c5c3c7da801cac0d1b984d5547e9577b2b0f7dd73fd8e47982bb87",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "902958f004ac4a890f030aaa385b84bc5d9101d92f74df5521b2918bc91cad48",
+      "bytes": 508
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lower_esophageal_sphincter_gerd_valve_rig_v1@9346a3fc45bae353f7fc",
+    "source_record_sha256": "d398bee08bb5b7452ffb3ae209da5511ab852445c8feedfe8ff9b38f23263d7a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "53f76709567ecc6ca9132754ab752b34c73eb55cce81bbfa7a3b0d0f96391db6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 780,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "89433d62e016984ca207"
+}

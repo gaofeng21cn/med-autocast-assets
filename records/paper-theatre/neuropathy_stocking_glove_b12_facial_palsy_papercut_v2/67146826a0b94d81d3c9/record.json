@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "neuropathy_stocking_glove_b12_facial_palsy_papercut_v2",
+  "title": "糖尿病与甲钴胺B12缺乏对称袜套手套样末梢麻木对比中枢性偏侧麻木额纹鉴别卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "糖尿病与甲钴胺B12缺乏对称袜套手套样末梢麻木对比中枢性偏侧麻木额纹鉴别卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "能皱眉闭眼不露白仅下半脸歪斜多为中枢脑卒中全半脸瘫闭不上眼为周围面神经炎",
+      "长期吃二甲双胍定期查维生素B12防周围神经麻木",
+      "neuropathy_stocking_glove_b12_facial_palsy_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "neuropathy_stocking_glove_b12_facial_palsy_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "dbb87cc8cb46ffefb984fedc0702501ce2d11b744966068c31cf13959cba2840",
+      "bytes": 144864
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6f145ff8252d7fd7b55f8f1cf814e5936def91ea7c79a8c6346a2f84a73f3af0",
+      "bytes": 60327
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7ec1f5d39f0a113a6f22af8ff60fa17b4a20d680f9c85ba813573b4c2f8d3947",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6c14f2629233c8f5b9ebc86043c72ac3b347650c6c63d82a823cfd617614a833",
+      "bytes": 544
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:neuropathy_stocking_glove_b12_facial_palsy_papercut_v2@237d37bba3be8ce47c24",
+    "source_record_sha256": "8a4860eab2e4da12565e33b5cea9535017989423795d95a3f3a200856d8291a1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "3d0162a5b620743cf715e831f7eb22d1b858e9a9568b9878b8671ce5bec9f07a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "67146826a0b94d81d3c9"
+}

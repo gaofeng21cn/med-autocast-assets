@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "weekly_seven_day_pillbox_polypharmacy_rig_v1",
+  "title": "七日早中晚分格防漏服药盒翻盖开启与多重用药精简核对可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "七日早中晚分格防漏服药盒翻盖开启与多重用药精简核对可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition",
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "老年人多重用药药物相互作用精简清单与防跌倒肌少症筛查",
+      "家庭药箱复方感冒药对乙酰氨基酚防叠加过量伤肝",
+      "慢病居家安全分药盒可动剪纸",
+      "weekly_seven_day_pillbox_polypharmacy_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    35,
+    26,
+    839,
+    279
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      308
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      35,
+      26,
+      839,
+      279
+    ],
+    "transparent_ratio": 0.5872,
+    "opaque_ratio": 0.3577,
+    "translucent_ratio": 0.0381,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 52,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "weekly_seven_day_pillbox_polypharmacy_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      35,
+      26,
+      839,
+      279
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ed41ad82d8898ca1411fa9e57844b6656b09d668292e7aea7345ead70e657b23",
+      "bytes": 66520
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "bf43eec91fad7b76ef8308b6a2d049c516063c96ceee8c75f31cb13b54b00bab",
+      "bytes": 1499
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "92b393b247e2945b1c482da504ae20e01b15b1ed82febd75b7748dd15b36a47f",
+      "bytes": 48763
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "9bd25ab4a538180c6b48bec4d29ba020bcb2a4f8b319098fa10cc7d5600f37ad",
+      "bytes": 44158
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ac5738365bd259b3275b08d1dfde474d36a6d0081654f28d606627381930d0ef",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "02f85cdd0be426e5f6abbaf3a34a4bf51f2957d9dd1903892dd54426f1f04a2f",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:weekly_seven_day_pillbox_polypharmacy_rig_v1@14b9be87240d1bcce0c5",
+    "source_record_sha256": "0ebdd6ffa2f06dbc69b83bfa4fb31f013cdef41a31968faa38ae5de6a12186c4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "580a33b3dd60df18db146c8cd29662f24ef51b73cadc984029cee1070e6ab3b2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 308,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "50ead2d5e693cfa3b5d3"
+}

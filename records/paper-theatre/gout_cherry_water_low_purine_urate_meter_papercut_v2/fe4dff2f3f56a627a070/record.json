@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gout_cherry_water_low_purine_urate_meter_papercut_v2",
+  "title": "痛风缓解期平稳阶梯降尿酸与避开果糖浓肉汤酒精护关节模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "痛风缓解期平稳阶梯降尿酸与避开果糖浓肉汤酒精护关节模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "急性发作期不新加降尿酸药防溶晶痛",
+      "血尿酸360与痛风石300双达标线",
+      "gout_cherry_water_low_purine_urate_meter_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    372,
+    557
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      386,
+      571
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "transparent_ratio": 0.1499,
+    "opaque_ratio": 0.7698,
+    "translucent_ratio": 0.0734,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 528,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gout_cherry_water_low_purine_urate_meter_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "779c414f1501eed5ad1e828022017ad7120be47d02cc1c1194420629f8b2e45e",
+      "bytes": 96998
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "76d819b722d841ca35d7bb033ae7758f05a86ab4256b1edbec2d81aa811c053e",
+      "bytes": 47134
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8cccecb7bf210492121a80fa8d9364d535e0fdbc2b86cb27e7deaf4bcac5ffbe",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f3624106604fd02b741f65167c7cfe6af7ee3a53bad0afc7d613d7d6d480c785",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gout_cherry_water_low_purine_urate_meter_papercut_v2@f4a8d9917fba984a9232",
+    "source_record_sha256": "e48b0652e44cc9a1925898954e20c2b40de06ecde70f0eb7f5e3f595f2f7a2db",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "56def4d675e05285937fac169459c0ae038e138acf9fa3b668ba2fe0c7556d6a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 386,
+        "height": 571,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fe4dff2f3f56a627a070"
+}

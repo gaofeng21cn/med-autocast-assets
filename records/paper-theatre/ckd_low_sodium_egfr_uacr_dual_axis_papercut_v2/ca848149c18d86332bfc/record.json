@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ckd_low_sodium_egfr_uacr_dual_axis_papercut_v2",
+  "title": "慢性肾病血肌酐eGFR联合尿白蛋白肌酐比UACR双指标早筛模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "慢性肾病血肌酐eGFR联合尿白蛋白肌酐比UACR双指标早筛模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "aliases": [
+      "控盐每日小于5克慎用伤肾止痛药不明草药",
+      "肾病并非一律禁豆制品优质低蛋白饮食",
+      "ckd_low_sodium_egfr_uacr_dual_axis_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    556,
+    534
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      570,
+      548
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      556,
+      534
+    ],
+    "transparent_ratio": 0.4562,
+    "opaque_ratio": 0.4918,
+    "translucent_ratio": 0.0364,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ckd_low_sodium_egfr_uacr_dual_axis_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      556,
+      534
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3ade368f7789f9d173fd9dc3211c061aca5c47583c2491d84cebfbc9284ebea8",
+      "bytes": 104488
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "efbaad0ddb2662eb83d7ecc39e34c509a4542d6f77cc6ae1d28d6c36aeed9b87",
+      "bytes": 53546
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fb2c9b3c2bc242c2fa38206455146cd598b1cbc2ff68c93e795f60d7331d2d51",
+      "bytes": 574
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "21aa15d7d8b76b95a5147fe5fa8a93f0de9faae393978c4487b1ee52d9b2110c",
+      "bytes": 516
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ckd_low_sodium_egfr_uacr_dual_axis_papercut_v2@2a46392d902d923439d6",
+    "source_record_sha256": "1849e784d9f02d6fa646b3a5b9afbd97da2da4464cead9066ddd62d34182f303",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "967d0ab679e508299d2e932a7fe31f83b910684eee01a1f10d9577e5064bdf91",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 570,
+        "height": 548,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ca848149c18d86332bfc"
+}

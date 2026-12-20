@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gastroscopy_fundic_gland_polyp_vs_olga_atrophy_papercut_v2",
+  "title": "胃镜浅表非萎缩性胃炎胃底腺小息肉良性安心对比重度萎缩伴肠上皮化生精准定期精查模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "胃镜浅表非萎缩性胃炎胃底腺小息肉良性安心对比重度萎缩伴肠上皮化生精准定期精查模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "几乎每个成年人胃镜都会写慢性非萎缩性浅表性胃炎无症状无需长期吃胃药",
+      "长期吃奥美拉唑长的多发胃底腺息肉几乎不癌变而腺瘤性胃息肉需内镜切除",
+      "gastroscopy_fundic_gland_polyp_vs_olga_atrophy_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 886,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gastroscopy_fundic_gland_polyp_vs_olga_atrophy_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "260bea1cbb0b6c430b2a5f38702f6482e26e0f23209ff6c943db143177f45604",
+      "bytes": 179032
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "798ed93230f2bb6557f2f7bb31807e1bdc30712c615045ac4b9b53c06a61dcbb",
+      "bytes": 61504
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "cfca2c813af70ad70293393a26cb59c369f6c96e1f44e808a3e2090aea1f1410",
+      "bytes": 588
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3ec294929672c43c7f3ff9caf78a65d956689cff3ff12a6910452d4977e60745",
+      "bytes": 559
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gastroscopy_fundic_gland_polyp_vs_olga_atrophy_papercut_v2@141f1b75ec9ece97fbb5",
+    "source_record_sha256": "57ce0ac8e4a4186e6d1c91639733372b0c5f65c3273c753a7d2524d7665e4bf7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "a3225ccf73d2ad8db09fa4b910929a57636b6c75adc26a92272d7b7244be0f44",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6026ab1d941f51f81cfe"
+}

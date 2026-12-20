@@ -1,0 +1,28 @@
+{
+  "schema": "med.autocast_assets.drmie_episode_fitness_audit.v2",
+  "catalog_version": "med-autocast-assets/2.0",
+  "total_curated_clinical_cutouts": 989,
+  "by_asset_kind": {
+    "morph_pair_member": 384,
+    "composite_platter": 11,
+    "atomic_cutout": 522,
+    "articulated_rig": 72
+  },
+  "total_1to1_morph_pairs": 192,
+  "quarantined_composite_platters": 11,
+  "clinical_series_total": 138,
+  "clinical_series_with_exact_binding": 138,
+  "clinical_series_with_dedicated_rig": 138,
+  "clinical_series_with_dedicated_pair": 138,
+  "episodes_total_zh": 1335,
+  "episodes_with_domain_articulated_rig": 1335,
+  "episodes_with_domain_1to1_morph_pair": 1335,
+  "episodes_with_5plus_qualified_assets": 1335,
+  "cross_specialty_platter_leaks": 0,
+  "best_asset_score_distribution": {
+    "10+": 1335
+  },
+  "fourth_asset_score_distribution": {
+    "10+": 1335
+  }
+}

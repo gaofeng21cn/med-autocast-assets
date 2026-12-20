@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "numbness_tremor_and_neuropathy_clinical_followup_instrument_papercut_v2",
+  "title": "手脚发麻手抖与面瘫排查专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "手脚发麻手抖与面瘫排查专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "手脚发麻手抖与面瘫排查门诊随访指标核验道具",
+      "能皱眉闭眼不露白仅下半脸歪斜多为中枢脑卒中全半脸瘫闭不上眼为周围面神经炎",
+      "numbness_tremor_and_neuropathy_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "numbness_tremor_and_neuropathy_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "67095ba4657418ea00755b3391be26588f5a451ce714edec5cc9340be249438c",
+      "bytes": 171160
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6af0d686979fee732dea9d85d6b58833cce92dcc8dfd2819c2fec7916cd89158",
+      "bytes": 65608
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9536821a0dcb800554226f1afac313140512990cf18e42e077a9ae16f326adc1",
+      "bytes": 599
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "39a464b5569f38f20d83fc00ddfe781794cd0cac1a130807227ffb304a78c942",
+      "bytes": 532
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:numbness_tremor_and_neuropathy_clinical_followup_instrument_papercut_v2@65ab353186822cd84dcb",
+    "source_record_sha256": "932358354d23037660c414860a5ee91ec51b1c057e8692b38f3068a4087d9c04",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b60143ce0186efc21fdb0b8d3c88f15ae13b2d65c3089f879a7be9432493ff01",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1b2e57581223ad569950"
+}

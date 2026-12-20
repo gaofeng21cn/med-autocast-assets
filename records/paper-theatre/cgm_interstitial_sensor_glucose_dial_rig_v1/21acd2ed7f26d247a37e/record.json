@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cgm_interstitial_sensor_glucose_dial_rig_v1",
+  "title": "动态血糖仪CGM皮下柔性探针与TIR达标区间趋势指针可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "动态血糖仪CGM皮下柔性探针与TIR达标区间趋势指针可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "免扎手指动态血糖监测CGM趋势箭头",
+      "1型糖尿病与孕糖餐后血糖波动表盘",
+      "低血糖预警与目标范围内时间TIR机关",
+      "cgm_interstitial_sensor_glucose_dial_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    22,
+    1057,
+    465
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1086,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "transparent_ratio": 0.6683,
+    "opaque_ratio": 0.3018,
+    "translucent_ratio": 0.0207,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cgm_interstitial_sensor_glucose_dial_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a7730ef45dc4d326fafa7d2d5058e2a8912760d297c128c7808ed51212fa9706",
+      "bytes": 127974
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "6e3b9e3f5fec180c3f0d7c0144259439efb4c0c49a96505bc1ad95fb1ef83630",
+      "bytes": 1454
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3ab902f3c78f8d26dc244a3201e4cc2c490b9597db64b03b7799d534674aeb43",
+      "bytes": 64545
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "3a57725e660b5ffe3732e08e471db67b3a777f48807cafa8ea195506baeedfce",
+      "bytes": 64676
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "578554fa4ee51683e3a5a1929dbf9cc845d19559c2ce0cb1a8e4a83831d55533",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "11161549dc27f9a86685839e057553ec0be7085424c8dcae9b345964c4f6a2d7",
+      "bytes": 508
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cgm_interstitial_sensor_glucose_dial_rig_v1@2535df900c6f52d865da",
+    "source_record_sha256": "724789f579c6852e9006f146d2b7fddca3a1b2cc4207977a3c63f91d1978067b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "17867cc611ce27d18b6214081a4918c41e5637ad50a228a79508579ca54d8e5d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1086,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "21acd2ed7f26d247a37e"
+}

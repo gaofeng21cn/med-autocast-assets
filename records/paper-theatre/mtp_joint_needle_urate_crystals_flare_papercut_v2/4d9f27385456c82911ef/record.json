@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "mtp_joint_needle_urate_crystals_flare_papercut_v2",
+  "title": "第一跖趾关节腔内布满针状尿酸盐结晶诱发红肿剧痛急性痛风炎立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "第一跖趾关节腔内布满针状尿酸盐结晶诱发红肿剧痛急性痛风炎立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "ortho_rheum"
+    ],
+    "pair_group_id": "mtp_joint_urate_crystal_tophus_vs_urate_cleared_joint_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "大脚趾痛风发作白色针状尿酸盐结晶滑膜炎",
+      "高尿酸痛风石侵蚀软骨关节面",
+      "mtp_joint_needle_urate_crystals_flare_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2078,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "mtp_joint_needle_urate_crystals_flare_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8ff4514d20792e234e3c2c8a6d17d06070959aeb943f31d1902ebb4c73ba6533",
+      "bytes": 288204
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "91860de2f84595989b61eb7383a8903e589a6647fba5d00f7480bd7a7b29d57e",
+      "bytes": 65757
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b6332e6483dff414244ccfbbef72ef02407c8ef76ec876767cbca100af76180c",
+      "bytes": 691
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "566a220fc40533c64c4322b8e957086ea4703c147dd005ea33e698a12f59da64",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:mtp_joint_needle_urate_crystals_flare_papercut_v2@393ab3742062e1ec9944",
+    "source_record_sha256": "50c5f4727ab04235017eda016b62c53e1e2e344ea17810fadb4ef07acbd22f41",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f48e80934c8194ba387648a56f380ef99c2f73efdf790604ee8e429b7d49eccd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4d9f27385456c82911ef"
+}

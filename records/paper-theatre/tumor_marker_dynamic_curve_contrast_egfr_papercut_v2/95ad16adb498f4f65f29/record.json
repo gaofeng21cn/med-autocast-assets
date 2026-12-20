@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "tumor_marker_dynamic_curve_contrast_egfr_papercut_v2",
+  "title": "单次CEA糖类抗原轻度波动1个月复查水平线对比成倍持续攀升影像精查分流图立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "单次CEA糖类抗原轻度波动1个月复查水平线对比成倍持续攀升影像精查分流图立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening"
+    ],
+    "aliases": [
+      "吸烟胃炎肠炎良性囊肿都会让CEA/CA199/CA125轻度越线绝不等于确诊癌症",
+      "做核磁共振严禁携带铁磁氧气瓶轮椅硬币心脏金属植入物提前核对说明书",
+      "tumor_marker_dynamic_curve_contrast_egfr_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "tumor_marker_dynamic_curve_contrast_egfr_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "52fd962f89de4401020e15112d83a1f63125d78a90ba2d878fae3369c01a1865",
+      "bytes": 171642
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "efac7a5cba1c0519bdbd997bf57c10a5afdf77c7723734de755413af8b5f0e78",
+      "bytes": 66989
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6f80d5768a6606114dc7cd1b56c80efcc875130bf4b365e2af77e317eda7f6ca",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "65735bbf46432f8f3be2bc339f0402ac055925f648a05dea0cdf72a98cc39a6e",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:tumor_marker_dynamic_curve_contrast_egfr_papercut_v2@aef4daf9ed8998d74382",
+    "source_record_sha256": "e697ab57e0699ae226353847540cb8cb7bdabbabc8b8d465ae1bb338dde372c6",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cf9108925585f29d180660fc8e98e285bbefb3fbc93d7b53791d49f15ff7ce78",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "95ad16adb498f4f65f29"
+}

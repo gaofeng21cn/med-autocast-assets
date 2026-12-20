@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "youth_diabetes_family_treated_healthy_relieved_papercut_v2",
+  "title": "儿童1型糖尿病家庭管理科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "儿童1型糖尿病家庭管理科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "pediatrics"
+    ],
+    "pair_group_id": "youth_diabetes_family_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "儿童1型糖尿病家庭管理规范治疗健康恢复对照",
+      "生病发热呕吐警惕酮症酸中毒DKA烂苹果味急诊",
+      "youth_diabetes_family_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2088,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "youth_diabetes_family_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e9fda257159137c99e67e6c9bd9d76694ffb2043d40a584ed6a7bce36be18ac1",
+      "bytes": 274546
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "c8d53f1b8265f94ecd505a477f328f63287eea5473d6bba0f4d33963927e2651",
+      "bytes": 63358
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "14c56599f5a0a86b0d854b10aa454882006dd62c536c3e6d742e0e63fb30b145",
+      "bytes": 700
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "105e141ab4fe7e48299d6c3b9e207d168c096cbdbf7e28e9cf3d17ff2dd087be",
+      "bytes": 543
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:youth_diabetes_family_treated_healthy_relieved_papercut_v2@14861d1de830375f3216",
+    "source_record_sha256": "823772d1c773f1cfaf521d6b33f075883981425a6a7268a84c1af6e06053de9b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ef0048f1b2f1b16910b3669293ec196b8677dc01890dd545caad4b425ed093cb",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d2a176bae5ead01b9525"
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gi_biliary_postop_diet_dumping_and_untreated_pathology_state_papercut_v2",
+  "title": "胃肠与胆囊术后饮食进阶、倾倒综合征与营养康复未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "胃肠与胆囊术后饮食进阶、倾倒综合征与营养康复未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "primary_nutrition"
+    ],
+    "pair_group_id": "gi_biliary_postop_diet_dumping_and_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "胃肠与胆囊术后饮食进阶、倾倒综合征与营养康复高危病理状态切面",
+      "胆囊切除术后前1至3个月胆总管代偿适应期低脂蒸煮逐步过渡正常均衡饮食无需终身吃素",
+      "gi_biliary_postop_diet_dumping_and_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2087,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gi_biliary_postop_diet_dumping_and_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "913b8787b3625a580bf8ed36e90331dcfb24ffaeaabfaf32a7f823482ce9d996",
+      "bytes": 274028
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3f48ca6cae0cf5a2854a279f964be2aaabfbedc553f38cb4fef1fe51eacdf674",
+      "bytes": 66121
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "980aa264929dea8d0d80ec0b6931297719e110e296507e2c1dbabb95b1bf86ec",
+      "bytes": 714
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "da4de3bb6efe520297c11f77130e5065a0b7a79a14fd9581dbb7954abcd8da95",
+      "bytes": 569
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gi_biliary_postop_diet_dumping_and_untreated_pathology_state_papercut_v2@bb28cbcac3129d845ae8",
+    "source_record_sha256": "bd918a98a31012184556f21e940c7492ef732d2de2a7a90ec6d6f29f9fe9e09e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "78a9b4f9edf34d9f59e7e1170f30af7b50a845a8e4a266ea7aac6b79d6215b09",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1826c2c6d1958e917b73"
+}

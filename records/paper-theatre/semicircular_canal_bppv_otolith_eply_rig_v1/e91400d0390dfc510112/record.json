@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "semicircular_canal_bppv_otolith_eply_rig_v1",
+  "title": "内耳半规管脱落耳石结晶随体位旋转沿管腔滑回椭圆囊复位可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "内耳半规管脱落耳石结晶随体位旋转沿管腔滑回椭圆囊复位可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "耳石症BPPV翻身天旋地转几十秒与手法复位原理",
+      "后半规管耳石重力沉降滑入归位动态",
+      "眩晕分诊前庭半规管可动立体剪纸",
+      "semicircular_canal_bppv_otolith_eply_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    49,
+    24,
+    914,
+    309
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      934,
+      348
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      49,
+      24,
+      914,
+      309
+    ],
+    "transparent_ratio": 0.7363,
+    "opaque_ratio": 0.1923,
+    "translucent_ratio": 0.0481,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 160,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "semicircular_canal_bppv_otolith_eply_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      49,
+      24,
+      914,
+      309
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "dae848ba35556f465915bda088de10f4fe2e8a7fa9a7af1d9a6b3a4a58061299",
+      "bytes": 64590
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "c4bcccc5c5cd9b9c124f5add51521de2c99d7f90b33716c601f890e3c70b2d7c",
+      "bytes": 1841
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f7a2ccf8125584e023be9cb1688c9249fb266a96bf83fc96bbe02baea3ef83d1",
+      "bytes": 54683
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "f1ff45bb1c4bfc99615ded20ec8605e75e866ce883eb96678b39d06330196933",
+      "bytes": 44940
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f075f99217782659be795b8e2e5de3de5aea304f27f3ee388f0f39c9537e5ff9",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "87a54144758fd8ccd23c830ed3ab5af01f35c78f1aeb227ee78ce0c56942d1b6",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:semicircular_canal_bppv_otolith_eply_rig_v1@d8f7d73dad9506c87df1",
+    "source_record_sha256": "e8454e4dcfe7b132178baa60999b7b78efc030539f9e41c6d9af664e49688d3f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b430bd478b357ff0ff7c8bbc2ff593de98fbe52590645b47bcc54f9b92bf438a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 934,
+        "height": 348,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e91400d0390dfc510112"
+}

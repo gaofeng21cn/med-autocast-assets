@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "chest_ct_fibrotic_stripe_vs_ild_bronchiectasis_papercut_v2",
+  "title": "胸部CT陈旧局限纤维条索小疤痕无需恐慌对比弥漫网格间质肺病支扩排痰模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "胸部CT陈旧局限纤维条索小疤痕无需恐慌对比弥漫网格间质肺病支扩排痰模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "局限少许纤维条索多为既往肺炎愈合疤痕非进行性肺纤维化",
+      "支气管扩张体位引流排痰防反复感染咯血",
+      "chest_ct_fibrotic_stripe_vs_ild_bronchiectasis_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 467,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "chest_ct_fibrotic_stripe_vs_ild_bronchiectasis_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0eeb5e8a99ce15d4c41757556cc0f01a06b474b6233806b6d23937d98f78f413",
+      "bytes": 122010
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b4fb7633ecebea3b53c301c78837f99b4a78d6e267d6657068c9234888598940",
+      "bytes": 55503
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "828971a212f684848bf67cbd1c0d8d4ae385c2e2de87c230f59acdf95fa71670",
+      "bytes": 588
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ee961ca0416358068dbcc84f086d0de5dbdbdbbdc850a5c2e1e04cdd5bd76a72",
+      "bytes": 540
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:chest_ct_fibrotic_stripe_vs_ild_bronchiectasis_papercut_v2@d61c4c674e3609e641d0",
+    "source_record_sha256": "76d68b0259dc38d41dd7bdb689eaec0f473a9c008155770e5c9aa9a2f43cda27",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e629626e5404530571dade21e5450352cba5d5f59a197bf0b7b5661adcc7d823",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "86373f76c40166b49638"
+}

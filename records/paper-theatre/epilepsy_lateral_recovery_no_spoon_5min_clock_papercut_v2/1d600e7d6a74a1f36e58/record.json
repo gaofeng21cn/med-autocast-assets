@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "epilepsy_lateral_recovery_no_spoon_5min_clock_papercut_v2",
+  "title": "癫痫发作移开周围硬物侧卧垫软枕计时超5分钟打120严禁撬嘴塞毛巾按压肢体急救卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "癫痫发作移开周围硬物侧卧垫软枕计时超5分钟打120严禁撬嘴塞毛巾按压肢体急救卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "强行往抽搐患者嘴里塞勺子筷子只会撬断牙齿堵死气道不会咬断舌头",
+      "帕金森美多芭餐前1小时或餐后1.5小时避开高蛋白抢吸收通道居家防滑防跌",
+      "epilepsy_lateral_recovery_no_spoon_5min_clock_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "epilepsy_lateral_recovery_no_spoon_5min_clock_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8370a775c3a3c20d93ee0b8c9ef8ff23cec143ec42b71f772ce52289abcd31c2",
+      "bytes": 144596
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "52e5c090a0445a85ce7cc783eccc1c87d70712614ec228a4717ffbb8af9d68f1",
+      "bytes": 60821
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "45d7ad60b26d334f9cc0dea37468a7df81a8f5fe5c6820750ada620ef7eeac69",
+      "bytes": 584
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e325ba19206cdb5c75ca8659953a51adb957d916a088b5715ab840b92cab60a7",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:epilepsy_lateral_recovery_no_spoon_5min_clock_papercut_v2@92cad9a8a9bb90cd3d88",
+    "source_record_sha256": "db00581f85068bb35d3fb972d2fbf8c3f4301715ebd067b0169ea88dc1bbc016",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e806419a44c2952d5d5be9479e5529e4c0bb984dea91cb1bf20ef4042103878b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1d600e7d6a74a1f36e58"
+}

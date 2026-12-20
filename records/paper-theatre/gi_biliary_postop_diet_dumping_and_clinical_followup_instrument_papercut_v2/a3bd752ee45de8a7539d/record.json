@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gi_biliary_postop_diet_dumping_and_clinical_followup_instrument_papercut_v2",
+  "title": "胃肠与胆囊术后饮食进阶、倾倒综合征与营养康复专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "胃肠与胆囊术后饮食进阶、倾倒综合征与营养康复专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "胃肠与胆囊术后饮食进阶、倾倒综合征与营养康复门诊随访指标核验道具",
+      "胆囊切除术后前1至3个月胆总管代偿适应期低脂蒸煮逐步过渡正常均衡饮食无需终身吃素",
+      "gi_biliary_postop_diet_dumping_and_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "transparent_ratio": 0.276,
+    "opaque_ratio": 0.6945,
+    "translucent_ratio": 0.0215,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1755,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gi_biliary_postop_diet_dumping_and_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "598b249df37f3e84d4d1de944b0321cb95b69c58fe96cd03882bb0b5db1b59f1",
+      "bytes": 157572
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "cae67c0dd1eed0ea532dce165b43dc5131242e49ce552d4cee7a77cf8ec7bac7",
+      "bytes": 55891
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a377419dc67385181c2300c8fff3094a67b559210b81e9d481dd43d9fc9eaace",
+      "bytes": 605
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b6161c69e6400aca833b1d67b6c07356ac9e734a8157a6624b8e233450647022",
+      "bytes": 565
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gi_biliary_postop_diet_dumping_and_clinical_followup_instrument_papercut_v2@495d756fab045777f5c9",
+    "source_record_sha256": "d8250ea90b652566cdb9b3350baa4260bd7c1449c1a4c8c3bd0c08a97a9c7fad",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "af549e0885dcde3c5c54a5f059ae686037366a56d90bf0bcd540874da6dcd2d1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a3bd752ee45de8a7539d"
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "adult_nutrition_and_supplements_untreated_pathology_state_papercut_v2",
+  "title": "成人营养与补剂避坑未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "成人营养与补剂避坑未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition"
+    ],
+    "pair_group_id": "adult_nutrition_and_supplements_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "成人营养与补剂避坑高危病理状态切面",
+      "蛋白粉只是提纯乳清大豆蛋白饮食肉蛋奶吃够的普通人多喝并不会自动长肌肉",
+      "adult_nutrition_and_supplements_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2066,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "adult_nutrition_and_supplements_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a95f90d1133fd3d09855cc5103e8c3047a4ae6badc521f6cfeba345def693423",
+      "bytes": 273608
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "434ee56550fcd95db8ededcf08da29fc1d7fe0dd109a0bd872e430542e14fbde",
+      "bytes": 63316
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "02214483888e91e46984768746219305d6ead46875c05ffd1878d2bc628ff60a",
+      "bytes": 711
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "18df1b7f27d5f205162daa82a5f6102d7a15c97ba1080da4d3938dd35840ab80",
+      "bytes": 530
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:adult_nutrition_and_supplements_untreated_pathology_state_papercut_v2@f19572126982981d43b2",
+    "source_record_sha256": "72aaf05bb64e2194fa3e1aabf339ceee63f0fa5f14cf802bc9901578fb0df4b1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e1924568878cbbc365c7ddf1373ec23b6158b09c8662397845801452d2e4292e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "32ef75be8daf580f1920"
+}

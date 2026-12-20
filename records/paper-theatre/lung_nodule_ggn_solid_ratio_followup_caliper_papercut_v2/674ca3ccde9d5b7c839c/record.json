@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "lung_nodule_ggn_solid_ratio_followup_caliper_papercut_v2",
+  "title": "磨玻璃肺结节6毫米8毫米随访分界卡尺与同一家医院同层厚对比规范模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "磨玻璃肺结节6毫米8毫米随访分界卡尺与同一家医院同层厚对比规范模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "95%体检微小结节良性炎性或惰性无需一发现就切肺",
+      "重点盯紧混合磨玻璃结节内实性成分增大与血管穿行",
+      "lung_nodule_ggn_solid_ratio_followup_caliper_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 456,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "lung_nodule_ggn_solid_ratio_followup_caliper_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2ebbf2731f9d5d05ebf7c8bfb10f3af906b46627e5afc2c1a55b19686924e8fb",
+      "bytes": 122142
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "629547e3f11e6042d52b2cf2624680e8f91c6d9578cacaf46b0521ea15137035",
+      "bytes": 54517
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d428530f91f727462ba8c071172511150817d87bfdf7b9cc36e155dd29374657",
+      "bytes": 586
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "8b8b48126d2ba7c9bd3f88c43471229660f86fe874de60a1da575a2e836a7a7e",
+      "bytes": 534
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:lung_nodule_ggn_solid_ratio_followup_caliper_papercut_v2@e6f333c99383cd1300b4",
+    "source_record_sha256": "26df3d453fe7a30a2b5b55c3b5d8840f95523845d27e424d79fb794ff9f9f334",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e610ba11039c2d3c9fc03d56fdd4f790a42e3daf161edb91518be6e13e35d892",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "674ca3ccde9d5b7c839c"
+}

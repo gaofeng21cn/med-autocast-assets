@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dermatoscope_polarized_abcde_reticle_rig_v1",
+  "title": "偏振光皮肤镜十字毫米标尺放大观察色素网络对称性ABCDE可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "偏振光皮肤镜十字毫米标尺放大观察色素网络对称性ABCDE可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "手足肢端黑痣恶变ABCDE五维皮肤镜无创鉴别严禁街边药水点痣",
+      "瘢痕疙瘩硅酮贴早防早控与多汗症规范治疗",
+      "皮肤镜光学标尺扫查可动剪纸",
+      "dermatoscope_polarized_abcde_reticle_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    26,
+    915,
+    359
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      946,
+      388
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "transparent_ratio": 0.4905,
+    "opaque_ratio": 0.4669,
+    "translucent_ratio": 0.0259,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 517,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "dermatoscope_polarized_abcde_reticle_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1c6a31705e8e18c085d33bde7a63e1bdc2d284a99b0bb7c4496c24000b7f242b",
+      "bytes": 112686
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "500f195c0ad127c56988845c0fa01949fd1f05f56e1ca503822a94bc30f10a47",
+      "bytes": 1481
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0273e5004965ea5ef0d78c3c31172849bd2da36fb5991fa55c88a11ff42a32e8",
+      "bytes": 50686
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "1f819f0fa32d4492548845099ee4a991433a5c3d7afaa68951f7e173118321e6",
+      "bytes": 51312
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3b73501b311937bc51161c1c133a80173e40326021a13291948c85d7e1cb4800",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b0a3e3ea08bb369e8b6d572ea8e60fba069ad635e235cdb46fa4f6e9b8c2a9f2",
+      "bytes": 516
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dermatoscope_polarized_abcde_reticle_rig_v1@ce215c184e36db397e6d",
+    "source_record_sha256": "e42b5dafe0b694f9165a1143cab6653170c9bdf22a70e0446d701d249f2b1099",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "10b411526a179f8fa54ee811490191e370c7c335b51edc66faa53e63928c8ace",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 946,
+        "height": 388,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a056134909d574c3b93b"
+}

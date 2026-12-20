@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "anesthesia_clear_fluid_2h_solid_68h_eras_papercut_v2",
+  "title": "全麻术前清饮2小时母乳4小时固体餐6至8小时防误吸时间窗与降压药清晨一口水照吃指南卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "全麻术前清饮2小时母乳4小时固体餐6至8小时防误吸时间窗与降压药清晨一口水照吃指南卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "现代短效全麻药数小时完全代谢排出成年人正常手术全麻不会把脑子麻傻变笨",
+      "半麻腰麻术后腰痛多为韧带肌肉劳损姿势不适并非麻药打坏脊髓",
+      "anesthesia_clear_fluid_2h_solid_68h_eras_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "anesthesia_clear_fluid_2h_solid_68h_eras_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1bf8fa7d124bc5964d9cf3d9902f270fd7ec8e43c2a492fbd7225fdb83a4c3c6",
+      "bytes": 171284
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8e479c8c5c549a81463114156636b7f2d8ae34513b9ea87c9b2a5a2266662012",
+      "bytes": 67849
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "750dbc68ac273fcc42b9789f9d8aaf775d5a77330811e84b38305d3b80d5d9de",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "84e5af5e02c3e5e6d0bcf8a7abbac3fff808b7cb129b4814657d59c69de6b7f0",
+      "bytes": 557
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:anesthesia_clear_fluid_2h_solid_68h_eras_papercut_v2@cd6e295eca045640e587",
+    "source_record_sha256": "d810d5798f9f4e986926663234764e098174d642439f13e1b460befcaebc3e4a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "475ede0dda58f26a967071f455e2ce30195abb16b571d890076416973e1bf1d4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "47e4e6bdeea09ed5d3cd"
+}

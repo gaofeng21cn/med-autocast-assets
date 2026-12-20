@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "peripheral_artery_disease_diabetic_untreated_pathology_state_papercut_v2",
+  "title": "间歇性跛行、糖尿病足与雷诺现象防截肢未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "间歇性跛行、糖尿病足与雷诺现象防截肢未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "peripheral_artery_disease_diabetic_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "间歇性跛行、糖尿病足与雷诺现象防截肢高危病理状态切面",
+      "走几百米小腿酸胀停下休息几分钟又能走警惕下肢动脉硬化闭塞间歇性跛行",
+      "peripheral_artery_disease_diabetic_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2082,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "peripheral_artery_disease_diabetic_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "07280c34331822ff8ab3c40825568d030a96b9991eaaf7ba869cfddfea6a3713",
+      "bytes": 257772
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bff207faeab3da95d06d3588516dd578701d717f99e58695d12d819a5e512cb5",
+      "bytes": 69824
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5ffb1e6861aab3bcdb94ebc2c35cac87aca3517861ad377f36f8358424ede696",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "bfe7ac4253288898b525049daf6688b71f6fe213dee18dde2bcd15a1b1d9b226",
+      "bytes": 557
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:peripheral_artery_disease_diabetic_untreated_pathology_state_papercut_v2@c24368029f70fb02d69f",
+    "source_record_sha256": "ece136245d5990f69da96b4e9f7b757d23b2753eef7f6b591f2c11ba0c9cdc2e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d22b392fd91030ba0e29fdf065d49eeb357efd25c33ee5a762c319d3c16fd039",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "35d31ef10011232ddb12"
+}

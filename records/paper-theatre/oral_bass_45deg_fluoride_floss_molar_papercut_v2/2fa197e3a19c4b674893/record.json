@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "oral_bass_45deg_fluoride_floss_molar_papercut_v2",
+  "title": "巴氏45度水平颤动刷毛探入龈沟配每日牙线清洁邻面龋防护牙模立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "巴氏45度水平颤动刷毛探入龈沟配每日牙线清洁邻面龋防护牙模立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "pediatrics"
+    ],
+    "aliases": [
+      "含氟牙膏豌豆大小刷满两分钟吐沫少漱口留氟",
+      "六龄齿萌出及时窝沟封闭",
+      "oral_bass_45deg_fluoride_floss_molar_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    550,
+    573
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      564,
+      587
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      550,
+      573
+    ],
+    "transparent_ratio": 0.224,
+    "opaque_ratio": 0.7433,
+    "translucent_ratio": 0.028,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 678,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "oral_bass_45deg_fluoride_floss_molar_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      550,
+      573
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e0f1dfa5dba1db2126d20b935e7b7e6f8d534c2dbf64b0ebf7eb69e0888d7633",
+      "bytes": 147600
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a66e36fea4af29b10b311e57886d0dd108323c02a9d8586970b9d318d23ab1a2",
+      "bytes": 53402
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d4bb4b79d60f144bcba0da6d0a6ce15b1da886db87185b433c22ebb411e3bb68",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "db09954ab756cbbdf46e650462fe99f33f7d381033648ff32f6b1d7e249fa1c6",
+      "bytes": 522
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:oral_bass_45deg_fluoride_floss_molar_papercut_v2@14c4020c5c6d839d0231",
+    "source_record_sha256": "0a1eb49244e0fca5927640eef15c3e4e17526db889c360fe7f8477883e86b639",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fc1da868e97cd863e3d9f963ada8bb014cc30d090da60970f450ec775b3382bf",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 564,
+        "height": 587,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2fa197e3a19c4b674893"
+}

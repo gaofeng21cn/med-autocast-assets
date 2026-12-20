@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "coronary_cta_stenosis_and_stent_ca_clinical_followup_instrument_papercut_v2",
+  "title": "冠脉CTA狭窄分级与支架术后防雷专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "冠脉CTA狭窄分级与支架术后防雷专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "冠脉CTA狭窄分级与支架术后防雷门诊随访指标核验道具",
+      "放完心脏支架只是疏通了一处最堵路段并非一劳永逸擅自停双抗他汀极易急性支架内血栓",
+      "coronary_cta_stenosis_and_stent_ca_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "coronary_cta_stenosis_and_stent_ca_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "00720fe69e6bc0ae920aad644fe4191cf197a8815f5c38446bbc1bceb3f0d308",
+      "bytes": 171252
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7aa4002b97535d932e6601a3ab4d986ba74bbf64d7e8ec32948cb48044b763b6",
+      "bytes": 67057
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9a1a2b2c45435f5877147d8df49b04b28380dd399f370742786397b3e6db676f",
+      "bytes": 603
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "dbd7d33386cfe5912c27de21da23eb669051648b917725238ab68735bd01ec8a",
+      "bytes": 541
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:coronary_cta_stenosis_and_stent_ca_clinical_followup_instrument_papercut_v2@96e9354ecb90f011d0e7",
+    "source_record_sha256": "4500f4ef09345a83c67328a8d962661f940ad8e9ff63f05c96d1ae7e6f653d71",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4230bab4d25dbd84c4e8a1be75e3c6e2dfaf73c4cc539b04a6b3de2e794aa683",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6774bbb193573288c302"
+}

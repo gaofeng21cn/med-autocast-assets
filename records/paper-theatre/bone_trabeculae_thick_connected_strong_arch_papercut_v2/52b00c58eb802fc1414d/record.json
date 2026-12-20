@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bone_trabeculae_thick_connected_strong_arch_papercut_v2",
+  "title": "足量钙维D抗骨松药物加抗阻运动后骨小梁粗壮交织成坚固承重拱桥立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "足量钙维D抗骨松药物加抗阻运动后骨小梁粗壮交织成坚固承重拱桥立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "osteoporotic_broken_trabecular_arch_vs_dense_load_bearing_bone_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "峰值骨量充沛坚韧致密骨小梁网格",
+      "规范抗骨松治疗增厚加固骨结构对照",
+      "bone_trabeculae_thick_connected_strong_arch_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2142,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "bone_trabeculae_thick_connected_strong_arch_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c4906cdb7e591aadc23cf7686e7e0d5f9754c85a7cdb14981f5687b3e1331cd1",
+      "bytes": 273852
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "cb5209418e3b5d495c851970bc958da4b553a636af61cfdf2800f76de33a7948",
+      "bytes": 64879
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "2a78206eb09f9e4fe747e9fcb9628a8a84f8a7798668f84a0e58503c7d69e3c1",
+      "bytes": 697
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4c577ac4268b404ee913a2ce7b64e2690ef7270ffbd8912895a8596c661b8cf9",
+      "bytes": 527
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bone_trabeculae_thick_connected_strong_arch_papercut_v2@41d54b3334767b3946b6",
+    "source_record_sha256": "5f444f0c64f9b539c7b9593595133208717110912226b6cacb9e6ae99cfa3351",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "96cde663fe1cc82cc5c57acded037ecacb46d95176e0bf1bee1d78be6e06b2f1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "52b00c58eb802fc1414d"
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "burns_wounds_bites_and_home_first_treated_healthy_relieved_papercut_v2",
+  "title": "烧烫伤割伤咬伤与家庭急救避坑科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "烧烫伤割伤咬伤与家庭急救避坑科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "pair_group_id": "burns_wounds_bites_and_home_first_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "烧烫伤割伤咬伤与家庭急救避坑规范治疗健康恢复对照",
+      "指端割伤直接干净纱布按压止血勿拿橡皮筋死勒指根防缺血坏死",
+      "burns_wounds_bites_and_home_first_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2121,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "burns_wounds_bites_and_home_first_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "35f93968def60439ff01584687b9f75545ac73301e71f3e39641d9a0d0632c79",
+      "bytes": 282912
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2d17e79874ebc88b78744a9ccb23b94743039fa421f568de1600178626df0421",
+      "bytes": 65702
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d5bce70d3fc7e114d4b5807444c23840112b462513fed3e2cb97caef980569ae",
+      "bytes": 712
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d97683820076b43b1762d3e04da09512c1789ecb52edcf213692bea2eadf1ac9",
+      "bytes": 554
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:burns_wounds_bites_and_home_first_treated_healthy_relieved_papercut_v2@8fb10d92d3c9628c1b92",
+    "source_record_sha256": "66d8aab1bef0f6d3f7063b5ac72f08b79a7fe26959c4348cbf12f73b47524425",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "830e3b2cbf1dfa2c05cf3e5a0ce9b89913c637b35b20b8b9f730e6c32c54a87f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5e077a310dea8ce500b9"
+}

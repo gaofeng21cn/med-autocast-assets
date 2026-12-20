@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "autoimmune_complement_joint_synovium_rig_v1",
+  "title": "自身免疫失衡指针回拨达标缓解与补体C3C4滑膜保护盾联动可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "自身免疫失衡指针回拨达标缓解与补体C3C4滑膜保护盾联动可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "系统性红斑狼疮ANA补体监测与防晒达标控制防复发",
+      "类风湿抗CCP滑膜血管翳早期DMARDs达标治疗",
+      "风湿免疫炎症活动度仪表盘机关",
+      "autoimmune_complement_joint_synovium_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "autoimmune_complement_joint_synovium_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "44b956ff0d846d8c933d8c04b5818a92a6f3485afcfb4f726b1fead6d1626350",
+      "bytes": 106092
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "b0033899473626c97882e1fa154e29d9ef99be259b7fcafdee590f3474d1456a",
+      "bytes": 2168
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "578500d18d4e564a8d19d1e04cbd87bbcca9fd672a60129d5266250226d3b5f2",
+      "bytes": 62549
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "2c06fd264938b77d356b7c73fabb5fc3a505dacf30fc6d51400daa57fff44eaf",
+      "bytes": 56815
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "2f258d2572eb7ad28e7ec5ca048a284577d90448873273d7d61611946b5701f2",
+      "bytes": 573
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ea5a79d5829b091916f3f69d530e0fb22fe0970e82be855f325267d7b79996c3",
+      "bytes": 518
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:autoimmune_complement_joint_synovium_rig_v1@836121a0d61b304f82a3",
+    "source_record_sha256": "3b1c132710974f052606e2f4e4162c5d9ab73ec8e5e475d13df5eea34d8a040c",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "2d8c38a381149b0e015dda120530e6afe327cf1bc07b9fe41c1b15270da4be02",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1e6274a6ae470a096723"
+}

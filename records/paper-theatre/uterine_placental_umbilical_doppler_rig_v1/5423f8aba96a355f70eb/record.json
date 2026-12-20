@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "uterine_placental_umbilical_doppler_rig_v1",
+  "title": "孕期子宫胎盘绒毛屏障与脐带血流搏动胎心监护节律可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "孕期子宫胎盘绒毛屏障与脐带血流搏动胎心监护节律可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "aliases": [
+      "备孕叶酸神经管保护与孕期安全用药分级胎盘屏障",
+      "胎动计数胎心监护与孕期贫血控糖母胎安全",
+      "母胎胎盘循环搏动可动立体剪纸",
+      "uterine_placental_umbilical_doppler_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    43,
+    18,
+    1261,
+    491
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1276,
+      528
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      43,
+      18,
+      1261,
+      491
+    ],
+    "transparent_ratio": 0.651,
+    "opaque_ratio": 0.3175,
+    "translucent_ratio": 0.0218,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 637,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "uterine_placental_umbilical_doppler_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      43,
+      18,
+      1261,
+      491
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "dd9af0a3782b77e3588e038689e86712b3adb15855119d085c36d52934b722e4",
+      "bytes": 150218
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "5e02a4e659cc3d9394ee6d12e7f950115ef0f72a09bdc9a5f044e8d1900f97c8",
+      "bytes": 2296
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e54d50e2b8b153d2499ff45bd9fbf46e6392b6223089842e4830ca5d28e7bb5b",
+      "bytes": 58745
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "6163bbdc3a76317711989413422abd16774e7d6501de3ca8f77d50094bff64af",
+      "bytes": 60580
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "eb9a14e916d70c252436eb65cbab89bc79e95a342a141a7102f6dbbafff61707",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "60998dc40a65a53bc634c856d2132710c251f8bc4f84a1fe99b6028d976c7503",
+      "bytes": 511
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:uterine_placental_umbilical_doppler_rig_v1@3170f85fa7e291910efd",
+    "source_record_sha256": "b6e2cc5ffc3485b788e4be7e4e5d8f3347c69a5426b144972e41be7db0afd617",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "9e2366384b48aab40880148e56b29b0d4766a5024d26312d6a0036002e00cc60",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1276,
+        "height": 528,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5423f8aba96a355f70eb"
+}

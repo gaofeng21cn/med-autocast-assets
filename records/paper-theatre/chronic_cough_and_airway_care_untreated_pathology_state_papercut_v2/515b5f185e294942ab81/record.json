@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "chronic_cough_and_airway_care_untreated_pathology_state_papercut_v2",
+  "title": "慢性咳嗽排查与护嗓指南未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "慢性咳嗽排查与护嗓指南未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "chronic_cough_and_airway_care_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "慢性咳嗽排查与护嗓指南高危病理状态切面",
+      "夜间凌晨刺激性干咳遇冷空气油烟加重警惕不喘的咳嗽变异性哮喘CVA",
+      "chronic_cough_and_airway_care_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2121,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "chronic_cough_and_airway_care_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ed49061f2ca27a3942e9d6dffdc8ad889fa2b6e6ca8722f91d05239e7a103670",
+      "bytes": 296468
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f92a6efcc27e7386b7b65fff08f983b88ab621f5f912cd63e4a54fe8ee08803f",
+      "bytes": 73496
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9f36dea6db33ebfe1bcb7f4b0436e02503d2d2e8531d743110804a7d2e4977bb",
+      "bytes": 709
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3d563976a2f559deec652d00515f52731cdbdf69e8c65c2b97350912291c9707",
+      "bytes": 536
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:chronic_cough_and_airway_care_untreated_pathology_state_papercut_v2@0108be76df3472e0ba7a",
+    "source_record_sha256": "b02e3c4a0c8a8b2e10b61dedffc08238bad351c654b2ef2d9f30aab22f63958d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f9e615cb42b1c01d9881b0372f83f92e8d36e43241b8949096860e0e8e7b45b3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "515b5f185e294942ab81"
+}

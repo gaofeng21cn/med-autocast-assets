@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "moles_melanoma_abcde_keloid_scars_treated_healthy_relieved_papercut_v2",
+  "title": "黑痣恶变ABCDE自查、瘢痕疙瘩与多汗腋臭管理科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "黑痣恶变ABCDE自查、瘢痕疙瘩与多汗腋臭管理科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "oncology_screening"
+    ],
+    "pair_group_id": "moles_melanoma_abcde_keloid_scars_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "黑痣恶变ABCDE自查、瘢痕疙瘩与多汗腋臭管理规范治疗健康恢复对照",
+      "前胸肩背耳垂瘢痕体质防穿耳洞挤压痘痘诱发瘢痕疙瘩",
+      "moles_melanoma_abcde_keloid_scars_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2109,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "moles_melanoma_abcde_keloid_scars_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ea2d7e007f424726e06108e990f2be7858f0b3a60672387053169958dead758a",
+      "bytes": 282030
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8cd4ed60e1b99422545fca4741b7fed5bf7abcc1fe54c9f8aec5a7218b5734a3",
+      "bytes": 67273
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "259600eb64c6927b0146705a8c2d65d62b9b53a5033b156851274addd093baad",
+      "bytes": 712
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5ab4b0d2a5b35421fd42fd1addbf8e8605f5394ee01eb3f5686b68bc0c4a640d",
+      "bytes": 571
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:moles_melanoma_abcde_keloid_scars_treated_healthy_relieved_papercut_v2@a40543fa12d5aad7cfae",
+    "source_record_sha256": "fb734d4b248d1391e3fa26366b30584ea0f0ff1a2afd1805c075233754f60fcd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ffb6061fce37339b64ab29253a4920d59548fb6a6d0fb042142f4a896ec5d21e",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a6200af0f46520c21390"
+}

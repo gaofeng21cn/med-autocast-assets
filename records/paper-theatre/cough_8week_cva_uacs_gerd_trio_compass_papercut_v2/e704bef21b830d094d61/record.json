@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cough_8week_cva_uacs_gerd_trio_compass_papercut_v2",
+  "title": "慢性咳嗽超8周胸片正常四大真凶咳嗽变异性哮喘鼻后滴流反流嗜酸支气管炎排查罗盘立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "慢性咳嗽超8周胸片正常四大真凶咳嗽变异性哮喘鼻后滴流反流嗜酸支气管炎排查罗盘立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "夜间凌晨刺激性干咳遇冷空气油烟加重警惕不喘的咳嗽变异性哮喘CVA",
+      "护嗓多小口温水禁频繁用力清嗓撞击声带声音嘶哑超2周做喉镜",
+      "cough_8week_cva_uacs_gerd_trio_compass_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 500,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cough_8week_cva_uacs_gerd_trio_compass_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "93f8cf790041fe6dbefacf0744b3b4bff85a2b67a04d0ae4a86456a5e37c687f",
+      "bytes": 121432
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "92c5db3ab6e304003ef0232baa44ede0b3b247f3a5491f894aeba89bf273a117",
+      "bytes": 56284
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "efbae067ec8b4e7ee25d470bf2d9c28f7412f7f59d615a360821f6e83756d95b",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "91d46c511530711892945f46d44721a14058e2f9c4bd3408c781cc383c7c88ea",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cough_8week_cva_uacs_gerd_trio_compass_papercut_v2@54aa98252330ffd78731",
+    "source_record_sha256": "1cd2f9f44ddd5ac9df4fdbde4164479588a5ee369e9de81539e8231090669d38",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "405f0bf26ae7db468c241373657ce4b238fa554d7509f1dd0d5afc2008339669",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e704bef21b830d094d61"
+}

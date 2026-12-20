@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "adult_vaccine_flu_pneumo_zoster_shield_trio_papercut_v2",
+  "title": "50+与慢病长辈每年流感苗加肺炎球菌苗加重组带状疱疹苗免疫三联护盾立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "50+与慢病长辈每年流感苗加肺炎球菌苗加重组带状疱疹苗免疫三联护盾立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "高血压糖尿病稳定期正是接种疫苗重点保护人群",
+      "重组带状疱疹疫苗两针超90%防后遗神经痛",
+      "adult_vaccine_flu_pneumo_zoster_shield_trio_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "adult_vaccine_flu_pneumo_zoster_shield_trio_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4627a1eecb0687f70fdcccda15247089576437aae0360077d352eb83f0e3ac6c",
+      "bytes": 144008
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1744618403b92142f73520021e6428c6f6ec501a0ba4e3ac71d0da344162b988",
+      "bytes": 58849
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "36830f5f4995a8ceac666b244f19a525314c40dcd5fdc70f47fbd2e5645fda1f",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ff52556d9a918bfaa881075f8889ed615ea223a3cd73b380a86abd7716520278",
+      "bytes": 532
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:adult_vaccine_flu_pneumo_zoster_shield_trio_papercut_v2@d8aeb16a514845886054",
+    "source_record_sha256": "37c18d08127ebc2aaf8bd0e6c65c2c96c99156d4b827a072014042d60416803b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7daaa00720360cc7833419ef3d07e78a0d888829b0227661e8dc3497e872d5df",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ee21d8ce3af0d2464521"
+}

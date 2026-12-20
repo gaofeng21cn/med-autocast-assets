@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "masld_fib4_waist_loss_ten_percent_liver_papercut_v2",
+  "title": "瘦人也会得内脏型脂肪肝FIB-4纤维化分层与戒果糖酒精有氧抗阻护肝盘立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "瘦人也会得内脏型脂肪肝FIB-4纤维化分层与戒果糖酒精有氧抗阻护肝盘立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "护肝片不能替代减重消脂吃多反而增加肝脏代谢负担",
+      "减重5%消肝脂减重10%逆转脂肪性肝炎与早期纤维化",
+      "masld_fib4_waist_loss_ten_percent_liver_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 856,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "masld_fib4_waist_loss_ten_percent_liver_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4dd72aa411caddc451da140e2b27e46c4c71cc1e4aade1cac5d0bb4786841e94",
+      "bytes": 179274
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8755c47ed36ffe95be8597c745f2661e2d480792e9cf27f9bfa72c9563fac62b",
+      "bytes": 58917
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3770468736c2196856b504a0a63dfc453d8bccf44940ea0bbe314a07255fff60",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "48729977938a4815f41eecf19176e0af83c603c52c6ecbbc8cd113ae1f45e8d2",
+      "bytes": 531
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:masld_fib4_waist_loss_ten_percent_liver_papercut_v2@31eb650084f779916bcb",
+    "source_record_sha256": "8f473bc7fd61b5fc0184c21ee488a38de49a4fb822a980e4ed6cdd61dda89964",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1794ab002604e16d80b7eea8213cb31bc7c911d45ed3b336929101f5359455de",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "80009f22b5e42080018e"
+}

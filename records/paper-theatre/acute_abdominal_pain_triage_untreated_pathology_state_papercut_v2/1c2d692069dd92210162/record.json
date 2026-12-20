@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "acute_abdominal_pain_triage_untreated_pathology_state_papercut_v2",
+  "title": "常见急腹症家庭分诊地图未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "常见急腹症家庭分诊地图未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "cardiovascular"
+    ],
+    "pair_group_id": "acute_abdominal_pain_triage_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "常见急腹症家庭分诊地图高危病理状态切面",
+      "未明确病因剧烈腹痛就医前禁擅自吃强效止痛药灌肠热敷防掩盖穿孔体征",
+      "acute_abdominal_pain_triage_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2084,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "acute_abdominal_pain_triage_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7673de6aa5cafbe5b963493f849d743d7eb4bbb171e8d26fa047582264e902ce",
+      "bytes": 273550
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "736bc1248f9bda4f76b6391f12c4db4fa017aa176b51c279cc997350272f1cfc",
+      "bytes": 63207
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d62105beb02e83217c2ca7833df16e1de07af6841ae22be632243157cbf85f4a",
+      "bytes": 707
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f6bcd81c15a1a51ad1c9d687d1c56c5e4a04f88a2f0d0803d9ce34ad1d02204a",
+      "bytes": 536
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:acute_abdominal_pain_triage_untreated_pathology_state_papercut_v2@5b91ae8aab842267b9ae",
+    "source_record_sha256": "e0ca00b5069cfcee3c953fa5b284a7aaaaa2cc9f80343bc53b1798f8b04c13c7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "445f209900d8d29774beddee408f2b602dc540e44d5ea5a1e5459dd8fa412fcc",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "1c2d692069dd92210162"
+}

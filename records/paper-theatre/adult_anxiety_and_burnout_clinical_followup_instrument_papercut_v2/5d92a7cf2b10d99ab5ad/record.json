@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "adult_anxiety_and_burnout_clinical_followup_instrument_papercut_v2",
+  "title": "成人焦虑惊恐发作与躯体化自救专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "成人焦虑惊恐发作与躯体化自救专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "成人焦虑惊恐发作与躯体化自救门诊随访指标核验道具",
+      "惊恐发作交感风暴10至20分钟达峰必会回落不会真的猝死窒息",
+      "adult_anxiety_and_burnout_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "adult_anxiety_and_burnout_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "758776e01b765ff51c8523d5650cfc6cb3e0f71b5debfd8322c4fb9b83013bdb",
+      "bytes": 171710
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "bbeb388b32df966109de7e7a834dd042ffc0998b6b5a7027ca76cd906c7d5ef0",
+      "bytes": 66730
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "aa608443d631c1b2553e1c521c742a25e26479281b19ee24852686e7c9ecb81a",
+      "bytes": 594
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "65dc24de385a67c0fa02bf39c695d21cf71386a4e844357800efb368be1b0127",
+      "bytes": 541
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:adult_anxiety_and_burnout_clinical_followup_instrument_papercut_v2@a2cb42fe6fb99b5b2441",
+    "source_record_sha256": "cc0b41a41f90983152c9b12848e3ead37524ab4ea699870ed0c43a7b2ffd379d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d07a802ccf5ef46c3c1193c638580180076dd5a0963115266e58f8d2dbc7603b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5d92a7cf2b10d99ab5ad"
+}

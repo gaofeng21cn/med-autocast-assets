@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "selective_photothermolysis_laser_handpiece_rig_v1",
+  "title": "光电治疗蓝宝石表皮冷却探头滑动与选择性光热靶向真皮色基可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "光电治疗蓝宝石表皮冷却探头滑动与选择性光热靶向真皮色基可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "正规医美机构医师资质三证核验光电防烫伤色沉与注射防血管栓塞",
+      "烧烫伤冲脱泡盖送流动冷水降温20分钟余热阻断",
+      "皮肤光电冷却手具可动剪纸",
+      "selective_photothermolysis_laser_handpiece_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    26,
+    915,
+    359
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      946,
+      388
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "transparent_ratio": 0.4905,
+    "opaque_ratio": 0.4669,
+    "translucent_ratio": 0.0259,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 517,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "selective_photothermolysis_laser_handpiece_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d21473101674bc261f158c0ca7201a33d9cc061ebc40f622cb8ce9e5fc4a666d",
+      "bytes": 112266
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "49e0f5f4a3bd588334f07639e0a35a997ca5aa11848ba4794a36a60fd715e775",
+      "bytes": 1493
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f8c747a160035af43297eebdffb1eec4e1422e2018784767a273e6744d79e519",
+      "bytes": 50888
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "e214e3a52bc9e2a7b97e5095bcd270b485938a0031e4ee4ac297acd8a7b8cc61",
+      "bytes": 51412
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f49a30139778b185fe7c1b6b0e1898e473fbe107ae3c1bed5daeb24f46a18fb6",
+      "bytes": 581
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "5d52fbf97912134fe79aab20505d1283f5d12a26a0a847512aedcb25f177aa67",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:selective_photothermolysis_laser_handpiece_rig_v1@1ecf79852b723b751f03",
+    "source_record_sha256": "0530b48964502928237f23b3d7e9de9418fecc540bfd80f2b1a60ccf7489d4fb",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "96726f7445617ed87c99ef96250f719b9949917d8759cbfaf372a8991c70786d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 946,
+        "height": 388,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9fcb512034a34e5a4b25"
+}

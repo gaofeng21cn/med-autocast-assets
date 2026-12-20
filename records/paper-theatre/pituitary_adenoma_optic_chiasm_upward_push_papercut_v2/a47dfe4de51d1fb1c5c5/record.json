@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pituitary_adenoma_optic_chiasm_upward_push_papercut_v2",
+  "title": "蝶鞍内垂体大腺瘤向上顶压视交叉致双颞侧视野缺损与激素紊乱立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "蝶鞍内垂体大腺瘤向上顶压视交叉致双颞侧视野缺损与激素紊乱立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "pituitary_macroadenoma_chiasm_compression_vs_decompressed_sella_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "垂体瘤压迫视神经视野变窄与泌乳素生长激素异常",
+      "鞍区核磁垂体占位压迫视交叉剖面",
+      "pituitary_adenoma_optic_chiasm_upward_push_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2100,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pituitary_adenoma_optic_chiasm_upward_push_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c7c4dce8fef91a7b1726880e6c904f68292d909bae1a7b2953c46a3d72fd57e5",
+      "bytes": 274014
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2d0cfc6fe79593d4bc90cdbe5d2a87a7c69e53d7cfb7c5a3c29a66bfcb3b08cd",
+      "bytes": 63578
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "87eea622d0c17a17109f52168c6bf6b432a56d60fdd5da9d73b952e37eaa8c34",
+      "bytes": 696
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "4e133450de7127f1ef829b07935d3fac3e616676ff65c6cb3854a64a49f31fa4",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pituitary_adenoma_optic_chiasm_upward_push_papercut_v2@e442d8f8dcc0663fc2ac",
+    "source_record_sha256": "1e6a261035408688cfc9b4b608e8759d0e69fc246d0e74f669487c3c18e6c3bd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "873872c55b6248c83d8a3ca431325d0323f10e5a70cefc4f840b55fcd3478c6f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a47dfe4de51d1fb1c5c5"
+}

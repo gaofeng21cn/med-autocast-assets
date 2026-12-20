@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "thyroid_butterfly_ultrasound_tirads_rig_v1",
+  "title": "蝴蝶形甲状腺双叶与高频超声探头TI-RADS分级扫查可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "蝴蝶形甲状腺双叶与高频超声探头TI-RADS分级扫查可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "甲状腺结节彩超纵横比钙化扫查",
+      "桥本甲状腺炎与甲亢血流超声探头动态",
+      "甲状腺术后复查颈部超声机关",
+      "thyroid_butterfly_ultrasound_tirads_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    26,
+    915,
+    359
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      946,
+      388
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "transparent_ratio": 0.4905,
+    "opaque_ratio": 0.4669,
+    "translucent_ratio": 0.0259,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 516,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "thyroid_butterfly_ultrasound_tirads_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      37,
+      26,
+      915,
+      359
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "fe283a490b40b1edfbd81202a3d6abd2372dfebe0b46d625c61c60bb68b42dec",
+      "bytes": 113624
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "20d8df98923697234f79402840fdc12ce16f21345941520456648cce1b8fdda7",
+      "bytes": 1479
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "452ad5aa6fa902b4f85e29d555e27108e239f2f5323d84344a91768a32269a85",
+      "bytes": 50844
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "d628662f2c0a7f788735a976fd67dcca40d463a871bec29c5ab597f3f8943857",
+      "bytes": 52364
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "90964c6e1d511a576aac497cf0c47066a9393e56b9a7683d4afcd764542d9b3d",
+      "bytes": 574
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3d6ae6fe32d28629a66f317b84395920af7bc49e448634eb4b21a3b091f02e4f",
+      "bytes": 506
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:thyroid_butterfly_ultrasound_tirads_rig_v1@149ab0f955b104161ada",
+    "source_record_sha256": "e459e2d3341273afe70e6a67e3a79fdfd7c065ef51b123ddf5ce28881689cbf6",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1e604559e48c15523cf70de01ce93a92790a72832788470088638bf203f0c0df",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 946,
+        "height": 388,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7601cb2d0b2375ad39aa"
+}

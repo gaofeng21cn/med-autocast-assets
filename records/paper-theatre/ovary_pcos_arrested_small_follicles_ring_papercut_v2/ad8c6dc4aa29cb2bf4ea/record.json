@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ovary_pcos_arrested_small_follicles_ring_papercut_v2",
+  "title": "多囊卵巢皮质下十余枚小卵泡呈车轮珍珠链样停滞不排卵伴高雄胰岛素抵抗立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "多囊卵巢皮质下十余枚小卵泡呈车轮珍珠链样停滞不排卵伴高雄胰岛素抵抗立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "pcos_polycystic_pearl_necklace_ovary_vs_dominant_ovulatory_follicle_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "PCOS多囊样改变小卵泡扎堆无优势卵泡排卵",
+      "月经稀发闭经多毛痤疮卵巢切面",
+      "ovary_pcos_arrested_small_follicles_ring_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2114,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ovary_pcos_arrested_small_follicles_ring_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3efd65194bac276612f1c500eff5ca2e14c04852263ed9fffbcc7219b1806d46",
+      "bytes": 276822
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "804a78fbe858d58f34dd14cd74398f404ccc89690bce40f60176bfa135d57272",
+      "bytes": 66756
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "64b1cda02e017fe3fa8298ec72dba535e9429947577c857faa910689052f1459",
+      "bytes": 694
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "52e5071d616210a1cd57f2a3eafaa0b1f915fa9860b56009e56a52f1990e5b08",
+      "bytes": 538
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ovary_pcos_arrested_small_follicles_ring_papercut_v2@e1ebca07381eaf2dea10",
+    "source_record_sha256": "0dd91de31678ba30db031d29cce539090f08f1bd5b41aea5e3a559fb0689fb2c",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fbd6fca2488c96c2591f474c3910a4372e53a3c8db85e816658ad501aee3feb4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "ad8c6dc4aa29cb2bf4ea"
+}

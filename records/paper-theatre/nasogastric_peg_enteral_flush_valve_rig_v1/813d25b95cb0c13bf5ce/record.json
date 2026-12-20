@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "nasogastric_peg_enteral_flush_valve_rig_v1",
+  "title": "床头抬高30至45度防返流误吸角度仪与鼻饲管脉冲冲管三通阀可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "床头抬高30至45度防返流误吸角度仪与鼻饲管脉冲冲管三通阀可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition",
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "出院带胃管尿管PICC冲封管防堵与定时翻身减压防压疮",
+      "全麻术前禁食清饮时间窗防反流误吸与ERAS术后早期下床",
+      "卧床居家护理安全阀可动剪纸",
+      "nasogastric_peg_enteral_flush_valve_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    78,
+    24,
+    765,
+    476
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      780,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      78,
+      24,
+      765,
+      476
+    ],
+    "transparent_ratio": 0.7398,
+    "opaque_ratio": 0.2292,
+    "translucent_ratio": 0.0214,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 118,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "nasogastric_peg_enteral_flush_valve_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      78,
+      24,
+      765,
+      476
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ad072d3dd1e75eb5aff174c8c07a188de54d592c2aa83af8ec576ab12eb1c5ef",
+      "bytes": 64374
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "275e6943c76610e014bfd200f44b8ce12a24e2b3ff5fc147b09b1c3935c869f4",
+      "bytes": 1869
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "dc16b9261911bf5016b067442137b29a3e263ded431e767c09f340ba4af504c7",
+      "bytes": 43448
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "83b7b71e01d8fb734aea8fbbc29368063fc3cbed02ecf7041c12f36277031c07",
+      "bytes": 38559
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "025c02fd0deb25778a72e0ef63e87114a6fcb37eef35a6d04b7a452f45cbcb39",
+      "bytes": 574
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "fae829c5c3472fea0b18a3930191de83618d0a2b5091a93af959fabacd227fbc",
+      "bytes": 521
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:nasogastric_peg_enteral_flush_valve_rig_v1@1c98d063f40c8c8e8546",
+    "source_record_sha256": "f1fcd90deef5ecbf24c8c78c566f9d5599248ce8dc203eae0d9db360af891a96",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "73db7e2596dd15dd662cb88508c0732c2d7061d7ea398614d91fe6502a5117c7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 780,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "813d25b95cb0c13bf5ce"
+}

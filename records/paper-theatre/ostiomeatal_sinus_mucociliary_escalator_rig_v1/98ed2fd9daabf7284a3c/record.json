@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ostiomeatal_sinus_mucociliary_escalator_rig_v1",
+  "title": "鼻窦窦口鼻道复合体通畅引流与纤毛黏液毯定向摆动清扫可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "鼻窦窦口鼻道复合体通畅引流与纤毛黏液毯定向摆动清扫可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "鼻窦炎过敏性鼻炎等渗生理盐水洗鼻冲走过敏原浓涕",
+      "细菌性链球菌咽扁桃体炎对比病毒性咽痛无需滥用抗生素",
+      "鼻腔黏膜纤毛传送带可动剪纸",
+      "ostiomeatal_sinus_mucociliary_escalator_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    78,
+    24,
+    765,
+    476
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      780,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      78,
+      24,
+      765,
+      476
+    ],
+    "transparent_ratio": 0.7398,
+    "opaque_ratio": 0.2292,
+    "translucent_ratio": 0.0214,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 54,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ostiomeatal_sinus_mucociliary_escalator_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      78,
+      24,
+      765,
+      476
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e42824793d9aea17f4243503cb9581bfcdcadb82cfb0105e8e6d20873740e27d",
+      "bytes": 64856
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "38543740d75d7ceaba0d1bb24cea5f3082c01c9d464b39bd898e89f2eccd328b",
+      "bytes": 1874
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ed9b79cf1da19023baee37c961a86e75551a5fe6334f7807d5487cd9de2287d4",
+      "bytes": 46121
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "6e96512ed8fd372017a57b943328c19e2c632307712a4ea14fb7405c35027516",
+      "bytes": 42241
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9c05b305ede319ac0a3730930a7fd6f62ff1185b1af9082fc777d6cb2d16cf35",
+      "bytes": 577
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "16f3e9d6d5363a1481f313bdd30616f423924e6b35c7d24813bc0c8e82f2fd34",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ostiomeatal_sinus_mucociliary_escalator_rig_v1@fffacde2403e4e7547c4",
+    "source_record_sha256": "516bb09111213782932e6874fc16bf860d38c24c9a43b2721024c550c902df45",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "80e7b13597388b67e86222aac8a021e1f16b3aeadc7cf9ab44fc85a505da2d98",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 780,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "98ed2fd9daabf7284a3c"
+}

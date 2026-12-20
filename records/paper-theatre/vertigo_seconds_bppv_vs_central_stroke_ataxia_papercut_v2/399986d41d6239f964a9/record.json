@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "vertigo_seconds_bppv_vs_central_stroke_ataxia_papercut_v2",
+  "title": "眩晕持续时间轴几十秒翻身耳石症数小时耳鸣梅尼埃对比伴重影共济失调后循环卒中分诊盘立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "眩晕持续时间轴几十秒翻身耳石症数小时耳鸣梅尼埃对比伴重影共济失调后循环卒中分诊盘立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "不要把头晕全怪颈椎病绝大多数天旋地转来自前庭内耳或脑干小脑",
+      "突发持续头晕走不成直线说话含糊吞咽呛咳立即急诊排小脑脑干梗死",
+      "vertigo_seconds_bppv_vs_central_stroke_ataxia_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    586,
+    467
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      600,
+      481
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      586,
+      467
+    ],
+    "transparent_ratio": 0.2861,
+    "opaque_ratio": 0.6795,
+    "translucent_ratio": 0.0254,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1422,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "vertigo_seconds_bppv_vs_central_stroke_ataxia_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      586,
+      467
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "657b21fcb33dac1fd0aedc0f30cfd57c99fe702143513d9da343114d7f0c0c11",
+      "bytes": 123280
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "45b81ca423436addd6bbe8ac5bc95245cbf7305f50936e6a2aac69b20fce9f33",
+      "bytes": 53232
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5ab8189a2f4e00c9c6d4979b4b1b7a833ef2537196af32e72da8af91036c0e5d",
+      "bytes": 588
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "af66719b25137b5ebd247945bac2aed4165293c73ab278d26416faa91e3edf6d",
+      "bytes": 559
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:vertigo_seconds_bppv_vs_central_stroke_ataxia_papercut_v2@9e279457a77fabb0729e",
+    "source_record_sha256": "f8c827d387539f4753e1e7ad13d8e23c026869367eabb5ea0ebf56d419ca2352",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "aa2234b1d025b69db780073d6027360a905e19ea63081c88bee5e0e247c9f142",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 600,
+        "height": 481,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "399986d41d6239f964a9"
+}

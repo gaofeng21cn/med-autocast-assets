@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "parkinson_epilepsy_first_aid_and_l_untreated_pathology_state_papercut_v2",
+  "title": "帕金森病居家管理与癫痫发作急救未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "帕金森病居家管理与癫痫发作急救未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "parkinson_epilepsy_first_aid_and_l_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "帕金森病居家管理与癫痫发作急救高危病理状态切面",
+      "强行往抽搐患者嘴里塞勺子筷子只会撬断牙齿堵死气道不会咬断舌头",
+      "parkinson_epilepsy_first_aid_and_l_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2117,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "parkinson_epilepsy_first_aid_and_l_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d639e43b7d9e29ac32b5430b72511099c99934682a73e17e6409914b0503754e",
+      "bytes": 273684
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e5e5f22f29b1bd6c93eb25ea0ae1f429e25e3f6370745ab1e25e2051399ff2fc",
+      "bytes": 64950
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c5b971493a509a47f4c3c0935c8e0d5c410261c5a842038be2d1517cb2db99e7",
+      "bytes": 714
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f296d2a570cf7dc99b4cbfd0e4fc6f7d92e4d0971af1b93bdfc99053531cb72b",
+      "bytes": 548
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:parkinson_epilepsy_first_aid_and_l_untreated_pathology_state_papercut_v2@6e22d334a406cae7437b",
+    "source_record_sha256": "8b540b5ad955188d0d2fa2671c5afc0c695e7c8c85b4864e21eb172cfb8b9752",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d729385e3504aeae33726c911e1e34b25666d0d75cb484e3379173954b9848ff",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5aa4389869b8415695c7"
+}

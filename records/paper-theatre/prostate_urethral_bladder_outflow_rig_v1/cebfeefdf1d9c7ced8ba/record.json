@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "prostate_urethral_bladder_outflow_rig_v1",
+  "title": "膀胱逼尿肌收缩配合前列腺部尿道括约肌舒张顺畅排空尿流可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "膀胱逼尿肌收缩配合前列腺部尿道括约肌舒张顺畅排空尿流可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "aliases": [
+      "前列腺增生压迫尿道夜尿频尿线细与坦索罗辛松弛通道",
+      "残余尿量评估与PSA游离比前列腺健康筛查",
+      "下尿路排尿动力学阀门可动剪纸",
+      "prostate_urethral_bladder_outflow_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    78,
+    24,
+    765,
+    476
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      780,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      78,
+      24,
+      765,
+      476
+    ],
+    "transparent_ratio": 0.7398,
+    "opaque_ratio": 0.2292,
+    "translucent_ratio": 0.0214,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 54,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "prostate_urethral_bladder_outflow_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      78,
+      24,
+      765,
+      476
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "55729cbf9fdeeb8dfa843384d65bf222a22e368f23bb00dccc20b59aef95d946",
+      "bytes": 64664
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "e7dad0ac736d3cd5dedc1d15aa9d8e67e49028976869cee347583e18ce9b5278",
+      "bytes": 1862
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a49d31ed2e5352ddec4471ce618f6e4abdf4bea3bf78461f5522e95dcf662a71",
+      "bytes": 45211
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "09867b9ca4fc055bb0583e1612e3672213285876a1aba738a99691d00f648411",
+      "bytes": 40270
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "5d04e695280089acdfaaa9d1a0cef6e9a8b6c4ce2b562b8ef0c03a6015760e4b",
+      "bytes": 571
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "7e0932152773536e0c222f3e68b006b2ce5fa9d01f79e72273999d08648a7d61",
+      "bytes": 520
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:prostate_urethral_bladder_outflow_rig_v1@89758b59b4be2ba00828",
+    "source_record_sha256": "5012f35ca32f7c3eed072f916b68ce7f798ba35e2ae1a60d6fe7b35a80862027",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4450acb9afadde3fe5cf5c8bfee439f9b424e7f0bc93a08a26b8223720c3c453",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 780,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cebfeefdf1d9c7ced8ba"
+}

@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "brain_mri_wmh_fazekas_unruptured_aneurysm_papercut_v2",
+  "title": "头颅核磁点状脑白质高信号控三高无需换季盲目预防性干预与未破裂小脑动脉瘤评估模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "头颅核磁点状脑白质高信号控三高无需换季盲目预防性干预与未破裂小脑动脉瘤评估模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "中老年轻度点片状脑白质变性缺血灶不是马上瘫痪无需每年春秋盲目换季预防性干预",
+      "未破裂小于5毫米规则前循环动脉瘤严控血压戒烟按部位形态权衡随访或介入",
+      "brain_mri_wmh_fazekas_unruptured_aneurysm_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "brain_mri_wmh_fazekas_unruptured_aneurysm_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "0793f1cc06ca0cbc40ae1a7aa5e3db2344ccd8c3e04e235d6f2d52fb5da10cdb",
+      "bytes": 144860
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7ca1077e0f6736d78a5abde9bff0d8a88147a7121e553bac0fe42e6375658ad1",
+      "bytes": 61401
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "51ea852f67e30b1baf8beae8ea36ff973bd0121efe8ca968d8a8ee4b11acdc98",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f94d877c31b2df1668f91d3322dd7eb30139cff361cd46076285f6c2cfa61380",
+      "bytes": 556
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:brain_mri_wmh_fazekas_unruptured_aneurysm_papercut_v2@c7a4076ff82675929fd7",
+    "source_record_sha256": "666c4d786182403e081a0eae8556e7b98e09cbbea5cf037e8448476af192c705",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "789d069c903f817667f152710c35dc5245e1e1abee3785ac730e71cc77f2a755",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "50ea92904d7e3b23d3b1"
+}

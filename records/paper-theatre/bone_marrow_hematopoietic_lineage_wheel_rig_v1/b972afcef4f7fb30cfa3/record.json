@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bone_marrow_hematopoietic_lineage_wheel_rig_v1",
+  "title": "骨髓造血微环境铁蛋白储备供给红系白系血小板三系分化轮盘可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "骨髓造血微环境铁蛋白储备供给红系白系血小板三系分化轮盘可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "hematology",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "缺铁性贫血补铁先补满血清铁蛋白库存仓库再停药",
+      "血常规三系解读反应性淋巴结对比无痛进行性肿大与化疗升白护骨髓",
+      "造血三系分化轮盘可动剪纸",
+      "bone_marrow_hematopoietic_lineage_wheel_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "bone_marrow_hematopoietic_lineage_wheel_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "422211a49b7274c1928c50933f4a5f78dc7b78ddab1ae918d9cc3acfca342d62",
+      "bytes": 105096
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "9772adc76fd6aa8411e460e42dafe2774a64226fe3c5e4253879b77759294d55",
+      "bytes": 2174
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8a62657fe374a96caf77731c423f62f69ff78eb3eae11a4367590d029971b205",
+      "bytes": 63919
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "2da0db28d8c815e915ce124c0ef4371459f8c9838493d14d9b542062e1edd189",
+      "bytes": 57714
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "42bf92edc1b4024655d234171858c0930ed2872fb9c08e227b80bb5f2ff706ea",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "91ac55c87e4efd4b4fb09f4d6522cd71fb35381cbcdec020272f283bef0db87c",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bone_marrow_hematopoietic_lineage_wheel_rig_v1@b9b424e62604bd02a3ea",
+    "source_record_sha256": "c0b7d2602655c0441492bde32d1f6fb8a9fb3db93fb3e28882997bb8c24c8003",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f0e133e5d96c635616bcc2f693dcddccde055d4a7be9e7b67d6e213bcc507c3c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b972afcef4f7fb30cfa3"
+}

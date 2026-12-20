@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "sinoatrial_conduction_pacemaker_lead_rig_v1",
+  "title": "窦房结房室结电传导节律脉冲与起搏电极联动可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "窦房结房室结电传导节律脉冲与起搏电极联动可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "心脏传导阻滞窦缓与起搏器脉冲",
+      "心房颤动与早搏异位起搏节律示意",
+      "心电传导通路可动立体剪纸",
+      "sinoatrial_conduction_pacemaker_lead_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    43,
+    18,
+    1261,
+    491
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1276,
+      528
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      43,
+      18,
+      1261,
+      491
+    ],
+    "transparent_ratio": 0.651,
+    "opaque_ratio": 0.3175,
+    "translucent_ratio": 0.0218,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 627,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "sinoatrial_conduction_pacemaker_lead_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      43,
+      18,
+      1261,
+      491
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ec118785d59f13af258b6daab670317b2d24dc7ff71bb4051049646e3d0e23e4",
+      "bytes": 148598
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "2eeb1cacad3c914bccdc11685078ffc0caff4330a1f31c3d024c0cea2fb2bf2e",
+      "bytes": 2298
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "707ab5707a3217c0455002c2fefca0a79ef8540fe4d830daf87a6159537e0dd0",
+      "bytes": 59651
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "c162b07351ff1c7dc4f13e27511ac3506f1997539753e3637a2f1ba3d546900b",
+      "bytes": 62444
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f8f4e6ff6924b605f4a9c8334c2d562ff6c12c7f17d86e6d3b92242ddeb17a45",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6dc15cc5a90545b4331fae6c9ef859687c2614993250d32b3b34bb229899d3cb",
+      "bytes": 502
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:sinoatrial_conduction_pacemaker_lead_rig_v1@e0d74b2743ebe0dc6c0f",
+    "source_record_sha256": "48ec05079f8ad0af906ec7bf6a24da716bfa56e4195ed194b3a0b0409dc1d57c",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "df786d4535efe57510e98a6193080d5b0d00af48b9df517ee282a946d0d7b394",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1276,
+        "height": 528,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "93cbfbc39064295eec09"
+}

@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "abpm_secondary_htn_osa_renal_aldosterone_papercut_v2",
+  "title": "三种降压药含利尿剂足量仍不达标排查睡眠呼吸暂停原醛肾动脉狭窄继发四线索罗盘立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "三种降压药含利尿剂足量仍不达标排查睡眠呼吸暂停原醛肾动脉狭窄继发四线索罗盘立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "血压忽高忽低切忌只在头晕血压高时临时嚼服短效硝苯地平致脑缺血过山车",
+      "长效平稳降压药T/P比达标配合24小时ABPM识别夜间隐匿高压",
+      "abpm_secondary_htn_osa_renal_aldosterone_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "abpm_secondary_htn_osa_renal_aldosterone_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9d8a053a300c49afcdf224f48e66c9fd8a7c728632af65a3c1aaac9a9e965f45",
+      "bytes": 171968
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "66d0b594f908bf57f5637b6cbbcb2728da8c4d02559f9d96c6ec3490f682761f",
+      "bytes": 68647
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "37f6c490736e88261a8747372c1b63ee57738b4d98c5bec68b2ce4f16f405ab5",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "85b4a45e7297d25a4f0d26cd6b753fc5d2371dd5830e8f1d172d802e80e1427c",
+      "bytes": 550
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:abpm_secondary_htn_osa_renal_aldosterone_papercut_v2@c888e0fa639614d2d3f7",
+    "source_record_sha256": "7eef21a6733a556d8f16c4045beda9fcde70b63e8ae2864bd09f023e70594584",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ac8e79105b2384cc4de3ddd9dd9a9dc251c76d4a7cedb7dd98b0e048eddb2591",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9f7c538adec4d7927c93"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cancer_five_gold_standard_screen_compass_papercut_v2",
+  "title": "肺低剂量CT胃肠镜乳腺超声钼靶宫颈HPV肝甲胎彩超五大早筛金标准罗盘立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "肺低剂量CT胃肠镜乳腺超声钼靶宫颈HPV肝甲胎彩超五大早筛金标准罗盘立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening"
+    ],
+    "aliases": [
+      "X光胸片查不出早期小肺癌必选LDCT",
+      "普通彩超和抽血肿标不能替代胃肠镜",
+      "cancer_five_gold_standard_screen_compass_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cancer_five_gold_standard_screen_compass_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "4cbbe05b50ee34564f90500f36ce36787e27c9ab4e5fa54c759c702dd0f23c74",
+      "bytes": 170716
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4e0d59de56427b208929f90b30a7cb24f83ae98221f1448a5c2fc16d6d4e4761",
+      "bytes": 66097
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "88971233ce4936be0f4b5d08e4ee4724428d3fa633bf6707ce1c2cef40759de0",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "fca7c4caafbcbf32710b8879230c25f7d0aeb492d5d91f559a825fea71b4c351",
+      "bytes": 531
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cancer_five_gold_standard_screen_compass_papercut_v2@874567e219ff39ff93b8",
+    "source_record_sha256": "d1ea94bdd7ce7ef856d2b76a52c0d0a87f64c10f68cb0167ac74ae68151182f6",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6ba503a0eb43a3124141a9e22e289cb40b4c25db854999104d8cb09fa9b0543d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "71f42b4c3882a50ee1c3"
+}

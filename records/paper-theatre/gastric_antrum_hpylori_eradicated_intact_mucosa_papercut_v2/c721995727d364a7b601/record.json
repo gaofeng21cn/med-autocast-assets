@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gastric_antrum_hpylori_eradicated_intact_mucosa_papercut_v2",
+  "title": "规范四联足疗程根除幽门螺杆菌后胃黏液保护层完整粉润健康胃壁立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "规范四联足疗程根除幽门螺杆菌后胃黏液保护层完整粉润健康胃壁立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "gastric_antrum_hpylori_erosion_vs_eradicated_healthy_mucosa_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "C13复查阴性胃黏膜屏障修复完好",
+      "根除Hp阻断胃炎肠化胃癌链条对照",
+      "gastric_antrum_hpylori_eradicated_intact_mucosa_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2099,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gastric_antrum_hpylori_eradicated_intact_mucosa_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "307f9ba474a33db38190c06bad2936b2fb4cfd7ac96f8a6c8f584b19b63b1916",
+      "bytes": 282570
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d53d810b66301c33944f2ce4bb3e82842b7c31a91ff8c694ac4340d466c1c640",
+      "bytes": 62415
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d56e1a019b2495b90c0b9aaa59e55c69ad9e7c17eee1045ccf99519f219b279f",
+      "bytes": 701
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "df97adf589e05a191b8b3bf5d321258cfafc39b30c5d089d6900d24947e0755e",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gastric_antrum_hpylori_eradicated_intact_mucosa_papercut_v2@61a74ba6e3e7ebb67d60",
+    "source_record_sha256": "ceb7378fd218be0fb0306166b8de2bb1cec786990460abc9ab20bc1f8ea55746",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "848b5e4dac16069db6d9dc1d371a41b5adeb463e62a391a0946933d9f54c6a75",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c721995727d364a7b601"
+}

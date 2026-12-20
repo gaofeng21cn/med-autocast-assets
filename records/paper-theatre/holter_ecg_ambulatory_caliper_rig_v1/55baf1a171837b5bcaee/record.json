@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "holter_ecg_ambulatory_caliper_rig_v1",
+  "title": "24小时长程动态心电图记录仪与R-R间期捕捉游标可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "24小时长程动态心电图记录仪与R-R间期捕捉游标可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "阵发性房颤Holter捕捉异位心律",
+      "心悸早搏长程贴片心电监测",
+      "不明原因晕厥心律失常排查动态道具",
+      "holter_ecg_ambulatory_caliper_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    41,
+    22,
+    1057,
+    465
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1086,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "transparent_ratio": 0.6683,
+    "opaque_ratio": 0.3018,
+    "translucent_ratio": 0.0207,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "holter_ecg_ambulatory_caliper_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      41,
+      22,
+      1057,
+      465
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8cd6042ae0eb4b7e5b4ba4dd778bb53d81945c40a1611a1b6644f1493419630e",
+      "bytes": 127400
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "c6d376927aab4b558f492c0e914a132ef3df681238a2c04c75ff9cc368faa26d",
+      "bytes": 1440
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "97e13c738185f32276ce637e0c02106ded84e31bfedb4a8a6619ce9ca609c1d5",
+      "bytes": 63336
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "2f035897ec2ab8fbee6b2f6eaaba5a4f240b6dd491c95c91035a35e296059f01",
+      "bytes": 64020
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e54d9997cb661dda094b3a271c745579df51a05070db97d83c37364828672b44",
+      "bytes": 568
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f1a9f97803d22ef7c440a5cc6985b4bfbcb3fff8fe97e7d4b41c6987d9b4298f",
+      "bytes": 504
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:holter_ecg_ambulatory_caliper_rig_v1@4b33c8140cf1a3b65bb0",
+    "source_record_sha256": "882869dfbdccb49ba7acf64567d318028d9d904d874faf815fb9027860d74a20",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cd9e9cef25350f7e33ef33510a6e25116225c7e31376469d3aed997d19b71dcd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1086,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "55baf1a171837b5bcaee"
+}

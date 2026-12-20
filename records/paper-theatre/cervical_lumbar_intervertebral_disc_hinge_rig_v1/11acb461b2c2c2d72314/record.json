@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cervical_lumbar_intervertebral_disc_hinge_rig_v1",
+  "title": "相邻椎体屈伸铰链挤压髓核缓冲垫与椎间孔神经根间隙可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "相邻椎体屈伸铰链挤压髓核缓冲垫与椎间孔神经根间隙可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "腰椎间盘突出弯腰负重髓核后移压迫坐骨神经动态",
+      "颈椎生理曲度维持与麦肯基伸展减压原理",
+      "脊柱椎间盘生物力学铰链可动剪纸",
+      "cervical_lumbar_intervertebral_disc_hinge_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    51,
+    32,
+    1271,
+    189
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1290,
+      218
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "transparent_ratio": 0.5915,
+    "opaque_ratio": 0.3466,
+    "translucent_ratio": 0.0429,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 118,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cervical_lumbar_intervertebral_disc_hinge_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c4b06b4e6e2415928d829258cb27cd04262ad8d6baa1c5428062c8447792ddf4",
+      "bytes": 56244
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "0199c5d78fae80b1873b22b0fc764fd385680ea9b8ab9a14b527f00348e48b57",
+      "bytes": 1825
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9235bd49d07efc2c1bc0c4a5f3d002b37a3ddb61be4ab6aba3325b4e22a70c83",
+      "bytes": 45480
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "13536d7b20e6b92ffb18773122e4f0382ba12810e8e5c3af7af3ebb077214d74",
+      "bytes": 43024
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "309a571b5c7b744f3fcc50fb93de886f0fd027edfa87d7d24411548d5a8d7d8a",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "752f563d02175e05da13292392580fabbd79a5ddfa9e96355d4c195c3f431987",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cervical_lumbar_intervertebral_disc_hinge_rig_v1@50ecb4deff4877003b38",
+    "source_record_sha256": "a9b69eeb9ee990ff45168bf2825beaa6fde675dbf376d30ac0dc21def8e685f7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1a1fe736c0b529e10770628250de046682fc68fc3cf42e333efa58f6807ed97b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1290,
+        "height": 218,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "11acb461b2c2c2d72314"
+}

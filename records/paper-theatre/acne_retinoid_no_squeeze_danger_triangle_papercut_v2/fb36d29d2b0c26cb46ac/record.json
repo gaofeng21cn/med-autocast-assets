@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "acne_retinoid_no_squeeze_danger_triangle_papercut_v2",
+  "title": "面部鼻根至嘴角危险三角区严禁挤痘防颅内海绵窦感染与维A酸夜间点涂建立耐受立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "面部鼻根至嘴角危险三角区严禁挤痘防颅内海绵窦感染与维A酸夜间点涂建立耐受立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "备孕孕期严禁口服或外用维A酸异维A酸致畸红线",
+      "玫瑰痤疮精简温和护肤防晒远离冷热刺激和三无速效美白霜",
+      "acne_retinoid_no_squeeze_danger_triangle_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    589,
+    590
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      603,
+      604
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      589,
+      590
+    ],
+    "transparent_ratio": 0.2176,
+    "opaque_ratio": 0.7461,
+    "translucent_ratio": 0.032,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "acne_retinoid_no_squeeze_danger_triangle_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      589,
+      590
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "bbfa3aa275d7f29a6be086e060dd969d3e231f6bafd5577a0851fa43d9389019",
+      "bytes": 141734
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9401c715c9544d7b852d9d7b193f6f217d86bf212b00f728f63f5dafadba94c6",
+      "bytes": 52794
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7a32739092c5a380b0fc3101b049772129359de31ab77e8668a8d9dbcf7e0188",
+      "bytes": 579
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "474b5e47bd05f33fbc3f18a45a05f42068f049ca5da021b7133f8b64cfb1b204",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:acne_retinoid_no_squeeze_danger_triangle_papercut_v2@44537292abf1e85ba430",
+    "source_record_sha256": "39fd502f170090833cc2f8879e2f471c3860818c5b7c238cab86a79d8b682644",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "189ec74428ebf26ea4db73b0286fc5095554b66d9ee90c48631279ff08553548",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 603,
+        "height": 604,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "fb36d29d2b0c26cb46ac"
+}

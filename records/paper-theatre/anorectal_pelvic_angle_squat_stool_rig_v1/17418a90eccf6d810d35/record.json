@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "anorectal_pelvic_angle_squat_stool_rig_v1",
+  "title": "耻骨直肠肌套索随脚踩小板凳放松拉直肛直角顺畅排便机关偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "耻骨直肠肌套索随脚踩小板凳放松拉直肛直角顺畅排便机关偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "renal_urology"
+    ],
+    "aliases": [
+      "排便脚垫小板凳35度蹲姿拉直肛直角防痔疮",
+      "出口梗阻型便秘盆底耻骨直肠肌放松动态",
+      "肛垫下移预防与顺畅排便生物力学剪纸",
+      "anorectal_pelvic_angle_squat_stool_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    78,
+    24,
+    765,
+    476
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      780,
+      498
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      78,
+      24,
+      765,
+      476
+    ],
+    "transparent_ratio": 0.7398,
+    "opaque_ratio": 0.2292,
+    "translucent_ratio": 0.0214,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 146,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "anorectal_pelvic_angle_squat_stool_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      78,
+      24,
+      765,
+      476
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8aafd4460217434df73c26cbcf98080c7aa2570afb58117f5794335b33394fd7",
+      "bytes": 64002
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "1c56f24c383de4c2d46af16d1afdd3444c1a7ef43046044bd493d1902190b2a8",
+      "bytes": 1864
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7fc65f2f63bead39e13b158497ee20a4d1475bc5e7b4a74ff880bba588b0db6b",
+      "bytes": 43698
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "c65256223296ac5df4655f6d7704bbdca1dbaf7a9302f58cb71fba582e440cc9",
+      "bytes": 41322
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "0aada9c123e48e420c4357422208051920b0cfd59ed0730120ad74bd354d35c7",
+      "bytes": 573
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "8f55121acdd85657a17a54ec7b72e5730b8bddb8ed306b04efccc9359068d5fd",
+      "bytes": 508
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:anorectal_pelvic_angle_squat_stool_rig_v1@237796805c02683ff0db",
+    "source_record_sha256": "08f9325d78bb0dd80311f35f1fda485f21832bb3b8f3ebe43d1648301beaf57b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "eafdcb60b5db02bb7e6e11672a720c88279a76fb27d7352ee1fccbd7e2a85c8a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 780,
+        "height": 498,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "17418a90eccf6d810d35"
+}

@@ -1,0 +1,2663 @@
+{
+  "schema": "med.autocast_assets.morph_pairs.v2",
+  "total_pairs": 192,
+  "pairs": [
+    {
+      "pair_group_id": "abdomen_subcutaneous_vs_visceral_fat_waist_pair",
+      "from_source_id": "abdomen_central_obesity_visceral_fat_liver_wrap_papercut_v1",
+      "to_source_id": "abdomen_normal_waist_lean_visceral_organ_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "gi_hepatobiliary",
+        "cardiovascular"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "acute_abdominal_pain_triage_pathology_vs_relieved_v2_pair",
+      "from_source_id": "acute_abdominal_pain_triage_untreated_pathology_state_papercut_v2",
+      "to_source_id": "acute_abdominal_pain_triage_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "cardiovascular"
+      ],
+      "canonical_series_id": "acute_abdominal_pain_triage",
+      "series_ids": [
+        "acute_abdominal_pain_triage"
+      ]
+    },
+    {
+      "pair_group_id": "acute_epiglottitis_airway_pair",
+      "from_source_id": "larynx_epiglottis_swollen_emergency_papercut_v1",
+      "to_source_id": "larynx_epiglottis_open_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ent_eye_dental",
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "adrenal_incidentaloma_and_endocrin_pathology_vs_relieved_v2_pair",
+      "from_source_id": "adrenal_incidentaloma_and_endocrin_untreated_pathology_state_papercut_v2",
+      "to_source_id": "adrenal_incidentaloma_and_endocrin_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "cardiovascular"
+      ],
+      "canonical_series_id": "adrenal_incidentaloma_and_endocrine_lab_guide",
+      "series_ids": [
+        "adrenal_incidentaloma_and_endocrine_lab_guide"
+      ]
+    },
+    {
+      "pair_group_id": "adult_anxiety_and_burnout_pathology_vs_relieved_v2_pair",
+      "from_source_id": "adult_anxiety_and_burnout_untreated_pathology_state_papercut_v2",
+      "to_source_id": "adult_anxiety_and_burnout_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "adult_anxiety_and_burnout",
+      "series_ids": [
+        "adult_anxiety_and_burnout"
+      ]
+    },
+    {
+      "pair_group_id": "adult_nutrition_and_supplements_pathology_vs_relieved_v2_pair",
+      "from_source_id": "adult_nutrition_and_supplements_untreated_pathology_state_papercut_v2",
+      "to_source_id": "adult_nutrition_and_supplements_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "primary_nutrition"
+      ],
+      "canonical_series_id": "adult_nutrition_and_supplements",
+      "series_ids": [
+        "adult_nutrition_and_supplements"
+      ]
+    },
+    {
+      "pair_group_id": "adult_vaccines_and_prevention_pathology_vs_relieved_v2_pair",
+      "from_source_id": "adult_vaccines_and_prevention_untreated_pathology_state_papercut_v2",
+      "to_source_id": "adult_vaccines_and_prevention_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "respiratory_allergy",
+        "primary_nutrition"
+      ],
+      "canonical_series_id": "adult_vaccines_and_prevention",
+      "series_ids": [
+        "adult_vaccines_and_prevention"
+      ]
+    },
+    {
+      "pair_group_id": "airway_pair",
+      "from_source_id": "airway_narrow_papercut_v1",
+      "to_source_id": "airway_wide_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "allergic_turbinate_edema_blocked_ostium_vs_saline_steroid_clear_nasal_pair",
+      "from_source_id": "nasal_turbinate_pale_swollen_sinus_pus_block_papercut_v2",
+      "to_source_id": "nasal_turbinate_shrunk_clear_meatus_airflow_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ent_eye_dental",
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": "allergic_rhinitis",
+      "series_ids": [
+        "allergic_rhinitis",
+        "sinusitis_pharyngitis_and_upper_airway"
+      ]
+    },
+    {
+      "pair_group_id": "allergy_anaphylaxis_and_testing_pathology_vs_relieved_v2_pair",
+      "from_source_id": "allergy_anaphylaxis_and_testing_untreated_pathology_state_papercut_v2",
+      "to_source_id": "allergy_anaphylaxis_and_testing_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "respiratory_allergy",
+        "pediatrics"
+      ],
+      "canonical_series_id": "allergy_anaphylaxis_and_testing",
+      "series_ids": [
+        "allergy_anaphylaxis_and_testing"
+      ]
+    },
+    {
+      "pair_group_id": "alveolus_dry_vs_hape_pink_froth_pair",
+      "from_source_id": "hape_altitude_pulmonary_edema_pink_froth_alveolus_papercut_v1",
+      "to_source_id": "pulmonary_alveolus_dry_oxygen_exchange_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "respiratory_allergy",
+        "cardiovascular"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "anesthesia_preop_fasting_and_eras_pathology_vs_relieved_v2_pair",
+      "from_source_id": "anesthesia_preop_fasting_and_eras_untreated_pathology_state_papercut_v2",
+      "to_source_id": "anesthesia_preop_fasting_and_eras_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "primary_nutrition"
+      ],
+      "canonical_series_id": "anesthesia_preop_fasting_and_eras_recovery",
+      "series_ids": [
+        "anesthesia_preop_fasting_and_eras_recovery"
+      ]
+    },
+    {
+      "pair_group_id": "appendix_inflammation_pair",
+      "from_source_id": "appendix_acute_inflamed_papercut_v1",
+      "to_source_id": "appendix_cecum_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "pediatrics"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "arterial_platelet_vs_venous_fibrin_thrombus_pair",
+      "from_source_id": "venous_stasis_red_fibrin_thrombus_papercut_v1",
+      "to_source_id": "arterial_high_flow_white_platelet_plug_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular",
+        "hematology"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "artery_plaque_pair",
+      "from_source_id": "artery_plaque_papercut_v1",
+      "to_source_id": "artery_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "asthma_pathology_vs_relieved_v2_pair",
+      "from_source_id": "asthma_untreated_pathology_state_papercut_v2",
+      "to_source_id": "asthma_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": "asthma",
+      "series_ids": [
+        "asthma"
+      ]
+    },
+    {
+      "pair_group_id": "atrial_appendage_fibrillation_eddy_clot_vs_sinus_rhythm_protected_atrium_pair",
+      "from_source_id": "left_atrial_appendage_afib_stasis_thrombus_papercut_v2",
+      "to_source_id": "left_atrial_appendage_anticoagulated_sinus_clean_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "cardiovascular",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "atrial_fibrillation",
+      "series_ids": [
+        "anticoagulant_antiplatelet_bleeding_and_clot_safety",
+        "atrial_fibrillation",
+        "stroke"
+      ]
+    },
+    {
+      "pair_group_id": "benign_nevus_vs_acral_melanoma_abcde_pair",
+      "from_source_id": "acral_melanoma_asymmetric_abcde_ulcerated_papercut_v1",
+      "to_source_id": "pigmented_nevus_symmetric_uniform_benign_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "dermatology",
+        "oncology_screening"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "biliary_pancreas_pair",
+      "from_source_id": "gallbladder_stone_pancreatitis_papercut_v1",
+      "to_source_id": "gallbladder_pancreas_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "bladder_urothelium_hematuria_pair",
+      "from_source_id": "bladder_hematuria_lesion_papercut_v1",
+      "to_source_id": "bladder_mucosa_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "renal_urology",
+        "oncology_screening"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "blood_rbc_anemia_pair",
+      "from_source_id": "blood_rbc_iron_deficiency_papercut_v1",
+      "to_source_id": "blood_rbc_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "hematology",
+        "obgyn_breast",
+        "pediatrics",
+        "primary_nutrition"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "bone_marrow_nadir_neutropenia_pair",
+      "from_source_id": "marrow_chemo_nadir_neutropenia_fever_papercut_v1",
+      "to_source_id": "marrow_hematopoiesis_normal_wbc_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "oncology_screening",
+        "hematology"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "bone_trabeculae_pair",
+      "from_source_id": "bone_osteoporosis_papercut_v1",
+      "to_source_id": "bone_dense_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ortho_rheum",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "brain_stroke_pair",
+      "from_source_id": "brain_vessel_stroke_papercut_v1",
+      "to_source_id": "brain_vessel_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "breast_and_axillary_surgery_lymphe_pathology_vs_relieved_v2_pair",
+      "from_source_id": "breast_and_axillary_surgery_lymphe_untreated_pathology_state_papercut_v2",
+      "to_source_id": "breast_and_axillary_surgery_lymphe_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "obgyn_breast",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "breast_and_axillary_surgery_lymphedema_rehab",
+      "series_ids": [
+        "breast_and_axillary_surgery_lymphedema_rehab"
+      ]
+    },
+    {
+      "pair_group_id": "breast_lobule_pair",
+      "from_source_id": "breast_nodule_papercut_v1",
+      "to_source_id": "breast_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "obgyn_breast",
+        "oncology_screening"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "breast_nodules_pathology_vs_relieved_v2_pair",
+      "from_source_id": "breast_nodules_untreated_pathology_state_papercut_v2",
+      "to_source_id": "breast_nodules_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "obgyn_breast",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "breast_nodules",
+      "series_ids": [
+        "breast_nodules"
+      ]
+    },
+    {
+      "pair_group_id": "burns_wounds_bites_and_home_first_pathology_vs_relieved_v2_pair",
+      "from_source_id": "burns_wounds_bites_and_home_first_untreated_pathology_state_papercut_v2",
+      "to_source_id": "burns_wounds_bites_and_home_first_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "canonical_series_id": "burns_wounds_bites_and_home_first_aid",
+      "series_ids": [
+        "burns_wounds_bites_and_home_first_aid"
+      ]
+    },
+    {
+      "pair_group_id": "cancer_chemo_radiotherapy_home_car_pathology_vs_relieved_v2_pair",
+      "from_source_id": "cancer_chemo_radiotherapy_home_car_untreated_pathology_state_papercut_v2",
+      "to_source_id": "cancer_chemo_radiotherapy_home_car_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "oncology_screening",
+        "hematology"
+      ],
+      "canonical_series_id": "cancer_chemo_radiotherapy_home_care",
+      "series_ids": [
+        "cancer_chemo_radiotherapy_home_care"
+      ]
+    },
+    {
+      "pair_group_id": "cancer_screening_pathology_vs_relieved_v2_pair",
+      "from_source_id": "cancer_screening_untreated_pathology_state_papercut_v2",
+      "to_source_id": "cancer_screening_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "oncology_screening"
+      ],
+      "canonical_series_id": "cancer_screening",
+      "series_ids": [
+        "cancer_screening"
+      ]
+    },
+    {
+      "pair_group_id": "cardiac_conduction_pvc_pair",
+      "from_source_id": "heart_ectopic_pvc_focus_papercut_v1",
+      "to_source_id": "heart_sinus_rhythm_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "cardiac_valve_and_cabg_postop_reha_pathology_vs_relieved_v2_pair",
+      "from_source_id": "cardiac_valve_and_cabg_postop_reha_untreated_pathology_state_papercut_v2",
+      "to_source_id": "cardiac_valve_and_cabg_postop_reha_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "cardiac_valve_and_cabg_postop_rehab",
+      "series_ids": [
+        "cardiac_valve_and_cabg_postop_rehab"
+      ]
+    },
+    {
+      "pair_group_id": "carotid_plaque_pair",
+      "from_source_id": "carotid_artery_vulnerable_plaque_papercut_v1",
+      "to_source_id": "carotid_artery_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "carotid_stenosis_flow_pair",
+      "from_source_id": "carotid_lumen_severe_stenosis_papercut_v1",
+      "to_source_id": "carotid_lumen_mild_stenosis_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "carpal_tunnel_median_nerve_pair",
+      "from_source_id": "wrist_carpal_tunnel_compressed_papercut_v1",
+      "to_source_id": "wrist_carpal_tunnel_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "ortho_rheum"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "cerebral_ischemic_occlusion_vs_hemorrhage_pair",
+      "from_source_id": "brain_artery_rupture_intracerebral_hematoma_papercut_v1",
+      "to_source_id": "brain_artery_clot_ischemic_penumbra_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "cardiovascular"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "cerebral_mca_ischemic_penumbra_vs_timely_reperfused_cortex_pair",
+      "from_source_id": "cerebral_vessel_occlusion_ischemic_penumbra_papercut_v2",
+      "to_source_id": "cerebral_vessel_recanalized_perfused_cortex_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "cardiovascular"
+      ],
+      "canonical_series_id": "stroke",
+      "series_ids": [
+        "brain_mri_wmh_lacunar_and_aneurysm_guide",
+        "dementia_cognition",
+        "stroke"
+      ]
+    },
+    {
+      "pair_group_id": "cerebral_perfusion_venus_pooling_pair",
+      "from_source_id": "standing_lower_limb_blood_pooling_hypoperfusion_papercut_v1",
+      "to_source_id": "standing_venus_return_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "cervical_lumbar_disc_extrusion_nerve_pinch_vs_resorbed_decompressed_pair",
+      "from_source_id": "intervertebral_disc_herniation_nerve_root_red_papercut_v2",
+      "to_source_id": "intervertebral_disc_contained_clear_foramen_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ortho_rheum",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "low_back_pain",
+      "series_ids": [
+        "low_back_pain",
+        "neck_pain",
+        "spine_joint_mri_and_arthroscopy_guide"
+      ]
+    },
+    {
+      "pair_group_id": "child_growth_pathology_vs_relieved_v2_pair",
+      "from_source_id": "child_growth_untreated_pathology_state_papercut_v2",
+      "to_source_id": "child_growth_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "pediatrics",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "child_growth",
+      "series_ids": [
+        "child_growth"
+      ]
+    },
+    {
+      "pair_group_id": "child_obesity_pathology_vs_relieved_v2_pair",
+      "from_source_id": "child_obesity_untreated_pathology_state_papercut_v2",
+      "to_source_id": "child_obesity_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "pediatrics",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "child_obesity",
+      "series_ids": [
+        "child_obesity"
+      ]
+    },
+    {
+      "pair_group_id": "chronic_cough_and_airway_care_pathology_vs_relieved_v2_pair",
+      "from_source_id": "chronic_cough_and_airway_care_untreated_pathology_state_papercut_v2",
+      "to_source_id": "chronic_cough_and_airway_care_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "respiratory_allergy",
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "chronic_cough_and_airway_care",
+      "series_ids": [
+        "chronic_cough_and_airway_care"
+      ]
+    },
+    {
+      "pair_group_id": "chronic_pain_and_joint_rehab_pathology_vs_relieved_v2_pair",
+      "from_source_id": "chronic_pain_and_joint_rehab_untreated_pathology_state_papercut_v2",
+      "to_source_id": "chronic_pain_and_joint_rehab_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "chronic_pain_and_joint_rehab",
+      "series_ids": [
+        "chronic_pain_and_joint_rehab"
+      ]
+    },
+    {
+      "pair_group_id": "coagulation_d_dimer_and_thrombophi_pathology_vs_relieved_v2_pair",
+      "from_source_id": "coagulation_d_dimer_and_thrombophi_untreated_pathology_state_papercut_v2",
+      "to_source_id": "coagulation_d_dimer_and_thrombophi_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "hematology",
+        "cardiovascular"
+      ],
+      "canonical_series_id": "coagulation_d_dimer_and_thrombophilia_guide",
+      "series_ids": [
+        "coagulation_d_dimer_and_thrombophilia_guide"
+      ]
+    },
+    {
+      "pair_group_id": "colon_melanosis_pair",
+      "from_source_id": "colon_lumen_melanosis_tiger_papercut_v1",
+      "to_source_id": "colon_lumen_pink_healthy_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "colon_polyp_pair",
+      "from_source_id": "colon_polyp_adenoma_papercut_v1",
+      "to_source_id": "colon_mucosa_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "oncology_screening"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "colonic_impacted_dry_stool_vs_hydrated_fiber_smooth_transit_pair",
+      "from_source_id": "colon_dry_scybalous_stool_melanosis_laxative_papercut_v2",
+      "to_source_id": "colon_soluble_fiber_gel_pink_mucosa_transit_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": "constipation",
+      "series_ids": [
+        "anorectal_and_uti_common",
+        "constipation",
+        "ibs_bloating_and_diarrhea"
+      ]
+    },
+    {
+      "pair_group_id": "colonic_sessile_adenoma_dysplasia_vs_cold_snare_healed_mucosa_pair",
+      "from_source_id": "colon_villous_adenoma_polyp_precancer_papercut_v2",
+      "to_source_id": "colon_polyp_resected_titanium_clip_healed_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "colorectal_screening",
+      "series_ids": [
+        "colonoscopy_polyps_and_bowel_prep",
+        "colorectal_screening",
+        "metastatic_colorectal_cancer",
+        "rectal_organ_preservation"
+      ]
+    },
+    {
+      "pair_group_id": "copd_emphysema_collapsed_bronchiole_vs_pursed_lip_stented_alveoli_pair",
+      "from_source_id": "alveoli_emphysema_bullae_air_trapping_papercut_v2",
+      "to_source_id": "alveoli_elastic_grape_cluster_open_bronchiole_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": "copd",
+      "series_ids": [
+        "chest_ct_fibrosis_bronchiectasis_and_pleural_guide",
+        "copd"
+      ]
+    },
+    {
+      "pair_group_id": "cornea_smile_lenticule_vs_icl_vault_pair",
+      "from_source_id": "posterior_chamber_icl_addition_vault_papercut_v1",
+      "to_source_id": "cornea_laser_subtraction_smile_lasik_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "coronary_cta_stenosis_and_stent_ca_pathology_vs_relieved_v2_pair",
+      "from_source_id": "coronary_cta_stenosis_and_stent_ca_untreated_pathology_state_papercut_v2",
+      "to_source_id": "coronary_cta_stenosis_and_stent_ca_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "coronary_cta_stenosis_and_stent_care",
+      "series_ids": [
+        "coronary_cta_stenosis_and_stent_care"
+      ]
+    },
+    {
+      "pair_group_id": "coronary_plaque_rupture_vs_stent_scaffold_pair",
+      "from_source_id": "coronary_plaque_rupture_acute_thrombus_papercut_v1",
+      "to_source_id": "coronary_expanded_mesh_stent_med_shield_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "depression_somatization_adhd_and_p_pathology_vs_relieved_v2_pair",
+      "from_source_id": "depression_somatization_adhd_and_p_untreated_pathology_state_papercut_v2",
+      "to_source_id": "depression_somatization_adhd_and_p_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "depression_somatization_adhd_and_psych_med_safety",
+      "series_ids": [
+        "depression_somatization_adhd_and_psych_med_safety"
+      ]
+    },
+    {
+      "pair_group_id": "dermatome_zoster_pair",
+      "from_source_id": "dermatome_skin_zoster_vesicles_papercut_v1",
+      "to_source_id": "dermatome_skin_clear_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "dermatology",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "diabetic_ischemic_neuropathic_foot_pair",
+      "from_source_id": "diabetic_ischemic_neuropathic_plantar_ulcer_foot_papercut_v1",
+      "to_source_id": "lower_limb_pedal_artery_intact_sensory_foot_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "dry_eye_mgd_and_cataract_decisions_pathology_vs_relieved_v2_pair",
+      "from_source_id": "dry_eye_mgd_and_cataract_decisions_untreated_pathology_state_papercut_v2",
+      "to_source_id": "dry_eye_mgd_and_cataract_decisions_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "dry_eye_mgd_and_cataract_decisions",
+      "series_ids": [
+        "dry_eye_mgd_and_cataract_decisions"
+      ]
+    },
+    {
+      "pair_group_id": "ear_canal_cerumen_pair",
+      "from_source_id": "ear_canal_cerumen_impacted_papercut_v1",
+      "to_source_id": "ear_canal_eardrum_clear_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "ear_care_otitis_and_sudden_hearing_pathology_vs_relieved_v2_pair",
+      "from_source_id": "ear_care_otitis_and_sudden_hearing_untreated_pathology_state_papercut_v2",
+      "to_source_id": "ear_care_otitis_and_sudden_hearing_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ent_eye_dental",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "ear_care_otitis_and_sudden_hearing_loss",
+      "series_ids": [
+        "ear_care_otitis_and_sudden_hearing_loss"
+      ]
+    },
+    {
+      "pair_group_id": "ecg_conduction_block_bradycardia_a_pathology_vs_relieved_v2_pair",
+      "from_source_id": "ecg_conduction_block_bradycardia_a_untreated_pathology_state_papercut_v2",
+      "to_source_id": "ecg_conduction_block_bradycardia_a_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "ecg_conduction_block_bradycardia_and_pacemaker_guide",
+      "series_ids": [
+        "ecg_conduction_block_bradycardia_and_pacemaker_guide"
+      ]
+    },
+    {
+      "pair_group_id": "ecg_rhythm_strip_pair",
+      "from_source_id": "ecg_pvc_strip_ectopic_papercut_v1",
+      "to_source_id": "ecg_sinus_strip_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "echocardiography_and_heart_failure_pathology_vs_relieved_v2_pair",
+      "from_source_id": "echocardiography_and_heart_failure_untreated_pathology_state_papercut_v2",
+      "to_source_id": "echocardiography_and_heart_failure_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "echocardiography_and_heart_failure",
+      "series_ids": [
+        "echocardiography_and_heart_failure"
+      ]
+    },
+    {
+      "pair_group_id": "eczematic_cracked_stratum_corneum_allergen_vs_sealed_ceramide_skin_pair",
+      "from_source_id": "skin_barrier_fissured_tewl_allergen_invasion_papercut_v2",
+      "to_source_id": "skin_barrier_ceramide_mortared_hydrated_calm_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "dermatology",
+        "pediatrics"
+      ],
+      "canonical_series_id": "common_skin_conditions",
+      "series_ids": [
+        "acne_rosacea_and_skin_barrier_repair",
+        "common_skin_conditions",
+        "psoriasis_atopic_dermatitis_and_chronic_skin_care"
+      ]
+    },
+    {
+      "pair_group_id": "elderly_frailty_and_polypharmacy_pathology_vs_relieved_v2_pair",
+      "from_source_id": "elderly_frailty_and_polypharmacy_untreated_pathology_state_papercut_v2",
+      "to_source_id": "elderly_frailty_and_polypharmacy_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "primary_nutrition",
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "elderly_frailty_and_polypharmacy",
+      "series_ids": [
+        "elderly_frailty_and_polypharmacy"
+      ]
+    },
+    {
+      "pair_group_id": "endometriosis_ectopic_myometrial_cramp_vs_calm_uterine_cavity_pair",
+      "from_source_id": "uterus_adenomyosis_endometrioma_prostaglandin_papercut_v2",
+      "to_source_id": "uterus_calm_myometrium_healthy_ovaries_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "obgyn_breast"
+      ],
+      "canonical_series_id": "dysmenorrhea",
+      "series_ids": [
+        "abnormal_uterine_bleeding_and_contraception",
+        "dysmenorrhea",
+        "gynecology_common_findings"
+      ]
+    },
+    {
+      "pair_group_id": "epidermal_turnover_psoriasis_plaque_pair",
+      "from_source_id": "psoriasis_4day_hyperproliferation_silvery_plaque_papercut_v1",
+      "to_source_id": "epidermis_28day_ordered_keratin_turnover_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "dermatology",
+        "hematology"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "esophageal_reflux_erosive_cardia_vs_competent_les_barrier_pair",
+      "from_source_id": "cardia_lax_acid_splash_reflux_esophagitis_papercut_v2",
+      "to_source_id": "cardia_tight_les_closed_clean_esophagus_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": "gerd",
+      "series_ids": [
+        "gerd"
+      ]
+    },
+    {
+      "pair_group_id": "eye_angle_glaucoma_pair",
+      "from_source_id": "eye_anterior_angle_closed_papercut_v1",
+      "to_source_id": "eye_anterior_angle_open_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "eyeball_refraction_pair",
+      "from_source_id": "eyeball_myopia_elongated_papercut_v1",
+      "to_source_id": "eyeball_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ent_eye_dental",
+        "pediatrics"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "facial_filler_periosteal_vs_overfill_pair",
+      "from_source_id": "facial_layer_superficial_overfill_migration_papercut_v1",
+      "to_source_id": "facial_layer_periosteal_micro_bolus_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "foodborne_illness_heatstroke_and_t_pathology_vs_relieved_v2_pair",
+      "from_source_id": "foodborne_illness_heatstroke_and_t_untreated_pathology_state_papercut_v2",
+      "to_source_id": "foodborne_illness_heatstroke_and_t_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "primary_nutrition",
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": "foodborne_illness_heatstroke_and_travel_emergencies",
+      "series_ids": [
+        "foodborne_illness_heatstroke_and_travel_emergencies"
+      ]
+    },
+    {
+      "pair_group_id": "foot_skin_nail_fungus_and_paronych_pathology_vs_relieved_v2_pair",
+      "from_source_id": "foot_skin_nail_fungus_and_paronych_untreated_pathology_state_papercut_v2",
+      "to_source_id": "foot_skin_nail_fungus_and_paronych_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "canonical_series_id": "foot_skin_nail_fungus_and_paronychia",
+      "series_ids": [
+        "foot_skin_nail_fungus_and_paronychia"
+      ]
+    },
+    {
+      "pair_group_id": "gallstones_and_pancreatitis_preven_pathology_vs_relieved_v2_pair",
+      "from_source_id": "gallstones_and_pancreatitis_preven_untreated_pathology_state_papercut_v2",
+      "to_source_id": "gallstones_and_pancreatitis_preven_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": "gallstones_and_pancreatitis_prevention",
+      "series_ids": [
+        "gallstones_and_pancreatitis_prevention"
+      ]
+    },
+    {
+      "pair_group_id": "gastrectomy_dry_wet_vs_dumping_syndrome_pair",
+      "from_source_id": "gastrectomy_sugary_soup_rapid_dumping_shock_papercut_v1",
+      "to_source_id": "gastrectomy_dry_wet_30min_steady_glucose_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "primary_nutrition",
+        "oncology_screening"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "gastric_antrum_hpylori_erosion_vs_eradicated_healthy_mucosa_pair",
+      "from_source_id": "gastric_antrum_hpylori_colonized_inflamed_papercut_v2",
+      "to_source_id": "gastric_antrum_hpylori_eradicated_intact_mucosa_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": "h_pylori",
+      "series_ids": [
+        "gastritis_polyps_and_gastroscopy",
+        "h_pylori"
+      ]
+    },
+    {
+      "pair_group_id": "gastric_mucosa_atrophy_pair",
+      "from_source_id": "gastric_mucosa_atrophic_im_papercut_v1",
+      "to_source_id": "gastric_mucosa_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "gastric_polyp_types_pair",
+      "from_source_id": "gastric_polyp_adenoma_lesion_papercut_v1",
+      "to_source_id": "gastric_polyp_fundic_benign_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "gestational_diabetes_pathology_vs_relieved_v2_pair",
+      "from_source_id": "gestational_diabetes_untreated_pathology_state_papercut_v2",
+      "to_source_id": "gestational_diabetes_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "obgyn_breast",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "gestational_diabetes",
+      "series_ids": [
+        "gestational_diabetes"
+      ]
+    },
+    {
+      "pair_group_id": "gi_biliary_postop_diet_dumping_and_pathology_vs_relieved_v2_pair",
+      "from_source_id": "gi_biliary_postop_diet_dumping_and_untreated_pathology_state_papercut_v2",
+      "to_source_id": "gi_biliary_postop_diet_dumping_and_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "primary_nutrition"
+      ],
+      "canonical_series_id": "gi_biliary_postop_diet_dumping_and_recovery",
+      "series_ids": [
+        "gi_biliary_postop_diet_dumping_and_recovery"
+      ]
+    },
+    {
+      "pair_group_id": "glaucoma_closed_iridocorneal_high_iop_vs_open_angle_healthy_optic_cup_pair",
+      "from_source_id": "eyeball_closed_angle_aqueous_block_cupped_disc_papercut_v2",
+      "to_source_id": "eyeball_open_trabecular_drain_healthy_optic_nerve_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "glaucoma_and_retinal_sight_protection",
+      "series_ids": [
+        "adult_eye_and_ent_common",
+        "glaucoma_and_retinal_sight_protection"
+      ]
+    },
+    {
+      "pair_group_id": "glomerular_hyperfiltration_sclerosis_vs_preserved_podocyte_nephron_pair",
+      "from_source_id": "glomerulus_podocyte_effacement_albumin_leak_papercut_v2",
+      "to_source_id": "glomerulus_intact_podocyte_clean_filtrate_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "renal_urology",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "ckd",
+      "series_ids": [
+        "ckd",
+        "diabetes",
+        "urinalysis_proteinuria_hematuria_and_renal_cysts"
+      ]
+    },
+    {
+      "pair_group_id": "graves_diffuse_hypervascular_goiter_vs_euthyroid_calm_thyroid_pair",
+      "from_source_id": "thyroid_graves_hypervascular_fire_inferno_papercut_v2",
+      "to_source_id": "thyroid_euthyroid_balanced_butterfly_lobe_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "graves",
+      "series_ids": [
+        "graves",
+        "hashimoto",
+        "thyroid_nodules"
+      ]
+    },
+    {
+      "pair_group_id": "gut_motility_pair",
+      "from_source_id": "gut_ibs_constipation_papercut_v1",
+      "to_source_id": "gut_lumen_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "hair_follicle_miniaturization_pair",
+      "from_source_id": "hair_follicle_miniaturized_thin_papercut_v1",
+      "to_source_id": "hair_follicle_terminal_thick_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "hair_loss_alopecia_dandruff_and_sc_pathology_vs_relieved_v2_pair",
+      "from_source_id": "hair_loss_alopecia_dandruff_and_sc_untreated_pathology_state_papercut_v2",
+      "to_source_id": "hair_loss_alopecia_dandruff_and_sc_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "canonical_series_id": "hair_loss_alopecia_dandruff_and_scalp_care",
+      "series_ids": [
+        "hair_loss_alopecia_dandruff_and_scalp_care"
+      ]
+    },
+    {
+      "pair_group_id": "health_checkup_guide_pathology_vs_relieved_v2_pair",
+      "from_source_id": "health_checkup_guide_untreated_pathology_state_papercut_v2",
+      "to_source_id": "health_checkup_guide_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "oncology_screening",
+        "primary_nutrition"
+      ],
+      "canonical_series_id": "health_checkup_guide",
+      "series_ids": [
+        "health_checkup_guide"
+      ]
+    },
+    {
+      "pair_group_id": "heart_coronary_pair",
+      "from_source_id": "heart_coronary_ischemia_papercut_v1",
+      "to_source_id": "heart_coronary_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "hemorrhoid_fistula_surgery_and_wou_pathology_vs_relieved_v2_pair",
+      "from_source_id": "hemorrhoid_fistula_surgery_and_wou_untreated_pathology_state_papercut_v2",
+      "to_source_id": "hemorrhoid_fistula_surgery_and_wou_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": "hemorrhoid_fistula_surgery_and_wound_care",
+      "series_ids": [
+        "hemorrhoid_fistula_surgery_and_wound_care"
+      ]
+    },
+    {
+      "pair_group_id": "hepatic_hbv_viral_fibrosis_vs_antiviral_suppressed_soft_liver_pair",
+      "from_source_id": "liver_hbv_replication_bridging_fibrosis_papercut_v2",
+      "to_source_id": "liver_hbv_undetectable_regressed_soft_parenchyma_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": "chronic_hepatitis_b",
+      "series_ids": [
+        "chronic_hepatitis_b",
+        "liver_enzymes_bilirubin_and_hepato_guide"
+      ]
+    },
+    {
+      "pair_group_id": "hepatic_steatosis_masld_fat_droplets_vs_lean_crimson_liver_pair",
+      "from_source_id": "liver_steatosis_macrovesicular_fat_swollen_papercut_v2",
+      "to_source_id": "liver_lean_reversed_healthy_lobule_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "masld",
+      "series_ids": [
+        "liver_enzymes_bilirubin_and_hepato_guide",
+        "masld",
+        "weight_management"
+      ]
+    },
+    {
+      "pair_group_id": "hip_knee_replacement_and_spine_pos_pathology_vs_relieved_v2_pair",
+      "from_source_id": "hip_knee_replacement_and_spine_pos_untreated_pathology_state_papercut_v2",
+      "to_source_id": "hip_knee_replacement_and_spine_pos_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "hip_knee_replacement_and_spine_postop_rehab",
+      "series_ids": [
+        "hip_knee_replacement_and_spine_postop_rehab"
+      ]
+    },
+    {
+      "pair_group_id": "home_medical_devices_oxygen_nebuli_pathology_vs_relieved_v2_pair",
+      "from_source_id": "home_medical_devices_oxygen_nebuli_untreated_pathology_state_papercut_v2",
+      "to_source_id": "home_medical_devices_oxygen_nebuli_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": "home_medical_devices_oxygen_nebulizer_and_monitors",
+      "series_ids": [
+        "home_medical_devices_oxygen_nebulizer_and_monitors"
+      ]
+    },
+    {
+      "pair_group_id": "home_medicine_pathology_vs_relieved_v2_pair",
+      "from_source_id": "home_medicine_untreated_pathology_state_papercut_v2",
+      "to_source_id": "home_medicine_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "primary_nutrition"
+      ],
+      "canonical_series_id": "home_medicine",
+      "series_ids": [
+        "home_medicine"
+      ]
+    },
+    {
+      "pair_group_id": "home_tube_care_pressure_injury_and_pathology_vs_relieved_v2_pair",
+      "from_source_id": "home_tube_care_pressure_injury_and_untreated_pathology_state_papercut_v2",
+      "to_source_id": "home_tube_care_pressure_injury_and_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "primary_nutrition"
+      ],
+      "canonical_series_id": "home_tube_care_pressure_injury_and_bedside_nursing",
+      "series_ids": [
+        "home_tube_care_pressure_injury_and_bedside_nursing"
+      ]
+    },
+    {
+      "pair_group_id": "hpv_prevention_pathology_vs_relieved_v2_pair",
+      "from_source_id": "hpv_prevention_untreated_pathology_state_papercut_v2",
+      "to_source_id": "hpv_prevention_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "obgyn_breast",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "hpv_prevention",
+      "series_ids": [
+        "hpv_prevention"
+      ]
+    },
+    {
+      "pair_group_id": "hypertension_pathology_vs_relieved_v2_pair",
+      "from_source_id": "hypertension_untreated_pathology_state_papercut_v2",
+      "to_source_id": "hypertension_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "hypertension",
+      "series_ids": [
+        "hypertension"
+      ]
+    },
+    {
+      "pair_group_id": "hypertrophic_scar_vs_keloid_crab_claw_pair",
+      "from_source_id": "keloid_crab_claw_beyond_wound_invasion_papercut_v1",
+      "to_source_id": "linear_hypertrophic_scar_confined_margin_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "hypothyroidism_levothyroxine_and_p_pathology_vs_relieved_v2_pair",
+      "from_source_id": "hypothyroidism_levothyroxine_and_p_untreated_pathology_state_papercut_v2",
+      "to_source_id": "hypothyroidism_levothyroxine_and_p_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "hypothyroidism_levothyroxine_and_post_thyroidectomy",
+      "series_ids": [
+        "hypothyroidism_levothyroxine_and_post_thyroidectomy"
+      ]
+    },
+    {
+      "pair_group_id": "hysterectomy_myomectomy_and_coniza_pathology_vs_relieved_v2_pair",
+      "from_source_id": "hysterectomy_myomectomy_and_coniza_untreated_pathology_state_papercut_v2",
+      "to_source_id": "hysterectomy_myomectomy_and_coniza_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "obgyn_breast"
+      ],
+      "canonical_series_id": "hysterectomy_myomectomy_and_conization_postop_care",
+      "series_ids": [
+        "hysterectomy_myomectomy_and_conization_postop_care"
+      ]
+    },
+    {
+      "pair_group_id": "infant_safe_crib_vs_pillow_hazard_pair",
+      "from_source_id": "infant_crib_soft_pillow_bumper_suffocation_hazard_papercut_v1",
+      "to_source_id": "infant_safe_crib_supine_wearable_sack_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "pediatrics",
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "iron_depleted_microcytic_hypochromic_rbc_vs_ferritin_replete_biconcave_rbc_pair",
+      "from_source_id": "rbc_microcytic_pale_ring_empty_ferritin_vault_papercut_v2",
+      "to_source_id": "rbc_plump_crimson_biconcave_full_ferritin_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "hematology",
+        "obgyn_breast"
+      ],
+      "canonical_series_id": "anemia_iron",
+      "series_ids": [
+        "anemia_iron",
+        "lymph_nodes_bruising_and_cbc_guide"
+      ]
+    },
+    {
+      "pair_group_id": "kidney_adrenal_aldosteronism_pair",
+      "from_source_id": "kidney_adrenal_aldosteronoma_sodium_retention_papercut_v1",
+      "to_source_id": "kidney_adrenal_cortex_normal_baseline_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular",
+        "endocrine_metabolic",
+        "renal_urology"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "kidney_stone_pair",
+      "from_source_id": "kidney_coronal_stone_papercut_v1",
+      "to_source_id": "kidney_coronal_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "renal_urology",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "knee_cartilage_pair",
+      "from_source_id": "knee_osteoarthritis_papercut_v1",
+      "to_source_id": "knee_healthy_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "lactating_duct_edema_mastitis_pair",
+      "from_source_id": "lactating_breast_stromal_edema_compressed_duct_papercut_v1",
+      "to_source_id": "lactating_breast_alveoli_patent_duct_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "obgyn_breast"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "ldl_lipid_vulnerable_plaque_vs_statin_stabilized_lumen_pair",
+      "from_source_id": "lipid_vulnerable_thin_cap_atheroma_papercut_v2",
+      "to_source_id": "lipid_statin_thick_cap_stabilized_lumen_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "cardiovascular",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "lipids",
+      "series_ids": [
+        "carotid_plaque_and_vascular_ultrasound",
+        "coronary_disease",
+        "lipids"
+      ]
+    },
+    {
+      "pair_group_id": "leg_vein_valve_pair",
+      "from_source_id": "vein_valve_thrombosis_papercut_v1",
+      "to_source_id": "vein_valve_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "les_diaphragm_closed_barrier_vs_gerd_reflux_pair",
+      "from_source_id": "esophagogastric_les_transient_relax_acid_reflux_papercut_v1",
+      "to_source_id": "esophagogastric_les_crural_pinch_closed_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "liver_bile_duct_pair",
+      "from_source_id": "liver_bile_duct_cholestasis_blocked_papercut_v1",
+      "to_source_id": "liver_bile_duct_clear_flow_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "liver_contrast_enhancement_pair",
+      "from_source_id": "liver_malignant_washin_washout_papercut_v1",
+      "to_source_id": "liver_hemangioma_peripheral_fill_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "oncology_screening"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "liver_steatosis_pair",
+      "from_source_id": "liver_fatty_papercut_v1",
+      "to_source_id": "liver_healthy_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "long_bone_fracture_callus_healing_pair",
+      "from_source_id": "long_bone_fracture_gap_hematoma_soft_callus_papercut_v1",
+      "to_source_id": "long_bone_mineralized_hard_callus_healed_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "lumbar_disc_pair",
+      "from_source_id": "lumbar_disc_herniation_papercut_v1",
+      "to_source_id": "lumbar_disc_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ortho_rheum",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "lung_nodules_pathology_vs_relieved_v2_pair",
+      "from_source_id": "lung_nodules_untreated_pathology_state_papercut_v2",
+      "to_source_id": "lung_nodules_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "respiratory_allergy",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "lung_nodules",
+      "series_ids": [
+        "lung_nodules"
+      ]
+    },
+    {
+      "pair_group_id": "lung_parenchyma_pair",
+      "from_source_id": "lung_copd_nodule_papercut_v1",
+      "to_source_id": "lung_alveoli_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "respiratory_allergy",
+        "oncology_screening"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "lupus_pathology_vs_relieved_v2_pair",
+      "from_source_id": "lupus_untreated_pathology_state_papercut_v2",
+      "to_source_id": "lupus_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ortho_rheum",
+        "renal_urology"
+      ],
+      "canonical_series_id": "lupus",
+      "series_ids": [
+        "lupus"
+      ]
+    },
+    {
+      "pair_group_id": "lymph_node_hilum_pair",
+      "from_source_id": "lymph_node_round_hilum_lost_papercut_v1",
+      "to_source_id": "lymph_node_oval_hilum_benign_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "hematology",
+        "oncology_screening"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "male_hypogonadism_pathology_vs_relieved_v2_pair",
+      "from_source_id": "male_hypogonadism_untreated_pathology_state_papercut_v2",
+      "to_source_id": "male_hypogonadism_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "renal_urology"
+      ],
+      "canonical_series_id": "male_hypogonadism",
+      "series_ids": [
+        "male_hypogonadism"
+      ]
+    },
+    {
+      "pair_group_id": "mandibular_wisdom_tooth_pair",
+      "from_source_id": "wisdom_tooth_horizontal_impacted_papercut_v1",
+      "to_source_id": "wisdom_tooth_erupted_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "medical_aesthetics_laser_injectabl_pathology_vs_relieved_v2_pair",
+      "from_source_id": "medical_aesthetics_laser_injectabl_untreated_pathology_state_papercut_v2",
+      "to_source_id": "medical_aesthetics_laser_injectabl_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "dermatology",
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "medical_aesthetics_laser_injectables_safety",
+      "series_ids": [
+        "medical_aesthetics_laser_injectables_safety"
+      ]
+    },
+    {
+      "pair_group_id": "medical_nebulizer_micron_mist_vs_humidifier_ban_pair",
+      "from_source_id": "household_humidifier_coarse_droplet_airway_ban_papercut_v1",
+      "to_source_id": "medical_mesh_compressor_nebulizer_alveolar_mist_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "respiratory_allergy",
+        "pediatrics"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "meibomian_gland_mgd_pair",
+      "from_source_id": "eyelid_meibomian_gland_inspissated_mgd_papercut_v1",
+      "to_source_id": "eyelid_meibomian_gland_clear_lipid_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "mental_health_youth_pathology_vs_relieved_v2_pair",
+      "from_source_id": "mental_health_youth_untreated_pathology_state_papercut_v2",
+      "to_source_id": "mental_health_youth_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "pediatrics"
+      ],
+      "canonical_series_id": "mental_health_youth",
+      "series_ids": [
+        "mental_health_youth"
+      ]
+    },
+    {
+      "pair_group_id": "migraine_and_chronic_headache_pathology_vs_relieved_v2_pair",
+      "from_source_id": "migraine_and_chronic_headache_untreated_pathology_state_papercut_v2",
+      "to_source_id": "migraine_and_chronic_headache_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "migraine_and_chronic_headache",
+      "series_ids": [
+        "migraine_and_chronic_headache"
+      ]
+    },
+    {
+      "pair_group_id": "mitral_regurgitation_pair",
+      "from_source_id": "heart_mitral_valve_regurgitation_papercut_v1",
+      "to_source_id": "heart_mitral_valve_closed_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "moles_melanoma_abcde_keloid_scars_pathology_vs_relieved_v2_pair",
+      "from_source_id": "moles_melanoma_abcde_keloid_scars_untreated_pathology_state_papercut_v2",
+      "to_source_id": "moles_melanoma_abcde_keloid_scars_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "dermatology",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "moles_melanoma_abcde_keloid_scars_and_hyperhidrosis",
+      "series_ids": [
+        "moles_melanoma_abcde_keloid_scars_and_hyperhidrosis"
+      ]
+    },
+    {
+      "pair_group_id": "mtp_joint_urate_crystal_tophus_vs_urate_cleared_joint_pair",
+      "from_source_id": "mtp_joint_needle_urate_crystals_flare_papercut_v2",
+      "to_source_id": "mtp_joint_urate_dissolved_clear_synovium_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "gout",
+      "series_ids": [
+        "gout"
+      ]
+    },
+    {
+      "pair_group_id": "myopic_elongated_axial_front_focus_vs_emmetropic_retinal_sharp_focus_pair",
+      "from_source_id": "eyeball_axial_elongated_focus_in_front_retina_papercut_v2",
+      "to_source_id": "eyeball_normal_axial_peripheral_defocus_retina_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "pediatrics",
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "myopia",
+      "series_ids": [
+        "adult_refractive_surgery_smile_icl_and_eye_strain",
+        "myopia"
+      ]
+    },
+    {
+      "pair_group_id": "newborn_jaundice_feeding_and_infan_pathology_vs_relieved_v2_pair",
+      "from_source_id": "newborn_jaundice_feeding_and_infan_untreated_pathology_state_papercut_v2",
+      "to_source_id": "newborn_jaundice_feeding_and_infan_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "pediatrics"
+      ],
+      "canonical_series_id": "newborn_jaundice_feeding_and_infant_safety",
+      "series_ids": [
+        "newborn_jaundice_feeding_and_infant_safety"
+      ]
+    },
+    {
+      "pair_group_id": "numbness_tremor_and_neuropathy_pathology_vs_relieved_v2_pair",
+      "from_source_id": "numbness_tremor_and_neuropathy_untreated_pathology_state_papercut_v2",
+      "to_source_id": "numbness_tremor_and_neuropathy_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "numbness_tremor_and_neuropathy",
+      "series_ids": [
+        "numbness_tremor_and_neuropathy"
+      ]
+    },
+    {
+      "pair_group_id": "oral_ulcers_wisdom_teeth_and_tmj_pathology_vs_relieved_v2_pair",
+      "from_source_id": "oral_ulcers_wisdom_teeth_and_tmj_untreated_pathology_state_papercut_v2",
+      "to_source_id": "oral_ulcers_wisdom_teeth_and_tmj_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "oral_ulcers_wisdom_teeth_and_tmj",
+      "series_ids": [
+        "oral_ulcers_wisdom_teeth_and_tmj"
+      ]
+    },
+    {
+      "pair_group_id": "osteoporotic_broken_trabecular_arch_vs_dense_load_bearing_bone_pair",
+      "from_source_id": "bone_trabeculae_porous_disconnected_fragile_papercut_v2",
+      "to_source_id": "bone_trabeculae_thick_connected_strong_arch_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ortho_rheum",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "osteoporosis",
+      "series_ids": [
+        "fracture_cast_care_and_orthopedic_rehab",
+        "osteoporosis",
+        "perimenopause"
+      ]
+    },
+    {
+      "pair_group_id": "ovary_controlled_follicle_vs_severe_ohss_pair",
+      "from_source_id": "ovary_severe_ohss_cystic_ascites_papercut_v1",
+      "to_source_id": "ovary_single_dominant_follicle_calm_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "obgyn_breast",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "oxygen_concentrator_5l_vs_home_bipap_ventilator_pair",
+      "from_source_id": "home_bipap_noninvasive_ventilator_co2_washout_papercut_v1",
+      "to_source_id": "medical_5l_molecular_sieve_oxygen_concentrator_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "respiratory_allergy",
+        "cardiovascular"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "palpitations_pvcs_and_holter_guide_pathology_vs_relieved_v2_pair",
+      "from_source_id": "palpitations_pvcs_and_holter_guide_untreated_pathology_state_papercut_v2",
+      "to_source_id": "palpitations_pvcs_and_holter_guide_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "palpitations_pvcs_and_holter_guide",
+      "series_ids": [
+        "palpitations_pvcs_and_holter_guide"
+      ]
+    },
+    {
+      "pair_group_id": "pancreatic_cysts_ipmn_and_bile_duc_pathology_vs_relieved_v2_pair",
+      "from_source_id": "pancreatic_cysts_ipmn_and_bile_duc_untreated_pathology_state_papercut_v2",
+      "to_source_id": "pancreatic_cysts_ipmn_and_bile_duc_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "pancreatic_cysts_ipmn_and_bile_duct_dilation_guide",
+      "series_ids": [
+        "pancreatic_cysts_ipmn_and_bile_duct_dilation_guide"
+      ]
+    },
+    {
+      "pair_group_id": "parkinson_epilepsy_first_aid_and_l_pathology_vs_relieved_v2_pair",
+      "from_source_id": "parkinson_epilepsy_first_aid_and_l_untreated_pathology_state_papercut_v2",
+      "to_source_id": "parkinson_epilepsy_first_aid_and_l_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "parkinson_epilepsy_first_aid_and_living",
+      "series_ids": [
+        "parkinson_epilepsy_first_aid_and_living"
+      ]
+    },
+    {
+      "pair_group_id": "pcos_polycystic_pearl_necklace_ovary_vs_dominant_ovulatory_follicle_pair",
+      "from_source_id": "ovary_pcos_arrested_small_follicles_ring_papercut_v2",
+      "to_source_id": "ovary_single_dominant_follicle_healthy_ovulation_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "obgyn_breast",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "pcos",
+      "series_ids": [
+        "infertility_ivf_ovulation_and_miscarriage_myths",
+        "pcos"
+      ]
+    },
+    {
+      "pair_group_id": "pediatric_common_illnesses_home_ca_pathology_vs_relieved_v2_pair",
+      "from_source_id": "pediatric_common_illnesses_home_ca_untreated_pathology_state_papercut_v2",
+      "to_source_id": "pediatric_common_illnesses_home_ca_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "pediatrics",
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": "pediatric_common_illnesses_home_care",
+      "series_ids": [
+        "pediatric_common_illnesses_home_care"
+      ]
+    },
+    {
+      "pair_group_id": "pediatric_kawasaki_hsp_tics_and_de_pathology_vs_relieved_v2_pair",
+      "from_source_id": "pediatric_kawasaki_hsp_tics_and_de_untreated_pathology_state_papercut_v2",
+      "to_source_id": "pediatric_kawasaki_hsp_tics_and_de_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "pediatrics",
+        "cardiovascular"
+      ],
+      "canonical_series_id": "pediatric_kawasaki_hsp_tics_and_development_triage",
+      "series_ids": [
+        "pediatric_kawasaki_hsp_tics_and_development_triage"
+      ]
+    },
+    {
+      "pair_group_id": "pelvic_floor_and_urinary_incontine_pathology_vs_relieved_v2_pair",
+      "from_source_id": "pelvic_floor_and_urinary_incontine_untreated_pathology_state_papercut_v2",
+      "to_source_id": "pelvic_floor_and_urinary_incontine_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "renal_urology",
+        "obgyn_breast"
+      ],
+      "canonical_series_id": "pelvic_floor_and_urinary_incontinence",
+      "series_ids": [
+        "pelvic_floor_and_urinary_incontinence"
+      ]
+    },
+    {
+      "pair_group_id": "pelvic_floor_pair",
+      "from_source_id": "pelvic_floor_prolapse_papercut_v1",
+      "to_source_id": "pelvic_floor_firm_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "obgyn_breast",
+        "ortho_rheum"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "peptic_ulcer_perforation_pair",
+      "from_source_id": "stomach_ulcer_perforation_papercut_v1",
+      "to_source_id": "stomach_duodenum_intact_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "periodontal_calculus_alveolar_bone_pair",
+      "from_source_id": "periodontal_subgingival_calculus_bone_loss_papercut_v1",
+      "to_source_id": "periodontal_gingiva_alveolar_healthy_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "periodontal_calculus_alveolar_resorption_vs_clean_sulcus_firm_gingiva_pair",
+      "from_source_id": "tooth_subgingival_calculus_deep_pocket_bone_loss_papercut_v2",
+      "to_source_id": "tooth_clean_root_pink_stippled_gingiva_full_bone_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "oral_health",
+      "series_ids": [
+        "oral_health",
+        "periodontitis_root_canal_and_dental_implant_guide"
+      ]
+    },
+    {
+      "pair_group_id": "peripheral_artery_disease_diabetic_pathology_vs_relieved_v2_pair",
+      "from_source_id": "peripheral_artery_disease_diabetic_untreated_pathology_state_papercut_v2",
+      "to_source_id": "peripheral_artery_disease_diabetic_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "cardiovascular",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "peripheral_artery_disease_diabetic_foot_and_raynaud",
+      "series_ids": [
+        "peripheral_artery_disease_diabetic_foot_and_raynaud"
+      ]
+    },
+    {
+      "pair_group_id": "pharyngeal_airway_osa_collapse_pair",
+      "from_source_id": "pharynx_sagittal_tongue_collapse_osa_papercut_v1",
+      "to_source_id": "pharynx_sagittal_airway_patent_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "respiratory_allergy",
+        "ent_eye_dental",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "pilosebaceous_acne_comedo_pustule_pair",
+      "from_source_id": "follicle_acne_pustule_collagen_pit_papercut_v1",
+      "to_source_id": "follicle_sebaceous_clear_pore_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "pituitary_macroadenoma_chiasm_compression_vs_decompressed_sella_pair",
+      "from_source_id": "pituitary_adenoma_optic_chiasm_upward_push_papercut_v2",
+      "to_source_id": "pituitary_sella_normal_decompressed_chiasm_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "pituitary",
+      "series_ids": [
+        "pituitary"
+      ]
+    },
+    {
+      "pair_group_id": "placenta_amniotic_nsaid_pair",
+      "from_source_id": "uterus_placenta_oligohydramnios_papercut_v1",
+      "to_source_id": "uterus_placenta_amniotic_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "obgyn_breast",
+        "renal_urology"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "plantar_fascia_heel_pair",
+      "from_source_id": "foot_arch_plantar_fasciitis_papercut_v1",
+      "to_source_id": "foot_arch_plantar_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "post_thyroidectomy_neck_hematoma_pair",
+      "from_source_id": "neck_acute_hematoma_tracheal_compression_papercut_v1",
+      "to_source_id": "neck_post_thyroidectomy_flat_airway_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "postpartum_recovery_mastitis_and_l_pathology_vs_relieved_v2_pair",
+      "from_source_id": "postpartum_recovery_mastitis_and_l_untreated_pathology_state_papercut_v2",
+      "to_source_id": "postpartum_recovery_mastitis_and_l_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "obgyn_breast"
+      ],
+      "canonical_series_id": "postpartum_recovery_mastitis_and_lactation",
+      "series_ids": [
+        "postpartum_recovery_mastitis_and_lactation"
+      ]
+    },
+    {
+      "pair_group_id": "precocious_puberty_pathology_vs_relieved_v2_pair",
+      "from_source_id": "precocious_puberty_untreated_pathology_state_papercut_v2",
+      "to_source_id": "precocious_puberty_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "pediatrics",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "precocious_puberty",
+      "series_ids": [
+        "precocious_puberty"
+      ]
+    },
+    {
+      "pair_group_id": "preconception_pathology_vs_relieved_v2_pair",
+      "from_source_id": "preconception_untreated_pathology_state_papercut_v2",
+      "to_source_id": "preconception_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "obgyn_breast"
+      ],
+      "canonical_series_id": "preconception",
+      "series_ids": [
+        "preconception"
+      ]
+    },
+    {
+      "pair_group_id": "pregnancy_common_symptoms_and_meds_pathology_vs_relieved_v2_pair",
+      "from_source_id": "pregnancy_common_symptoms_and_meds_untreated_pathology_state_papercut_v2",
+      "to_source_id": "pregnancy_common_symptoms_and_meds_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "obgyn_breast"
+      ],
+      "canonical_series_id": "pregnancy_common_symptoms_and_meds",
+      "series_ids": [
+        "pregnancy_common_symptoms_and_meds"
+      ]
+    },
+    {
+      "pair_group_id": "prostate_bladder_pair",
+      "from_source_id": "prostate_bph_obstruction_papercut_v1",
+      "to_source_id": "prostate_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "renal_urology"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "prostate_periurethral_hyperplasia_squeeze_vs_open_prostatic_urethra_pair",
+      "from_source_id": "prostate_transition_zone_enlarged_residual_urine_papercut_v2",
+      "to_source_id": "prostate_relaxed_wide_urethra_complete_voiding_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "renal_urology"
+      ],
+      "canonical_series_id": "bph_luts",
+      "series_ids": [
+        "bph_luts",
+        "mens_prostate_and_urology_screening"
+      ]
+    },
+    {
+      "pair_group_id": "pulmonary_ggn_vs_part_solid_spiculated_pair",
+      "from_source_id": "lung_mixed_part_solid_spiculated_nodule_papercut_v1",
+      "to_source_id": "lung_pure_ground_glass_nodule_indolent_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "respiratory_allergy",
+        "oncology_screening"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "rabies_tetanus_and_tick_bite_expos_pathology_vs_relieved_v2_pair",
+      "from_source_id": "rabies_tetanus_and_tick_bite_expos_untreated_pathology_state_papercut_v2",
+      "to_source_id": "rabies_tetanus_and_tick_bite_expos_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "respiratory_allergy",
+        "dermatology"
+      ],
+      "canonical_series_id": "rabies_tetanus_and_tick_bite_exposure_grading",
+      "series_ids": [
+        "rabies_tetanus_and_tick_bite_exposure_grading"
+      ]
+    },
+    {
+      "pair_group_id": "renal_calyx_staghorn_calcium_stone_vs_hydrated_clear_pelvis_pair",
+      "from_source_id": "kidney_pelvis_oxalate_stone_calyx_obstruction_papercut_v2",
+      "to_source_id": "kidney_pelvis_dilute_clear_urine_stone_free_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "renal_urology"
+      ],
+      "canonical_series_id": "kidney_stones",
+      "series_ids": [
+        "kidney_stones",
+        "renal_angiomyolipoma_hydronephrosis_and_stent_care"
+      ]
+    },
+    {
+      "pair_group_id": "renal_cyst_bosniak_pair",
+      "from_source_id": "kidney_complex_septated_cyst_bosniak_iii_papercut_v1",
+      "to_source_id": "kidney_simple_cyst_bosniak_i_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "renal_urology",
+        "oncology_screening"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "resistant_hypertension_abpm_and_se_pathology_vs_relieved_v2_pair",
+      "from_source_id": "resistant_hypertension_abpm_and_se_untreated_pathology_state_papercut_v2",
+      "to_source_id": "resistant_hypertension_abpm_and_se_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "cardiovascular",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "resistant_hypertension_abpm_and_secondary_clues",
+      "series_ids": [
+        "resistant_hypertension_abpm_and_secondary_clues"
+      ]
+    },
+    {
+      "pair_group_id": "respiratory_infection_fever_pathology_vs_relieved_v2_pair",
+      "from_source_id": "respiratory_infection_fever_untreated_pathology_state_papercut_v2",
+      "to_source_id": "respiratory_infection_fever_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": "respiratory_infection_fever",
+      "series_ids": [
+        "respiratory_infection_fever"
+      ]
+    },
+    {
+      "pair_group_id": "retina_detachment_pair",
+      "from_source_id": "eye_retina_tear_detachment_papercut_v1",
+      "to_source_id": "eye_retina_pvd_intact_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "rheumatoid_synovial_pannus_erosion_vs_remission_healthy_joint_pair",
+      "from_source_id": "synovial_pannus_cartilage_bone_erosion_papercut_v2",
+      "to_source_id": "synovial_thin_remission_intact_cartilage_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "rheumatoid_arthritis",
+      "series_ids": [
+        "axial_spondyloarthritis",
+        "osteoarthritis",
+        "rheumatoid_arthritis"
+      ]
+    },
+    {
+      "pair_group_id": "sacral_stage1_pressure_injury_wedge_pair",
+      "from_source_id": "sacral_90deg_stage1_nonblanchable_erythema_papercut_v1",
+      "to_source_id": "sacral_30deg_wedge_perfused_skin_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "dermatology",
+        "ortho_rheum",
+        "primary_nutrition"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "semicircular_canal_otolith_pair",
+      "from_source_id": "inner_ear_canal_otolith_dislodged_papercut_v1",
+      "to_source_id": "inner_ear_utricle_otolith_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ent_eye_dental",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "shingles_herpes_and_neuralgia_wind_pathology_vs_relieved_v2_pair",
+      "from_source_id": "shingles_herpes_and_neuralgia_wind_untreated_pathology_state_papercut_v2",
+      "to_source_id": "shingles_herpes_and_neuralgia_wind_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "dermatology",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "shingles_herpes_and_neuralgia_window",
+      "series_ids": [
+        "shingles_herpes_and_neuralgia_window"
+      ]
+    },
+    {
+      "pair_group_id": "shoulder_rotator_cuff_pair",
+      "from_source_id": "shoulder_rotator_cuff_tear_papercut_v1",
+      "to_source_id": "shoulder_rotator_cuff_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "skin_barrier_pair",
+      "from_source_id": "skin_barrier_inflamed_papercut_v1",
+      "to_source_id": "skin_barrier_intact_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "dermatology",
+        "respiratory_allergy",
+        "pediatrics"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "skin_burn_depth_pair",
+      "from_source_id": "skin_burn_deep_blister_papercut_v1",
+      "to_source_id": "skin_burn_superficial_red_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "dermatology",
+        "ortho_rheum"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "sleep_apnea_snoring_and_cpap_care_pathology_vs_relieved_v2_pair",
+      "from_source_id": "sleep_apnea_snoring_and_cpap_care_untreated_pathology_state_papercut_v2",
+      "to_source_id": "sleep_apnea_snoring_and_cpap_care_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "respiratory_allergy",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "sleep_apnea_snoring_and_cpap_care",
+      "series_ids": [
+        "sleep_apnea_snoring_and_cpap_care"
+      ]
+    },
+    {
+      "pair_group_id": "sleep_health_pathology_vs_relieved_v2_pair",
+      "from_source_id": "sleep_health_untreated_pathology_state_papercut_v2",
+      "to_source_id": "sleep_health_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "sleep_health",
+      "series_ids": [
+        "sleep_health"
+      ]
+    },
+    {
+      "pair_group_id": "small_bowel_obstruction_pair",
+      "from_source_id": "bowel_loop_obstruction_papercut_v1",
+      "to_source_id": "bowel_loop_patent_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "sports_injuries_and_first_aid_pathology_vs_relieved_v2_pair",
+      "from_source_id": "sports_injuries_and_first_aid_untreated_pathology_state_papercut_v2",
+      "to_source_id": "sports_injuries_and_first_aid_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "sports_injuries_and_first_aid",
+      "series_ids": [
+        "sports_injuries_and_first_aid"
+      ]
+    },
+    {
+      "pair_group_id": "stomach_empty_fasted_vs_full_regurgitation_pair",
+      "from_source_id": "full_stomach_regurgitation_tracheal_aspiration_papercut_v1",
+      "to_source_id": "fasted_empty_stomach_closed_les_safe_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "stomach_reflux_pair",
+      "from_source_id": "stomach_inflammation_papercut_v1",
+      "to_source_id": "stomach_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "synaptic_cleft_neurotransmitter_reuptake_pair",
+      "from_source_id": "synaptic_cleft_monoamine_depletion_dim_receptor_papercut_v1",
+      "to_source_id": "synaptic_cleft_ssri_reuptake_shield_restored_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "syncope_orthostatic_hypotension_an_pathology_vs_relieved_v2_pair",
+      "from_source_id": "syncope_orthostatic_hypotension_an_untreated_pathology_state_papercut_v2",
+      "to_source_id": "syncope_orthostatic_hypotension_an_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "cardiovascular",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "syncope_orthostatic_hypotension_and_fainting",
+      "series_ids": [
+        "syncope_orthostatic_hypotension_and_fainting"
+      ]
+    },
+    {
+      "pair_group_id": "testicular_cord_torsion_pair",
+      "from_source_id": "testis_spermatic_cord_torsion_papercut_v1",
+      "to_source_id": "testis_spermatic_cord_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "renal_urology",
+        "pediatrics"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "thyroid_nodule_pair",
+      "from_source_id": "thyroid_nodule_papercut_v1",
+      "to_source_id": "thyroid_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "toenail_ingrown_trim_pair",
+      "from_source_id": "great_toe_nail_ingrown_paronychia_papercut_v1",
+      "to_source_id": "great_toe_nail_straight_trim_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "tooth_periodontal_pair",
+      "from_source_id": "tooth_caries_periodontitis_papercut_v1",
+      "to_source_id": "tooth_healthy_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ent_eye_dental",
+        "pediatrics"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "tubal_ectopic_pregnancy_pair",
+      "from_source_id": "fallopian_ectopic_torsion_papercut_v1",
+      "to_source_id": "fallopian_ovary_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "obgyn_breast"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "tumor_markers_contrast_imaging_and_pathology_vs_relieved_v2_pair",
+      "from_source_id": "tumor_markers_contrast_imaging_and_untreated_pathology_state_papercut_v2",
+      "to_source_id": "tumor_markers_contrast_imaging_and_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "oncology_screening"
+      ],
+      "canonical_series_id": "tumor_markers_contrast_imaging_and_report_triage",
+      "series_ids": [
+        "tumor_markers_contrast_imaging_and_report_triage"
+      ]
+    },
+    {
+      "pair_group_id": "upper_airway_postnasal_drip_pair",
+      "from_source_id": "nasopharynx_postnasal_drip_papercut_v1",
+      "to_source_id": "nasopharynx_airway_clear_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "respiratory_allergy",
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "uterine_cavity_endometrial_polyp_pair",
+      "from_source_id": "uterine_cavity_endometrial_polyp_submucosal_papercut_v1",
+      "to_source_id": "uterine_cavity_thin_postmenstrual_endometrium_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "obgyn_breast",
+        "oncology_screening"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "uterus_ovary_pair",
+      "from_source_id": "uterus_pcos_cervix_papercut_v1",
+      "to_source_id": "uterus_ovary_normal_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "obgyn_breast",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "varicose_incompetent_valve_venous_reflux_vs_competent_valve_compression_pair",
+      "from_source_id": "vein_valve_incompetent_tortuous_reflux_stasis_papercut_v2",
+      "to_source_id": "vein_valve_competent_graduated_stocking_upflow_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "varicose_veins_edema_and_dvt",
+      "series_ids": [
+        "varicose_veins_edema_and_dvt"
+      ]
+    },
+    {
+      "pair_group_id": "vertebral_trabeculae_dense_vs_wedge_fracture_pair",
+      "from_source_id": "spine_vertebra_porous_osteoporotic_wedge_collapse_papercut_v1",
+      "to_source_id": "spine_vertebra_dense_honeycomb_trabeculae_papercut_v1",
+      "from_state_role": "pathology",
+      "to_state_role": "normal",
+      "medical_systems": [
+        "ortho_rheum",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": null,
+      "series_ids": []
+    },
+    {
+      "pair_group_id": "vertigo_bppv_and_dizziness_triage_pathology_vs_relieved_v2_pair",
+      "from_source_id": "vertigo_bppv_and_dizziness_triage_untreated_pathology_state_papercut_v2",
+      "to_source_id": "vertigo_bppv_and_dizziness_triage_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "vertigo_bppv_and_dizziness_triage",
+      "series_ids": [
+        "vertigo_bppv_and_dizziness_triage"
+      ]
+    },
+    {
+      "pair_group_id": "youth_diabetes_family_pathology_vs_relieved_v2_pair",
+      "from_source_id": "youth_diabetes_family_untreated_pathology_state_papercut_v2",
+      "to_source_id": "youth_diabetes_family_treated_healthy_relieved_papercut_v2",
+      "from_state_role": "pathology",
+      "to_state_role": "relieved",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "pediatrics"
+      ],
+      "canonical_series_id": "youth_diabetes_family",
+      "series_ids": [
+        "youth_diabetes_family"
+      ]
+    }
+  ]
+}

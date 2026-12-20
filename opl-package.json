@@ -2,7 +2,7 @@
   "schema_version": "opl.package.v2",
   "identity": {
     "id": "mac-media-assets",
-    "version": "0.16.0",
+    "version": "1.0.0",
     "intent": "extension",
     "name": {
       "zh-CN": "Med Auto Cast Assets",
@@ -13,8 +13,8 @@
       "en-US": "Reusable 2.5D papercut-theatre medical animation cutouts and shared sound resources."
     },
     "description": {
-      "zh-CN": "17 个标准分类，覆盖微观机制、解剖病理对照与急诊分诊卡。发版默认安装约 10 MB 轻量目录包，制作时按精确版本从 GHCR 自动按需抓取单件立体剪纸素材（旧版纸片元素仅作归档保留，默认不加载）；也可在软件中心一键加装约 144 MB「立体剪纸与音效离线加速包」，预置全部活跃剪纸无损原件与公共音效，免除联网抓取等待。",
-      "en-US": "17 categories spanning mechanisms, 1:1 pathology pairs, and triage maps. Installs a lightweight ~10 MB catalog core by default and fetches active 2.5D papercut cutouts on demand by exact SHA-256 from GHCR. Add the ~144 MB Papercut & Audio Offline Pack in Software Center to preload all active cutouts and shared audio stems for zero-wait production."
+      "zh-CN": "覆盖 14 大临床系统与全部 138 个医学专题系列：含 989 件纯透明 RGBA 立体剪纸资产（72 套多部件可动器官生理与医疗器械骨骼偶、192 组 1:1 锁轮廓病理-缓解转化对、522 件专科单主体器官/器械剪纸，11 件多图拼盘已隔离防跨科混用）。",
+      "en-US": "Covers 14 clinical systems and all 138 medical specialty series with 989 pure transparent RGBA 2.5D papercut assets (72 multi-part articulated organ/instrument rigs, 192 silhouette-locked 1:1 pathology-to-relieved morph pairs, 522 single-subject specialty organ/device cutouts, and 11 quarantined legacy composite platters)."
     },
     "publisher": "one-person-lab",
     "license": "Apache-2.0",

@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "chronic_pain_and_joint_rehab_clinical_followup_instrument_papercut_v2",
+  "title": "肌骨劳损与理疗避坑专科随访复查核心指标量表与居家防护核验具立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "肌骨劳损与理疗避坑专科随访复查核心指标量表与居家防护核验具立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "肌骨劳损与理疗避坑门诊随访指标核验道具",
+      "筋膜枪只能打丰厚肌肉肚严禁怼着颈前颈动脉腋窝腘窝关节骨突猛击防血管神经重伤",
+      "chronic_pain_and_joint_rehab_clinical_followup_instrument_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "chronic_pain_and_joint_rehab_clinical_followup_instrument_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ae94c3b2039c9b5b8127cae7cce8a4c64dc19601ff1ecbe947b5555162acd1eb",
+      "bytes": 143434
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "63d3075a0842ed8f1042be8331664541a9612ed4e19130d0b90c06c7d06e7764",
+      "bytes": 55042
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "779d823e795f736fbb269a3d6b248979b835bacade69a217c0672736e572c3dd",
+      "bytes": 596
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "da4227f7f4a007433d20278431ead6a284ec5a33c64b2f14677596b7ad1056f9",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:chronic_pain_and_joint_rehab_clinical_followup_instrument_papercut_v2@475799893eb5982ebe3d",
+    "source_record_sha256": "f09f57980833977b0004fc82bc3d3ea69afce7a1622cf3e542d52a6819f124fe",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "67373c1ca617af8535ad634ddb60eb84c97ee2d60471ad3cabe3a32fd4fa4b95",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "7deb2e388077dd888630"
+}

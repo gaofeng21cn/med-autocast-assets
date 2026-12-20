@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "home_oximeter_warm_finger_spo2_94_oxygen_papercut_v2",
+  "title": "指夹血氧仪暖手去美甲静测SpO2脉搏波规整度与医用级93%氧浓度分子筛制氧机核验立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "指夹血氧仪暖手去美甲静测SpO2脉搏波规整度与医用级93%氧浓度分子筛制氧机核验立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "1升保健氧吧机调高流量氧浓度跌至30%不能治慢阻肺肺心病必选医用器械字号5升机",
+      "家用雾化严禁用生理盐水外的自配中药注射液或纯水防诱发支气管痉挛",
+      "home_oximeter_warm_finger_spo2_94_oxygen_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "home_oximeter_warm_finger_spo2_94_oxygen_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "cd5b991d9b93d28998e6f3b3b64403bdd36e7f3c52112ba1d4a5093ed218b645",
+      "bytes": 168694
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e48376c0c190de91bfb475edaf94db44d396bd8ddf3e765b565e93b4284d3f12",
+      "bytes": 66517
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b76b5ab214608891fbaab4bb9c5438d4f5260ffdadd002ef42aefc104d16568d",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "65c2f10ffde3c4ea3bd2f67eaaa9a28f3b54bb7938998d74bb589efd84560e7f",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:home_oximeter_warm_finger_spo2_94_oxygen_papercut_v2@7eaa44f7f5c5875e61a9",
+    "source_record_sha256": "3cff65023564cfb9db64bd4b81c59c834822fc8e34b4758e6f5b2d99f9c882ad",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4d8d4b471c7ddbfa92d815c9694d91cf1d22e76ce71d065585aeeaaa6d785054",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "36d9bacc0dda9be3ddfa"
+}

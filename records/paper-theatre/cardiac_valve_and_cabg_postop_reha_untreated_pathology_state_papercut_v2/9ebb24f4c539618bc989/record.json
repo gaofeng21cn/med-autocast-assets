@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cardiac_valve_and_cabg_postop_reha_untreated_pathology_state_papercut_v2",
+  "title": "心脏瓣膜置换与搭桥术后抗凝康复指南未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "心脏瓣膜置换与搭桥术后抗凝康复指南未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "pair_group_id": "cardiac_valve_and_cabg_postop_reha_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "心脏瓣膜置换与搭桥术后抗凝康复指南高危病理状态切面",
+      "机械瓣膜置换必须终身吃华法林测INR绝不可擅自换成新型口服抗凝药",
+      "cardiac_valve_and_cabg_postop_reha_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2137,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cardiac_valve_and_cabg_postop_reha_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "705670d134d931dbf283d000b27aec2aba31f84a7f5ce42f34c9e5446d8f8f93",
+      "bytes": 258596
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a4244f9481c2501a35854b41e358932612055e66cf69a1cd42d29202e8a90f0e",
+      "bytes": 69415
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "be69b0c1e9425e9cfd35b77fc94369922c022854b44153903e7e681bfc0d675c",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e3906440a5a12cdbfd9e901d594c2743b46dc4510ff1ac1b48b43a1481ec26d7",
+      "bytes": 554
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cardiac_valve_and_cabg_postop_reha_untreated_pathology_state_papercut_v2@c03aae45dbf27468b3e1",
+    "source_record_sha256": "02b68fd9a118d93e5638a04d76b8e3263dba51b3a0fa386a441b4dce60d6c7d8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "38bb08e5f2970333d0cbddbabb051e74ac4d84eedc7073f6b1c415e94b698ab9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9ebb24f4c539618bc989"
+}

@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "anterior_chamber_trabecular_iop_valve_rig_v1",
+  "title": "眼球前房角小梁网房水循环引流阀与眼压视神经杯盘守护可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "眼球前房角小梁网房水循环引流阀与眼压视神经杯盘守护可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "急性闭角型青光眼暗室瞳孔散大房角关闭眼胀头痛急救",
+      "开角型青光眼眼底视杯扩大与糖尿病视网膜筛查",
+      "房水生成排出动态平衡剪纸",
+      "anterior_chamber_trabecular_iop_valve_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    31,
+    24,
+    735,
+    417
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      758,
+      448
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      31,
+      24,
+      735,
+      417
+    ],
+    "transparent_ratio": 0.5674,
+    "opaque_ratio": 0.3945,
+    "translucent_ratio": 0.0257,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 405,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "anterior_chamber_trabecular_iop_valve_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      31,
+      24,
+      735,
+      417
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "906b030e127b1f97d26da75a484918008ec3741eeebcb6d73b0335cf4fea2cb5",
+      "bytes": 97410
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "a6c43bbe862264158750912c1141c2817dd0aa4a0e2b7abd292d3f66431ca109",
+      "bytes": 1448
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "855fc48b0125ddcc18fd4e34c7874986e39fd8ca35fcf92e37e7ac51e4a3aeb7",
+      "bytes": 58128
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "2f768df7cd8700c37a468a418660988cd436059b7008c4696b0788884b087839",
+      "bytes": 53085
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1e0a77e8b85e7786b9b6004c5d3b1fc375f2232280a2674dbc1be3f7e2c84f5b",
+      "bytes": 576
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c49f8cbb0205cb26371ec30b051b127001aede68e9bcd8924600abc45585bf4e",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:anterior_chamber_trabecular_iop_valve_rig_v1@d2f03ee736ec00724bf1",
+    "source_record_sha256": "55261d12e42227ad91e3da5960c3f5f033f68f4f49ae6f728578262c4008f74c",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "88cf130b4043b245507f70c3826b925fcd358fd77da4849e8791af98659df923",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 758,
+        "height": 448,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "41934d7d62091d1f41a0"
+}

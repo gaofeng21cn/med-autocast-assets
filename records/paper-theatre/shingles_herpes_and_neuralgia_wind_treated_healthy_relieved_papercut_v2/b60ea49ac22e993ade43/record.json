@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "shingles_herpes_and_neuralgia_wind_treated_healthy_relieved_papercut_v2",
+  "title": "带状疱疹与神经痛抢救窗科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "带状疱疹与神经痛抢救窗科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "shingles_herpes_and_neuralgia_wind_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "带状疱疹与神经痛抢救窗规范治疗健康恢复对照",
+      "早期足量伐昔洛韦加普瑞巴林控痛切忌信偏方墨汁涂抹破水疱感染",
+      "shingles_herpes_and_neuralgia_wind_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2109,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "shingles_herpes_and_neuralgia_wind_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c5a1532043ab51b09b8057fed4c87ba0ae53b562a137d45c3481f6649dcd8d68",
+      "bytes": 282948
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f951cd0b2d5d4f5e4a8c70a14eeaed220d52f13f20ea2ef8adb9b37d207ef962",
+      "bytes": 64525
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e1997c61b1e79458a0852063eb43afc4736e6f15ad3b259d83b43e0874b40d0d",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "60643d2ac7acfe5660b2f2777f67e7483404ba4fb3d6babb38462000b45d9f98",
+      "bytes": 545
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:shingles_herpes_and_neuralgia_wind_treated_healthy_relieved_papercut_v2@59f3ad11afa48c61cc5f",
+    "source_record_sha256": "25490dadea89a4a07fde7d72a06e7a7ee96e2b715bf179daa0509be382ecf591",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "4c50dee4c0ab26e5c0bf41d93fb5cb23790c6462e274e58d369c4c7ab64e7f62",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b60ea49ac22e993ade43"
+}

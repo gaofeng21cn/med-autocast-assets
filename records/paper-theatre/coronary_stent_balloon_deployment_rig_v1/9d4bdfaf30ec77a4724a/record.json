@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "coronary_stent_balloon_deployment_rig_v1",
+  "title": "冠脉导丝球囊扩张与金属网格支架撑开狭窄管腔可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "冠脉导丝球囊扩张与金属网格支架撑开狭窄管腔可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "冠心病PCI支架植入球囊扩张动态",
+      "冠脉CTA重度狭窄介入开通示意",
+      "心血管支架撑开斑块恢复血流可动机关",
+      "coronary_stent_balloon_deployment_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    24,
+    1154,
+    317
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1176,
+      368
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      24,
+      1154,
+      317
+    ],
+    "transparent_ratio": 0.6361,
+    "opaque_ratio": 0.3054,
+    "translucent_ratio": 0.0424,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 712,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "coronary_stent_balloon_deployment_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      37,
+      24,
+      1154,
+      317
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c22e269b4a9664014ad72eb618d277f2a5369098f110ec3ef3b03a32f5723613",
+      "bytes": 100272
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "f9ea4a2e5c833d186d411139c18cca2f9b16b3cec999cff05c30132e6627521e",
+      "bytes": 1493
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "758499e8693b30915c4d163127dd82e8e8f0e9e9bacf85822ae2b8c8ceb2241d",
+      "bytes": 52226
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "9af2ef17c6aa2978b2247337acee3ac560b49d33c3b03cc2ac869a67ce6c1782",
+      "bytes": 51933
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "952d9af58ee185389d7c1e911f748c0952f986ec1b0340255be268eaea4ea5e1",
+      "bytes": 574
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "dbda4a427ce88964446f5f7d9de6d8b62eb107e8e172d9159b236b20e623793c",
+      "bytes": 505
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:coronary_stent_balloon_deployment_rig_v1@df16d1ceb0eb6ce9d027",
+    "source_record_sha256": "1fcf0e523b3e515528da900d4fd255bdf4de4d941e37652e9b8dd440488aff7b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ff32406816537ff35625a7032141406ab3a25ff67e3c90932a6eb0327d2cb4da",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1176,
+        "height": 368,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9d4bdfaf30ec77a4724a"
+}

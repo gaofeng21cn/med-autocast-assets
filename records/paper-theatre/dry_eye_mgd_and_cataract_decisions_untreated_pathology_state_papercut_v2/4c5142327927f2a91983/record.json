@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dry_eye_mgd_and_cataract_decisions_untreated_pathology_state_papercut_v2",
+  "title": "干眼症、睑板腺堵塞与白内障手术选择未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "干眼症、睑板腺堵塞与白内障手术选择未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "dry_eye_mgd_and_cataract_decisions_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "干眼症、睑板腺堵塞与白内障手术选择高危病理状态切面",
+      "没有任何眼药水能溶解逆转白内障视力影响生活即可微创换晶体不必等完全熟透",
+      "dry_eye_mgd_and_cataract_decisions_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2188,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "dry_eye_mgd_and_cataract_decisions_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c29ab162e3ff6bb993408ea39823b178286d8ffc83f0f742d828c71581db2095",
+      "bytes": 265766
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8a3788c1f9fe2765c26cfaf3855561bf464e0c84b2a5b0c88ef526196c404425",
+      "bytes": 70766
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ba81a874dfd2f7d0fb70bd6755f6af6fd96ca45f37a6b8cab84b1586a0aa9e27",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6c1d7b44850cd372b95cbd941ec0b39a9ea1d81aeba0a9f6b03baaa7fde54cab",
+      "bytes": 554
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dry_eye_mgd_and_cataract_decisions_untreated_pathology_state_papercut_v2@37ca692919d6d9e3ff57",
+    "source_record_sha256": "ebe8f18b4fa5b6861f69305e2981cdd79cf05aed8cfa5e38eb592e526040f212",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ddc738614ae81640fbb22cdd028cff85a1ff257b75d2ac63ccb9799a23c299f2",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4c5142327927f2a91983"
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "skin_barrier_ceramide_mortared_hydrated_calm_papercut_v2",
+  "title": "足量厚涂润肤霜补齐神经酰胺灰浆后角质层砖墙严丝合缝锁水抗敏健康皮肤立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "足量厚涂润肤霜补齐神经酰胺灰浆后角质层砖墙严丝合缝锁水抗敏健康皮肤立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology",
+      "pediatrics"
+    ],
+    "pair_group_id": "eczematic_cracked_stratum_corneum_allergen_vs_sealed_ceramide_skin_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "皮肤屏障修复完好水润饱满零炎症真皮",
+      "湿疹维持期规范保湿防复发健康表皮对照",
+      "skin_barrier_ceramide_mortared_hydrated_calm_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2100,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "skin_barrier_ceramide_mortared_hydrated_calm_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "d14bcc042633342acd7308df617d9f21fa06904d41804e266632bc1b688b46cb",
+      "bytes": 282106
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "509054afb60d286d5cea4541fb862e4d189af699a44e06dbac2218a17291148b",
+      "bytes": 64331
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "24adfb7fec674fbfa0d6455417a67bb31808cad143b1e8cc8d623cb1721b2b83",
+      "bytes": 698
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "489e9e480fa4ebdcf96151d0fc0ecd328a729d29cf2d313da96808e2afde31ae",
+      "bytes": 538
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:skin_barrier_ceramide_mortared_hydrated_calm_papercut_v2@dd7e8a3324e324cb8d09",
+    "source_record_sha256": "006ed1173831230951ae2e1784650f5f25c14f61b9c353bd20b4e88c8454de9a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "3612393a428a5a24d57d1624ba765b7a07237c745d5db4ca4c83e64106391faf",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cc1d9c224934dbd9741f"
+}

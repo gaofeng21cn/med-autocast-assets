@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "sinus_isotonic_saline_rinse_strep_centor_papercut_v2",
+  "title": "37度无碘医用洗鼻盐加纯净水烧开温水张口哈气洗鼻严禁直接灌自来水护鼻壶立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "37度无碘医用洗鼻盐加纯净水烧开温水张口哈气洗鼻严禁直接灌自来水护鼻壶立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "突发剧烈咽痛吞口水像吞刀片呼吸不畅流口水警惕凶险急性会厌炎分秒必争急诊",
+      "洗鼻绝不能用未煮沸自来水或食盐含碘抗结剂刺激黏膜",
+      "sinus_isotonic_saline_rinse_strep_centor_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 513,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "sinus_isotonic_saline_rinse_strep_centor_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9f14f8b9ac9e25ba07d5a5fbeabd1ed76bfbe3de2a457dd097f90cfceb2ebe42",
+      "bytes": 121710
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5ee0e4b014dc9df5027cace6c877e6e6da6f98f226817cad5bdbfb5311b0faaa",
+      "bytes": 55240
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "67e6b8a026242b9d446099e55fa82a653c1596ba78d4ed6fdf35ab156e524f45",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "1618de90582da06c0b6ccf818acf1cd5a0e5bb51f5a2b63755dc063343b20cbe",
+      "bytes": 540
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:sinus_isotonic_saline_rinse_strep_centor_papercut_v2@dc759fa2577a583f87dd",
+    "source_record_sha256": "3728161dbe6e41a582905786640a32b3e1bbd827cd52a7a00a2053d5f8690a4b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "404a10bf89a6d5bad2692a813d326301399520594bc9081157ee15d53ff48bfd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "cf590ac2eac6f607c35d"
+}

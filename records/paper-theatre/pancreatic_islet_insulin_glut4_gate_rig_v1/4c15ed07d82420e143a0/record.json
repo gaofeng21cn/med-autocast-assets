@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pancreatic_islet_insulin_glut4_gate_rig_v1",
+  "title": "胰岛素钥匙插入细胞膜受体开启GLUT4葡萄糖转运闸门可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "胰岛素钥匙插入细胞膜受体开启GLUT4葡萄糖转运闸门可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "胰岛素抵抗锁孔生锈与血糖进细胞机制",
+      "糖尿病降糖靶点受体开门动态剪纸",
+      "餐后血糖转运通道开合生理机关",
+      "pancreatic_islet_insulin_glut4_gate_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    31,
+    26,
+    994,
+    246
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1018,
+      288
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "transparent_ratio": 0.6029,
+    "opaque_ratio": 0.33,
+    "translucent_ratio": 0.0453,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 350,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pancreatic_islet_insulin_glut4_gate_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "841b05f37ea2af8fec3f08172935bb49fdd8b08c259feaae5b71344db24099dd",
+      "bytes": 85024
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "1b5e3aa4f92d71cf92e0dc66040ae27f268473d7040c3a5005c70e4cc713c761",
+      "bytes": 2218
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "39358c59a8026f8035cc7d0815e1d633a86a21319c8bc432fe7f4841610e7362",
+      "bytes": 46933
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "82afbc0a3b3eff3b54a5dce56f280b029adc9dd582bc94501a2815a448bc858f",
+      "bytes": 48005
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "23e8e12285ba7a21469058c04b131510a99ca2f4d0bb2a25b68ab6b59cb2d3b7",
+      "bytes": 573
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "611104aef8ec4d98b6449d3dd15e24ae8bbbf3c5c052dd58295e7a3ec598b8aa",
+      "bytes": 510
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pancreatic_islet_insulin_glut4_gate_rig_v1@66a962b75bf2b746dace",
+    "source_record_sha256": "8f4b5cd2bcec256d532dfdc0bd3172a6781c91352aa24e16d9402fd87e11db8d",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "da3b1e10e7f908873e1b9b982fa47467b83dfe5efc58184a9a7fbc936d84e413",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1018,
+        "height": 288,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "4c15ed07d82420e143a0"
+}

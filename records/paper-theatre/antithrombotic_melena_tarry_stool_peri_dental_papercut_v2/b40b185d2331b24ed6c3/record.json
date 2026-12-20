@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "antithrombotic_melena_tarry_stool_peri_dental_papercut_v2",
+  "title": "服阿司匹林抗凝药期间柏油样黑便咖啡色呕吐消化道出血急诊信号与简单拔牙不停药评估卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "服阿司匹林抗凝药期间柏油样黑便咖啡色呕吐消化道出血急诊信号与简单拔牙不停药评估卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "hematology"
+    ],
+    "aliases": [
+      "阿司匹林一级预防非人人适合无心脑血管病低危老人乱吃出血风险大于获益",
+      "支架1年内拔牙胃肠镜切忌自行停双抗务必心内科与手术科共同制定桥接或不停药止血方案",
+      "antithrombotic_melena_tarry_stool_peri_dental_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1683,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "antithrombotic_melena_tarry_stool_peri_dental_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5a45419a62c82dbc164e118613e9f1eefe9d76da4b2d622853a7ec33cd2fc647",
+      "bytes": 176728
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e789e283a5a67380ffbfb38fb80901ebfd33c6f5a23893903efddbfb57d3ce28",
+      "bytes": 69036
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "803c41f33c0f98e836b01b9b3e6b700967236ee845d92aa88834a981a1d2332a",
+      "bytes": 587
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c67c50feb588f59abd2b06bb7970dd00609e36edc2049f5787282df5df2dc266",
+      "bytes": 559
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:antithrombotic_melena_tarry_stool_peri_dental_papercut_v2@7995e059b662ecd538c2",
+    "source_record_sha256": "aa9711a0d31e858e467e642a3c5da7c4fed7eb7fe35301a9e1ab2e0ff8643eb4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0157683e1c39c226dba425a56f9340ef3229b8f459fd51ac2aeb32dd9fd3eb96",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b40b185d2331b24ed6c3"
+}

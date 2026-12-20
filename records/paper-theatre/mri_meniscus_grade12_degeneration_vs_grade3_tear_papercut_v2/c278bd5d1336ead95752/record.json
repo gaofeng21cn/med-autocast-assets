@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "mri_meniscus_grade12_degeneration_vs_grade3_tear_papercut_v2",
+  "title": "膝核磁半月板I度II度内部退变信号未达关节面保守练肌对比III度撕裂交锁关节镜指征立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "膝核磁半月板I度II度内部退变信号未达关节面保守练肌对比III度撕裂交锁关节镜指征立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "核磁报告少量关节腔积液是关节滑膜受刺激的保护性反应抽水打封闭不是首选治本",
+      "肩膝核磁报告必须结合医生查体卡锁弹响不单看文字自己吓自己",
+      "mri_meniscus_grade12_degeneration_vs_grade3_tear_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    372,
+    557
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      386,
+      571
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "transparent_ratio": 0.1499,
+    "opaque_ratio": 0.7698,
+    "translucent_ratio": 0.0734,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 529,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "mri_meniscus_grade12_degeneration_vs_grade3_tear_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      372,
+      557
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c24a6b689807eca329255af6fa53de7175dacebe7eedb69bee79ab0b96801d24",
+      "bytes": 96990
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b5d013d355507ed184c857cb4df4aa196470c1ff38c38099b1df628aefe046cb",
+      "bytes": 49671
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f175109dabd7a20bc1eb179d1ec9597088f88eb76e0b6cb7176b9957775f85ca",
+      "bytes": 590
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "35cd74a34c4f818a734e0b1091ede717ccd41a888364b758f7c25491f28f4a69",
+      "bytes": 550
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:mri_meniscus_grade12_degeneration_vs_grade3_tear_papercut_v2@ed476903c27d48525955",
+    "source_record_sha256": "6695850d685d7b33c01a9d03c47b66092ca5a3fdd0db37853b2f2420f970a049",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "3cdf4041cdbded34f54d4766aa6afc722c158ceaed0da52d00903a7c841d6300",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 386,
+        "height": 571,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c278bd5d1336ead95752"
+}

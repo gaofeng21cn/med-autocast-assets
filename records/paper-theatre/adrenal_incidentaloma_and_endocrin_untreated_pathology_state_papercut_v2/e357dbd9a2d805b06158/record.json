@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "adrenal_incidentaloma_and_endocrin_untreated_pathology_state_papercut_v2",
+  "title": "体检肾上腺结节偶发瘤与醛固酮排查未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "体检肾上腺结节偶发瘤与醛固酮排查未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "cardiovascular"
+    ],
+    "pair_group_id": "adrenal_incidentaloma_and_endocrin_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "体检肾上腺结节偶发瘤与醛固酮排查高危病理状态切面",
+      "多数体检小于3厘米低CT值肾上腺偶发瘤为无功能良性腺瘤",
+      "adrenal_incidentaloma_and_endocrin_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2104,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "adrenal_incidentaloma_and_endocrin_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e7ad4f4d492e770b3d5770d002ba655c6d8f5dcb454ca212a0774cf6c0a404c1",
+      "bytes": 245210
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9b31c85dae9b81621b9d3a30fcaaffb1a70a192c91ca13bf7c27f2062c5f47d0",
+      "bytes": 63484
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a50d19aeb19e4a0542af7b1578cfcdc324e4cb078a40175e759d8e4e013751c2",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d32b636f0622a8f3f8baeea21ab14bab68af26cab886cb3e72655ecee17ca849",
+      "bytes": 551
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:adrenal_incidentaloma_and_endocrin_untreated_pathology_state_papercut_v2@f5ae4166a30bd274ac6a",
+    "source_record_sha256": "e9b1eefeb20dc82974d474e16e6c7bace47d1669dba87cca5990a9585c9e7924",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "160b72104ae19365ecc956d0aeb001bedf5c3ea6762762548c25a920f9e218f9",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e357dbd9a2d805b06158"
+}

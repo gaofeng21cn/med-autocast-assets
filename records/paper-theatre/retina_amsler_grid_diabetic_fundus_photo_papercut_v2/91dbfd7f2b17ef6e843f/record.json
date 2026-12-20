@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "retina_amsler_grid_diabetic_fundus_photo_papercut_v2",
+  "title": "阿姆斯勒方格表单眼测视物变形黄斑变性与糖友每年免散瞳眼底照相防网脱失明立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "阿姆斯勒方格表单眼测视物变形黄斑变性与糖友每年免散瞳眼底照相防网脱失明立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "眼前突发密集黑影飞蚊伴闪电感或黑幕遮挡高度警惕视网膜裂孔脱离黄金48小时急诊",
+      "糖尿病确诊起即使视力1.0也必须每年查一次眼底",
+      "retina_amsler_grid_diabetic_fundus_photo_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    586,
+    467
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      600,
+      481
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      586,
+      467
+    ],
+    "transparent_ratio": 0.2861,
+    "opaque_ratio": 0.6795,
+    "translucent_ratio": 0.0254,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1441,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "retina_amsler_grid_diabetic_fundus_photo_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      586,
+      467
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "e06e3f21acab82d538dbcd7554dd8b59579300f33efb7da81a7327314c3389fa",
+      "bytes": 124260
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d761706be292c55bb45972d13f63964b8a3a262151acfe56674c37ef600170f4",
+      "bytes": 52893
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1bb65a47bbd1a20927e31421632bf5a9c7914db26cd51936f1f6b78df241a02a",
+      "bytes": 583
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9df07a0a7cff457d88312efc08dbf98dcb424eef7e692e1fbb3cf05d7a789dbd",
+      "bytes": 544
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:retina_amsler_grid_diabetic_fundus_photo_papercut_v2@82e6d68f5594a5dcbbd2",
+    "source_record_sha256": "d80e0f08380c4e122cd9220eacb4c59d07616628f8706f1a864fd93dd8d9a24a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "afb34aaca8695289a0932d801ca56bbfe4923f4f45e55236c5ed39605a421f60",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 600,
+        "height": 481,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "91dbfd7f2b17ef6e843f"
+}

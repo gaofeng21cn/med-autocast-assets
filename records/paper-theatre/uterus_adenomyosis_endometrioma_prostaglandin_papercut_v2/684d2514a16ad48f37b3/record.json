@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "uterus_adenomyosis_endometrioma_prostaglandin_papercut_v2",
+  "title": "前列腺素风暴伴子宫内膜异位巧囊腺肌症病灶致子宫平滑肌剧烈痉挛痛经立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "前列腺素风暴伴子宫内膜异位巧囊腺肌症病灶致子宫平滑肌剧烈痉挛痛经立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "pair_group_id": "endometriosis_ectopic_myometrial_cramp_vs_calm_uterine_cavity_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "继发性进行性加重痛经子宫内膜异位症巧克力囊肿",
+      "原发性痛经前列腺素过高子宫缺血痉挛",
+      "uterus_adenomyosis_endometrioma_prostaglandin_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2080,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "uterus_adenomyosis_endometrioma_prostaglandin_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "743a2d81c44df1948058efb93d69d41e7799f318352b4b21266cb52aafac6915",
+      "bytes": 273596
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ad9d9455ca60bcd49cdd6a1c07f4dfb1a510e285777d769b6cb6e1a6c83182e9",
+      "bytes": 65481
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "10e2615f9fab580227c46e36b0da58484bf2d2b44bb0326ab832d44a91c3658e",
+      "bytes": 699
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9d91353f9eef42885cae1272cc73f640da8c277dbb2a3028b658ded233d41caa",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:uterus_adenomyosis_endometrioma_prostaglandin_papercut_v2@ea23d5c5d74c616a09cb",
+    "source_record_sha256": "4f5b7e1fdf6aecc1e85fa858a4972009fb74240baea5e92fe91e032397fc148a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d16bcc6e8b14524911cad82628acebcce236f4df23a2103f258bb1c353dedbdc",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "684d2514a16ad48f37b3"
+}

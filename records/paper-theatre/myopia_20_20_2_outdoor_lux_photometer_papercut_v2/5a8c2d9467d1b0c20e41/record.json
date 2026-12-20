@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "myopia_20_20_2_outdoor_lux_photometer_papercut_v2",
+  "title": "每日户外2小时万级照度阳光刺激视网膜多巴胺防近视与一拳一尺一寸护眼标立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "每日户外2小时万级照度阳光刺激视网膜多巴胺防近视与一拳一尺一寸护眼标立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "近视度数不可逆警惕治愈近视神器和假护眼贴",
+      "每半年建立屈光发育档案监测眼轴增长率",
+      "myopia_20_20_2_outdoor_lux_photometer_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    586,
+    467
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      600,
+      481
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      586,
+      467
+    ],
+    "transparent_ratio": 0.2861,
+    "opaque_ratio": 0.6795,
+    "translucent_ratio": 0.0254,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1415,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "myopia_20_20_2_outdoor_lux_photometer_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      586,
+      467
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "674ff9d03c67a65cc6e42e0148d114304e1350af109fd8a13117e2eb58879e15",
+      "bytes": 124364
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ac3b3c70a11c1b0b4ece1f01b3e29536fb38f6ee78976c3d93a8da67f9b5ae0b",
+      "bytes": 51490
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9a24a5d588eb72296bc473bcb0ab9b3e7575a5f1f37bd088203c137a61babe39",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "66dd2cf04ad6e820ba4462820f268e67628e012c524f0129126443885fd18d82",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:myopia_20_20_2_outdoor_lux_photometer_papercut_v2@c3289053b6ac054c8938",
+    "source_record_sha256": "5bb555515c917e9ac956346a3a427e5a31c336380e6187c6c92f2ec9a0641442",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "02f52a88083c8bf587db7abdde5ecaf454c552663f7794e565f3916e945415e6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 600,
+        "height": 481,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5a8c2d9467d1b0c20e41"
+}

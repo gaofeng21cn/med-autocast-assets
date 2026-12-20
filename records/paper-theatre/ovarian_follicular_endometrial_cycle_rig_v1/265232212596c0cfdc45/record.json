@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ovarian_follicular_endometrial_cycle_rig_v1",
+  "title": "卵巢卵泡发育排卵黄体28天周期轮盘与子宫内膜同步增厚脱落可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "卵巢卵泡发育排卵黄体28天周期轮盘与子宫内膜同步增厚脱落可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "多囊卵巢稀发排卵与子宫内膜长期无孕激素保护风险",
+      "异常子宫出血排卵期出血内膜息肉与短效避孕药调经",
+      "月经周期内分泌同步转盘可动剪纸",
+      "ovarian_follicular_endometrial_cycle_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 7,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ovarian_follicular_endometrial_cycle_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9ac79aa8d6f76476e30224ad1e74fa25edf262e93d4a753f590190a4f2ccdf67",
+      "bytes": 106426
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "3812d13ebf8cd57d2e6998a7574dc806c04135721da73fde7b8e71aaf7f969ee",
+      "bytes": 2168
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2050293b8463b4807de134145d3945e17450626a5f077eac688342e3532d7215",
+      "bytes": 62759
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "c045c6990657b49030f0aa1db4d407158f5fcb95e1b397d4a67da86c3e6f0fe6",
+      "bytes": 56884
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fa70e799a467f1518aa9b376fa83e736ba6a0ccc61bdefd0429b5a19766ada99",
+      "bytes": 573
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0abc223c2e3409dac867ad7e034de8ee58893413ac27e726f52f360795867e71",
+      "bytes": 522
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ovarian_follicular_endometrial_cycle_rig_v1@c8186b56712993f5191d",
+    "source_record_sha256": "a92a308ac11686bd060ff558a45310bc3c55bdaa8dcc895eda036d49aa4ec5d7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "413c2fd086b7c592d6a129c0e41c9e82f05587f215537a56c7b425cb4a5c63d4",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "265232212596c0cfdc45"
+}

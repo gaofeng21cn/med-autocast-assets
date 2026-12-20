@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "t1dm_carb_counting_glucagon_school_kit_papercut_v2",
+  "title": "儿童1型糖尿病基础加餐时胰岛素碳水计数与防低血糖急救方糖随身包立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "儿童1型糖尿病基础加餐时胰岛素碳水计数与防低血糖急救方糖随身包立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "pediatrics"
+    ],
+    "aliases": [
+      "1型糖尿病胰岛β细胞自身免疫受损需终身胰岛素绝不能停药试偏方",
+      "生病发热呕吐警惕酮症酸中毒DKA烂苹果味急诊",
+      "t1dm_carb_counting_glucagon_school_kit_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "t1dm_carb_counting_glucagon_school_kit_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a9aff7a7b7d7309d7dfeb798cbfb5ae9e1a0187d35c50302292a84521a529608",
+      "bytes": 175620
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "b290725eb30bd83791b3466e19268311f06a4f902aec8e3b6cd0d71e0325c9a2",
+      "bytes": 67067
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "37f4a661e928e20a265f33178311a8e38371e2af4e0ce369683ea3f05825938a",
+      "bytes": 578
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "63fd11093bd7901174d6f88d076387cb31482f77b11b19fa657ae5b3dc8e0d43",
+      "bytes": 530
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:t1dm_carb_counting_glucagon_school_kit_papercut_v2@1952b173e2b9f8f15221",
+    "source_record_sha256": "3021c9cf14b6d5715e0b208229a7aef57aada05c962f033fca6dfa58f73cacd5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d3c91e89a5e9d1d2a276f8999d3719f7377f3a75ec71b6bb5dfe3ff86bb8324c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "3419fe842f642db21b98"
+}

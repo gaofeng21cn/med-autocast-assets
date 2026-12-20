@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "tooth_subgingival_calculus_deep_pocket_bone_loss_papercut_v2",
+  "title": "黑褐龈下牙结石深嵌牙周袋致牙龈红肿溢脓牙槽骨水土流失退缩牙齿松动立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "黑褐龈下牙结石深嵌牙周袋致牙龈红肿溢脓牙槽骨水土流失退缩牙齿松动立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "pair_group_id": "periodontal_calculus_alveolar_resorption_vs_clean_sulcus_firm_gingiva_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "牙周炎不洗牙牙槽骨不可逆吸收老掉牙真相",
+      "牙菌斑矿化牙结石刺激牙龈出血口臭",
+      "tooth_subgingival_calculus_deep_pocket_bone_loss_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2072,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "tooth_subgingival_calculus_deep_pocket_bone_loss_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2f288812f69c89630159b5e0b12945450dc687ae9c16ebaaadec27ab1a7ea2d6",
+      "bytes": 275642
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1fe19487165702125f91098cd39f6dc4ebae8c6524b3a674e7e2a745e3c2e4cf",
+      "bytes": 63412
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8cb8838f50e48d91dcbf8cb700344f0bdc0527080378a2174d3348f8eb87c471",
+      "bytes": 702
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "275ab9a5e5323dd9b701c5c4fd571de58937f5ad6038c52e29d26896a67dcf25",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:tooth_subgingival_calculus_deep_pocket_bone_loss_papercut_v2@60a2d0c921962dda2c75",
+    "source_record_sha256": "b1aa620ec54245837259510fbf5d3311c8cbc77efb7f9b7178f976841659aab8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d655b0978f736a937b915d6a1b99bcd3c5c45f5a2debf63714998fe3d5e7b424",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "24cb9de5e15f5ee0ad0c"
+}

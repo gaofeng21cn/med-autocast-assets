@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "gastroscope_urea_breath_pylori_rig_v1",
+  "title": "胃镜探查胃窦黏膜皱襞与螺旋鞭毛幽门螺杆菌旋动可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "胃镜探查胃窦黏膜皱襞与螺旋鞭毛幽门螺杆菌旋动可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "幽门螺杆菌螺旋鞭毛钻入胃黏液层与四联根除",
+      "胃镜活检萎缩性胃炎肠化生靶向观察",
+      "C13C14呼气试验尿素酶分解动态机关",
+      "gastroscope_urea_breath_pylori_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    33,
+    28,
+    1019,
+    347
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1036,
+      388
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      33,
+      28,
+      1019,
+      347
+    ],
+    "transparent_ratio": 0.5889,
+    "opaque_ratio": 0.3678,
+    "translucent_ratio": 0.0302,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 223,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "gastroscope_urea_breath_pylori_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      33,
+      28,
+      1019,
+      347
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "cad66c61697602a8d4ac355d7461ea8b2e586deb83221710980b403fd5608297",
+      "bytes": 97384
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "edf0ebea41f2d250dc8bd63f3799cc5b0940bff2ba7ce08cb7d7eb03bda616a8",
+      "bytes": 1487
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0ba606967468cdd28b1199c8589662fed21b27cfb5e73401ca1869adb49127ed",
+      "bytes": 52244
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "ab690c6bcb25eebcc6af0ca16937a7eeca72823c53fbbcffceaa2a8ee12f9c56",
+      "bytes": 52834
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "04731ffcc0a9a13fda96749052d77202a4b1b8ca5539eb86431080397ea237b5",
+      "bytes": 571
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "da51620f1dcc9f1cfe29f235417cb3c138d8518df979b638fbe2783bcd3cd14d",
+      "bytes": 508
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:gastroscope_urea_breath_pylori_rig_v1@98ca2f4a8efdac2e6216",
+    "source_record_sha256": "0a3474b9e07ac27a045f20fe1e3ee2cbe87d9f20f4237df95e3af6e78b38f3a4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "50e33026a85fbefdc73a6607ac08fe31df8d692702806cf323faf4d3544d8959",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1036,
+        "height": 388,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "58078c1d92c76251f32a"
+}

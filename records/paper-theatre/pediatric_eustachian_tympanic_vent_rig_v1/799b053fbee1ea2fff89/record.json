@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pediatric_eustachian_tympanic_vent_rig_v1",
+  "title": "儿童短平宽咽鼓管通气平衡中耳压力与鼓膜听小骨振动可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "儿童短平宽咽鼓管通气平衡中耳压力与鼓膜听小骨振动可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "儿童感冒后急性中耳炎耳痛与精神呼吸居家红旗识别",
+      "高热惊厥侧卧计时不掐人中不塞嘴与川崎病五联征排查",
+      "儿童中耳咽鼓管解剖可动剪纸",
+      "pediatric_eustachian_tympanic_vent_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    49,
+    24,
+    914,
+    309
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      934,
+      348
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      49,
+      24,
+      914,
+      309
+    ],
+    "transparent_ratio": 0.7363,
+    "opaque_ratio": 0.1923,
+    "translucent_ratio": 0.0481,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 160,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pediatric_eustachian_tympanic_vent_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      49,
+      24,
+      914,
+      309
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "41c329753533f358f156b14603c2f160be4e9f287a7eaac4fd0f9072d494affa",
+      "bytes": 64838
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "305009f4141e783dd35660a3f9257971f13c64de75c27f33848c87d88370ffb8",
+      "bytes": 1837
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3f34f39a8958d3a7f75fc883f38872dcaa4fb09f6331ee4f5974b51c0e76e743",
+      "bytes": 54938
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "8b0ea7b0bd744bc63e32e3df20023072e1076c3b113bb6f934d453b4a026d8dc",
+      "bytes": 45800
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "04d1f524c700e20dfe520c420d064778f63705f541e4d22258768665710186f2",
+      "bytes": 573
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "ddbdc218a354bb0feb8c9e8d79adeb815fed1b5c6a4ee0f443e59e1dc5ad0006",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pediatric_eustachian_tympanic_vent_rig_v1@e9e281373d8a5a322fad",
+    "source_record_sha256": "420d94822103d58ccee3d64166e296a8a9280689c52459ba2fa76b7b4b026a3f",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cf3d908d2b5c16dbed8fc9f6dd56beb84a43b265031781ea1e4fd601f1e4197a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 934,
+        "height": 348,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "799b053fbee1ea2fff89"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ecg_athlete_bradycardia_vs_av_block_pacemaker_papercut_v2",
+  "title": "运动达人夜间生理性窦缓无需起搏对比二度II型三度房室阻滞黑矇起搏指征立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "运动达人夜间生理性窦缓无需起搏对比二度II型三度房室阻滞黑矇起搏指征立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "心率50多次无头晕乏力活动能升上去多为良性生理性窦缓",
+      "现代MRI兼容心脏起搏器远离强磁电焊手机对侧接听",
+      "ecg_athlete_bradycardia_vs_av_block_pacemaker_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1684,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ecg_athlete_bradycardia_vs_av_block_pacemaker_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "52d4593628a4917a6d85f9da3be375b2ce67da387a6bd521fc60bf29540075b9",
+      "bytes": 175906
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "872978eb25e8e626cf7c6ea9d4145fd372951455c426a53780e1a02a07537ef7",
+      "bytes": 67892
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c764eb4499fe1c706db74e0fb3f39b208d1ae7188b9fe793e946997fad235a33",
+      "bytes": 587
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "db29818402db5f21b17c89d00aa6173551e438586f119395c1b435b7ff29e257",
+      "bytes": 537
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ecg_athlete_bradycardia_vs_av_block_pacemaker_papercut_v2@2e48919624147a269af4",
+    "source_record_sha256": "16eb190069d84b93ee91fd5ef53a4e8cb2a02cddbb093802331f79df5a52ab21",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b355e2cacd458fadcbc7f860376555f3c2a061a4e85c84e21fc2f6d2b1b1db71",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "006fb52a933558fc960b"
+}

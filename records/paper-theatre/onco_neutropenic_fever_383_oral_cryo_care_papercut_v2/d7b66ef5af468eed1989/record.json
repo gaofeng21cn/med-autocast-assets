@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "onco_neutropenic_fever_383_oral_cryo_care_papercut_v2",
+  "title": "化疗后7至14天骨髓抑制低谷期发热超38.3度粒缺急诊红卡与高蛋白止吐护航立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "化疗后7至14天骨髓抑制低谷期发热超38.3度粒缺急诊红卡与高蛋白止吐护航立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "hematology"
+    ],
+    "aliases": [
+      "放化疗不是不能吃发物鸡鸭鱼蛋高蛋白充足热量才是扛住疗程本钱",
+      "免疫检查点抑制剂警惕免疫性肺炎结肠炎甲减早报早用激素可逆",
+      "onco_neutropenic_fever_383_oral_cryo_care_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "onco_neutropenic_fever_383_oral_cryo_care_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "497f6555981e39095c591fbbcd603b977003e83a62a25c2bd598ee19d6aff257",
+      "bytes": 143648
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "ff6bd22c92ad816e858277a7b9c5a2e870d0d98bac1837d22b95748a97f97f5a",
+      "bytes": 59360
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8e5d4f62d39289a64fbd2bd4aea37a9e6c07378561c701034217e3b2cb5b2148",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "449dccb271409cd982d2b8963349b72e392da6c3d9fb04f49c88296d3540b6cb",
+      "bytes": 536
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:onco_neutropenic_fever_383_oral_cryo_care_papercut_v2@d62b7328c4c26994c88a",
+    "source_record_sha256": "dd6e43cf5518d831d49a8da9278b27e21e9dac9ee3d18125638a69ba37325d1a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "eea356fdcbd488f9e55c2363e0c37fcbfdd5a9997a615616b4a994bd1a08091d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d7b66ef5af468eed1989"
+}

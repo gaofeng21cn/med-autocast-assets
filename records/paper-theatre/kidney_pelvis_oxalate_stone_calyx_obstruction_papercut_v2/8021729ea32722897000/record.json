@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "kidney_pelvis_oxalate_stone_calyx_obstruction_papercut_v2",
+  "title": "饮水不足高草酸高钠尿浓缩致肾盏草酸钙结石坠入输尿管口伴肾盂积水立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "饮水不足高草酸高钠尿浓缩致肾盏草酸钙结石坠入输尿管口伴肾盂积水立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "pair_group_id": "renal_calyx_staghorn_calcium_stone_vs_hydrated_clear_pelvis_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "肾结石输尿管结石肾绞痛血尿肾积水",
+      "浓缩深黄尿液结晶成石剖面",
+      "kidney_pelvis_oxalate_stone_calyx_obstruction_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2114,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "kidney_pelvis_oxalate_stone_calyx_obstruction_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "da45e24c08be3cbeab5af5aff04d240813774d92be7b33d3fef097e343002641",
+      "bytes": 246080
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "1b006bff29a84c1ba4232f726ca7d960d7802e4c2119505f464da3643521e068",
+      "bytes": 60613
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "71ea90a86e7bc6f5610cad20ca3a3d41fa0274a2adc3f395c8168416690cb937",
+      "bytes": 698
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "60dde7d49a52f0be231672d12f9c03adfd5047d97f19a2a06e3dad355169e7c8",
+      "bytes": 532
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:kidney_pelvis_oxalate_stone_calyx_obstruction_papercut_v2@ad114d3f7f0b7f5d80b5",
+    "source_record_sha256": "679328d5d1f033b74ea6a1ef18a7f839cb707e3b0f40f0abf2c76a67c25d1cbf",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "322bc05d49b39b3249139d9288a8b83d63590fd6d31f886ff1c2ef61359b1589",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8021729ea32722897000"
+}

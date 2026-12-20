@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "migraine_aura_diary_moh_limit_calendar_papercut_v2",
+  "title": "偏头痛闪光先兆诱因日记本与止痛药每月不超10天防药物过度使用头痛日历立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "偏头痛闪光先兆诱因日记本与止痛药每月不超10天防药物过度使用头痛日历立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental"
+    ],
+    "aliases": [
+      "搏动性偏头痛怕光怕吵发作早期吃曲普坦或NSAIDs",
+      "雷击样剧痛伴发热颈硬瘫痪立即急诊排脑出血",
+      "migraine_aura_diary_moh_limit_calendar_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "migraine_aura_diary_moh_limit_calendar_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "90366c489822d86cc55fe360b6fd58e768b0024f5dab72887b98905ed11e5cc4",
+      "bytes": 144608
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "8adc9c22dca4c70737c95990e47707240eafd6114d13e2ca3b0c61f73e65cf9f",
+      "bytes": 59708
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ed29a15b366e0fe3067b353edb751fb71c654e9672b4be868462fbdb4f8dc312",
+      "bytes": 577
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a0ca96428a9d3b2e7185a1174a37ecc14a6c0f8e5edbc25b979167cb9a0a4475",
+      "bytes": 537
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:migraine_aura_diary_moh_limit_calendar_papercut_v2@14794d974cd56b046053",
+    "source_record_sha256": "735ece7bd3ac1b2867a99c77ad377def3ffc93b6c7f85391027a85d897cd92ae",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e46302a5eb64ad1de42d4731e59c7a0f95868d81bde74b41e47e9cba37c37cbb",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b1a32dc00ea2ebea3a9a"
+}

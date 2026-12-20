@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "colon_dry_scybalous_stool_melanosis_laxative_papercut_v2",
+  "title": "结肠水分过度重吸收干硬羊粪球嵌顿伴长期滥用刺激性泻药结肠黑变立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "结肠水分过度重吸收干硬羊粪球嵌顿伴长期滥用刺激性泻药结肠黑变立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary"
+    ],
+    "pair_group_id": "colonic_impacted_dry_stool_vs_hydrated_fiber_smooth_transit_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "布里斯托1型2型干硬便嵌顿与番泻叶大黄致结肠黑变病",
+      "慢性便秘肠道干涩推进停滞剖面",
+      "colon_dry_scybalous_stool_melanosis_laxative_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2144,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "colon_dry_scybalous_stool_melanosis_laxative_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "dde8f3f62d64c45c10d1bd57d83f8f78524ef0391a0587a18b82873efcad0c30",
+      "bytes": 273494
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3c8b224859fab6818bfe057bc1e2f96b2a3ca6c98049bc5dc3bbaecf2ee32609",
+      "bytes": 61867
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c67ec706afe4064172e3792982facc063a5ec71d85cc4076db440b67673cbd4b",
+      "bytes": 698
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "31a52e2a13c9e015d459ffcd691bd4b09847c88afa8cccb46af757216cf5b481",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:colon_dry_scybalous_stool_melanosis_laxative_papercut_v2@19bd3c35244661bae143",
+    "source_record_sha256": "3d23d2daaa4730749c83eee5963ac3de30f92290df516dc17742c968a3d081ae",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8fb368e2a26e5f780034f9fe5e6374493dd31b7be38c86b353c19cc35b25ea2a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5d4b2aa35c075d67f651"
+}

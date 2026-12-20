@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "allergy_skin_prick_sige_vs_igg_intolerance_myth_papercut_v2",
+  "title": "真过敏看皮肤点刺与血清特异性sIgE结合病史对比食物IgG不耐受大套盲目忌口智商税避坑卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "真过敏看皮肤点刺与血清特异性sIgE结合病史对比食物IgG不耐受大套盲目忌口智商税避坑卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "pediatrics"
+    ],
+    "aliases": [
+      "食物IgG阳性只代表近期吃过该食物的正常免疫记忆绝不能据此给孩子戒掉鸡蛋牛奶致营养不良",
+      "呼吸困难喉头水肿血压下降严重过敏反应立即平卧抬腿打肾上腺素笔叫120",
+      "allergy_skin_prick_sige_vs_igg_intolerance_myth_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "allergy_skin_prick_sige_vs_igg_intolerance_myth_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1d848d800a52d6bbbdc9491b1bfabcb93f3f122b0983709c3e9a4494556df15b",
+      "bytes": 142190
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "3a1d48147bae5e3ab5da2205d08f512d5066e87accc03d42dc4927ec4e87b221",
+      "bytes": 59555
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "255db9e22a68bd9b6cd1b4f5a3497bd1e78f43ac27696cde200b7920adbe3b85",
+      "bytes": 586
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "46c31ec32bd29a35f4f02f46029de753c50bce658cf6a11a546f77218b418d16",
+      "bytes": 557
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:allergy_skin_prick_sige_vs_igg_intolerance_myth_papercut_v2@71af353dd4ddd16c6240",
+    "source_record_sha256": "1d418385b917d8e650ca8cb300cbdb0f225cb6ebd62ed07c5820573ae408cb0e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "93c662b47e4960188ba47f9da00cd77aae64f74e8dee592f42b6707641fac600",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "6f477a45903e777bf955"
+}

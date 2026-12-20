@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "temporomandibular_condyle_disc_hinge_rig_v1",
+  "title": "颞下颌关节髁突与关节盘张闭口同步旋转前滑防弹响卡锁可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "颞下颌关节髁突与关节盘张闭口同步旋转前滑防弹响卡锁可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "下巴张嘴咔哒弹响颞下颌关节紊乱TMD关节盘可复性前移位",
+      "水平阻生智齿顶坏邻牙冠周炎拔除评估与口腔溃疡超过两周排查",
+      "颞下颌铰链滑动可动剪纸",
+      "temporomandibular_condyle_disc_hinge_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    51,
+    32,
+    1271,
+    189
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1290,
+      218
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "transparent_ratio": 0.5915,
+    "opaque_ratio": 0.3466,
+    "translucent_ratio": 0.0429,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 136,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "temporomandibular_condyle_disc_hinge_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "63d0aeee4c5d57c2a3ccab8ebe2436c02317366d756e122a4280b31ff52f431a",
+      "bytes": 57334
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "9765eaad1015db4ddeb359938e948aae50f0a912ac47be7f34a1c6e6d116b991",
+      "bytes": 1815
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "e967df31b9ba4bb3e7bd871e75834e6055277e0747283b48ead77b7612bdcbd2",
+      "bytes": 45704
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "2718c0db26f3ca2c1fb21e0c0dfac2b4ffda5aa2aed4f9276d93a61e6b9f3fd9",
+      "bytes": 43156
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "48d5d2b2715a52cfc715a924fb29ee4a72397b1fa08117f00a1ba217403dfe5a",
+      "bytes": 577
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "0762f1568381fba0b2974a57cfa6e6fb3127f85fa182696eeea0edace2862437",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:temporomandibular_condyle_disc_hinge_rig_v1@89c307ce983ef9d9a9f2",
+    "source_record_sha256": "435fc6ad410cc064110d3f26e06df1fdd4abb0ac9b2f2a2757acebb9ed2679d1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "74936e63bc284b7c5b9ec435f53c58254244eea751a40195cd9c6594b48175c1",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1290,
+        "height": 218,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "83de8e3c32fc89040e2f"
+}

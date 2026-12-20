@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "liver_lean_reversed_healthy_lobule_papercut_v2",
+  "title": "科学减重控糖运动后肝内脂滴消退恢复红润光泽与锐利边缘健康肝脏立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "科学减重控糖运动后肝内脂滴消退恢复红润光泽与锐利边缘健康肝脏立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "hepatic_steatosis_masld_fat_droplets_vs_lean_crimson_liver_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "减重7%至10%早期脂肪肝完全逆转健康肝",
+      "正常红润肝实质无脂滴堆积对照",
+      "liver_lean_reversed_healthy_lobule_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2105,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "liver_lean_reversed_healthy_lobule_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a9fb7f4d3d9958048400ad8628e52abff9cf85238e2ef6489118eccbe25ed0e5",
+      "bytes": 275284
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "0f9cd29f389a1acc622df560a6199324ea1bc688dd99f74750aeb0a13c72cc49",
+      "bytes": 64598
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1306c653e523469cc23608d69343cd6cbee1ab8c994e3874875046d7ad94be4c",
+      "bytes": 688
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e20d333801d4861f0270bb01c4f2354a19b9550a8c6e36c4492738a63f39fb86",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:liver_lean_reversed_healthy_lobule_papercut_v2@b8d9d554c037c9acc287",
+    "source_record_sha256": "e6aa9e29edf327346f449ae3215cc2ce2ee949b7faafea7328db6f6b0a9cca88",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "bac6541cd7f3d742c755e67448bb39c98e1f1317078faa7999ea5e778fc77f0d",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "dbcdc7201a2ac8e606e9"
+}

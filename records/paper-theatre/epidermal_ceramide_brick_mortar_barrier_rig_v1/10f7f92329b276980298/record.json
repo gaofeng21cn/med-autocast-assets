@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "epidermal_ceramide_brick_mortar_barrier_rig_v1",
+  "title": "表皮角质细胞砖块与神经酰胺脂质灰浆锁水屏障闭合防经皮失水可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "表皮角质细胞砖块与神经酰胺脂质灰浆锁水屏障闭合防经皮失水可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "dermatology"
+    ],
+    "aliases": [
+      "特应性皮炎湿疹玫瑰痤疮砖墙结构受损与保湿霜修复锁水",
+      "外用糖皮质激素指尖单位FTU阶梯降级防反跳",
+      "皮肤屏障砖墙锁水可动立体剪纸",
+      "epidermal_ceramide_brick_mortar_barrier_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    31,
+    26,
+    994,
+    246
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1018,
+      288
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "transparent_ratio": 0.6029,
+    "opaque_ratio": 0.33,
+    "translucent_ratio": 0.0453,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 351,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "epidermal_ceramide_brick_mortar_barrier_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8c7b9235c26b87d92b16320f43144cd68b8661fdd328a8bba0e01728023d35fa",
+      "bytes": 83408
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "e45584b1256244b7884a2e1447ebf551563aec769167ba72e7a3be1993821752",
+      "bytes": 2226
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "4d97c177845e7e5cd9d77751dfe85d7813d618168a3ce7b9289da42c82f11594",
+      "bytes": 46466
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "3643c6526005adf5e84479b174ca5379d020b3d91a69ed09ab279cc2787ed450",
+      "bytes": 46123
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "7d71830a3bddf5bf291177d4e23e4e125612e8b02873ed3e2a01db9e280d3a93",
+      "bytes": 577
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "964e2463fc996630b91c5c8ee113f6f6739aac6604d80e634e1e7e47be81ff65",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:epidermal_ceramide_brick_mortar_barrier_rig_v1@a292eaf2167b36ecf9f9",
+    "source_record_sha256": "9aab7c4ed51cc6eb58de81768098ca69bebeb9d6ca3508f024ff0d36b26a7193",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "b481858b09ba3831b45577ead00f314ae455467dcaecf5217bf84b11b25e1473",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1018,
+        "height": 288,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "10f7f92329b276980298"
+}

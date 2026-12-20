@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "dvt_asymmetric_calf_swelling_compression_sock_papercut_v2",
+  "title": "单侧小腿突发肿胀增粗超3厘米急性深静脉血栓严禁按摩泡脚防肺栓塞警示靴立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "单侧小腿突发肿胀增粗超3厘米急性深静脉血栓严禁按摩泡脚防肺栓塞警示靴立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular"
+    ],
+    "aliases": [
+      "长途飞机术后卧床每小时勾脚踝泵运动防DVT",
+      "单侧腿肿热痛立即制动做下肢静脉彩超严禁揉捏推拿",
+      "dvt_asymmetric_calf_swelling_compression_sock_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    595
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      609
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "transparent_ratio": 0.2776,
+    "opaque_ratio": 0.6922,
+    "translucent_ratio": 0.022,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1639,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "dvt_asymmetric_calf_swelling_compression_sock_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      595
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1a153c7b9c9202a9e9d8c0045824a23fd5072c3b34b24575dd33bfa149ac0d40",
+      "bytes": 176338
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a10ffb720e3df01451612b606068545c5fe7a11cd98f51a6c3d40c909078a501",
+      "bytes": 67790
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3ddada5a933091bafd749d051cc4499fd3df1e87054e58a0658caad1513316f1",
+      "bytes": 587
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "dd86af5ff0e64cf83a7c11961100bc16d4a9d6f95fa9784687186e6ca2e99e60",
+      "bytes": 539
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:dvt_asymmetric_calf_swelling_compression_sock_papercut_v2@1d947adf1310a70d9af5",
+    "source_record_sha256": "dc59fbc5cb5e57f3b8e837ee0f2e7c9dedd51412b1f0fb16c3b0715aaebbb8a4",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7e108a90129ad3759e865a67a57a8b9262fb282dffc54193d0fa651741b93f53",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 609,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "645f05e76f3b6360b11c"
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pancreatic_cysts_ipmn_and_bile_duc_untreated_pathology_state_papercut_v2",
+  "title": "胰腺囊肿胆管扩张与CA199报告解读未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "胰腺囊肿胆管扩张与CA199报告解读未规范干预病理受损高危状态（1:1 锁轮廓前态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening"
+    ],
+    "pair_group_id": "pancreatic_cysts_ipmn_and_bile_duc_pathology_vs_relieved_v2_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "胰腺囊肿胆管扩张与CA199报告解读高危病理状态切面",
+      "胆囊切除术后胆总管轻度代偿性增宽至8至10毫米若肝功正常多属生理代偿",
+      "pancreatic_cysts_ipmn_and_bile_duc_untreated_pathology_state_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2111,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pancreatic_cysts_ipmn_and_bile_duc_untreated_pathology_state_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a1819705c1a0752b394197eeea423912c4822b9844967c1de515a9f7157e8cbd",
+      "bytes": 299782
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "247fb35dbb41da7f05660ec3621a7ec24fbff13f38feca8edf05d781c9e5c33b",
+      "bytes": 69804
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "831a5681f9d0b3d04926758399c513c1b2e98d4340b9ae8f79063fec1c503476",
+      "bytes": 714
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "51779acd3a6d11ec55d9a8dfe4c16447b872feb206691cb8d4b4afd9b76569ce",
+      "bytes": 547
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pancreatic_cysts_ipmn_and_bile_duc_untreated_pathology_state_papercut_v2@52881ac40697c71b62d5",
+    "source_record_sha256": "d0b79188cb89b2232ba4819a32bb803059f4058ca3dfca16c70b8e1e2a06e8d0",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "f30bda5b5286195d1e5c3372e678e24ce8cc3bf414faddcc3ffc56504e3c3c61",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9e37a4e85bf92bda29d5"
+}

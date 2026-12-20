@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pituitary_sella_normal_decompressed_chiasm_papercut_v2",
+  "title": "药物缩瘤或经鼻蝶微创术后视交叉悬空减压且正常垂体柄信号清晰立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "药物缩瘤或经鼻蝶微创术后视交叉悬空减压且正常垂体柄信号清晰立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "pituitary_macroadenoma_chiasm_compression_vs_decompressed_sella_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "泌乳素瘤药物缩小或术后视交叉解除压迫",
+      "正常蝶鞍垂体与视交叉解剖间隙对照",
+      "pituitary_sella_normal_decompressed_chiasm_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2100,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pituitary_sella_normal_decompressed_chiasm_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "70dd7a98922074b43b85a82644c3a04ab5922384812e6ec234e4c8cbc729c6e6",
+      "bytes": 283180
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "71b8ebb3361e4796d27e5e5d93f6aeb6c2595f004d9fcb5789d71801a45aaf37",
+      "bytes": 62120
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "c17c6ecdd9d41f293e7946b5412325edd333b87928dd814ff66823bf799f48d1",
+      "bytes": 696
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "8f1f02afd3c0891f11848c3e223323bf445dcdc3a1449078b071222025cffb48",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pituitary_sella_normal_decompressed_chiasm_papercut_v2@57eeeca6c4f9768f4c74",
+    "source_record_sha256": "c6e741e36e18f765625a4f94e1c95423d130439bee5c9f4456a96b5ee5bc436a",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "399903eb544588992e079c9139f5f5fdaf6508bfec8d697dda5ba44b71f8540b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "8ff5ec7ae3eb21070951"
+}

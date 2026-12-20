@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "flu_48h_oseltamivir_vs_common_cold_viral_papercut_v2",
+  "title": "甲乙流高热全身酸痛48小时抗流感黄金窗对比普通病毒感冒不用抗生素模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "甲乙流高热全身酸痛48小时抗流感黄金窗对比普通病毒感冒不用抗生素模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "阿莫西林头孢只杀细菌对病毒感冒完全无效",
+      "退烧看精神舒适度温水擦浴禁用酒精擦身",
+      "flu_48h_oseltamivir_vs_common_cold_viral_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 482,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "flu_48h_oseltamivir_vs_common_cold_viral_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "8d6a3517092d2fb860ee2ad74228697bbdb4d677a63fdd57a8928188cdf78aac",
+      "bytes": 121796
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "6ba512229543ad63cf598f23e59acf9ba6235e0b1461e4a514848c23dc6acd4c",
+      "bytes": 55090
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1177299e2084f8fd7cf315ea7cf974a2fd1e5c851c686ddad0d187fb3d1fd1db",
+      "bytes": 582
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "da2287f499fd12884388a86eaf53d2668bafd8b50443e11b7fc363cd1c813e4d",
+      "bytes": 537
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:flu_48h_oseltamivir_vs_common_cold_viral_papercut_v2@ab3cc0d698f7df07900d",
+    "source_record_sha256": "f6997ef99b216ad1ea885be792c50d3c84b6d316f62dfdf9395b3668867586ed",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "97fec9353935ca8809e6302859ff969d17f3b5927527f5365f9f51f387293ad0",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b429ff73c597a7d225e3"
+}

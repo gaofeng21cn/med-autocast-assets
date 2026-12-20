@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "nutrition_vitd_folate_omega3_evidence_tier_papercut_v2",
+  "title": "室内办公族普遍缺乏的维生素D3日补400至800IU对比盲目大剂量脂溶性维A维E中毒警示盘立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "lifestyle"
+  ],
+  "discovery": {
+    "category": "lifestyle",
+    "display_title": "室内办公族普遍缺乏的维生素D3日补400至800IU对比盲目大剂量脂溶性维A维E中毒警示盘立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "蛋白粉只是提纯乳清大豆蛋白饮食肉蛋奶吃够的普通人多喝并不会自动长肌肉",
+      "多种补剂叠加核对元素总剂量防伤肝肾结石",
+      "nutrition_vitd_folate_omega3_evidence_tier_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "transparent_ratio": 0.276,
+    "opaque_ratio": 0.6945,
+    "translucent_ratio": 0.0215,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1743,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "nutrition_vitd_folate_omega3_evidence_tier_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "6034daabc2c887ed4d9537025dbf9106d079d259a02760f30bd7f746311cd515",
+      "bytes": 163322
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d5d000fd7e549c7d25e3f4d52bd3a25f7b0e51e5fead0b07aa6b3db3ee7a7dfe",
+      "bytes": 58053
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a1d38a0eff9d8775a8e5f7ac48998acd0908984549771b26cec70273985ca5d0",
+      "bytes": 584
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "708e81e9dc3e08ef996394d36beee52ba9c500b11af2e75336bae6ee4d57edf4",
+      "bytes": 550
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:nutrition_vitd_folate_omega3_evidence_tier_papercut_v2@6b2b8de6e43adad30e55",
+    "source_record_sha256": "aa19d6953e127469f75bbfa22d986c1cd56452729d43ea651d23e43c606f2795",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fe5f85532c594d5e1dfae918f9776234e22bb52f908f291102fce26268c3bcc7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "c87df8cd784f701dd2ed"
+}

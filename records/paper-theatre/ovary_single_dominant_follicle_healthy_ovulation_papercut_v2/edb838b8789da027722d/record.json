@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "ovary_single_dominant_follicle_healthy_ovulation_papercut_v2",
+  "title": "改善胰岛素敏感性与科学促排后单枚优势成熟卵泡破壁规律排卵健康卵巢立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "改善胰岛素敏感性与科学促排后单枚优势成熟卵泡破壁规律排卵健康卵巢立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "pcos_polycystic_pearl_necklace_ovary_vs_dominant_ovulatory_follicle_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "规律排卵优势卵泡发育黄体健全卵巢",
+      "恢复正常周期健康排卵卵巢对照",
+      "ovary_single_dominant_follicle_healthy_ovulation_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2140,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "ovary_single_dominant_follicle_healthy_ovulation_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "dcade2c6bb081b4e482e541515ee4861d5c44977672e5a73056a4822fadb2430",
+      "bytes": 285668
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5f2aa416775bc998716653a89c00d16da3fb3ec2862764cb849d1df82a656ac6",
+      "bytes": 68316
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fb0ab37f42fd586c991d38b4b94847fb2aea95849d2b0bd85be6835219bb44cd",
+      "bytes": 702
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e25e5a4aad8c2a7d82302ccf62b1d18f74799efc8854d22b4e8e237a096c3072",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:ovary_single_dominant_follicle_healthy_ovulation_papercut_v2@ace86eab84f78f1e2ee7",
+    "source_record_sha256": "d6f23f3adcfcab42ba27028ced93e0588f111762403b1eb72be129b8e8255ccd",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "e6050a12319d21ad27f85f5aef9bc5a853a890d1dfda76169e99f0e539c8a26c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "edb838b8789da027722d"
+}

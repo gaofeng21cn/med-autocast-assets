@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bone_trabeculae_porous_disconnected_fragile_papercut_v2",
+  "title": "重度骨质疏松松质骨骨小梁变细断裂呈空洞蜂窝状轻微弯腰即脆性骨折立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "pathology"
+  ],
+  "discovery": {
+    "category": "pathology",
+    "display_title": "重度骨质疏松松质骨骨小梁变细断裂呈空洞蜂窝状轻微弯腰即脆性骨折立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "endocrine_metabolic"
+    ],
+    "pair_group_id": "osteoporotic_broken_trabecular_arch_vs_dense_load_bearing_bone_pair",
+    "state_role": "pathology",
+    "aliases": [
+      "DXA骨密度T值小于-2.5椎体压缩骨折高危空心骨",
+      "骨量大量流失脆弱松质骨微观切面",
+      "bone_trabeculae_porous_disconnected_fragile_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2142,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "bone_trabeculae_porous_disconnected_fragile_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1959afcddf02d51ce331c2ed7ecc494f0ffbde1c9826f89c304ce0d329975ea8",
+      "bytes": 296984
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "94af2f5a78f3f11444933cd4918cef8cbf9d33c5006fd209ff7a966056ba1de1",
+      "bytes": 64664
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "e5f4f267cb2025783a16c3740155a6f000fdfc8acb4254dadedc8004aa9314f6",
+      "bytes": 697
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "6a62e80a1584de340326afa8b2373e6841f530c6ccb1e486fd99b8c27514c34f",
+      "bytes": 532
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bone_trabeculae_porous_disconnected_fragile_papercut_v2@74225fb7c08e20dd83d5",
+    "source_record_sha256": "2d19cce6ba16442a10af11e1e67c2362f47a4275de40f1f948a166ad76b7a15e",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "591671cb64a96dc625e8ef7c6102c9bd6d79df90c1b021be84b1cf12992d5a9b",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5d184c7b15c502a10296"
+}

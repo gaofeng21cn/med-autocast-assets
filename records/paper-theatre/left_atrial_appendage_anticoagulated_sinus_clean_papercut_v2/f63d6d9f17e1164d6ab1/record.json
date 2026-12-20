@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "left_atrial_appendage_anticoagulated_sinus_clean_papercut_v2",
+  "title": "CHA2DS2-VASc评分规范抗凝或消融恢复窦律后心房规律搏动左心耳洁净零血栓立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "CHA2DS2-VASc评分规范抗凝或消融恢复窦律后心房规律搏动左心耳洁净零血栓立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "cardiovascular",
+      "neuro_sleep_mental"
+    ],
+    "pair_group_id": "atrial_appendage_fibrillation_eddy_clot_vs_sinus_rhythm_protected_atrium_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "规范口服抗凝药或左心耳封堵消融守护无栓心房",
+      "窦性心律正常心房排空无淤血对照",
+      "left_atrial_appendage_anticoagulated_sinus_clean_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2129,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "left_atrial_appendage_anticoagulated_sinus_clean_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b11c542858e24a8656453984daea51d83dfad582ecfc29d93c7626dff78b1fff",
+      "bytes": 274654
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7b309384a551ae6fc4ff379378d7284ef3949107076bc8c14cb13d30b76adeb3",
+      "bytes": 63310
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "212c7dca571569c0647756415497b20428eb8701c48930d5d2799fbc933dbe4f",
+      "bytes": 702
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a4248174bb54d0d44ac2fa9befac207af9b2ecc22dad446ee037a9ed84ad10ce",
+      "bytes": 535
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:left_atrial_appendage_anticoagulated_sinus_clean_papercut_v2@0e375015cd819b4a7513",
+    "source_record_sha256": "c1b4cd945a7866e1e30d3fcd7884d714bd0aaefa65505efa372a21a46666ad72",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "090c73ca9aed59c0a89647e2a7f60256cf49ab1423a6e8293f4956d03865804f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "f63d6d9f17e1164d6ab1"
+}

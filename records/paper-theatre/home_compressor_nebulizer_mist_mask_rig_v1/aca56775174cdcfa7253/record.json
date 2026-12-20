@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "home_compressor_nebulizer_mist_mask_rig_v1",
+  "title": "医用雾化杯微米气溶胶挡板振荡出雾与面罩呼气瓣联动可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "医用雾化杯微米气溶胶挡板振荡出雾与面罩呼气瓣联动可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "pediatrics"
+    ],
+    "aliases": [
+      "家用雾化器3至5微米雾粒直达下呼吸道",
+      "制氧机血氧仪雾化杯居家规范使用动态",
+      "儿童平静安静面罩雾化给药机关",
+      "home_compressor_nebulizer_mist_mask_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    51,
+    22,
+    843,
+    331
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      864,
+      368
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      51,
+      22,
+      843,
+      331
+    ],
+    "transparent_ratio": 0.7252,
+    "opaque_ratio": 0.231,
+    "translucent_ratio": 0.0302,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 13,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "home_compressor_nebulizer_mist_mask_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      51,
+      22,
+      843,
+      331
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a83838bee8595a4e87408e74bf6c15ab24e3fd8d72d0a0ef74abd447b51c0ba1",
+      "bytes": 52000
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "0edc49bbb43c9be1a98a3c70358fa38ad24a792f187ffd76f73f6ecb0cf9591a",
+      "bytes": 1850
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "87529611177a0aed27c4f367b53ebeaf955a6933e8c5df6289816bc622259d6f",
+      "bytes": 43386
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "53cce9c957fd3929f0a5ad6152ccebeac3e48c6f6e639d1f02cde711a2575941",
+      "bytes": 36523
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "70abffd17576c89d89666df819312e16da0c2decff093a910031dad4f2153baf",
+      "bytes": 572
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "eaf7c0ba3929abf75f902b9e28f905e0f17a878423008e9579973585571492a5",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:home_compressor_nebulizer_mist_mask_rig_v1@8066e60d89b79888b80a",
+    "source_record_sha256": "76860cece2f4a7a94dfaa17ad6566d17d73cdfeeb7b6d68d76c524eafe33f29c",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "51d25685e79e24ff21661bf7aebfe11bfca65b09b78ba7f556337427c6466489",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 864,
+        "height": 368,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "aca56775174cdcfa7253"
+}

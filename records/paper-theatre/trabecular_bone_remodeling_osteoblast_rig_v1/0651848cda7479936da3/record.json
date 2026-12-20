@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "trabecular_bone_remodeling_osteoblast_rig_v1",
+  "title": "松质骨骨小梁拱桥内成骨细胞筑骨对比破骨细胞骨流失平衡杠杆偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "松质骨骨小梁拱桥内成骨细胞筑骨对比破骨细胞骨流失平衡杠杆偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "骨质疏松DXA骨密度T值与抗骨吸收促骨形成双轨机制",
+      "绝经后雌激素下降破骨加速与钙维D双膦酸盐护骨",
+      "骨代谢重塑动平衡可动剪纸",
+      "trabecular_bone_remodeling_osteoblast_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    29,
+    24,
+    973,
+    565
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      998,
+      588
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "transparent_ratio": 0.7618,
+    "opaque_ratio": 0.1704,
+    "translucent_ratio": 0.0457,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 11,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "trabecular_bone_remodeling_osteoblast_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      29,
+      24,
+      973,
+      565
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "2300b0234a596b74b37b0f1ea4b5c68638b24b5ca4e1b8d14548dc59c43f29ad",
+      "bytes": 104312
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "db897a2a1024ab6370eac5a6d1acf1f7ef0ce5eb99ef2bbbe3bda68c907eb3ca",
+      "bytes": 2170
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2f73192ea262a85d071c2fbe479cf22a9fd18e6c66beefc11eac143c036200d3",
+      "bytes": 62487
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "aa17f4938a5295483ee983b4767ae55891103bf3c26e7958d6fceca52d0bf020",
+      "bytes": 56598
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "f78e65388f699eddf03d3fda6f75b101f851d79b2f4f466330fd1e0515f4319b",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f3de5e7a044d5090fd8be69fe70bbc99ed42f9bdfdcf10531284df3a3e1c76da",
+      "bytes": 514
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:trabecular_bone_remodeling_osteoblast_rig_v1@c2d529ae5e38f9ba639a",
+    "source_record_sha256": "f07dd5a5b4c537d1f90a5d7ca7d7bbaa7e6850d0c07143d7f4846108927ed7c3",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ab9d58f961a9f1729caa4191e730048b94e36fc8156c0c3378671c54334c2cd8",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 998,
+        "height": 588,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "0651848cda7479936da3"
+}

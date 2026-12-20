@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "mast_cell_ige_degranulation_lock_rig_v1",
+  "title": "过敏原桥接肥大细胞表面IgE抗体触发组胺脱颗粒与抗组胺封锁机关偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "过敏原桥接肥大细胞表面IgE抗体触发组胺脱颗粒与抗组胺封锁机关偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy",
+      "dermatology"
+    ],
+    "aliases": [
+      "I型速发过敏反应IgE肥大细胞释放组胺机制",
+      "过敏性鼻炎荨麻疹抗组胺药锁住受体动态",
+      "严重过敏反应脱颗粒病理可动剪纸",
+      "mast_cell_ige_degranulation_lock_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    31,
+    26,
+    994,
+    246
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1018,
+      288
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "transparent_ratio": 0.6029,
+    "opaque_ratio": 0.33,
+    "translucent_ratio": 0.0453,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 343,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "mast_cell_ige_degranulation_lock_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      31,
+      26,
+      994,
+      246
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "073002db0549507df6ae0c8f649f4843fa86da1be30b3c35195a13ad5b5bbfad",
+      "bytes": 83478
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "ad3b0169e20734360dd4ddaed99dd41089145b4057559a7e8978a759dfa4d810",
+      "bytes": 2212
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a5a5415cac60c9e49b7a4699b1961696ee50de048c90d05e791bf7557efc93f3",
+      "bytes": 46906
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "599b4e48fe073a4d5bc09960ad28e2c5ebaab909eeaee17cc1d01e30b643b77a",
+      "bytes": 47510
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "a3483c623d9ed30dc8a3ca636d2d8b5296f1a565155866e48c56990a710d3ff1",
+      "bytes": 570
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "197639db5bfd3e90af5786f0e4b6e1a271ce72180c256281c1544cf7a471396a",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:mast_cell_ige_degranulation_lock_rig_v1@a6f03c3977995dc541e9",
+    "source_record_sha256": "34e4ee0390a70439083ec116caa9ab0755f281a946281115a608ba75c09bdad0",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "5f3cd0e69bcf9e6f111d03f10ecb47c8bed730b488a3e50b643af2cf80d66656",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1018,
+        "height": 288,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "de09de243fff2bf28245"
+}

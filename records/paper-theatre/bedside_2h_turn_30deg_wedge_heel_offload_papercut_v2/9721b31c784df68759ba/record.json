@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "bedside_2h_turn_30deg_wedge_heel_offload_papercut_v2",
+  "title": "卧床老人30度侧倾软枕悬空足跟骶尾部防压疮与半卧位慢喂糊状餐防吸入性肺炎立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "卧床老人30度侧倾软枕悬空足跟骶尾部防压疮与半卧位慢喂糊状餐防吸入性肺炎立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "皮肤受压发红按压不褪色已是1期压疮严禁用力按摩揉搓破损微血管",
+      "导尿管集尿袋永远低于膀胱高度防尿液倒流引起尿源性败血症",
+      "bedside_2h_turn_30deg_wedge_heel_offload_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    590,
+    547
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      604,
+      561
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "transparent_ratio": 0.1114,
+    "opaque_ratio": 0.8577,
+    "translucent_ratio": 0.0283,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "bedside_2h_turn_30deg_wedge_heel_offload_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      590,
+      547
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a639cc27414f729dd9dc907779d142ecfca684f863ca72769d3b47be5a9917dc",
+      "bytes": 171274
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "d1dd077362fb5163a1a0a88308863627eb360e06ede7b17462c17b8f4e6e11ab",
+      "bytes": 67151
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "cb4e8c71a0f33355466d312c0012dc2c9b4d396d1230b0326005c0538c5e474c",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "3497b2eed7a7a80513517bb0e11367a149ef877fecef31673f016f553d3b55bd",
+      "bytes": 543
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:bedside_2h_turn_30deg_wedge_heel_offload_papercut_v2@3017482cbe3d29339e5c",
+    "source_record_sha256": "278a0ff71fe5dc9106c8e5e3a3a0762527f9cf4c02805d9224fe24532579a329",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "12c724610ed38e6549721819905260f342ac4be2e090dcbf383e0dadb766fb1a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 604,
+        "height": 561,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "9721b31c784df68759ba"
+}

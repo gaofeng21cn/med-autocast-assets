@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pancreatic_ipmn_main_duct_ca199_mrcp_papercut_v2",
+  "title": "胰腺囊性灶MRCP分清良性浆液囊腺瘤与主胰管扩张壁结节IPMN高危随访模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "胰腺囊性灶MRCP分清良性浆液囊腺瘤与主胰管扩张壁结节IPMN高危随访模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "gi_hepatobiliary",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "胆囊切除术后胆总管轻度代偿性增宽至8至10毫米若肝功正常多属生理代偿",
+      "CA19-9受胆道炎症结石影响可显著假性升高排梗阻后复查",
+      "pancreatic_ipmn_main_duct_ca199_mrcp_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    610,
+    559
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      624,
+      573
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "transparent_ratio": 0.1132,
+    "opaque_ratio": 0.8566,
+    "translucent_ratio": 0.0274,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 888,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pancreatic_ipmn_main_duct_ca199_mrcp_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      610,
+      559
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "041975081234c1bcd848a76d43909e5572d4e58e93bdaf52ac3d84a06b93872a",
+      "bytes": 179278
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "9e0b35c29e04df6a14cd5da10bbccb452bd43d17f23958c5b99d5cc9c3fd6ea3",
+      "bytes": 60234
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1205d0ab73a736e6d5efa7eab1019b8058a5280be49fc2dc9dc23f6944977a2d",
+      "bytes": 578
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a5931e4e637fcfc2d8ac95561a4c366669b12ce04a14ef636dc583d03d9b710c",
+      "bytes": 534
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pancreatic_ipmn_main_duct_ca199_mrcp_papercut_v2@7618a406086229442617",
+    "source_record_sha256": "2dadf4342ee33f93c15053254e6dd061c17c502c6d4db401f48f8d78c43e5646",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "fe0c166bbb619620a780d27c290926f13d47441c3b24d52fbe12149734714668",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 624,
+        "height": 573,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "396a69967e42cffaaaa6"
+}

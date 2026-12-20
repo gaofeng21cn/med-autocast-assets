@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "newborn_back_to_sleep_bare_crib_jaundice_papercut_v2",
+  "title": "婴儿独立硬质床垫仰卧清空床围毛绒枕头防窒息与24小时内早现黄疸白陶土便立即就诊卡立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "婴儿独立硬质床垫仰卧清空床围毛绒枕头防窒息与24小时内早现黄疸白陶土便立即就诊卡立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics"
+    ],
+    "aliases": [
+      "灰白色浅淡陶土样大便高度警惕先天性胆道闭锁争取60天内葛西手术黄金期",
+      "宝宝生理性溢奶拍嗝竖抱对比喷射性呕吐体重不增就医",
+      "newborn_back_to_sleep_bare_crib_jaundice_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    594,
+    383
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      608,
+      397
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "transparent_ratio": 0.5814,
+    "opaque_ratio": 0.3555,
+    "translucent_ratio": 0.0454,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "newborn_back_to_sleep_bare_crib_jaundice_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      594,
+      383
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "cdbdbb6e89ede7850390c9a1f40e88222d694dfae12e835143fe2a662e570fc3",
+      "bytes": 72180
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "62e27758a6c13531943a2d8e134c5e439d2fea1d5cb71615d410a0314ab2eb39",
+      "bytes": 48225
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "05a0d252493041bcf47b2f95e058240a0df9a42c0ba33ef25cbae6380a196353",
+      "bytes": 580
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b4128f64aa4ef7f65508ba874d154b3827193cf320aba004ad0334203e582ec6",
+      "bytes": 555
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:newborn_back_to_sleep_bare_crib_jaundice_papercut_v2@21cd241783ed0c003ba0",
+    "source_record_sha256": "a2598e5c14f935ab2243005d92c427cefdc89983e8055fe9a4cea983da62c412",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "768634b89a3f34b1ab32bcb185de5e1b141bd6144c191ec1695eee96034cf83c",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 608,
+        "height": 397,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "d62f111053fd09cbccff"
+}

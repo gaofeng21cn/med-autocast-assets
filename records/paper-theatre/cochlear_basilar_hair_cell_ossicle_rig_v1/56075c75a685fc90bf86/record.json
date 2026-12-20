@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cochlear_basilar_hair_cell_ossicle_rig_v1",
+  "title": "锤砧镫听骨链杠杆放大声波推动卵圆窗与耳蜗毛细胞共振可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "physiology"
+  ],
+  "discovery": {
+    "category": "physiology",
+    "display_title": "锤砧镫听骨链杠杆放大声波推动卵圆窗与耳蜗毛细胞共振可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental"
+    ],
+    "aliases": [
+      "突发性耳聋72小时黄金抢救窗内耳微循环毛细胞保护",
+      "耵聍自洁排移机制对比棉签掏耳把耳屎推向鼓膜深处",
+      "中耳内耳声学传导可动剪纸",
+      "cochlear_basilar_hair_cell_ossicle_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    49,
+    24,
+    914,
+    309
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      934,
+      348
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      49,
+      24,
+      914,
+      309
+    ],
+    "transparent_ratio": 0.7363,
+    "opaque_ratio": 0.1923,
+    "translucent_ratio": 0.0481,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 159,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cochlear_basilar_hair_cell_ossicle_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      49,
+      24,
+      914,
+      309
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "91fc2fed098cd1e1e05acff5a4f73bcbe2ab7fa8c5775309e12b5f3d3cf36ee2",
+      "bytes": 65258
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "fd4fc02e45f911b6c191d6af47016f2afcfbe7c015b71107d1a19bd720ef996f",
+      "bytes": 1837
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "a85c5b4dbc057145ca747900d8f98cefe3f8653d19265f7fea3bef9e7e119787",
+      "bytes": 56664
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "5f292ffed25be48c2afe756b9c8c6063da1050d3cc8a2463e51fe76d5137b56b",
+      "bytes": 46735
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "b0c3dc1990f62c4bbda24540705da1fc4343504c2865e4e7cfd9cea041219785",
+      "bytes": 573
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "574b66b628024ffe93c67821fa048ba7613835c9b1a8f3551c2d88a934a4ca37",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cochlear_basilar_hair_cell_ossicle_rig_v1@9936ba7ea97de2f954ee",
+    "source_record_sha256": "0dc66d0121c6f3082c7de69d2aebf1e66ccd3b36e330f8937f6a6c30b664eec8",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6768cfac2243908962cb8f583cc7962ec03c6c84705ca7c1221a2d44900ce2c5",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 934,
+        "height": 348,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "56075c75a685fc90bf86"
+}

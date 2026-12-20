@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cbc_lymph_node_mobile_vs_fixed_supraclavicular_papercut_v2",
+  "title": "感染反应性痛性滑动软淋巴结对比锁骨上无痛硬固定进行性肿大伴盗汗消瘦排查模型立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "感染反应性痛性滑动软淋巴结对比锁骨上无痛硬固定进行性肿大伴盗汗消瘦排查模型立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "hematology",
+      "oncology_screening"
+    ],
+    "aliases": [
+      "女性腿上偶尔磕碰青紫血常规凝血全正常多为单纯性紫癜毛细血管脆性无需恐慌白血病",
+      "伴牙龈自发渗血黑便血小板显著降低立即血液科就诊",
+      "cbc_lymph_node_mobile_vs_fixed_supraclavicular_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    552,
+    624
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      566,
+      638
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "transparent_ratio": 0.352,
+    "opaque_ratio": 0.6168,
+    "translucent_ratio": 0.0223,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cbc_lymph_node_mobile_vs_fixed_supraclavicular_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      552,
+      624
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "b5ae97bcbb56b426bb4af96a7bb0fa51af3d7f5c95901c493b5e4cf8c540527c",
+      "bytes": 144398
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2e2b2e511cc5c6ac4786117dd65547b2e368cb42f18dd8513420eb7d2084feff",
+      "bytes": 60389
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "76a45c6070a049e06f27d7355fd6da32fc8494f02d0dfc9186023b2f0cf4a08b",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "14e1d06190b63975c629ac7128aaeb7d4676593620f9906bebdd4089c32a98e2",
+      "bytes": 550
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cbc_lymph_node_mobile_vs_fixed_supraclavicular_papercut_v2@456e6bf9f1866f22fe90",
+    "source_record_sha256": "2ebe61e3b2b500c9b77bbb29a9d8b616a5cc084baa70976b396d568fa4d9686b",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "6d7a1cb6464825c22ce6e2742f19d8d3e8c6ca09cf301f7f8f7aadd51f8ddc8f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 566,
+        "height": 638,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "afdd1d0a5ae4b9947cbf"
+}

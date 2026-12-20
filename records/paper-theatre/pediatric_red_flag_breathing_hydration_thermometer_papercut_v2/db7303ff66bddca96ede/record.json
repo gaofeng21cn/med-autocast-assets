@@ -1,0 +1,149 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pediatric_red_flag_breathing_hydration_thermometer_papercut_v2",
+  "title": "儿童发烧腹泻看精神状态三凹征呼吸频率与尿量口服补液盐III分诊盾立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "triage_maps"
+  ],
+  "discovery": {
+    "category": "triage_maps",
+    "display_title": "儿童发烧腹泻看精神状态三凹征呼吸频率与尿量口服补液盐III分诊盾立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "3个月内小婴儿发热超38度立即就医",
+      "轮状诺如腹泻首选低渗口服补液盐III防脱水不饿肚子",
+      "pediatric_red_flag_breathing_hydration_thermometer_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    596,
+    575
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      610,
+      589
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "transparent_ratio": 0.4402,
+    "opaque_ratio": 0.5138,
+    "translucent_ratio": 0.0329,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 458,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pediatric_red_flag_breathing_hydration_thermometer_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      596,
+      575
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "9c7d50e633a4b9f1996d2e23fead27a5a149a498715952e2a290a49985b11ecf",
+      "bytes": 121860
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "2cf2c54482ad4a35a7445b0474e4bfaa466ccd03e43b76b84e55fd48f0162c88",
+      "bytes": 53987
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "14dfa5513cbb142c265f97a4bf134e6893a3d1365fab74c1163809dbdfe42ae5",
+      "bytes": 592
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "953d7d0ff5814071747ed7ff0f2902aa84b86a806a9a860577df223688708e1f",
+      "bytes": 529
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pediatric_red_flag_breathing_hydration_thermometer_papercut_v2@c6232283657158e78250",
+    "source_record_sha256": "a0301ae817d6f5b5963163e9dcab7fd2001ef9b13e806361d716726ecc7a5e71",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "cf3d620c703304521a102840d42ccd83e89a7986e7982b2cdc168c36d5b39e55",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 610,
+        "height": 589,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "db7303ff66bddca96ede"
+}

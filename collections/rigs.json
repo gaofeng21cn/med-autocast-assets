@@ -1,0 +1,1374 @@
+{
+  "schema": "med.autocast_assets.rigs_index.v2",
+  "total_rigs": 72,
+  "rigs": [
+    {
+      "rig_id": "adrenal_cortisol_circadian_clock_rig_v1",
+      "asset_id": "paper:adrenal_cortisol_circadian_clock_rig_v1@400ead771e8971ec10a0",
+      "revision": "400ead771e8971ec10a0",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "adrenal_incidentaloma_and_endocrine_lab_guide",
+      "series_ids": [
+        "adrenal_incidentaloma_and_endocrine_lab_guide",
+        "hypothyroidism_levothyroxine_and_post_thyroidectomy"
+      ],
+      "title": "肾上腺皮质醇早八点高峰午夜低谷24小时昼夜节律钟可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/adrenal_cortisol_circadian_clock_rig_v1/400ead771e8971ec10a0/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/adrenal_cortisol_circadian_clock_rig_v1/400ead771e8971ec10a0/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "anorectal_pelvic_angle_squat_stool_rig_v1",
+      "asset_id": "paper:anorectal_pelvic_angle_squat_stool_rig_v1@17418a90eccf6d810d35",
+      "revision": "17418a90eccf6d810d35",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "renal_urology"
+      ],
+      "canonical_series_id": "hemorrhoid_fistula_surgery_and_wound_care",
+      "series_ids": [
+        "hemorrhoid_fistula_surgery_and_wound_care",
+        "anorectal_and_uti_common",
+        "constipation"
+      ],
+      "title": "耻骨直肠肌套索随脚踩小板凳放松拉直肛直角顺畅排便机关偶",
+      "rig_path": "payloads/paper-theatre/anorectal_pelvic_angle_squat_stool_rig_v1/17418a90eccf6d810d35/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/anorectal_pelvic_angle_squat_stool_rig_v1/17418a90eccf6d810d35/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "anterior_chamber_trabecular_iop_valve_rig_v1",
+      "asset_id": "paper:anterior_chamber_trabecular_iop_valve_rig_v1@41934d7d62091d1f41a0",
+      "revision": "41934d7d62091d1f41a0",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "glaucoma_and_retinal_sight_protection",
+      "series_ids": [
+        "glaucoma_and_retinal_sight_protection",
+        "adult_eye_and_ent_common",
+        "dry_eye_mgd_and_cataract_decisions"
+      ],
+      "title": "眼球前房角小梁网房水循环引流阀与眼压视神经杯盘守护可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/anterior_chamber_trabecular_iop_valve_rig_v1/41934d7d62091d1f41a0/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/anterior_chamber_trabecular_iop_valve_rig_v1/41934d7d62091d1f41a0/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "antithrombotic_coagulation_balance_rig_v1",
+      "asset_id": "paper:antithrombotic_coagulation_balance_rig_v1@096db9b21c30e06c8495",
+      "revision": "096db9b21c30e06c8495",
+      "rig_family": "clinical_instrument_rig",
+      "category": "mechanism",
+      "medical_systems": [
+        "cardiovascular",
+        "hematology"
+      ],
+      "canonical_series_id": "anticoagulant_antiplatelet_bleeding_and_clot_safety",
+      "series_ids": [
+        "anticoagulant_antiplatelet_bleeding_and_clot_safety",
+        "coagulation_d_dimer_and_thrombophilia_guide"
+      ],
+      "title": "抗凝抗血小板防血栓获益对比出血风险阻尼动平衡天平可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/antithrombotic_coagulation_balance_rig_v1/096db9b21c30e06c8495/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/antithrombotic_coagulation_balance_rig_v1/096db9b21c30e06c8495/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "autoimmune_complement_joint_synovium_rig_v1",
+      "asset_id": "paper:autoimmune_complement_joint_synovium_rig_v1@1e6274a6ae470a096723",
+      "revision": "1e6274a6ae470a096723",
+      "rig_family": "organ_physiology_rig",
+      "category": "mechanism",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "lupus",
+      "series_ids": [
+        "lupus",
+        "rheumatoid_arthritis",
+        "axial_spondyloarthritis"
+      ],
+      "title": "自身免疫失衡指针回拨达标缓解与补体C3C4滑膜保护盾联动可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/autoimmune_complement_joint_synovium_rig_v1/1e6274a6ae470a096723/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/autoimmune_complement_joint_synovium_rig_v1/1e6274a6ae470a096723/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "autonomic_tilt_table_baroreflex_rig_v1",
+      "asset_id": "paper:autonomic_tilt_table_baroreflex_rig_v1@dd7a6f654090cc3b4945",
+      "revision": "dd7a6f654090cc3b4945",
+      "rig_family": "clinical_instrument_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "cardiovascular"
+      ],
+      "canonical_series_id": "syncope_orthostatic_hypotension_and_fainting",
+      "series_ids": [
+        "syncope_orthostatic_hypotension_and_fainting"
+      ],
+      "title": "卧立位直立倾斜试验床体抬升与颈动脉窦压力反射脑灌注表盘可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/autonomic_tilt_table_baroreflex_rig_v1/dd7a6f654090cc3b4945/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/autonomic_tilt_table_baroreflex_rig_v1/dd7a6f654090cc3b4945/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "balanced_harvard_plate_glycemic_dial_rig_v1",
+      "asset_id": "paper:balanced_harvard_plate_glycemic_dial_rig_v1@0b82ee3d2e1d7e5781ba",
+      "revision": "0b82ee3d2e1d7e5781ba",
+      "rig_family": "clinical_instrument_rig",
+      "category": "lifestyle",
+      "medical_systems": [
+        "primary_nutrition",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "adult_nutrition_and_supplements",
+      "series_ids": [
+        "adult_nutrition_and_supplements",
+        "weight_management",
+        "diabetes"
+      ],
+      "title": "211均衡餐盘蔬果优质蛋白全谷物配比与餐后平稳血糖指针可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/balanced_harvard_plate_glycemic_dial_rig_v1/0b82ee3d2e1d7e5781ba/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/balanced_harvard_plate_glycemic_dial_rig_v1/0b82ee3d2e1d7e5781ba/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "bone_marrow_hematopoietic_lineage_wheel_rig_v1",
+      "asset_id": "paper:bone_marrow_hematopoietic_lineage_wheel_rig_v1@b972afcef4f7fb30cfa3",
+      "revision": "b972afcef4f7fb30cfa3",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "hematology",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "anemia_iron",
+      "series_ids": [
+        "anemia_iron",
+        "lymph_nodes_bruising_and_cbc_guide",
+        "cancer_chemo_radiotherapy_home_care"
+      ],
+      "title": "骨髓造血微环境铁蛋白储备供给红系白系血小板三系分化轮盘可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/bone_marrow_hematopoietic_lineage_wheel_rig_v1/b972afcef4f7fb30cfa3/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/bone_marrow_hematopoietic_lineage_wheel_rig_v1/b972afcef4f7fb30cfa3/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "cardiac_four_chamber_valve_pump_rig_v1",
+      "asset_id": "paper:cardiac_four_chamber_valve_pump_rig_v1@1f3668f726083aca690b",
+      "revision": "1f3668f726083aca690b",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "echocardiography_and_heart_failure",
+      "series_ids": [
+        "echocardiography_and_heart_failure",
+        "cardiac_valve_and_cabg_postop_rehab",
+        "coronary_disease"
+      ],
+      "title": "四腔心脏搏动与二尖瓣主动脉瓣单向开合泵血可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/cardiac_four_chamber_valve_pump_rig_v1/1f3668f726083aca690b/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/cardiac_four_chamber_valve_pump_rig_v1/1f3668f726083aca690b/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "carotid_bifurcation_doppler_probe_rig_v1",
+      "asset_id": "paper:carotid_bifurcation_doppler_probe_rig_v1@aedcac234406af224409",
+      "revision": "aedcac234406af224409",
+      "rig_family": "clinical_instrument_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "cardiovascular",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "carotid_plaque_and_vascular_ultrasound",
+      "series_ids": [
+        "carotid_plaque_and_vascular_ultrasound",
+        "lipids",
+        "stroke"
+      ],
+      "title": "颈动脉Y型分叉处高频血管超声探头扫查内膜斑块可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/carotid_bifurcation_doppler_probe_rig_v1/aedcac234406af224409/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/carotid_bifurcation_doppler_probe_rig_v1/aedcac234406af224409/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "cerebral_circle_of_willis_thrombectomy_rig_v1",
+      "asset_id": "paper:cerebral_circle_of_willis_thrombectomy_rig_v1@062bf1c766de58976a79",
+      "revision": "062bf1c766de58976a79",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "cardiovascular"
+      ],
+      "canonical_series_id": "stroke",
+      "series_ids": [
+        "stroke",
+        "brain_mri_wmh_lacunar_and_aneurysm_guide"
+      ],
+      "title": "大脑中动脉急性栓塞黄金时间窗微导管取栓支架抓捕血栓可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/cerebral_circle_of_willis_thrombectomy_rig_v1/062bf1c766de58976a79/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/cerebral_circle_of_willis_thrombectomy_rig_v1/062bf1c766de58976a79/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "cervical_lumbar_intervertebral_disc_hinge_rig_v1",
+      "asset_id": "paper:cervical_lumbar_intervertebral_disc_hinge_rig_v1@11acb461b2c2c2d72314",
+      "revision": "11acb461b2c2c2d72314",
+      "rig_family": "organ_physiology_rig",
+      "category": "anatomy",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "low_back_pain",
+      "series_ids": [
+        "low_back_pain",
+        "neck_pain",
+        "axial_spondyloarthritis"
+      ],
+      "title": "相邻椎体屈伸铰链挤压髓核缓冲垫与椎间孔神经根间隙可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/cervical_lumbar_intervertebral_disc_hinge_rig_v1/11acb461b2c2c2d72314/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/cervical_lumbar_intervertebral_disc_hinge_rig_v1/11acb461b2c2c2d72314/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "cervical_squamocolumnar_hpv_brush_rig_v1",
+      "asset_id": "paper:cervical_squamocolumnar_hpv_brush_rig_v1@0c4ea5b5970d3a18e990",
+      "revision": "0c4ea5b5970d3a18e990",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "obgyn_breast",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "hpv_prevention",
+      "series_ids": [
+        "hpv_prevention",
+        "gynecology_common_findings",
+        "hysterectomy_myomectomy_and_conization_postop_care"
+      ],
+      "title": "宫颈鳞柱交界转化区TCT软毛刷360度轻柔旋转取样筛查可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/cervical_squamocolumnar_hpv_brush_rig_v1/0c4ea5b5970d3a18e990/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/cervical_squamocolumnar_hpv_brush_rig_v1/0c4ea5b5970d3a18e990/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "cgm_interstitial_sensor_glucose_dial_rig_v1",
+      "asset_id": "paper:cgm_interstitial_sensor_glucose_dial_rig_v1@21acd2ed7f26d247a37e",
+      "revision": "21acd2ed7f26d247a37e",
+      "rig_family": "clinical_instrument_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "youth_diabetes_family",
+      "series_ids": [
+        "youth_diabetes_family",
+        "diabetes",
+        "gestational_diabetes"
+      ],
+      "title": "动态血糖仪CGM皮下柔性探针与TIR达标区间趋势指针可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/cgm_interstitial_sensor_glucose_dial_rig_v1/21acd2ed7f26d247a37e/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/cgm_interstitial_sensor_glucose_dial_rig_v1/21acd2ed7f26d247a37e/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "cochlear_basilar_hair_cell_ossicle_rig_v1",
+      "asset_id": "paper:cochlear_basilar_hair_cell_ossicle_rig_v1@56075c75a685fc90bf86",
+      "revision": "56075c75a685fc90bf86",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "ear_care_otitis_and_sudden_hearing_loss",
+      "series_ids": [
+        "ear_care_otitis_and_sudden_hearing_loss"
+      ],
+      "title": "锤砧镫听骨链杠杆放大声波推动卵圆窗与耳蜗毛细胞共振可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/cochlear_basilar_hair_cell_ossicle_rig_v1/56075c75a685fc90bf86/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/cochlear_basilar_hair_cell_ossicle_rig_v1/56075c75a685fc90bf86/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "colonoscope_snare_polyp_resection_rig_v1",
+      "asset_id": "paper:colonoscope_snare_polyp_resection_rig_v1@fc23ec853ef6de758d42",
+      "revision": "fc23ec853ef6de758d42",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "colonoscopy_polyps_and_bowel_prep",
+      "series_ids": [
+        "colonoscopy_polyps_and_bowel_prep",
+        "colorectal_screening",
+        "rectal_organ_preservation",
+        "metastatic_colorectal_cancer"
+      ],
+      "title": "结肠镜弯曲先端部探查结肠袋与冷圈套器套切腺瘤息肉可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/colonoscope_snare_polyp_resection_rig_v1/fc23ec853ef6de758d42/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/colonoscope_snare_polyp_resection_rig_v1/fc23ec853ef6de758d42/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "contrast_ct_renal_hydration_clearance_rig_v1",
+      "asset_id": "paper:contrast_ct_renal_hydration_clearance_rig_v1@f6257b400e2ddc1bddac",
+      "revision": "f6257b400e2ddc1bddac",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "oncology_screening",
+        "renal_urology"
+      ],
+      "canonical_series_id": "tumor_markers_contrast_imaging_and_report_triage",
+      "series_ids": [
+        "tumor_markers_contrast_imaging_and_report_triage",
+        "health_checkup_guide",
+        "cancer_screening"
+      ],
+      "title": "增强CT造影评估通道与前后充分水化肾脏排泄表盘可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/contrast_ct_renal_hydration_clearance_rig_v1/f6257b400e2ddc1bddac/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/contrast_ct_renal_hydration_clearance_rig_v1/f6257b400e2ddc1bddac/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "coronary_stent_balloon_deployment_rig_v1",
+      "asset_id": "paper:coronary_stent_balloon_deployment_rig_v1@9d4bdfaf30ec77a4724a",
+      "revision": "9d4bdfaf30ec77a4724a",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "coronary_cta_stenosis_and_stent_care",
+      "series_ids": [
+        "coronary_cta_stenosis_and_stent_care",
+        "coronary_disease"
+      ],
+      "title": "冠脉导丝球囊扩张与金属网格支架撑开狭窄管腔可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/coronary_stent_balloon_deployment_rig_v1/9d4bdfaf30ec77a4724a/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/coronary_stent_balloon_deployment_rig_v1/9d4bdfaf30ec77a4724a/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "cpr_sternal_compression_recoil_aed_rig_v1",
+      "asset_id": "paper:cpr_sternal_compression_recoil_aed_rig_v1@c2650b471e3d2a03365d",
+      "revision": "c2650b471e3d2a03365d",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "cardiovascular",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "burns_wounds_bites_and_home_first_aid",
+      "series_ids": [
+        "burns_wounds_bites_and_home_first_aid",
+        "sports_injuries_and_first_aid",
+        "acute_abdominal_pain_triage"
+      ],
+      "title": "心肺复苏胸骨中下段5至6厘米垂直按压完全回弹与AED除颤放电可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/cpr_sternal_compression_recoil_aed_rig_v1/c2650b471e3d2a03365d/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/cpr_sternal_compression_recoil_aed_rig_v1/c2650b471e3d2a03365d/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "dermatoscope_polarized_abcde_reticle_rig_v1",
+      "asset_id": "paper:dermatoscope_polarized_abcde_reticle_rig_v1@a056134909d574c3b93b",
+      "revision": "a056134909d574c3b93b",
+      "rig_family": "clinical_instrument_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "dermatology",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "moles_melanoma_abcde_keloid_scars_and_hyperhidrosis",
+      "series_ids": [
+        "moles_melanoma_abcde_keloid_scars_and_hyperhidrosis"
+      ],
+      "title": "偏振光皮肤镜十字毫米标尺放大观察色素网络对称性ABCDE可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/dermatoscope_polarized_abcde_reticle_rig_v1/a056134909d574c3b93b/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/dermatoscope_polarized_abcde_reticle_rig_v1/a056134909d574c3b93b/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "epidermal_ceramide_brick_mortar_barrier_rig_v1",
+      "asset_id": "paper:epidermal_ceramide_brick_mortar_barrier_rig_v1@10f7f92329b276980298",
+      "revision": "10f7f92329b276980298",
+      "rig_family": "organ_physiology_rig",
+      "category": "mechanism",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "canonical_series_id": "acne_rosacea_and_skin_barrier_repair",
+      "series_ids": [
+        "acne_rosacea_and_skin_barrier_repair",
+        "common_skin_conditions",
+        "psoriasis_atopic_dermatitis_and_chronic_skin_care"
+      ],
+      "title": "表皮角质细胞砖块与神经酰胺脂质灰浆锁水屏障闭合防经皮失水可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/epidermal_ceramide_brick_mortar_barrier_rig_v1/10f7f92329b276980298/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/epidermal_ceramide_brick_mortar_barrier_rig_v1/10f7f92329b276980298/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "epinephrine_autoinjector_thigh_safety_rig_v1",
+      "asset_id": "paper:epinephrine_autoinjector_thigh_safety_rig_v1@b92bc934d4f6f889123c",
+      "revision": "b92bc934d4f6f889123c",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": "rabies_tetanus_and_tick_bite_exposure_grading",
+      "series_ids": [
+        "rabies_tetanus_and_tick_bite_exposure_grading",
+        "allergy_anaphylaxis_and_testing"
+      ],
+      "title": "肾上腺素自动注射笔大腿外侧垂直肌注与狂犬暴露冲洗免疫防护可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/epinephrine_autoinjector_thigh_safety_rig_v1/b92bc934d4f6f889123c/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/epinephrine_autoinjector_thigh_safety_rig_v1/b92bc934d4f6f889123c/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "epiphyseal_growth_plate_stadiometer_rig_v1",
+      "asset_id": "paper:epiphyseal_growth_plate_stadiometer_rig_v1@889f7bab65228f017b67",
+      "revision": "889f7bab65228f017b67",
+      "rig_family": "organ_physiology_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "pediatrics",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "child_growth",
+      "series_ids": [
+        "child_growth",
+        "precocious_puberty",
+        "child_obesity"
+      ],
+      "title": "长骨骨骺软骨生长板增殖带与立式身高尺生长曲线游标滑移可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/epiphyseal_growth_plate_stadiometer_rig_v1/889f7bab65228f017b67/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/epiphyseal_growth_plate_stadiometer_rig_v1/889f7bab65228f017b67/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "gallbladder_cystic_duct_oddi_sphincter_rig_v1",
+      "asset_id": "paper:gallbladder_cystic_duct_oddi_sphincter_rig_v1@e9c12b40fc285f5b0f75",
+      "revision": "e9c12b40fc285f5b0f75",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": "gallstones_and_pancreatitis_prevention",
+      "series_ids": [
+        "gallstones_and_pancreatitis_prevention",
+        "pancreatic_cysts_ipmn_and_bile_duct_dilation_guide",
+        "gi_biliary_postop_diet_dumping_and_recovery"
+      ],
+      "title": "胆囊收缩排胆汁经胆总管汇合胰管与Oddi括约肌阀门可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/gallbladder_cystic_duct_oddi_sphincter_rig_v1/e9c12b40fc285f5b0f75/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/gallbladder_cystic_duct_oddi_sphincter_rig_v1/e9c12b40fc285f5b0f75/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "gastroscope_urea_breath_pylori_rig_v1",
+      "asset_id": "paper:gastroscope_urea_breath_pylori_rig_v1@58078c1d92c76251f32a",
+      "revision": "58078c1d92c76251f32a",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": "h_pylori",
+      "series_ids": [
+        "h_pylori",
+        "gastritis_polyps_and_gastroscopy"
+      ],
+      "title": "胃镜探查胃窦黏膜皱襞与螺旋鞭毛幽门螺杆菌旋动可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/gastroscope_urea_breath_pylori_rig_v1/58078c1d92c76251f32a/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/gastroscope_urea_breath_pylori_rig_v1/58078c1d92c76251f32a/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "glomerular_filtration_podocyte_barrier_rig_v1",
+      "asset_id": "paper:glomerular_filtration_podocyte_barrier_rig_v1@4f9d8d623b715a620c74",
+      "revision": "4f9d8d623b715a620c74",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "renal_urology",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "ckd",
+      "series_ids": [
+        "ckd",
+        "urinalysis_proteinuria_hematuria_and_renal_cysts"
+      ],
+      "title": "肾小球入球出球小动脉压力阀与足细胞三层滤过筛拦截白蛋白可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/glomerular_filtration_podocyte_barrier_rig_v1/4f9d8d623b715a620c74/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/glomerular_filtration_podocyte_barrier_rig_v1/4f9d8d623b715a620c74/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "hepatic_lobule_portal_flow_elastography_rig_v1",
+      "asset_id": "paper:hepatic_lobule_portal_flow_elastography_rig_v1@4e164fdf0e201a3c0de3",
+      "revision": "4e164fdf0e201a3c0de3",
+      "rig_family": "clinical_instrument_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "gi_hepatobiliary",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "chronic_hepatitis_b",
+      "series_ids": [
+        "chronic_hepatitis_b",
+        "masld",
+        "liver_enzymes_bilirubin_and_hepato_guide"
+      ],
+      "title": "肝脏六角肝小叶门脉血流与瞬时弹性成像FibroScan探头可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/hepatic_lobule_portal_flow_elastography_rig_v1/4e164fdf0e201a3c0de3/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/hepatic_lobule_portal_flow_elastography_rig_v1/4e164fdf0e201a3c0de3/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "hip_ball_and_socket_arthroplasty_rig_v1",
+      "asset_id": "paper:hip_ball_and_socket_arthroplasty_rig_v1@c27124e62cd914e54478",
+      "revision": "c27124e62cd914e54478",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "hip_knee_replacement_and_spine_postop_rehab",
+      "series_ids": [
+        "hip_knee_replacement_and_spine_postop_rehab",
+        "fracture_cast_care_and_orthopedic_rehab"
+      ],
+      "title": "髋臼杯与人工股骨头球窝关节安全活动角防脱位铰链可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/hip_ball_and_socket_arthroplasty_rig_v1/c27124e62cd914e54478/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/hip_ball_and_socket_arthroplasty_rig_v1/c27124e62cd914e54478/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "holter_ecg_ambulatory_caliper_rig_v1",
+      "asset_id": "paper:holter_ecg_ambulatory_caliper_rig_v1@55baf1a171837b5bcaee",
+      "revision": "55baf1a171837b5bcaee",
+      "rig_family": "clinical_instrument_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "atrial_fibrillation",
+      "series_ids": [
+        "atrial_fibrillation",
+        "palpitations_pvcs_and_holter_guide",
+        "syncope_orthostatic_hypotension_and_fainting"
+      ],
+      "title": "24小时长程动态心电图记录仪与R-R间期捕捉游标可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/holter_ecg_ambulatory_caliper_rig_v1/55baf1a171837b5bcaee/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/holter_ecg_ambulatory_caliper_rig_v1/55baf1a171837b5bcaee/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "home_compressor_nebulizer_mist_mask_rig_v1",
+      "asset_id": "paper:home_compressor_nebulizer_mist_mask_rig_v1@aca56775174cdcfa7253",
+      "revision": "aca56775174cdcfa7253",
+      "rig_family": "clinical_instrument_rig",
+      "category": "care",
+      "medical_systems": [
+        "respiratory_allergy",
+        "pediatrics"
+      ],
+      "canonical_series_id": "home_medical_devices_oxygen_nebulizer_and_monitors",
+      "series_ids": [
+        "home_medical_devices_oxygen_nebulizer_and_monitors",
+        "pediatric_common_illnesses_home_care"
+      ],
+      "title": "医用雾化杯微米气溶胶挡板振荡出雾与面罩呼气瓣联动可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/home_compressor_nebulizer_mist_mask_rig_v1/aca56775174cdcfa7253/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/home_compressor_nebulizer_mist_mask_rig_v1/aca56775174cdcfa7253/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "hypothalamic_pituitary_endocrine_axis_rig_v1",
+      "asset_id": "paper:hypothalamic_pituitary_endocrine_axis_rig_v1@002048c4e47a2a2ad509",
+      "revision": "002048c4e47a2a2ad509",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "pituitary",
+      "series_ids": [
+        "pituitary",
+        "adrenal_incidentaloma_and_endocrine_lab_guide",
+        "precocious_puberty",
+        "male_hypogonadism"
+      ],
+      "title": "下丘脑-垂体靶腺轴激素负反馈联动摆锤与节律转盘可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/hypothalamic_pituitary_endocrine_axis_rig_v1/002048c4e47a2a2ad509/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/hypothalamic_pituitary_endocrine_axis_rig_v1/002048c4e47a2a2ad509/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "infant_airway_back_blow_heimlich_rig_v1",
+      "asset_id": "paper:infant_airway_back_blow_heimlich_rig_v1@d7aeeed79d36c88a23f7",
+      "revision": "d7aeeed79d36c88a23f7",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "pediatrics",
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": "sports_injuries_and_first_aid",
+      "series_ids": [
+        "sports_injuries_and_first_aid",
+        "pediatric_common_illnesses_home_care"
+      ],
+      "title": "气道异物梗阻胸腹冲击正压气流脉冲顶出声门卡顿异物可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/infant_airway_back_blow_heimlich_rig_v1/d7aeeed79d36c88a23f7/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/infant_airway_back_blow_heimlich_rig_v1/d7aeeed79d36c88a23f7/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "intestinal_peristalsis_enteric_wave_rig_v1",
+      "asset_id": "paper:intestinal_peristalsis_enteric_wave_rig_v1@81594beba8e0f7cc3b95",
+      "revision": "81594beba8e0f7cc3b95",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": "constipation",
+      "series_ids": [
+        "constipation",
+        "ibs_bloating_and_diarrhea",
+        "foodborne_illness_heatstroke_and_travel_emergencies"
+      ],
+      "title": "肠道平滑肌节律推进蠕动波与肠神经丛动力传导可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/intestinal_peristalsis_enteric_wave_rig_v1/81594beba8e0f7cc3b95/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/intestinal_peristalsis_enteric_wave_rig_v1/81594beba8e0f7cc3b95/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "lactation_alveolar_oxytocin_letdown_rig_v1",
+      "asset_id": "paper:lactation_alveolar_oxytocin_letdown_rig_v1@1258e7743b1a9e078dd4",
+      "revision": "1258e7743b1a9e078dd4",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "obgyn_breast"
+      ],
+      "canonical_series_id": "postpartum_recovery_mastitis_and_lactation",
+      "series_ids": [
+        "postpartum_recovery_mastitis_and_lactation"
+      ],
+      "title": "乳腺腺泡肌上皮催产素喷乳反射与输乳管通畅排空防堵奶可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/lactation_alveolar_oxytocin_letdown_rig_v1/1258e7743b1a9e078dd4/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/lactation_alveolar_oxytocin_letdown_rig_v1/1258e7743b1a9e078dd4/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "low_dose_chest_ct_gantry_nodule_rig_v1",
+      "asset_id": "paper:low_dose_chest_ct_gantry_nodule_rig_v1@c950b5d8fefc140ef046",
+      "revision": "c950b5d8fefc140ef046",
+      "rig_family": "clinical_instrument_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "respiratory_allergy",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "lung_nodules",
+      "series_ids": [
+        "lung_nodules",
+        "chest_ct_fibrosis_bronchiectasis_and_pleural_guide",
+        "cancer_screening"
+      ],
+      "title": "低剂量螺旋胸部CT环形机架旋转扫描磨玻璃实性肺结节可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/low_dose_chest_ct_gantry_nodule_rig_v1/c950b5d8fefc140ef046/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/low_dose_chest_ct_gantry_nodule_rig_v1/c950b5d8fefc140ef046/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "lower_esophageal_sphincter_gerd_valve_rig_v1",
+      "asset_id": "paper:lower_esophageal_sphincter_gerd_valve_rig_v1@89433d62e016984ca207",
+      "revision": "89433d62e016984ca207",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": "gerd",
+      "series_ids": [
+        "gerd",
+        "gastritis_polyps_and_gastroscopy"
+      ],
+      "title": "食管下括约肌LES贲门单向防反流活门与膈肌脚夹角可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/lower_esophageal_sphincter_gerd_valve_rig_v1/89433d62e016984ca207/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/lower_esophageal_sphincter_gerd_valve_rig_v1/89433d62e016984ca207/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "mammary_lobule_ultrasound_birads_rig_v1",
+      "asset_id": "paper:mammary_lobule_ultrasound_birads_rig_v1@d5d552fdbcf309802e7e",
+      "revision": "d5d552fdbcf309802e7e",
+      "rig_family": "clinical_instrument_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "obgyn_breast",
+        "oncology_screening"
+      ],
+      "canonical_series_id": "breast_nodules",
+      "series_ids": [
+        "breast_nodules",
+        "breast_and_axillary_surgery_lymphedema_rehab"
+      ],
+      "title": "放射状乳腺腺叶导管与高频超声探头BI-RADS分级扫查可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/mammary_lobule_ultrasound_birads_rig_v1/d5d552fdbcf309802e7e/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/mammary_lobule_ultrasound_birads_rig_v1/d5d552fdbcf309802e7e/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "mast_cell_ige_degranulation_lock_rig_v1",
+      "asset_id": "paper:mast_cell_ige_degranulation_lock_rig_v1@de09de243fff2bf28245",
+      "revision": "de09de243fff2bf28245",
+      "rig_family": "organ_physiology_rig",
+      "category": "mechanism",
+      "medical_systems": [
+        "respiratory_allergy",
+        "dermatology"
+      ],
+      "canonical_series_id": "allergy_anaphylaxis_and_testing",
+      "series_ids": [
+        "allergy_anaphylaxis_and_testing",
+        "allergic_rhinitis",
+        "common_skin_conditions"
+      ],
+      "title": "过敏原桥接肥大细胞表面IgE抗体触发组胺脱颗粒与抗组胺封锁机关偶",
+      "rig_path": "payloads/paper-theatre/mast_cell_ige_degranulation_lock_rig_v1/de09de243fff2bf28245/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/mast_cell_ige_degranulation_lock_rig_v1/de09de243fff2bf28245/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "median_nerve_carpal_tendon_glide_rig_v1",
+      "asset_id": "paper:median_nerve_carpal_tendon_glide_rig_v1@cd373746f3b20b59a6da",
+      "revision": "cd373746f3b20b59a6da",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "numbness_tremor_and_neuropathy",
+      "series_ids": [
+        "numbness_tremor_and_neuropathy",
+        "shingles_herpes_and_neuralgia_window"
+      ],
+      "title": "腕横韧带骨纤维隧道内正中神经与屈指肌腱顺滑滑动减压可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/median_nerve_carpal_tendon_glide_rig_v1/cd373746f3b20b59a6da/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/median_nerve_carpal_tendon_glide_rig_v1/cd373746f3b20b59a6da/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "melatonin_suprachiasmatic_sleep_clock_rig_v1",
+      "asset_id": "paper:melatonin_suprachiasmatic_sleep_clock_rig_v1@48f12563c2bac51c8d63",
+      "revision": "48f12563c2bac51c8d63",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "sleep_health",
+      "series_ids": [
+        "sleep_health",
+        "dementia_cognition"
+      ],
+      "title": "腺苷睡眠压力积累与视交叉上核褪黑素昼夜双环生物钟可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/melatonin_suprachiasmatic_sleep_clock_rig_v1/48f12563c2bac51c8d63/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/melatonin_suprachiasmatic_sleep_clock_rig_v1/48f12563c2bac51c8d63/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "metered_dose_inhaler_spacer_valve_rig_v1",
+      "asset_id": "paper:metered_dose_inhaler_spacer_valve_rig_v1@3ef1d844a7eb27b8ab5f",
+      "revision": "3ef1d844a7eb27b8ab5f",
+      "rig_family": "clinical_instrument_rig",
+      "category": "care",
+      "medical_systems": [
+        "respiratory_allergy",
+        "pediatrics"
+      ],
+      "canonical_series_id": "asthma",
+      "series_ids": [
+        "asthma",
+        "copd",
+        "chronic_cough_and_airway_care"
+      ],
+      "title": "定量吸入气雾剂按压喷雾经储雾罐单向活瓣沉降深肺可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/metered_dose_inhaler_spacer_valve_rig_v1/3ef1d844a7eb27b8ab5f/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/metered_dose_inhaler_spacer_valve_rig_v1/3ef1d844a7eb27b8ab5f/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "nasogastric_peg_enteral_flush_valve_rig_v1",
+      "asset_id": "paper:nasogastric_peg_enteral_flush_valve_rig_v1@813d25b95cb0c13bf5ce",
+      "revision": "813d25b95cb0c13bf5ce",
+      "rig_family": "clinical_instrument_rig",
+      "category": "care",
+      "medical_systems": [
+        "primary_nutrition",
+        "gi_hepatobiliary"
+      ],
+      "canonical_series_id": "home_tube_care_pressure_injury_and_bedside_nursing",
+      "series_ids": [
+        "home_tube_care_pressure_injury_and_bedside_nursing",
+        "anesthesia_preop_fasting_and_eras_recovery"
+      ],
+      "title": "床头抬高30至45度防返流误吸角度仪与鼻饲管脉冲冲管三通阀可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/nasogastric_peg_enteral_flush_valve_rig_v1/813d25b95cb0c13bf5ce/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/nasogastric_peg_enteral_flush_valve_rig_v1/813d25b95cb0c13bf5ce/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "neonatal_bilirubin_phototherapy_cradle_rig_v1",
+      "asset_id": "paper:neonatal_bilirubin_phototherapy_cradle_rig_v1@9334b678529ae2056207",
+      "revision": "9334b678529ae2056207",
+      "rig_family": "clinical_instrument_rig",
+      "category": "care",
+      "medical_systems": [
+        "pediatrics"
+      ],
+      "canonical_series_id": "newborn_jaundice_feeding_and_infant_safety",
+      "series_ids": [
+        "newborn_jaundice_feeding_and_infant_safety"
+      ],
+      "title": "新生儿仰卧安全婴儿床与医用蓝光光疗灯罩降解胆红素护眼罩可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/neonatal_bilirubin_phototherapy_cradle_rig_v1/9334b678529ae2056207/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/neonatal_bilirubin_phototherapy_cradle_rig_v1/9334b678529ae2056207/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "ocular_axial_accommodation_ciliary_rig_v1",
+      "asset_id": "paper:ocular_axial_accommodation_ciliary_rig_v1@4e71f95fc12d932e5618",
+      "revision": "4e71f95fc12d932e5618",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "pediatrics",
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "myopia",
+      "series_ids": [
+        "myopia",
+        "adult_refractive_surgery_smile_icl_and_eye_strain"
+      ],
+      "title": "眼球睫状肌调节晶状体曲率与眼轴拉长视网膜焦点前后滑移可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/ocular_axial_accommodation_ciliary_rig_v1/4e71f95fc12d932e5618/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/ocular_axial_accommodation_ciliary_rig_v1/4e71f95fc12d932e5618/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "ostiomeatal_sinus_mucociliary_escalator_rig_v1",
+      "asset_id": "paper:ostiomeatal_sinus_mucociliary_escalator_rig_v1@98ed2fd9daabf7284a3c",
+      "revision": "98ed2fd9daabf7284a3c",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "ent_eye_dental",
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": "sinusitis_pharyngitis_and_upper_airway",
+      "series_ids": [
+        "sinusitis_pharyngitis_and_upper_airway",
+        "allergic_rhinitis"
+      ],
+      "title": "鼻窦窦口鼻道复合体通畅引流与纤毛黏液毯定向摆动清扫可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/ostiomeatal_sinus_mucociliary_escalator_rig_v1/98ed2fd9daabf7284a3c/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/ostiomeatal_sinus_mucociliary_escalator_rig_v1/98ed2fd9daabf7284a3c/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "ovarian_follicular_endometrial_cycle_rig_v1",
+      "asset_id": "paper:ovarian_follicular_endometrial_cycle_rig_v1@265232212596c0cfdc45",
+      "revision": "265232212596c0cfdc45",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "obgyn_breast",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "pcos",
+      "series_ids": [
+        "pcos",
+        "abnormal_uterine_bleeding_and_contraception",
+        "dysmenorrhea",
+        "infertility_ivf_ovulation_and_miscarriage_myths"
+      ],
+      "title": "卵巢卵泡发育排卵黄体28天周期轮盘与子宫内膜同步增厚脱落可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/ovarian_follicular_endometrial_cycle_rig_v1/265232212596c0cfdc45/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/ovarian_follicular_endometrial_cycle_rig_v1/265232212596c0cfdc45/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "pancreatic_islet_insulin_glut4_gate_rig_v1",
+      "asset_id": "paper:pancreatic_islet_insulin_glut4_gate_rig_v1@4c15ed07d82420e143a0",
+      "revision": "4c15ed07d82420e143a0",
+      "rig_family": "organ_physiology_rig",
+      "category": "mechanism",
+      "medical_systems": [
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "diabetes",
+      "series_ids": [
+        "diabetes",
+        "gestational_diabetes",
+        "youth_diabetes_family"
+      ],
+      "title": "胰岛素钥匙插入细胞膜受体开启GLUT4葡萄糖转运闸门可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/pancreatic_islet_insulin_glut4_gate_rig_v1/4c15ed07d82420e143a0/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/pancreatic_islet_insulin_glut4_gate_rig_v1/4c15ed07d82420e143a0/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "pediatric_eustachian_tympanic_vent_rig_v1",
+      "asset_id": "paper:pediatric_eustachian_tympanic_vent_rig_v1@799b053fbee1ea2fff89",
+      "revision": "799b053fbee1ea2fff89",
+      "rig_family": "organ_physiology_rig",
+      "category": "anatomy",
+      "medical_systems": [
+        "pediatrics",
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "pediatric_common_illnesses_home_care",
+      "series_ids": [
+        "pediatric_common_illnesses_home_care",
+        "pediatric_kawasaki_hsp_tics_and_development_triage"
+      ],
+      "title": "儿童短平宽咽鼓管通气平衡中耳压力与鼓膜听小骨振动可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/pediatric_eustachian_tympanic_vent_rig_v1/799b053fbee1ea2fff89/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/pediatric_eustachian_tympanic_vent_rig_v1/799b053fbee1ea2fff89/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "pelvic_floor_levator_ani_hammock_rig_v1",
+      "asset_id": "paper:pelvic_floor_levator_ani_hammock_rig_v1@4a757877739c374c930b",
+      "revision": "4a757877739c374c930b",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "renal_urology",
+        "obgyn_breast"
+      ],
+      "canonical_series_id": "pelvic_floor_and_urinary_incontinence",
+      "series_ids": [
+        "pelvic_floor_and_urinary_incontinence",
+        "postpartum_recovery_mastitis_and_lactation"
+      ],
+      "title": "耻骨至尾骨盆底肛提肌吊床凯格尔向上提收托举膀胱尿道可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/pelvic_floor_levator_ani_hammock_rig_v1/4a757877739c374c930b/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/pelvic_floor_levator_ani_hammock_rig_v1/4a757877739c374c930b/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "periodontal_pocket_ultrasonic_scaler_rig_v1",
+      "asset_id": "paper:periodontal_pocket_ultrasonic_scaler_rig_v1@3f9a32c257c412505f0f",
+      "revision": "3f9a32c257c412505f0f",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "periodontitis_root_canal_and_dental_implant_guide",
+      "series_ids": [
+        "periodontitis_root_canal_and_dental_implant_guide",
+        "oral_health"
+      ],
+      "title": "超声波洁牙工作尖高频微振震碎龈下牙结石保护牙槽骨高度可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/periodontal_pocket_ultrasonic_scaler_rig_v1/3f9a32c257c412505f0f/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/periodontal_pocket_ultrasonic_scaler_rig_v1/3f9a32c257c412505f0f/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "pilosebaceous_follicle_growth_cycle_rig_v1",
+      "asset_id": "paper:pilosebaceous_follicle_growth_cycle_rig_v1@a2fd2df05fcfa97f46d3",
+      "revision": "a2fd2df05fcfa97f46d3",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "canonical_series_id": "hair_loss_alopecia_dandruff_and_scalp_care",
+      "series_ids": [
+        "hair_loss_alopecia_dandruff_and_scalp_care",
+        "foot_skin_nail_fungus_and_paronychia"
+      ],
+      "title": "毛囊真皮毛乳头生长期退行期休止期周期转盘与DHT微小化逆转可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/pilosebaceous_follicle_growth_cycle_rig_v1/a2fd2df05fcfa97f46d3/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/pilosebaceous_follicle_growth_cycle_rig_v1/a2fd2df05fcfa97f46d3/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "prostate_urethral_bladder_outflow_rig_v1",
+      "asset_id": "paper:prostate_urethral_bladder_outflow_rig_v1@cebfeefdf1d9c7ced8ba",
+      "revision": "cebfeefdf1d9c7ced8ba",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "renal_urology"
+      ],
+      "canonical_series_id": "bph_luts",
+      "series_ids": [
+        "bph_luts",
+        "mens_prostate_and_urology_screening"
+      ],
+      "title": "膀胱逼尿肌收缩配合前列腺部尿道括约肌舒张顺畅排空尿流可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/prostate_urethral_bladder_outflow_rig_v1/cebfeefdf1d9c7ced8ba/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/prostate_urethral_bladder_outflow_rig_v1/cebfeefdf1d9c7ced8ba/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "rotator_cuff_glenohumeral_abduction_rig_v1",
+      "asset_id": "paper:rotator_cuff_glenohumeral_abduction_rig_v1@9d48f94b9b978fb5f652",
+      "revision": "9d48f94b9b978fb5f652",
+      "rig_family": "organ_physiology_rig",
+      "category": "anatomy",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "chronic_pain_and_joint_rehab",
+      "series_ids": [
+        "chronic_pain_and_joint_rehab",
+        "spine_joint_mri_and_arthroscopy_guide",
+        "neck_pain"
+      ],
+      "title": "肩峰下间隙冈上肌肩袖肌腱牵引肱骨头外展滑动防撞击可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/rotator_cuff_glenohumeral_abduction_rig_v1/9d48f94b9b978fb5f652/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/rotator_cuff_glenohumeral_abduction_rig_v1/9d48f94b9b978fb5f652/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "selective_photothermolysis_laser_handpiece_rig_v1",
+      "asset_id": "paper:selective_photothermolysis_laser_handpiece_rig_v1@9fcb512034a34e5a4b25",
+      "revision": "9fcb512034a34e5a4b25",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "dermatology"
+      ],
+      "canonical_series_id": "medical_aesthetics_laser_injectables_safety",
+      "series_ids": [
+        "medical_aesthetics_laser_injectables_safety",
+        "burns_wounds_bites_and_home_first_aid"
+      ],
+      "title": "光电治疗蓝宝石表皮冷却探头滑动与选择性光热靶向真皮色基可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/selective_photothermolysis_laser_handpiece_rig_v1/9fcb512034a34e5a4b25/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/selective_photothermolysis_laser_handpiece_rig_v1/9fcb512034a34e5a4b25/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "semicircular_canal_bppv_otolith_eply_rig_v1",
+      "asset_id": "paper:semicircular_canal_bppv_otolith_eply_rig_v1@e91400d0390dfc510112",
+      "revision": "e91400d0390dfc510112",
+      "rig_family": "organ_physiology_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "vertigo_bppv_and_dizziness_triage",
+      "series_ids": [
+        "vertigo_bppv_and_dizziness_triage",
+        "ear_care_otitis_and_sudden_hearing_loss"
+      ],
+      "title": "内耳半规管脱落耳石结晶随体位旋转沿管腔滑回椭圆囊复位可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/semicircular_canal_bppv_otolith_eply_rig_v1/e91400d0390dfc510112/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/semicircular_canal_bppv_otolith_eply_rig_v1/e91400d0390dfc510112/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "sinoatrial_conduction_pacemaker_lead_rig_v1",
+      "asset_id": "paper:sinoatrial_conduction_pacemaker_lead_rig_v1@93cbfbc39064295eec09",
+      "revision": "93cbfbc39064295eec09",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "ecg_conduction_block_bradycardia_and_pacemaker_guide",
+      "series_ids": [
+        "ecg_conduction_block_bradycardia_and_pacemaker_guide",
+        "atrial_fibrillation",
+        "palpitations_pvcs_and_holter_guide"
+      ],
+      "title": "窦房结房室结电传导节律脉冲与起搏电极联动可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/sinoatrial_conduction_pacemaker_lead_rig_v1/93cbfbc39064295eec09/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/sinoatrial_conduction_pacemaker_lead_rig_v1/93cbfbc39064295eec09/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "sphygmomanometer_cuff_aneroid_dial_rig_v1",
+      "asset_id": "paper:sphygmomanometer_cuff_aneroid_dial_rig_v1@5a21195188d982d4287a",
+      "revision": "5a21195188d982d4287a",
+      "rig_family": "clinical_instrument_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "hypertension",
+      "series_ids": [
+        "hypertension",
+        "resistant_hypertension_abpm_and_secondary_clues"
+      ],
+      "title": "上臂袖带脉搏搏动与精密血压表盘指针摆动可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/sphygmomanometer_cuff_aneroid_dial_rig_v1/5a21195188d982d4287a/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/sphygmomanometer_cuff_aneroid_dial_rig_v1/5a21195188d982d4287a/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "synaptic_neurotransmitter_reuptake_gate_rig_v1",
+      "asset_id": "paper:synaptic_neurotransmitter_reuptake_gate_rig_v1@ebd39e05ea2ae7f30284",
+      "revision": "ebd39e05ea2ae7f30284",
+      "rig_family": "organ_physiology_rig",
+      "category": "mechanism",
+      "medical_systems": [
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "depression_somatization_adhd_and_psych_med_safety",
+      "series_ids": [
+        "depression_somatization_adhd_and_psych_med_safety",
+        "mental_health_youth",
+        "adult_anxiety_and_burnout",
+        "parkinson_epilepsy_first_aid_and_living",
+        "migraine_and_chronic_headache"
+      ],
+      "title": "神经元突触间隙五羟色胺多巴胺递质释放与再摄取泵调节闸门可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/synaptic_neurotransmitter_reuptake_gate_rig_v1/ebd39e05ea2ae7f30284/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/synaptic_neurotransmitter_reuptake_gate_rig_v1/ebd39e05ea2ae7f30284/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "synovial_knee_meniscus_hinge_joint_rig_v1",
+      "asset_id": "paper:synovial_knee_meniscus_hinge_joint_rig_v1@e7022ca62ef9306a9f66",
+      "revision": "e7022ca62ef9306a9f66",
+      "rig_family": "organ_physiology_rig",
+      "category": "anatomy",
+      "medical_systems": [
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "osteoarthritis",
+      "series_ids": [
+        "osteoarthritis",
+        "spine_joint_mri_and_arthroscopy_guide",
+        "sports_injuries_and_first_aid",
+        "chronic_pain_and_joint_rehab"
+      ],
+      "title": "股骨胫骨屈伸滑膜关节、新月形半月板缓冲垫与股四头肌牵拉可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/synovial_knee_meniscus_hinge_joint_rig_v1/e7022ca62ef9306a9f66/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/synovial_knee_meniscus_hinge_joint_rig_v1/e7022ca62ef9306a9f66/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "temporomandibular_condyle_disc_hinge_rig_v1",
+      "asset_id": "paper:temporomandibular_condyle_disc_hinge_rig_v1@83de8e3c32fc89040e2f",
+      "revision": "83de8e3c32fc89040e2f",
+      "rig_family": "organ_physiology_rig",
+      "category": "anatomy",
+      "medical_systems": [
+        "ent_eye_dental",
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "oral_ulcers_wisdom_teeth_and_tmj",
+      "series_ids": [
+        "oral_ulcers_wisdom_teeth_and_tmj"
+      ],
+      "title": "颞下颌关节髁突与关节盘张闭口同步旋转前滑防弹响卡锁可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/temporomandibular_condyle_disc_hinge_rig_v1/83de8e3c32fc89040e2f/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/temporomandibular_condyle_disc_hinge_rig_v1/83de8e3c32fc89040e2f/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "thoracic_diaphragm_alveolar_bellows_rig_v1",
+      "asset_id": "paper:thoracic_diaphragm_alveolar_bellows_rig_v1@5c63f7efbd1aa6d430c3",
+      "revision": "5c63f7efbd1aa6d430c3",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "respiratory_allergy"
+      ],
+      "canonical_series_id": "copd",
+      "series_ids": [
+        "copd",
+        "asthma",
+        "chronic_cough_and_airway_care",
+        "respiratory_infection_fever"
+      ],
+      "title": "双肺支气管树呼吸舒缩与膈肌穹窿上下升降风箱联动可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/thoracic_diaphragm_alveolar_bellows_rig_v1/5c63f7efbd1aa6d430c3/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/thoracic_diaphragm_alveolar_bellows_rig_v1/5c63f7efbd1aa6d430c3/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "thyroid_butterfly_ultrasound_tirads_rig_v1",
+      "asset_id": "paper:thyroid_butterfly_ultrasound_tirads_rig_v1@7601cb2d0b2375ad39aa",
+      "revision": "7601cb2d0b2375ad39aa",
+      "rig_family": "clinical_instrument_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "thyroid_nodules",
+      "series_ids": [
+        "thyroid_nodules",
+        "graves",
+        "hashimoto",
+        "hypothyroidism_levothyroxine_and_post_thyroidectomy"
+      ],
+      "title": "蝴蝶形甲状腺双叶与高频超声探头TI-RADS分级扫查可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/thyroid_butterfly_ultrasound_tirads_rig_v1/7601cb2d0b2375ad39aa/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/thyroid_butterfly_ultrasound_tirads_rig_v1/7601cb2d0b2375ad39aa/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "trabecular_bone_remodeling_osteoblast_rig_v1",
+      "asset_id": "paper:trabecular_bone_remodeling_osteoblast_rig_v1@0651848cda7479936da3",
+      "revision": "0651848cda7479936da3",
+      "rig_family": "organ_physiology_rig",
+      "category": "mechanism",
+      "medical_systems": [
+        "ortho_rheum",
+        "endocrine_metabolic"
+      ],
+      "canonical_series_id": "osteoporosis",
+      "series_ids": [
+        "osteoporosis",
+        "perimenopause"
+      ],
+      "title": "松质骨骨小梁拱桥内成骨细胞筑骨对比破骨细胞骨流失平衡杠杆偶",
+      "rig_path": "payloads/paper-theatre/trabecular_bone_remodeling_osteoblast_rig_v1/0651848cda7479936da3/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/trabecular_bone_remodeling_osteoblast_rig_v1/0651848cda7479936da3/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "upper_airway_cpap_splint_palate_rig_v1",
+      "asset_id": "paper:upper_airway_cpap_splint_palate_rig_v1@59da83fe9ba27325936a",
+      "revision": "59da83fe9ba27325936a",
+      "rig_family": "clinical_instrument_rig",
+      "category": "care",
+      "medical_systems": [
+        "respiratory_allergy",
+        "neuro_sleep_mental",
+        "ent_eye_dental"
+      ],
+      "canonical_series_id": "sleep_apnea_snoring_and_cpap_care",
+      "series_ids": [
+        "sleep_apnea_snoring_and_cpap_care",
+        "sleep_health"
+      ],
+      "title": "睡眠呼吸机CPAP柔和正压气流支架撑开塌陷软腭舌根气道可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/upper_airway_cpap_splint_palate_rig_v1/59da83fe9ba27325936a/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/upper_airway_cpap_splint_palate_rig_v1/59da83fe9ba27325936a/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "urate_crystal_joint_ph_meter_rig_v1",
+      "asset_id": "paper:urate_crystal_joint_ph_meter_rig_v1@4c9cfe201b642ad3c2b2",
+      "revision": "4c9cfe201b642ad3c2b2",
+      "rig_family": "organ_physiology_rig",
+      "category": "mechanism",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "ortho_rheum"
+      ],
+      "canonical_series_id": "gout",
+      "series_ids": [
+        "gout"
+      ],
+      "title": "第一跖趾关节尿酸盐420饱和析出溶解双阈值表盘可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/urate_crystal_joint_ph_meter_rig_v1/4c9cfe201b642ad3c2b2/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/urate_crystal_joint_ph_meter_rig_v1/4c9cfe201b642ad3c2b2/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "ureteral_stone_hydronephrosis_stent_rig_v1",
+      "asset_id": "paper:ureteral_stone_hydronephrosis_stent_rig_v1@3f043e0b928d72709560",
+      "revision": "3f043e0b928d72709560",
+      "rig_family": "clinical_instrument_rig",
+      "category": "procedures",
+      "medical_systems": [
+        "renal_urology"
+      ],
+      "canonical_series_id": "kidney_stones",
+      "series_ids": [
+        "kidney_stones",
+        "renal_angiomyolipoma_hydronephrosis_and_stent_care"
+      ],
+      "title": "肾盂输尿管狭窄处双J猪尾支架管引流解除肾积水高压可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/ureteral_stone_hydronephrosis_stent_rig_v1/3f043e0b928d72709560/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/ureteral_stone_hydronephrosis_stent_rig_v1/3f043e0b928d72709560/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "urinalysis_centrifuge_sediment_rotor_rig_v1",
+      "asset_id": "paper:urinalysis_centrifuge_sediment_rotor_rig_v1@ba2939496fd8c5db758a",
+      "revision": "ba2939496fd8c5db758a",
+      "rig_family": "clinical_instrument_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "renal_urology"
+      ],
+      "canonical_series_id": "urinalysis_proteinuria_hematuria_and_renal_cysts",
+      "series_ids": [
+        "urinalysis_proteinuria_hematuria_and_renal_cysts",
+        "anorectal_and_uti_common"
+      ],
+      "title": "清洁中段尿沉渣离心转盘与红细胞变形率管型相差镜检可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/urinalysis_centrifuge_sediment_rotor_rig_v1/ba2939496fd8c5db758a/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/urinalysis_centrifuge_sediment_rotor_rig_v1/ba2939496fd8c5db758a/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "uterine_placental_umbilical_doppler_rig_v1",
+      "asset_id": "paper:uterine_placental_umbilical_doppler_rig_v1@5423f8aba96a355f70eb",
+      "revision": "5423f8aba96a355f70eb",
+      "rig_family": "organ_physiology_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "obgyn_breast"
+      ],
+      "canonical_series_id": "pregnancy_common_symptoms_and_meds",
+      "series_ids": [
+        "pregnancy_common_symptoms_and_meds",
+        "preconception",
+        "gestational_diabetes"
+      ],
+      "title": "孕期子宫胎盘绒毛屏障与脐带血流搏动胎心监护节律可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/uterine_placental_umbilical_doppler_rig_v1/5423f8aba96a355f70eb/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/uterine_placental_umbilical_doppler_rig_v1/5423f8aba96a355f70eb/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "vaccine_antigen_memory_bcell_antibody_rig_v1",
+      "asset_id": "paper:vaccine_antigen_memory_bcell_antibody_rig_v1@7e9bcd719977e9b6fd16",
+      "revision": "7e9bcd719977e9b6fd16",
+      "rig_family": "organ_physiology_rig",
+      "category": "mechanism",
+      "medical_systems": [
+        "respiratory_allergy",
+        "primary_nutrition"
+      ],
+      "canonical_series_id": "adult_vaccines_and_prevention",
+      "series_ids": [
+        "adult_vaccines_and_prevention",
+        "respiratory_infection_fever",
+        "shingles_herpes_and_neuralgia_window"
+      ],
+      "title": "疫苗抗原演练激活记忆B细胞生发中心轮盘持续释放Y型中和抗体可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/vaccine_antigen_memory_bcell_antibody_rig_v1/7e9bcd719977e9b6fd16/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/vaccine_antigen_memory_bcell_antibody_rig_v1/7e9bcd719977e9b6fd16/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "venous_calf_muscle_valve_pump_rig_v1",
+      "asset_id": "paper:venous_calf_muscle_valve_pump_rig_v1@fc3bc68171e1787653b0",
+      "revision": "fc3bc68171e1787653b0",
+      "rig_family": "organ_physiology_rig",
+      "category": "physiology",
+      "medical_systems": [
+        "cardiovascular"
+      ],
+      "canonical_series_id": "varicose_veins_edema_and_dvt",
+      "series_ids": [
+        "varicose_veins_edema_and_dvt",
+        "peripheral_artery_disease_diabetic_foot_and_raynaud"
+      ],
+      "title": "小腿腓肠肌肌肉泵挤压深静脉与双叶静脉瓣防反流可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/venous_calf_muscle_valve_pump_rig_v1/fc3bc68171e1787653b0/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/venous_calf_muscle_valve_pump_rig_v1/fc3bc68171e1787653b0/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "visceral_waist_tape_metabolic_caliper_rig_v1",
+      "asset_id": "paper:visceral_waist_tape_metabolic_caliper_rig_v1@73a44f3149028141a186",
+      "revision": "73a44f3149028141a186",
+      "rig_family": "clinical_instrument_rig",
+      "category": "monitoring",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "primary_nutrition"
+      ],
+      "canonical_series_id": "weight_management",
+      "series_ids": [
+        "weight_management",
+        "child_obesity",
+        "masld"
+      ],
+      "title": "平脐腹围软尺张力伸缩与内脏脂肪代谢风险卡尺可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/visceral_waist_tape_metabolic_caliper_rig_v1/73a44f3149028141a186/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/visceral_waist_tape_metabolic_caliper_rig_v1/73a44f3149028141a186/samples/four-poses.jpg"
+    },
+    {
+      "rig_id": "weekly_seven_day_pillbox_polypharmacy_rig_v1",
+      "asset_id": "paper:weekly_seven_day_pillbox_polypharmacy_rig_v1@50ead2d5e693cfa3b5d3",
+      "revision": "50ead2d5e693cfa3b5d3",
+      "rig_family": "clinical_instrument_rig",
+      "category": "care",
+      "medical_systems": [
+        "primary_nutrition",
+        "neuro_sleep_mental"
+      ],
+      "canonical_series_id": "elderly_frailty_and_polypharmacy",
+      "series_ids": [
+        "elderly_frailty_and_polypharmacy",
+        "home_medicine"
+      ],
+      "title": "七日早中晚分格防漏服药盒翻盖开启与多重用药精简核对可动剪纸偶",
+      "rig_path": "payloads/paper-theatre/weekly_seven_day_pillbox_polypharmacy_rig_v1/50ead2d5e693cfa3b5d3/files/rig.json",
+      "pose_board_path": "payloads/paper-theatre/weekly_seven_day_pillbox_polypharmacy_rig_v1/50ead2d5e693cfa3b5d3/samples/four-poses.jpg"
+    }
+  ]
+}

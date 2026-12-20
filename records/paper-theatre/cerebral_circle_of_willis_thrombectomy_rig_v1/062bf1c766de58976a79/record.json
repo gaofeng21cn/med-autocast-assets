@@ -1,0 +1,171 @@
+{
+  "schema": "animation_element/v1",
+  "id": "cerebral_circle_of_willis_thrombectomy_rig_v1",
+  "title": "大脑中动脉急性栓塞黄金时间窗微导管取栓支架抓捕血栓可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "大脑中动脉急性栓塞黄金时间窗微导管取栓支架抓捕血栓可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "cardiovascular"
+    ],
+    "aliases": [
+      "脑卒中FAST识别溶栓与机械取栓挽救缺血半暗带",
+      "脑血管堵塞开通恢复脑灌注动态机关",
+      "急性脑梗死急诊绿道介入取栓剪纸",
+      "cerebral_circle_of_willis_thrombectomy_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    37,
+    24,
+    1154,
+    317
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1176,
+      368
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      37,
+      24,
+      1154,
+      317
+    ],
+    "transparent_ratio": 0.6361,
+    "opaque_ratio": 0.3054,
+    "translucent_ratio": 0.0424,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 748,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "cerebral_circle_of_willis_thrombectomy_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      37,
+      24,
+      1154,
+      317
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "94d39df9410ccc50920eb2468047bbc94971883e2e613f27f1cc3292a944e788",
+      "bytes": 100024
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "92a01452b48a9c6231f8de72cd189e880eb9d74e63a4475dfe596f9a3a04ded6",
+      "bytes": 1503
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "27e75d311135f25b0d99fa1a445af09227623c741aa573d77cbf19d690ba84df",
+      "bytes": 52192
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "6731f9ecb49288b63a793418d56f932e3e97dd76fe7c8965ccf13e408baa0233",
+      "bytes": 50727
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "d12e7d4e51ac2ad9ddfd4afda9b8f35790c7e5ff926b1324490491c374deb8e5",
+      "bytes": 579
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e55dce5ceaa35b006821e357b1eabaa2cc9ae98a6baab7eb8a9916b6e3e01f94",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:cerebral_circle_of_willis_thrombectomy_rig_v1@8f36dacd4f1d1281e417",
+    "source_record_sha256": "e7a57969b5bf18d1076513da35c3f3853887b1e3e2db69c38ec04785c864c3a9",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "d3c8aee478381dc373c2a628f20771446d04e7d7a5e1abf5fa4e2287dfd00382",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1176,
+        "height": 368,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "062bf1c766de58976a79"
+}

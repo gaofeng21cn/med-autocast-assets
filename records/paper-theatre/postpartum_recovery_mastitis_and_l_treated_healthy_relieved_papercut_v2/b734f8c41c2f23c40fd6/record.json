@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "postpartum_recovery_mastitis_and_l_treated_healthy_relieved_papercut_v2",
+  "title": "产后黄金恢复、哺乳乳腺炎与用药安全科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "产后黄金恢复、哺乳乳腺炎与用药安全科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast"
+    ],
+    "pair_group_id": "postpartum_recovery_mastitis_and_l_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "产后黄金恢复、哺乳乳腺炎与用药安全规范治疗健康恢复对照",
+      "产后情绪低落哭泣持续超2周主动筛查爱丁堡量表家人分担夜间育儿",
+      "postpartum_recovery_mastitis_and_l_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    53,
+    64,
+    773,
+    765
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "transparent_ratio": 0.2618,
+    "opaque_ratio": 0.7138,
+    "translucent_ratio": 0.0182,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2103,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "postpartum_recovery_mastitis_and_l_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      53,
+      64,
+      773,
+      765
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "eb88ff209072757ed00bc0332895ed46241bd12e14c47b3471ea037a48034241",
+      "bytes": 286280
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "03b4dc01bf5b0e1b38c5bb43134b4ae6b62c964878fd211342623c58f4e252e5",
+      "bytes": 70431
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "85f1a7490fb1b12a5b77a378562a317e832d5bdf9e4bb7c8006c9ba36f0f9c4b",
+      "bytes": 713
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "f286296570ca3fa2dd27d86d39cc548fb18698ad0f7d2f2b198a8490a2316ea8",
+      "bytes": 563
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:postpartum_recovery_mastitis_and_l_treated_healthy_relieved_papercut_v2@20d86179b8989a717b5b",
+    "source_record_sha256": "19cecc9d2b7068cef66c923dc0c2f0fa4dc798d1f27736d6aaf8f46dde391040",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "ab0f28285f707619571d8fb329543bab6cdb09a86354dcd8f94a35ffc706697f",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b734f8c41c2f23c40fd6"
+}

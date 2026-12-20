@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "epinephrine_autoinjector_thigh_safety_rig_v1",
+  "title": "肾上腺素自动注射笔大腿外侧垂直肌注与狂犬暴露冲洗免疫防护可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "procedures"
+  ],
+  "discovery": {
+    "category": "procedures",
+    "display_title": "肾上腺素自动注射笔大腿外侧垂直肌注与狂犬暴露冲洗免疫防护可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "严重过敏性休克首选大腿前外侧肌注肾上腺素救命对比口服抗组胺太慢",
+      "猫狗抓咬伤肥皂水流动冲洗15分钟II级III级狂犬疫苗与免疫球蛋白",
+      "急救注射防护可动剪纸",
+      "epinephrine_autoinjector_thigh_safety_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "clinical_instrument_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    35,
+    26,
+    839,
+    279
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      856,
+      308
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      35,
+      26,
+      839,
+      279
+    ],
+    "transparent_ratio": 0.5872,
+    "opaque_ratio": 0.3577,
+    "translucent_ratio": 0.0381,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 53,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "epinephrine_autoinjector_thigh_safety_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      35,
+      26,
+      839,
+      279
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "a19bb0d0bb730ee956c1fc74e809191a195ed7cf5a31d419913a511635aba372",
+      "bytes": 65484
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "3df67c42a1c450b21fd2020804c7ad5f4d54e79f16832e3d6c6df013f4f24af4",
+      "bytes": 1499
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "f5cdecab46137f425e702dbfaad62ed6c18145a430a5206edc11b7e87388fcc3",
+      "bytes": 49333
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "08ffa32a399015e569ea43015df16217fe34a0b16cf9f7cb0599ae732147d66e",
+      "bytes": 43996
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "ca54f9b958e5a574bfb2da2d59792de3179f9275c87c793a293d19e6ec5e65d6",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "03d96a208c4cf6629854da47432867772f6e4de3544956659ae121056a69ba19",
+      "bytes": 526
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:epinephrine_autoinjector_thigh_safety_rig_v1@029674940adca9842036",
+    "source_record_sha256": "ea3487b0380a1f355c8b1cdd2c2a8a64d1da55a7a22e2e5e8ffef08e638ef807",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "261e70c120af3bfd5820b50f13bff11f64c37dccf6575377ad41f0a19e1673ef",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 856,
+        "height": 308,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b92bc934d4f6f889123c"
+}

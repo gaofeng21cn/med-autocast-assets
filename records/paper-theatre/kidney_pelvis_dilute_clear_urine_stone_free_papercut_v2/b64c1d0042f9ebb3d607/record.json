@@ -1,0 +1,150 @@
+{
+  "schema": "animation_element/v1",
+  "id": "kidney_pelvis_dilute_clear_urine_stone_free_papercut_v2",
+  "title": "每日足量饮水排尿2升以上清亮淡柠檬色尿液冲刷无结晶通畅肾盂输尿管立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "每日足量饮水排尿2升以上清亮淡柠檬色尿液冲刷无结晶通畅肾盂输尿管立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology"
+    ],
+    "pair_group_id": "renal_calyx_staghorn_calcium_stone_vs_hydrated_clear_pelvis_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "排石清石术后足量饮水低盐防复发健康肾盂",
+      "肾盏无结石无积水通畅泌尿道对照",
+      "kidney_pelvis_dilute_clear_urine_stone_free_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2065,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "kidney_pelvis_dilute_clear_urine_stone_free_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "5b66acba9e55dc41db0fcc6d8a1b8111078b0765af1b964a87d57005e5bf1ee6",
+      "bytes": 250238
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "98d53971b4309eb24619972f6d996d6c9ed8a277623033e3f3cba9eb6dfb1e8c",
+      "bytes": 62264
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "6df32bee85867abe2a33abddaf45cb79fdeeba1a059d3ad8ee5230fd39b4eb43",
+      "bytes": 696
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "c4f363f4a47b6c156ba5d63321719bfe34344bdfb1d2c4c4d6160c72232187de",
+      "bytes": 533
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:kidney_pelvis_dilute_clear_urine_stone_free_papercut_v2@6c100069ae927e98bccc",
+    "source_record_sha256": "82aa9920a81bbdf5e7739ff44b0bfada6f6a0c2c318157ab03c1422da232d824",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "0cffcc8c193971156a2f59aa95092d42d856da1d0772e7fa5e2de2a711d1ee2a",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "b64c1d0042f9ebb3d607"
+}

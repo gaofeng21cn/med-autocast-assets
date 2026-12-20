@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "synovial_knee_meniscus_hinge_joint_rig_v1",
+  "title": "股骨胫骨屈伸滑膜关节、新月形半月板缓冲垫与股四头肌牵拉可动剪纸偶",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "股骨胫骨屈伸滑膜关节、新月形半月板缓冲垫与股四头肌牵拉可动剪纸偶",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ortho_rheum"
+    ],
+    "aliases": [
+      "膝骨关节炎透明软骨半月板减震与直腿抬高护膝",
+      "关节镜交叉韧带半月板缝合术后屈伸康复",
+      "膝关节滑液润滑生物力学可动剪纸",
+      "synovial_knee_meniscus_hinge_joint_rig_v1"
+    ],
+    "asset_kind": "articulated_rig",
+    "reuse_policy": "composable_rig",
+    "rig_family": "organ_physiology_rig",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    51,
+    32,
+    1271,
+    189
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      1290,
+      218
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "transparent_ratio": 0.5915,
+    "opaque_ratio": 0.3466,
+    "translucent_ratio": 0.0429,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 148,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "synovial_knee_meniscus_hinge_joint_rig_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "articulated_rig",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学多部件分层卡纸可动骨骼/器械示意，不代表真实解剖测量或临床个体化诊断。",
+    "content_bounds": [
+      51,
+      32,
+      1271,
+      189
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "files/rig.json",
+    "pose_board_path": "samples/four-poses.jpg"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "f80444c1bf73cf8426e7a5836384d280a1dbcd1b7473209ae87d511945fba57a",
+      "bytes": 56064
+    },
+    {
+      "path": "files/rig.json",
+      "role": "evidence",
+      "sha256": "02bc8386e286e5141e0a56e81851f616fdbfd72de0d11a08809722897442a56e",
+      "bytes": 1811
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7323c8bc77ec33456280c392735109bccd361122893e88cc625cbaed1e0f56b1",
+      "bytes": 45959
+    },
+    {
+      "path": "samples/four-poses.jpg",
+      "role": "sample",
+      "sha256": "1df31dc78b89b7eb043779fed767ee0126308fb4b82f3329690406261432210d",
+      "bytes": 43061
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "4be7c2aaf92693c37f0f76c9d381f844fc248f4478a99e3433a39f7c3ea9fd21",
+      "bytes": 575
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "e3139e1204faf70cefb080d0b452e73deaa94b95c9a7850b442a3223e66de0fb",
+      "bytes": 523
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:synovial_knee_meniscus_hinge_joint_rig_v1@9a1e52686fbbbe23a46e",
+    "source_record_sha256": "28106df642944250a75d65984d6cee0d2e93d60cf3ea0f7e28f8c01a7a699f26",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "7ad1eaead5af7865d5f6d07bb611403b407b20d1fa6a2cad92fe8eb8eba294ae",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 1290,
+        "height": 218,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "e7022ca62ef9306a9f66"
+}

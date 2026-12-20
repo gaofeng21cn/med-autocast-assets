@@ -1,0 +1,151 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pediatric_kawasaki_hsp_tics_and_de_treated_healthy_relieved_papercut_v2",
+  "title": "儿童川崎病、过敏性紫癜、抽动与发育迟缓识别科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "anatomy"
+  ],
+  "discovery": {
+    "category": "anatomy",
+    "display_title": "儿童川崎病、过敏性紫癜、抽动与发育迟缓识别科学规范管理后结构修复达标稳态（1:1 锁轮廓缓解态立体剪纸）",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "pediatrics",
+      "cardiovascular"
+    ],
+    "pair_group_id": "pediatric_kawasaki_hsp_tics_and_de_pathology_vs_relieved_v2_pair",
+    "state_role": "relieved",
+    "aliases": [
+      "儿童川崎病、过敏性紫癜、抽动与发育迟缓识别规范治疗健康恢复对照",
+      "儿童眨眼清嗓短暂抽动不刻意提醒训斥减压观察多可自行缓解",
+      "pediatric_kawasaki_hsp_tics_and_de_treated_healthy_relieved_papercut_v2"
+    ],
+    "asset_kind": "morph_pair_member",
+    "reuse_policy": "paired_morph",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    55,
+    56,
+    771,
+    773
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      820,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "transparent_ratio": 0.3947,
+    "opaque_ratio": 0.5843,
+    "translucent_ratio": 0.015,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2205,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pediatric_kawasaki_hsp_tics_and_de_treated_healthy_relieved_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      55,
+      56,
+      771,
+      773
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "44f386641753247a123dfdc72066ac17282e27a5923ca5f33c0e4f1cafa0e3a2",
+      "bytes": 262406
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "baf9a522e66ca75a8d637d72aeb5ec2acf1563724076bedff25d35b9b876bb20",
+      "bytes": 69344
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "736c1295847b913448625bcf9786013d5fdfeda04a30667d5dec4a96c2ac61cb",
+      "bytes": 712
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "307743687e0133fb904c079e06eba8aee5db6b3e2f6987d3133efdca982ec704",
+      "bytes": 575
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pediatric_kawasaki_hsp_tics_and_de_treated_healthy_relieved_papercut_v2@cb13f9602ec0f4df86a5",
+    "source_record_sha256": "9a6f5e80eb3da2017d1f4fbf62e777a96d6a40f74c809b8eec7ab073fb03ccc7",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "18e03f06f4eeaae558d518c39039acb3771648929a101ae415fe410a357975e6",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 820,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "97cf036dac132385430e"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": "animation_element/v1",
+  "id": "hypothyroid_morning_fasting_lt4_gap_calcium_papercut_v2",
+  "title": "优甲乐晨起空腹白水送服早饭前隔30至60分钟与豆奶铁剂钙片隔开4小时吸收时钟立体剪纸",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "优甲乐晨起空腹白水送服早饭前隔30至60分钟与豆奶铁剂钙片隔开4小时吸收时钟立体剪纸",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "确认怀孕切勿停优甲乐需立即查TSH通常加量20%至30%护胎儿脑发育",
+      "分化型甲癌术后TSH抑制目标依复发风险分层个体化设定",
+      "hypothyroid_morning_fasting_lt4_gap_calcium_papercut_v2"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "style": [
+      "papercut_theatre"
+    ],
+    "medium": [
+      "cutout"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    14,
+    14,
+    530,
+    611
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      544,
+      625
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      14,
+      14,
+      530,
+      611
+    ],
+    "transparent_ratio": 0.3939,
+    "opaque_ratio": 0.5664,
+    "translucent_ratio": 0.0291,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 760,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "hypothyroid_morning_fasting_lt4_gap_calcium_papercut_v2",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      14,
+      14,
+      530,
+      611
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "c2c94f1a98ae058edd8e5f478c13ce1eb480c3f4cb706053684c7f7ec1496659",
+      "bytes": 128740
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "592eabf746e0288cde4b592dde7f375ddf0492ee2570ab247b3d13de231f7897",
+      "bytes": 52239
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "9d52129d3dc4d3f76b8951056891de03a5e40b37554b1959038a4034b56efa68",
+      "bytes": 585
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "b465c6493381424fcaa8013ddb28b32ff36bb4ef3539ac9bac3bdffc1cb8b46d",
+      "bytes": 543
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:hypothyroid_morning_fasting_lt4_gap_calcium_papercut_v2@1b0a1988d3afa3861be1",
+    "source_record_sha256": "4eeae55eac00d9b83359c930c3f85c8179cfe84dc3fd8af5f256ff15559ff2a6",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "1f747060d240c8137082304136b56b0adf62f81570fe470bd695db14ce952646",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 544,
+        "height": 625,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2715631c3b82e9fdc71a"
+}
