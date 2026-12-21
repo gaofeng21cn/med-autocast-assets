@@ -24,10 +24,10 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         cov_doc = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))
         coverage = cov_doc['summary']
-        self.assertEqual(coverage['total_slots'], 316)
-        self.assertEqual(coverage['covered_slots'], 316)
+        self.assertEqual(coverage['total_slots'], 933)
+        self.assertEqual(coverage['covered_slots'], 933)
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 406)
+        self.assertEqual(coverage['active_papercut_assets'], 1173)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
 
@@ -256,31 +256,61 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         taxonomy = json.loads((ROOT / "collections/taxonomy.json").read_text(encoding="utf-8"))
         valid_categories = {c["id"] for c in taxonomy["categories"]}
         self.assertEqual(len(valid_categories), 17)
-        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 21)
+        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 30)
         self.assertCountEqual(
             [row['source_id'] for row in query(ROOT, category='triage_maps')],
             [
                 'abdomen_five_zone_triage_map_papercut_v1',
+                'acute_abdomen_five_red_flags_no_painkiller_papercut_v2',
+                'acute_abdomen_four_quadrant_no_painkiller_papercut_v21',
                 'acute_abdomen_three_donts_shield_papercut_v1',
-                'chronic_cough_four_causes_triage_map_papercut_v1',
-                'emergency_phone_card_papercut_v1',
-                'gestation_week_20_30_tape_papercut_v1',
-                'psa_pretest_avoidance_shield_papercut_v1',
+                'adult_ent_fishbone_no_rice_epistaxis_lean_papercut_v21',
+                'aesthetics_three_verifications_hyaluronidase_emergency_papercut_v2',
+                'antithrombotic_melena_tarry_stool_peri_dental_papercut_v2',
+                'bph_acute_urinary_retention_er_decompression_papercut_v21',
                 'carotid_stenosis_50_70_triage_map_papercut_v1',
-                'palpitation_four_triggers_triage_map_papercut_v1',
-                'rehab_three_step_staircase_papercut_v1',
-                'vertigo_duration_four_zone_triage_dial_papercut_v1',
-                'four_imaging_modalities_radiation_scale_papercut_v1',
+                'chronic_cough_four_causes_triage_map_papercut_v1',
+                'copd_cyanosis_drowsiness_emergency_flag_papercut_v21',
+                'cough_8week_cva_uacs_gerd_trio_compass_papercut_v2',
+                'dvt_asymmetric_calf_swelling_compression_sock_papercut_v2',
+                'emergency_phone_card_papercut_v1',
+                'eye_acute_angle_closure_glaucoma_halo_flag_papercut_v21',
                 'facial_danger_triangle_cavernous_vein_map_papercut_v1',
                 'facial_four_vascular_danger_zones_ophthalmic_map_papercut_v1',
-                'hypertensive_target_organ_vs_cliff_drop_triage_papercut_v1',
-                'somatization_brain_visceral_pain_amplifier_map_papercut_v1',
-                'preop_fasting_8642_four_tier_clock_dial_papercut_v1',
+                'first_aid_arterial_direct_pressure_burn_airway_papercut_v21',
+                'first_aid_cool_running_water_burn_dissipation_rig_v21',
+                'first_aid_rabies_15min_soap_wash_tetanus_papercut_v21',
+                'four_imaging_modalities_radiation_scale_papercut_v1',
+                'fracture_cast_compartment_5p_finger_wiggle_papercut_v2',
+                'gestation_week_20_30_tape_papercut_v1',
+                'gyn_ectopic_torsion_emergency_fibroid_map_papercut_v21',
+                'heatstroke_30min_ice_bath_foodborne_ors_papercut_v21',
                 'heatstroke_golden_30min_cold_immersion_ice_pack_map_papercut_v1',
-                'seizure_recovery_side_lying_5min_no_spoon_map_papercut_v1',
-                'stroke_befast_five_signs_and_dysphagia_spoon_map_papercut_v1',
-                'kawasaki_five_signs_coronary_10day_ivig_map_papercut_v1',
+                'hypertensive_target_organ_vs_cliff_drop_triage_papercut_v1',
                 'iga_vasculitis_purpura_intussusception_6m_urine_map_papercut_v1',
+                'kawasaki_5day_fever_strawberry_tongue_ivig_papercut_v2',
+                'kawasaki_five_signs_coronary_10day_ivig_map_papercut_v1',
+                'myopia_sudden_floaters_curtain_emergency_papercut_v21',
+                'onco_neutropenic_fever_383_oral_cryo_care_papercut_v2',
+                'oral_ulcer_2week_biopsy_impacted_wisdom_tooth_papercut_v2',
+                'palpitation_four_triggers_triage_map_papercut_v1',
+                'pediatric_red_flag_breathing_hydration_thermometer_papercut_v2',
+                'preop_fasting_8642_four_tier_clock_dial_papercut_v1',
+                'psa_pretest_avoidance_shield_papercut_v1',
+                'psych_crisis_12356_serotonin_toxicity_guard_papercut_v21',
+                'rehab_three_step_staircase_papercut_v1',
+                'seizure_recovery_side_lying_5min_no_spoon_map_papercut_v1',
+                'somatization_brain_visceral_pain_amplifier_map_papercut_v1',
+                'stroke_befast_five_signs_and_dysphagia_spoon_map_papercut_v1',
+                'stroke_befast_golden_clock_brain_papercut_v2',
+                'sudden_deafness_72h_steroid_no_qtip_ear_canal_papercut_v2',
+                'syncope_cardiac_exertional_vs_vasovagal_flag_papercut_v21',
+                'syncope_leg_cross_counterpressure_return_rig_v21',
+                'travel_ors_heatstroke_ice_bath_altitude_papercut_v2',
+                'urology_testicular_torsion_6h_hematuria_flag_papercut_v21',
+                'vertigo_duration_four_zone_triage_dial_papercut_v1',
+                'vertigo_posterior_stroke_hints_red_flag_papercut_v21',
+                'vertigo_seconds_bppv_vs_central_stroke_ataxia_papercut_v2',
             ],
         )
         self.assertEqual(len(taxonomy["medical_systems"]), 14)

@@ -199,6 +199,13 @@ def query(root=ROOT, *, text=None, kind=None, series=None, scope=None,
             '行走': 'walk', '站立': 'stand', '站姿': 'stand', '坐姿': 'seated', '坐下': 'seated', '躺卧': 'lying', '躺姿': 'lying',
             '问诊': 'seated_consult'}.get(pose, pose)
     aliases = load(root / 'collections/series.json', {}).get('aliases', {})
+    def canonical_series(name):
+        seen = set()
+        cur = name
+        while isinstance(cur, str) and cur in aliases and cur not in seen:
+            seen.add(cur)
+            cur = aliases[cur]
+        return cur
     discovery = load(root / 'collections/discovery.json', {}).get('assets', {})
     coverage = load(root / 'collections/character-coverage.json', {})
     layer_contracts = load(root / 'collections/layer-contracts.json', {}).get('contracts', {})
@@ -301,7 +308,7 @@ def query(root=ROOT, *, text=None, kind=None, series=None, scope=None,
         values.update(value for value in [row.get('canonical_series_id'), reuse.get('series_id'),
                                          reuse.get('series'), source.get('series_id'), source.get('series')] if value)
         values.update(reuse.get('topics') or [])
-        if series and aliases.get(series, series) not in {aliases.get(value, value) for value in values}:
+        if series and canonical_series(series) not in {canonical_series(value) for value in values}:
             continue
         if members is not None and row.get('id') not in members and row.get('source_id') not in members:
             continue
