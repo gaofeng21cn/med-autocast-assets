@@ -12,7 +12,7 @@ import subprocess
 import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
-from media_store import ROOT, contained, locked, matches, read, sha, storage
+from media_store import ROOT, contained, is_object_published, locked, matches, read, sha, storage
 from optimize_media import POLICY, canonical, prepare_asset, rewrite, text_references, write
 
 MEDIA = {'.png','.jpg','.jpeg','.webp','.gif','.tif','.tiff','.avif','.wav','.flac','.mp3','.m4a','.ogg','.mp4','.mov','.zip','.gz','.7z','.psd'}
@@ -130,12 +130,13 @@ def audit(root=ROOT, *, require_published=False):
         if media_file(path):raw.append(name)
         else:metadata_bytes+=path.stat().st_size
     objects={p['sha256']:p for r in rows for p in r['payload'] if p.get('storage')=='object'}
-    published=storage(root).get('object_source',{}).get('published_sha256',[])
+    obj_source=storage(root).get('object_source',{})
     missing_objects=[]
     for digest,item in objects.items():
-        if object_available(root,item) is None and digest not in published:
+        is_pub=is_object_published(obj_source,digest)
+        if object_available(root,item) is None and not is_pub:
             missing_objects.append(digest)
-        if require_published and digest not in published:errors.append('媒体对象尚未发布：'+digest)
+        if require_published and not is_pub:errors.append('媒体对象尚未发布：'+digest)
     if require_published and objects and not re.fullmatch('sha256:[a-f0-9]{64}',storage(root).get('object_source',{}).get('manifest_digest','')):
         errors.append('媒体OCI缺少固定manifest digest')
     # The core budget includes unchanged metadata too; historical media have a frozen allowance.
@@ -454,7 +455,7 @@ def publish(root, framework):
         # Public asset consumers use anonymous reads. The package is already the
         # existing public MAC capability; media tags are supplemental artifacts.
         subprocess.run([*verify,'--anonymous'],capture_output=True,text=True,check=True,timeout=120)
-    spec['object_source']={'repository':repository,'manifest_digest':manifest,'published_sha256':sorted(items)}
+    spec['object_source']={'repository':repository,'manifest_digest':manifest,'published_all_catalog_objects':True,'published_object_count':len(items)}
     write(root/'catalog/media-storage.json',spec)
     return {'status':'published','object_count':len(items),'manifest_digest':manifest}
 

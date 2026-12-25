@@ -155,7 +155,7 @@ def main():
   if key: summary['by_series'][key]=summary['by_series'].get(key,0)+1
  (out/'catalog/sync-readback.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  (out/'catalog/README.md').write_text('# 统一资产登记\n\n`assets.jsonl` 登记当前可复用元素，每行一个精确资产版本。真实载荷路径相对于仓库根；来源、许可、部件用途与当前审查范围随记录保管。\n',encoding='utf-8')
- if (out/'contracts/opl_capability_package_manifest.json').is_file():
+ if (out/'opl-package.json').is_file():
   from materialize_package import materialize
   materialize(out)
  print(json.dumps(summary,ensure_ascii=False))

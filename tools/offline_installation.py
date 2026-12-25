@@ -287,9 +287,7 @@ def install(root=ROOT, cache=None, source_root=None, *, target_profile=SUPPLEMEN
             spec = storage(stage)
             spec['profile'] = effective_profile
             (stage / 'catalog/media-storage.json').write_text(json.dumps(spec, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-            manifest_copy = stage / 'contracts/opl_capability_package_manifest.json'
-            manifest_copy.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(stage / 'opl-package.json', manifest_copy)
+            (stage / 'contracts').mkdir(parents=True, exist_ok=True)
             staged_files = sorted(
                 str(p.relative_to(stage))
                 for p in stage.rglob('*')

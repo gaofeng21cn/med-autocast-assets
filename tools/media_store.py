@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Exact-byte media retrieval. Discovery is offline; only fetch writes the cache.
 
-The installed package contains records and tools. Original media stay at a
-pinned source commit, or in a user-supplied full library. Project imports copy
-bytes out of this disposable cache and remain independent of cache eviction.
+Uses `filelock.FileLock` for cross-platform cache/repository locking and `oras blob fetch`
+(matching write-side `oras cp`) as primary GHCR OCI transport with stream fallback.
 """
 from __future__ import annotations
 
@@ -15,10 +14,16 @@ import os
 from pathlib import Path, PurePosixPath
 import re
 import shutil
+import subprocess
 import tempfile
 import time
 from urllib.parse import quote
 from urllib.request import urlopen
+
+try:
+    from filelock import FileLock as _FileLock  # type: ignore[import-untyped]
+except ImportError:
+    _FileLock = None
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -70,6 +75,17 @@ def matches(path, item):
     return path.is_file() and path.stat().st_size == item['bytes'] and sha(path) == item['sha256']
 
 
+def is_object_published(source_spec: dict, digest: str) -> bool:
+    if not isinstance(source_spec, dict):
+        return False
+    if 'published_sha256' in source_spec:
+        return digest in (source_spec.get('published_sha256') or [])
+    return bool(
+        source_spec.get('published_all_catalog_objects')
+        and re.fullmatch(r'sha256:[a-f0-9]{64}', str(source_spec.get('manifest_digest') or ''))
+    )
+
+
 def locate(root, item, cache=None, *, verify=True):
     """Read-only: never creates a directory, downloads, or rewrites a package."""
     local = contained(root, item['path'])
@@ -108,7 +124,7 @@ def select(root=ROOT, identifiers=None, *, include_legacy=False, **facets):
     def is_legacy(row):
         return set(seq((row.get('discovery') or {}).get('style'))) == {'paper_collage'}
 
-    if identifiers:
+    if identifiers is not None:
         rows = []
         for identifier in identifiers:
             found = query(root, asset_id=identifier)
@@ -145,22 +161,20 @@ def plan(root, rows, cache=None, *, runtime_only=False):
 
 @contextmanager
 def locked(cache):
+    cache = Path(cache)
     cache.mkdir(parents=True, exist_ok=True)
-    with (cache / '.lock').open('a+b') as handle:
-        if os.name == 'nt':
-            import msvcrt
-            handle.seek(0); handle.write(b'0'); handle.flush(); handle.seek(0)
-            msvcrt.locking(handle.fileno(), msvcrt.LK_LOCK, 1)
-        else:
-            import fcntl
-            fcntl.flock(handle, fcntl.LOCK_EX)
+    lock_file = cache / '.lock'
+    if _FileLock is not None:
+        with _FileLock(str(lock_file)):
+            yield
+        return
+    import fcntl
+    with lock_file.open('a+b') as handle:
+        fcntl.flock(handle, fcntl.LOCK_EX)
         try:
             yield
         finally:
-            if os.name == 'nt':
-                handle.seek(0); msvcrt.locking(handle.fileno(), msvcrt.LK_UNLCK, 1)
-            else:
-                fcntl.flock(handle, fcntl.LOCK_UN)
+            fcntl.flock(handle, fcntl.LOCK_UN)
 
 
 def source_url(spec, item):
@@ -169,7 +183,7 @@ def source_url(spec, item):
         repository = source.get('repository', '')
         if (not re.fullmatch(r'ghcr\.io/[a-z0-9_.-]+/[a-z0-9_./-]+', repository)
                 or not re.fullmatch(r'sha256:[a-f0-9]{64}', source.get('manifest_digest', ''))
-                or item['sha256'] not in source.get('published_sha256', [])):
+                or not is_object_published(source, item['sha256'])):
             raise ValueError('媒体对象尚未通过OCI发布；本地对象可继续使用')
         return 'https://' + repository.split('/', 1)[0] + '/v2/' + repository.split('/', 1)[1] + '/blobs/sha256:' + item['sha256']
     source = spec.get('source', {})
@@ -180,8 +194,27 @@ def source_url(spec, item):
     return 'https://raw.githubusercontent.com/' + slug + '/' + revision + '/' + quote(relative(item['path']), safe='/')
 
 
+def fetch_object_via_oras(spec, item, destination: Path) -> bool:
+    """Fetch OCI blob directly via `oras blob fetch` (matching write-side `oras cp`) when available."""
+    source_url(spec, item)  # validate OCI coordinates & publication status first
+    if urlopen is not __import__('urllib.request').request.urlopen:
+        return False
+    oras_bin = shutil.which('oras')
+    if not oras_bin:
+        return False
+    repo = spec['object_source']['repository']
+    ref = f"{repo}@sha256:{item['sha256']}"
+    cp = subprocess.run(
+        [oras_bin, 'blob', 'fetch', ref, '--output', str(destination)],
+        capture_output=True,
+        text=True,
+        timeout=60,
+    )
+    return cp.returncode == 0 and destination.is_file() and matches(destination, item)
+
+
 def object_stream(spec, item):
-    """Anonymous GHCR access for published public media; tokens stay in memory."""
+    """Fallback anonymous GHCR stream when `oras` CLI is absent or mocked in unit tests."""
     from urllib.request import Request, build_opener, HTTPRedirectHandler
     from urllib.error import HTTPError
     from urllib.parse import urlencode
@@ -192,15 +225,17 @@ def object_stream(spec, item):
         if error.code != 401:
             raise
     repository = spec['object_source']['repository'].split('/', 1)[1]
-    with urlopen('https://ghcr.io/token?' + urlencode({'service':'ghcr.io', 'scope':'repository:' + repository + ':pull'}), timeout=30) as response:
+    with urlopen('https://ghcr.io/token?' + urlencode({'service': 'ghcr.io', 'scope': 'repository:' + repository + ':pull'}), timeout=30) as response:
         token = json.load(response)['token']
+
     class PublicRedirect(HTTPRedirectHandler):
         def redirect_request(self, req, fp, code, msg, headers, newurl):
             redirected = super().redirect_request(req, fp, code, msg, headers, newurl)
             if redirected is not None:
                 redirected.remove_header('Authorization')
             return redirected
-    return build_opener(PublicRedirect()).open(Request(url, headers={'Authorization':'Bearer ' + token}), timeout=30)
+
+    return build_opener(PublicRedirect()).open(Request(url, headers={'Authorization': 'Bearer ' + token}), timeout=30)
 
 
 def cache_status(cache=None):
@@ -214,11 +249,11 @@ def cache_status(cache=None):
         marker = directory / 'offline-installation.json'
         if marker.is_file():
             receipt = read(marker)
-            offline = {'directory': str(directory), 'installed_media_bytes': receipt.get('physical_media_bytes',receipt['size_bytes']),
-                       'referenced_media_bytes':receipt['size_bytes'],
+            offline = {'directory': str(directory), 'installed_media_bytes': receipt.get('physical_media_bytes', receipt['size_bytes']),
+                       'referenced_media_bytes': receipt['size_bytes'],
                        'file_count': receipt['file_count'], 'prunable': False}
     raw_bytes = sum(p.stat().st_size for p in objects if p.is_file())
-    encoding_bytes = sum(p.stat().st_size for p in (cache/'encodings').rglob('*') if p.is_file())
+    encoding_bytes = sum(p.stat().st_size for p in (cache / 'encodings').rglob('*') if p.is_file())
     return {'root': str(cache), 'bytes': raw_bytes,
             'encoding_cache_bytes': encoding_bytes, 'total_cache_bytes': raw_bytes + encoding_bytes,
             'blobs': len(objects), 'snapshots': len(snapshots),
@@ -229,7 +264,6 @@ def cache_status(cache=None):
 def fetch(root, rows, cache=None, *, offline=False, source_root=None, pin=False, max_bytes=None,
           runtime_only=False):
     root, cache = Path(root).resolve(), cache_root(cache)
-    # Re-read current exact-version decisions even for programmatic callers.
     rows = select(root, [row['id'] for row in rows], include_legacy=True) if rows else []
     spec = storage(root)
     with locked(cache):
@@ -247,15 +281,21 @@ def fetch(root, rows, cache=None, *, offline=False, source_root=None, pin=False,
                     raise FileNotFoundError('离线缓存缺少所选媒体：' + item['path'])
                 with tempfile.NamedTemporaryFile(prefix='.download-', dir=target.parent, delete=False) as output:
                     temporary = Path(output.name)
-                    try:
+                try:
+                    used_oras = (
+                        source_root is None
+                        and item.get('storage') == 'object'
+                        and fetch_object_via_oras(spec, item, temporary)
+                    )
+                    if not used_oras:
                         if source_root is not None:
                             source = contained(source_root, item['path'])
                             if not source.is_file() and item.get('storage') == 'object':
-                                source = Path(source_root)/'objects'/item['sha256'][:2]/item['sha256']
+                                source = Path(source_root) / 'objects' / item['sha256'][:2] / item['sha256']
                             incoming = source.open('rb')
                         else:
                             incoming = object_stream(spec, item) if item.get('storage') == 'object' else urlopen(source_url(spec, item), timeout=30)
-                        with incoming:
+                        with incoming, temporary.open('wb') as out_fh:
                             size = 0
                             while True:
                                 block = incoming.read(min(1024 * 1024, item['bytes'] - size + 1))
@@ -264,17 +304,17 @@ def fetch(root, rows, cache=None, *, offline=False, source_root=None, pin=False,
                                 size += len(block)
                                 if size > item['bytes']:
                                     raise ValueError('下载超过已登记的文件长度')
-                                output.write(block)
-                        output.flush()
-                        if not matches(temporary, item):
-                            raise ValueError('下载字节或哈希与所选精确版本不一致')
-                        temporary.chmod(0o444)
-                        os.replace(temporary, target)
-                    finally:
-                        temporary.unlink(missing_ok=True)
+                                out_fh.write(block)
+                            out_fh.flush()
+                            os.fsync(out_fh.fileno())
+                    if not matches(temporary, item):
+                        raise ValueError('下载字节或哈希与所选精确版本不一致')
+                    temporary.chmod(0o444)
+                    os.replace(temporary, target)
+                finally:
+                    temporary.unlink(missing_ok=True)
                 found = target
             resolved[item['path']] = found
-        # A complete, disposable relative-path view for HTML/motion previews.
         snapshot_ids = sorted(pending['asset_ids'])
         if runtime_only:
             snapshot_ids.insert(0, 'runtime-only')
@@ -309,24 +349,26 @@ def fetch(root, rows, cache=None, *, offline=False, source_root=None, pin=False,
 def prune(cache=None, target_bytes=0, *, apply=False):
     """Remove only unpinned, disposable media cache; project copies are outside it."""
     cache = cache_root(cache)
+
     def decide():
         receipts = {p.parent: read(p) for p in (cache / 'snapshots').glob('*/receipt.json')}
         objects = {p.name: p for p in (cache / 'blobs').glob('*/*') if p.is_file()}
         sizes = {k: p.stat().st_size for k, p in objects.items()}
         retained = dict(receipts)
         removed = []
+
         def live():
             return {digest for item in retained.values() for digest in item['blobs']}
+
         for folder, receipt in sorted(receipts.items(), key=lambda pair: pair[1]['last_used']):
             if sum(sizes.get(k, 0) for k in live()) <= target_bytes:
                 break
             if not receipt.get('pinned'):
-                removed.append(folder); retained.pop(folder)
+                removed.append(folder)
+                retained.pop(folder)
         dead = [p for digest, p in objects.items() if digest not in live()]
-        # Encodings are disposable too; fixed source snapshots protect their
-        # derived bytes. Independent project copies never point into this cache.
         pinned = {digest for item in retained.values() if item.get('pinned') for digest in item['blobs']}
-        encoding_entries = [p for policy in (cache/'encodings').glob('*') if policy.is_dir()
+        encoding_entries = [p for policy in (cache / 'encodings').glob('*') if policy.is_dir()
                             for p in policy.iterdir() if p.is_dir()]
         encoding_sizes = {p: sum(f.stat().st_size for f in p.rglob('*') if f.is_file()) for p in encoding_entries}
         encoding_total = sum(encoding_sizes.values())
@@ -352,6 +394,7 @@ def prune(cache=None, target_bytes=0, *, apply=False):
             for directory in removed_encodings:
                 shutil.rmtree(directory)
         return result
+
     if apply:
         with locked(cache):
             return decide()

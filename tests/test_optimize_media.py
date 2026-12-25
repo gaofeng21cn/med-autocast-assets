@@ -36,7 +36,7 @@ class CompressionTests(unittest.TestCase):
                 'id':'mac-media-assets','version':'1.0.0','intent':'extension',
                 'name':{'zh-CN':'测试','en-US':'Test'},'summary':{'zh-CN':'测试','en-US':'Test'},
                 'publisher':'test'}})
-            optimize_media.write(root/'contracts/opl_capability_package_manifest.json',
+            optimize_media.write(root/'opl-package.json',
                                  json.loads((root/'opl-package.json').read_text()))
             report=optimize_media.optimize(root,1)
             changed=json.loads((root/'catalog/assets.jsonl').read_text());stored=media_store.read(root/changed['portable_record'])

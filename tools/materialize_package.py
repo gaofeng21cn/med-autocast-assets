@@ -10,7 +10,6 @@ from media_store import ROOT, contained, read, storage
 from query_assets import all_catalog_rows
 
 PACKAGE_MANIFEST = 'opl-package.json'
-MANIFEST_COPY = 'contracts/opl_capability_package_manifest.json'
 OFFLINE_DIGEST = 'contracts/offline-content.json'
 RUNTIME_PROFILES = {'papercut', 'papercut-studio'}
 
@@ -151,18 +150,14 @@ def materialize(root=ROOT, check=False, profile='catalog'):
         if check:
             return False
         raise ValueError('包缺少文件：' + ', '.join(missing))
-    manifest_path = root / MANIFEST_COPY
     digest_path = root / OFFLINE_DIGEST
     if check:
-        if manifest_path.is_file() and read(manifest_path).get('identity', {}).get('id') != 'mac-media-assets':
-            return False
         return profile not in {'full', 'papercut', 'papercut-studio'} or (
             digest_path.is_file()
             and read(digest_path) == {'digest': content_digest(root, paths)}
         )
-    manifest_path.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(root / PACKAGE_MANIFEST, manifest_path)
     if profile in {'full', 'papercut', 'papercut-studio'}:
+        digest_path.parent.mkdir(parents=True, exist_ok=True)
         digest_path.write_text(json.dumps({'digest': content_digest(root, paths)}) + '\n', encoding='utf-8')
     return True
 

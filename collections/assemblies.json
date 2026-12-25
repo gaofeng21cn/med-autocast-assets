@@ -88,12 +88,11 @@
         "content_scale": "按可见内容和画面重量调整",
         "timing": "由本集导演决定"
       },
-      "sample": "tools/preview-engine/index.html#door",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "locks_story": false
     },
@@ -124,12 +123,11 @@
         "content_scale": "按可见内容和画面重量调整",
         "timing": "由本集导演决定"
       },
-      "sample": "tools/preview-engine/index.html#calendar",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "locks_story": false
     },
@@ -160,12 +158,11 @@
         "content_scale": "按可见内容和画面重量调整",
         "timing": "由本集导演决定"
       },
-      "sample": "tools/preview-engine/index.html#notebook",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "locks_story": false
     },
@@ -202,12 +199,11 @@
         "content_scale": "按可见内容和画面重量调整",
         "timing": "由本集导演决定"
       },
-      "sample": "tools/preview-engine/index.html#specimen",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "locks_story": false
     },
@@ -235,13 +231,12 @@
         "content_scale": "按可见内容和画面重量调整",
         "timing": "由本集导演决定"
       },
-      "sample": "tools/preview-engine/index.html#bed",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "motion": "pending",
         "medical": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md",
+        "evidence_ref": "docs/governance-and-review.md",
         "continuous_motion": "pending"
       },
       "locks_story": false,
@@ -298,12 +293,11 @@
         "content_scale": "按可见内容和画面重量调整",
         "timing": "由本集导演决定"
       },
-      "sample": "tools/preview-engine/index.html#room",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "locks_story": false
     },
@@ -346,12 +340,11 @@
         "content_scale": "按可见内容和画面重量调整",
         "timing": "由本集导演决定"
       },
-      "sample": "tools/preview-engine/index.html#meal",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "locks_story": false
     },
@@ -377,13 +370,12 @@
         "content_scale": "按可见内容和画面重量调整",
         "timing": "由本集导演决定"
       },
-      "sample": "tools/preview-engine/index.html#pose",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "motion": "pending",
         "medical": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md",
+        "evidence_ref": "docs/governance-and-review.md",
         "continuous_motion": "pending"
       },
       "locks_story": false,
@@ -434,12 +426,11 @@
         "content_scale": "按可见内容和画面重量调整",
         "timing": "由本集导演决定"
       },
-      "sample": "tools/preview-engine/index.html#anatomy_focus",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "locks_story": false
     },
@@ -465,12 +456,11 @@
       "parameters": {
         "all": "可调整，沿用原件接触点作为试装起点"
       },
-      "sample": "tools/preview-engine/index.html#glucose",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "locks_story": false
     },
@@ -497,12 +487,11 @@
       "parameters": {
         "all": "可调整，沿用原件接触点作为试装起点"
       },
-      "sample": "tools/preview-engine/index.html#pressure",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "locks_story": false
     },
@@ -529,12 +518,11 @@
       "parameters": {
         "all": "可调整，沿用原件接触点作为试装起点"
       },
-      "sample": "tools/preview-engine/index.html#medicine",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "locks_story": false
     },
@@ -554,13 +542,12 @@
         "试装"
       ],
       "relationship": "上臂袖带结构与操作关系示意，时间压缩；具体位置与方法按合适袖带及设备说明执行，医学终审和当前镜头待审。",
-      "sample": "tools/preview-engine/index.html#cuff_contact",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "motion": "pending",
         "medical": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md",
+        "evidence_ref": "docs/governance-and-review.md",
         "continuous_motion": "pending"
       },
       "locks_story": false,
@@ -608,7 +595,7 @@
         "assembly": "pending_current_scene",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "limitations": [
         "单幅姿态不含坐立过渡或完整步态。",
@@ -733,13 +720,12 @@
         "positions": "按台面内容边界和接触点重新排",
         "timing": "由当前镜头决定"
       },
-      "sample": "tools/preview-engine/index.html#cooking_prep",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "motion": "pending",
         "medical": "not_applicable",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md",
+        "evidence_ref": "docs/governance-and-review.md",
         "continuous_motion": "pending"
       },
       "limitations": [

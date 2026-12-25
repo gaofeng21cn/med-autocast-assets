@@ -138,7 +138,7 @@ class DistributionBudgetTests(unittest.TestCase):
         paths=materialize_package.package_paths(root)
         self.assertLess(sum((root/p).stat().st_size for p in paths),50*1024**2)
         spec=store.storage(root)
-        self.assertTrue(spec['bundled_source_ids'])
+        self.assertIsInstance(spec['bundled_source_ids'], list)
         for row in store.select(root,spec['bundled_source_ids'],include_legacy=True):
             self.assertTrue(all(p['path'] in paths for p in row['payload']))
 

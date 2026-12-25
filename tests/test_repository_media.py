@@ -31,7 +31,7 @@ class RepositoryMediaTests(unittest.TestCase):
             'name':{'zh-CN':'测试','en-US':'Test'},'summary':{'zh-CN':'测试','en-US':'Test'},
             'publisher':'test'}}
         write(self.root/'opl-package.json',descriptor)
-        write(self.root/'contracts/opl_capability_package_manifest.json',descriptor)
+        write(self.root/'opl-package.json',descriptor)
         subprocess.run(['git','init',str(self.root)],check=True,capture_output=True)
         subprocess.run(['git','-C',str(self.root),'add','.'],check=True,capture_output=True)
         subprocess.run(['git','-C',str(self.root),'-c','user.name=Test','-c','user.email=test@example.invalid','commit','-m','baseline'],check=True,capture_output=True)
@@ -251,7 +251,7 @@ class RepositoryMediaTests(unittest.TestCase):
                 'data_ref': 'mac.media.v1#review'}]}}
         }
         write(self.root / 'opl-package.json', manifest)
-        write(self.root / 'contracts/opl_capability_package_manifest.json', manifest)
+        write(self.root / 'opl-package.json', manifest)
         stray = self.root / 'records/paper-theatre/stray_item/rev1/files/payload.png'
         stray.parent.mkdir(parents=True, exist_ok=True)
         stray.write_bytes(b'not-a-record-json')
