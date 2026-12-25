@@ -1,19 +1,9 @@
 #!/usr/bin/env python3
 """Pack, QA-render, losslessly compress, and register `papercut_theatre` public assets.
 
-Supports three reusable asset families for `mac-media-assets`:
-  1. Single or multi-part transparent cardstock cutouts (`transparent_subject`, `image`)
-  2. 2.5-head hierarchical puppet rigs (`atlas.webp` + `rig.json` + `samples/assembly-check.jpg`)
-  3. 1:1 outer-diameter aligned organ & pathology pairs (`medical_cutout` + `evidence/usage.md`)
-
-Enforces:
-  - Exterior `#FF00FF` flood-fill or native RGBA extraction + 1-2px scissor-edge defringe
-  - Hard stray alpha floor (`alpha <= 10 -> 0`) so `stray_1_10 == 0`
-  - Three-background composite QA sheet (`samples/three-backgrounds.jpg`, < 305 KB)
-  - Lossless `cwebp -exact -lossless -q 100` with exact RGBA byte verification
-  - Explicit boolean `medical` on `asset` and every `asset_bundle` part
-  - Calibrated `human_scale` with verified `source_sha256` on `asset_bundle` / puppet rigs
-  - Public-only safety (`reuse_scope.kind == "general"`, zero author persona / brand)
+Uses mature lightweight libraries (`scipy.ndimage` for connected-component labeling & morphology,
+`rectpack` MaxRects for sprite-atlas bin packing, and `Pillow` built-in exact lossless WebP)
+with clean pure-NumPy/Pillow fallbacks when optional build-host packages are absent.
 """
 from __future__ import annotations
 
@@ -27,16 +17,22 @@ import os
 from pathlib import Path
 import re
 import shutil
-import subprocess
 import tempfile
+import uuid
 from typing import Any
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
 
 try:
-    import numpy as np
+    from scipy import ndimage as _ndi  # type: ignore[import-untyped]
 except ImportError:
-    np = None
+    _ndi = None
+
+try:
+    import rectpack as _rectpack  # type: ignore[import-untyped]
+except ImportError:
+    _rectpack = None
 
 from apply_character_anchors import canonical_revision
 from media_store import ROOT, sha
@@ -61,198 +57,108 @@ def load_font(size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
 
 
 def detect_background_mode(arr: Any) -> str:
-    if np is None:
-        pixels = list(arr.convert("RGBA").getdata())
-        corners = [pixels[0], pixels[arr.width - 1], pixels[-arr.width], pixels[-1]]
-        transparent_corners = all(pixel[3] <= 12 for pixel in corners)
-        transparent_ratio = sum(pixel[3] <= 12 for pixel in pixels) / len(pixels)
-        return "rgba" if transparent_corners and transparent_ratio > 0.18 else "magenta"
+    if isinstance(arr, Image.Image):
+        arr = np.array(arr.convert("RGBA"))
     corners = [arr[0, 0], arr[0, -1], arr[-1, 0], arr[-1, -1]]
     if all(int(c[3]) <= 12 for c in corners) and float((arr[..., 3] <= 12).mean()) > 0.18:
         return "rgba"
     return "magenta"
 
 
+def _border_seed_propagation(seed: np.ndarray, mask: np.ndarray) -> np.ndarray:
+    if _ndi is not None:
+        return _ndi.binary_propagation(seed, mask=mask)
+    cur = seed & mask
+    while True:
+        nxt = cur.copy()
+        nxt[1:, :] |= cur[:-1, :]
+        nxt[:-1, :] |= cur[1:, :]
+        nxt[:, 1:] |= cur[:, :-1]
+        nxt[:, :-1] |= cur[:, 1:]
+        nxt &= mask
+        if np.array_equal(nxt, cur):
+            return cur
+        cur = nxt
+
+
+def _manhattan_distance_capped(bg: np.ndarray, max_dist: int = 4) -> np.ndarray:
+    if _ndi is not None:
+        dt = _ndi.distance_transform_cdt(~bg, metric="taxicab")
+        return np.clip(dt, 0, max_dist).astype(np.int16)
+    dist = np.where(bg, 0, max_dist).astype(np.int16)
+    for d in range(1, max_dist):
+        prev = dist == (d - 1)
+        nbr = np.zeros_like(prev)
+        nbr[1:, :] |= prev[:-1, :]
+        nbr[:-1, :] |= prev[1:, :]
+        nbr[:, 1:] |= prev[:, :-1]
+        nbr[:, :-1] |= prev[:, 1:]
+        dist[(dist > d) & nbr] = d
+    return dist
+
+
+def _dilate_box_5x5(mask: np.ndarray) -> np.ndarray:
+    if _ndi is not None:
+        return _ndi.binary_dilation(mask, structure=np.ones((5, 5), dtype=bool))
+    dil = mask.copy()
+    h_g, w_g = dil.shape
+    for dy in (-2, -1, 0, 1, 2):
+        for dx in (-2, -1, 0, 1, 2):
+            sy0, sy1 = max(0, -dy), min(h_g, h_g - dy)
+            sx0, sx1 = max(0, -dx), min(w_g, w_g - dx)
+            dy0, dx0 = max(0, dy), max(0, dx)
+            dil[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] |= mask[sy0:sy1, sx0:sx1]
+    return dil
+
+
 def extract_foreground_mask_and_clean(
-    arr: np.ndarray,
+    arr: Any,
     *,
     clear_interior_magenta: bool = True,
     flood_start_thresh: float = 0.26,
     flood_step_thresh: float = 0.20,
-) -> tuple[Any, Any]:
-    """Clean RGBA or #FF00FF chroma-key raw render and return (rgba_u8, fg_mask)."""
-    if np is None:
-        image = arr.convert("RGBA")
-        width, height = image.size
-        pixels = list(image.getdata())
-        mode = detect_background_mode(image)
-        if mode == "rgba":
-            cleaned = [((0, 0, 0, 0) if pixel[3] <= 10 else pixel) for pixel in pixels]
-            result = Image.new("RGBA", image.size)
-            result.putdata(cleaned)
-            return result, [pixel[3] >= 25 for pixel in cleaned]
-
-        def magenta_strength(pixel: tuple[int, int, int, int]) -> float:
-            red, green, blue = (channel / 255.0 for channel in pixel[:3])
-            return max(0.0, min(red, blue) - green)
-
-        background = bytearray(width * height)
-        queue: deque[tuple[int, int]] = deque()
-        for x in range(width):
-            for y in (0, height - 1):
-                index = y * width + x
-                if magenta_strength(pixels[index]) > flood_start_thresh and not background[index]:
-                    background[index] = 1
-                    queue.append((x, y))
-        for y in range(height):
-            for x in (0, width - 1):
-                index = y * width + x
-                if magenta_strength(pixels[index]) > flood_start_thresh and not background[index]:
-                    background[index] = 1
-                    queue.append((x, y))
-        while queue:
-            x, y = queue.popleft()
-            for nx, ny in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)):
-                if 0 <= nx < width and 0 <= ny < height:
-                    index = ny * width + nx
-                    if not background[index] and magenta_strength(pixels[index]) > flood_step_thresh:
-                        background[index] = 1
-                        queue.append((nx, ny))
-
-        if clear_interior_magenta:
-            for index, pixel in enumerate(pixels):
-                red, green, blue = (channel / 255.0 for channel in pixel[:3])
-                if red > 0.72 and blue > 0.72 and green < 0.28 and abs(red - blue) < 0.22:
-                    background[index] = 1
-
-        distance = [4] * (width * height)
-        queue.clear()
-        for index, is_background in enumerate(background):
-            if is_background:
-                distance[index] = 0
-                queue.append((index % width, index // width))
-        while queue:
-            x, y = queue.popleft()
-            index = y * width + x
-            current = distance[index]
-            if current >= 3:
-                continue
-            for nx, ny in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)):
-                if 0 <= nx < width and 0 <= ny < height:
-                    neighbor = ny * width + nx
-                    if distance[neighbor] > current + 1:
-                        distance[neighbor] = current + 1
-                        queue.append((nx, ny))
-
-        output_pixels: list[tuple[int, int, int, int]] = []
-        foreground: list[bool] = []
-        for index, pixel in enumerate(pixels):
-            red, green, blue = (channel / 255.0 for channel in pixel[:3])
-            alpha = 0.0 if background[index] else 1.0
-            if distance[index] in (1, 2):
-                strength = magenta_strength(pixel)
-                t = min(1.0, max(0.0, (strength - 0.05) / 0.22))
-                smooth = t * t * (3.0 - 2.0 * t)
-                alpha = (1.0 - smooth) * (0.85 if distance[index] == 1 else 0.96)
-            if distance[index] in (1, 2, 3):
-                safe_alpha = max(alpha, 0.25)
-                background_weight = 1.0 - alpha
-                red = min(1.0, max(0.0, (red - background_weight * 0.94) / safe_alpha))
-                blue = min(1.0, max(0.0, (blue - background_weight * 0.94) / safe_alpha))
-                spill = max(0.0, min(red, blue) - green)
-                red = max(0.0, red - spill * 1.08)
-                blue = max(0.0, blue - spill * 1.08)
-            alpha_byte = min(255, max(0, int(alpha * 255.0)))
-            if alpha_byte <= 10:
-                alpha_byte = 0
-            if alpha_byte == 0:
-                output_pixels.append((0, 0, 0, 0))
-            else:
-                output_pixels.append((int(red * 255), int(green * 255), int(blue * 255), alpha_byte))
-            foreground.append(alpha_byte >= 25)
-        result = Image.new("RGBA", image.size)
-        result.putdata(output_pixels)
-        return result, foreground
-
+) -> tuple[np.ndarray, np.ndarray]:
+    """Clean RGBA or #FF00FF chroma-key raw render via `scipy.ndimage` and return `(rgba_u8, fg_mask)`."""
+    if isinstance(arr, Image.Image):
+        arr = np.array(arr.convert("RGBA"))
     mode = detect_background_mode(arr)
     if mode == "rgba":
         out = arr.copy()
         out[..., 3] = np.where(out[..., 3] <= 10, 0, out[..., 3])
+        out[out[..., 3] == 0, :3] = 0
         return out, (out[..., 3] >= 25)
 
-    h, w, _ = arr.shape
     rgb = arr[..., :3].astype(np.float32) / 255.0
     r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
     mag = np.maximum(0.0, np.minimum(r, b) - g)
 
-    bg = np.zeros((h, w), dtype=bool)
-    q: deque[tuple[int, int]] = deque()
-    for x in range(w):
-        for y in (0, h - 1):
-            if mag[y, x] > flood_start_thresh and not bg[y, x]:
-                bg[y, x] = True
-                q.append((x, y))
-    for y in range(h):
-        for x in (0, w - 1):
-            if mag[y, x] > flood_start_thresh and not bg[y, x]:
-                bg[y, x] = True
-                q.append((x, y))
-
-    while q:
-        cx, cy = q.popleft()
-        for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
-            nx, ny = cx + dx, cy + dy
-            if 0 <= nx < w and 0 <= ny < h and not bg[ny, nx] and mag[ny, nx] > flood_step_thresh:
-                bg[ny, nx] = True
-                q.append((nx, ny))
+    border = np.zeros_like(mag, dtype=bool)
+    border[0, :] = border[-1, :] = border[:, 0] = border[:, -1] = True
+    bg = _border_seed_propagation(border & (mag > flood_start_thresh), mag > flood_step_thresh)
 
     if clear_interior_magenta:
-        neon_magenta = (~bg) & (r > 0.72) & (b > 0.72) & (g < 0.28) & (np.abs(r - b) < 0.22)
-        bg = bg | neon_magenta
+        bg = bg | ((~bg) & (r > 0.72) & (b > 0.72) & (g < 0.28) & (np.abs(r - b) < 0.22))
 
-    dist = np.full((h, w), 4, dtype=np.int16)
-    dq: deque[tuple[int, int]] = deque()
-    ys, xs = np.where(bg)
-    dist[ys, xs] = 0
-    for y, x in zip(ys.tolist(), xs.tolist()):
-        dq.append((x, y))
-    while dq:
-        cx, cy = dq.popleft()
-        cd = int(dist[cy, cx])
-        if cd >= 3:
-            continue
-        for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
-            nx, ny = cx + dx, cy + dy
-            if 0 <= nx < w and 0 <= ny < h and dist[ny, nx] > cd + 1:
-                dist[ny, nx] = cd + 1
-                dq.append((nx, ny))
-
+    dist = _manhattan_distance_capped(bg, max_dist=4)
     out = arr.copy()
     alpha = np.where(bg, 0.0, 1.0)
-    edge1 = dist == 1
-    edge2 = dist == 2
-    edge3 = dist == 3
+    for d_val, scale_f in ((1, 0.85), (2, 0.96)):
+        mask_e = dist == d_val
+        t = np.clip((mag[mask_e] - 0.05) / 0.22, 0.0, 1.0)
+        alpha[mask_e] = (1.0 - t * t * (3.0 - 2.0 * t)) * scale_f
 
-    for mask_e, scale_f in ((edge1, 0.85), (edge2, 0.96)):
-        m = mag[mask_e]
-        t = np.clip((m - 0.05) / 0.22, 0.0, 1.0)
-        s = t * t * (3.0 - 2.0 * t)
-        alpha[mask_e] = (1.0 - s) * scale_f
-
-    bd = edge1 | edge2 | edge3
+    bd = (dist >= 1) & (dist <= 3)
     a_safe = np.maximum(alpha[bd], 0.25)
     bg_w = 1.0 - alpha[bd]
     rr = np.clip((r[bd] - bg_w * 0.94) / a_safe, 0.0, 1.0)
     gg = g[bd]
     bb = np.clip((b[bd] - bg_w * 0.94) / a_safe, 0.0, 1.0)
     spill = np.maximum(0.0, np.minimum(rr, bb) - gg)
-    rr = np.maximum(0.0, rr - spill * 1.08)
-    bb = np.maximum(0.0, bb - spill * 1.08)
 
     rgb_out = rgb.copy()
-    rgb_out[bd, 0] = rr
+    rgb_out[bd, 0] = np.maximum(0.0, rr - spill * 1.08)
     rgb_out[bd, 1] = gg
-    rgb_out[bd, 2] = bb
+    rgb_out[bd, 2] = np.maximum(0.0, bb - spill * 1.08)
     rgb_out[bg] = 0.0
 
     out[..., :3] = np.clip(rgb_out * 255.0, 0, 255).astype(np.uint8)
@@ -264,63 +170,7 @@ def extract_foreground_mask_and_clean(
 
 
 def defringe_cutout_edge(im: Image.Image, trim_px: int = 1) -> Image.Image:
-    """Remove 1-2px magenta/purple outer fringe and clamp stray alpha <= 10 to 0."""
-    if np is None:
-        image = im.convert("RGBA")
-        width, height = image.size
-        pixels = list(image.getdata())
-        alpha = [pixel[3] for pixel in pixels]
-        opaque = [value >= 220 for value in alpha]
-        colors = [list(pixel[:3]) for pixel in pixels]
-        current_valid = opaque[:]
-        for _ in range(3):
-            next_valid = current_valid[:]
-            for dy, dx in ((-1, 0), (1, 0), (0, -1), (0, 1)):
-                for y in range(height):
-                    for x in range(width):
-                        index = y * width + x
-                        if next_valid[index] or not (0 <= x + dx < width and 0 <= y + dy < height):
-                            continue
-                        source = (y + dy) * width + x + dx
-                        if current_valid[source]:
-                            colors[index] = colors[source][:]
-                            next_valid[index] = True
-            current_valid = next_valid
-        if trim_px > 0:
-            inner = [value >= 80 for value in alpha]
-            for _ in range(trim_px):
-                eroded = inner[:]
-                for y in range(height):
-                    for x in range(width):
-                        index = y * width + x
-                        if not inner[index]:
-                            eroded[index] = False
-                            continue
-                        for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
-                            nx, ny = x + dx, y + dy
-                            if not (0 <= nx < width and 0 <= ny < height and inner[ny * width + nx]):
-                                eroded[index] = False
-                                break
-                for index, retained in enumerate(eroded):
-                    if not retained:
-                        alpha[index] = int(alpha[index] * 0.25)
-                        if alpha[index] < 28:
-                            alpha[index] = 0
-                inner = eroded
-        output = []
-        for index, color in enumerate(colors):
-            red, green, blue = color
-            if alpha[index] > 0 and not opaque[index]:
-                spill = max(0.0, min(red, blue) - green)
-                if spill > 10:
-                    red = max(0, int(red - spill * 1.15))
-                    blue = max(0, int(blue - spill * 1.15))
-            alpha_byte = 0 if alpha[index] <= 10 else alpha[index]
-            output.append((red, green, blue, alpha_byte) if alpha_byte else (0, 0, 0, 0))
-        result = Image.new("RGBA", image.size)
-        result.putdata(output)
-        return result
-
+    """Remove 1-2px magenta/purple outer fringe via `scipy.ndimage.binary_erosion` and clamp stray alpha <= 10."""
     arr = np.array(im.convert("RGBA")).astype(np.float32)
     a = arr[..., 3]
     h, w = a.shape
@@ -334,34 +184,30 @@ def defringe_cutout_edge(im: Image.Image, trim_px: int = 1) -> Image.Image:
             sy0, sy1 = max(0, -dy), min(h, h - dy)
             sx0, sx1 = max(0, -dx), min(w, w - dx)
             dy0, dx0 = max(0, dy), max(0, dx)
-            src_v = cur_valid[sy0:sy1, sx0:sx1]
-            dst_need = ~next_valid[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)]
-            upd = src_v & dst_need
+            upd = cur_valid[sy0:sy1, sx0:sx1] & ~next_valid[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)]
             if np.any(upd):
-                dst_sl = rgb[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)]
-                src_sl = rgb[sy0:sy1, sx0:sx1]
-                dst_sl[upd] = src_sl[upd]
+                rgb[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)][upd] = rgb[sy0:sy1, sx0:sx1][upd]
                 next_valid[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] |= upd
         cur_valid = next_valid
 
     if trim_px > 0:
         inner = a >= 80
         for _ in range(trim_px):
-            eroded = inner.copy()
-            for dy, dx in ((-1, 0), (1, 0), (0, -1), (0, 1)):
-                sy0, sy1 = max(0, -dy), min(h, h - dy)
-                sx0, sx1 = max(0, -dx), min(w, w - dx)
-                dy0, dx0 = max(0, dy), max(0, dx)
-                eroded[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] &= inner[sy0:sy1, sx0:sx1]
-            outside = ~eroded
-            a = np.where(outside, a * 0.25, a)
+            if _ndi is not None:
+                eroded = _ndi.binary_erosion(inner, border_value=0)
+            else:
+                eroded = inner.copy()
+                eroded[1:, :] &= inner[:-1, :]
+                eroded[:-1, :] &= inner[1:, :]
+                eroded[:, 1:] &= inner[:, :-1]
+                eroded[:, :-1] &= inner[:, 1:]
+            a = np.where(~eroded, a * 0.25, a)
             a = np.where(a < 28, 0.0, a)
             inner = eroded
 
     r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
-    bd = (a > 0) & (~opaque)
     mag = np.maximum(0.0, np.minimum(r, b) - g)
-    spill = bd & (mag > 10.0)
+    spill = (a > 0) & (~opaque) & (mag > 10.0)
     rgb[spill, 0] = np.clip(rgb[spill, 0] - mag[spill] * 1.15, 0, 255)
     rgb[spill, 2] = np.clip(rgb[spill, 2] - mag[spill] * 1.15, 0, 255)
 
@@ -375,55 +221,42 @@ def defringe_cutout_edge(im: Image.Image, trim_px: int = 1) -> Image.Image:
 
 
 def connected_components(fg: Any, min_area: int = 800) -> list[dict[str, Any]]:
-    if np is None:
-        width, height = fg.size if isinstance(fg, Image.Image) else (None, None)
-        if width is None:
-            raise TypeError("Pillow foreground mask must be an image")
-        mask = list(fg.getdata())
-        visited = bytearray(width * height)
-        components = []
-        for start, active in enumerate(mask):
-            if not active or visited[start]:
+    """Label 4-connected foreground components via `scipy.ndimage.label` (with pure-Python fallback)."""
+    if isinstance(fg, Image.Image):
+        fg = np.array(fg) > 0
+    else:
+        fg = np.asarray(fg, dtype=bool)
+    comps: list[dict[str, Any]] = []
+    if _ndi is not None:
+        labels, num = _ndi.label(fg)
+        if num == 0:
+            return []
+        slices = _ndi.find_objects(labels)
+        for idx, slc in enumerate(slices, start=1):
+            if slc is None:
                 continue
-            queue = deque([start])
-            visited[start] = 1
-            points = []
-            x0 = x1 = start % width
-            y0 = y1 = start // width
-            sum_x = sum_y = 0
-            while queue:
-                index = queue.popleft()
-                x, y = index % width, index // width
-                points.append(index)
-                sum_x += x
-                sum_y += y
-                x0, x1 = min(x0, x), max(x1, x)
-                y0, y1 = min(y0, y), max(y1, y)
-                for nx, ny in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)):
-                    if 0 <= nx < width and 0 <= ny < height:
-                        neighbor = ny * width + nx
-                        if mask[neighbor] and not visited[neighbor]:
-                            visited[neighbor] = 1
-                            queue.append(neighbor)
-            if len(points) >= min_area:
-                box_width, box_height = x1 - x0 + 1, y1 - y0 + 1
-                local_mask = bytearray(box_width * box_height)
-                for index in points:
-                    local_mask[(index // width - y0) * box_width + index % width - x0] = 1
-                components.append({
-                    "label": len(components) + 1,
-                    "bbox": [x0, y0, x1 + 1, y1 + 1],
-                    "w": box_width,
-                    "h": box_height,
-                    "area": len(points),
-                    "cx": sum_x / len(points),
-                    "cy": sum_y / len(points),
-                    "mask": (local_mask, box_width, box_height),
-                })
-        return components
+            ys_sl, xs_sl = slc
+            sub = labels[ys_sl, xs_sl] == idx
+            area = int(sub.sum())
+            if area < min_area:
+                continue
+            ly, lx = np.nonzero(sub)
+            x0, x1 = int(xs_sl.start), int(xs_sl.stop)
+            y0, y1 = int(ys_sl.start), int(ys_sl.stop)
+            comps.append({
+                "label": idx,
+                "bbox": [x0, y0, x1, y1],
+                "w": x1 - x0,
+                "h": y1 - y0,
+                "area": area,
+                "cx": float(lx.mean() + x0),
+                "cy": float(ly.mean() + y0),
+                "mask": sub,
+            })
+        return comps
+
     h, w = fg.shape
     labels = np.zeros((h, w), dtype=np.int32)
-    comps: list[dict[str, Any]] = []
     next_label = 1
     for y in range(h):
         for x in range(w):
@@ -442,14 +275,8 @@ def connected_components(fg: Any, min_area: int = 800) -> list[dict[str, Any]]:
                     area += 1
                     sum_x += cx
                     sum_y += cy
-                    if cx < x0:
-                        x0 = cx
-                    if cx > x1:
-                        x1 = cx
-                    if cy < y0:
-                        y0 = cy
-                    if cy > y1:
-                        y1 = cy
+                    x0, x1 = min(x0, cx), max(x1, cx)
+                    y0, y1 = min(y0, cy), max(y1, cy)
                     for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
                         nx, ny = cx + dx, cy + dy
                         if 0 <= nx < w and 0 <= ny < h and fg[ny, nx] and labels[ny, nx] == 0:
@@ -470,43 +297,11 @@ def connected_components(fg: Any, min_area: int = 800) -> list[dict[str, Any]]:
 
 
 def crop_component(rgba: Any, comp: dict[str, Any], pad: int = 4) -> Image.Image:
+    if isinstance(rgba, Image.Image):
+        rgba = np.array(rgba.convert("RGBA"))
     x0, y0, x1, y1 = comp["bbox"]
-    if np is None:
-        source = rgba.convert("RGBA")
-        sub_image = source.crop((x0, y0, x1, y1))
-        sub_pixels = list(sub_image.getdata())
-        mask, mask_width, mask_height = comp["mask"]
-        keep = bytearray(mask)
-        for dy in (-2, -1, 0, 1, 2):
-            for dx in (-2, -1, 0, 1, 2):
-                if dx == 0 and dy == 0:
-                    continue
-                for y in range(mask_height):
-                    for x in range(mask_width):
-                        nx, ny = x + dx, y + dy
-                        if 0 <= nx < mask_width and 0 <= ny < mask_height and mask[ny * mask_width + nx]:
-                            keep[y * mask_width + x] = 1
-        for index, retained in enumerate(keep):
-            if not retained:
-                sub_pixels[index] = (0, 0, 0, 0)
-        sub_image.putdata(sub_pixels)
-        if pad > 0:
-            padded = Image.new("RGBA", (sub_image.width + pad * 2, sub_image.height + pad * 2), (0, 0, 0, 0))
-            padded.paste(sub_image, (pad, pad))
-            return padded
-        return sub_image
     sub = rgba[y0:y1, x0:x1].copy()
-    mask = comp["mask"]
-    h, w = mask.shape
-    keep = mask.copy()
-    for dy in (-2, -1, 0, 1, 2):
-        for dx in (-2, -1, 0, 1, 2):
-            if dx == 0 and dy == 0:
-                continue
-            sy0, sy1 = max(0, -dy), min(h, h - dy)
-            sx0, sx1 = max(0, -dx), min(w, w - dx)
-            dy0, dx0 = max(0, dy), max(0, dx)
-            keep[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] |= mask[sy0:sy1, sx0:sx1]
+    keep = _dilate_box_5x5(comp["mask"])
     sub[~keep] = 0
     im = Image.fromarray(sub, "RGBA")
     if pad > 0:
@@ -517,17 +312,10 @@ def crop_component(rgba: Any, comp: dict[str, Any], pad: int = 4) -> Image.Image
 
 
 def detect_sprite_sheet_grid(im: Image.Image, *, min_gap: int = 18, min_span: int = 30) -> tuple[int, int]:
-    """Return (col_bands, row_bands) of visible foreground separated by full-axis transparent gaps."""
-    rgba = im.convert("RGBA")
-    if np is None:
-        w, h = rgba.size
-        alpha = list(rgba.getchannel("A").getdata())
-        col_has = [any(alpha[y * w + x] >= 25 for y in range(h)) for x in range(w)]
-        row_has = [any(alpha[y * w + x] >= 25 for x in range(w)) for y in range(h)]
-    else:
-        fg = np.array(rgba)[..., 3] >= 25
-        col_has = fg.any(axis=0).tolist()
-        row_has = fg.any(axis=1).tolist()
+    """Return `(col_bands, row_bands)` of visible foreground separated by full-axis transparent gaps."""
+    fg = np.array(im.convert("RGBA"))[..., 3] >= 25
+    col_has = fg.any(axis=0).tolist()
+    row_has = fg.any(axis=1).tolist()
 
     def _count_bands(flags: list[bool]) -> int:
         idx = [i for i, v in enumerate(flags) if v]
@@ -555,70 +343,30 @@ def extract_fullframe_defringed(
     flood_start_thresh: float = 0.26,
     flood_step_thresh: float = 0.20,
 ) -> tuple[Image.Image, tuple[int, int, int, int]]:
-    """Clean and defringe in original full-frame coordinates, returning (defringed_full, tight_bbox)."""
-    raw_image = Image.open(src_path).convert("RGBA")
-    raw = raw_image if np is None else np.array(raw_image)
+    """Clean and defringe in original full-frame coordinates, returning `(defringed_full, tight_bbox)`."""
+    raw = np.array(Image.open(src_path).convert("RGBA"))
     rgba, fg = extract_foreground_mask_and_clean(
         raw,
         clear_interior_magenta=clear_interior_magenta,
         flood_start_thresh=flood_start_thresh,
         flood_step_thresh=flood_step_thresh,
     )
-    if np is None:
-        fg_image = Image.new("L", raw_image.size)
-        fg_image.putdata([255 if active else 0 for active in fg])
-        comps = connected_components(fg_image, min_area=min_area)
-    else:
-        comps = connected_components(fg, min_area=min_area)
+    comps = connected_components(fg, min_area=min_area)
     if not comps:
         raise ValueError(f"未检测到有效前景主体: {src_path}")
     selected = comps if keep_all_components else [max(comps, key=lambda c: c["area"])]
-    if np is None:
-        keep_global = bytearray(raw_image.width * raw_image.height)
-        for c in selected:
-            bx0, by0, bx1, by1 = c["bbox"]
-            mask, mask_width, _ = c["mask"]
-            for y in range(by1 - by0):
-                for x in range(bx1 - bx0):
-                    if mask[y * mask_width + x]:
-                        keep_global[(by0 + y) * raw_image.width + bx0 + x] = 1
-        dil = bytearray(keep_global)
-        for y in range(raw_image.height):
-            for x in range(raw_image.width):
-                if keep_global[y * raw_image.width + x]:
-                    for dy in range(-2, 3):
-                        for dx in range(-2, 3):
-                            nx, ny = x + dx, y + dy
-                            if 0 <= nx < raw_image.width and 0 <= ny < raw_image.height:
-                                dil[ny * raw_image.width + nx] = 1
-        pixels = list(rgba.getdata())
-        full_im = Image.new("RGBA", raw_image.size)
-        full_im.putdata([pixel if dil[i] else (0, 0, 0, 0) for i, pixel in enumerate(pixels)])
-    else:
-        keep_global = np.zeros_like(fg)
-        for c in selected:
-            bx0, by0, bx1, by1 = c["bbox"]
-            keep_global[by0:by1, bx0:bx1] |= c["mask"]
-        dil = keep_global.copy()
-        h_g, w_g = dil.shape
-        for dy in (-2, -1, 0, 1, 2):
-            for dx in (-2, -1, 0, 1, 2):
-                sy0, sy1 = max(0, -dy), min(h_g, h_g - dy)
-                sx0, sx1 = max(0, -dx), min(w_g, w_g - dx)
-                dy0, dx0 = max(0, dy), max(0, dx)
-                dil[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] |= keep_global[sy0:sy1, sx0:sx1]
-        cleaned_rgba = rgba.copy()
-        cleaned_rgba[~dil] = 0
-        full_im = Image.fromarray(cleaned_rgba, "RGBA")
-    defringed = defringe_cutout_edge(full_im, trim_px=trim_px)
-    if np is None:
-        bbox = defringed.getchannel("A").point(lambda alpha: 255 if alpha >= 25 else 0).getbbox()
-    else:
-        arr = np.array(defringed)
-        ys, xs = np.where(arr[..., 3] >= 25)
-        bbox = (int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1) if len(xs) else None
-    if bbox is None:
+    keep_global = np.zeros_like(fg)
+    for c in selected:
+        bx0, by0, bx1, by1 = c["bbox"]
+        keep_global[by0:by1, bx0:bx1] |= c["mask"]
+    cleaned_rgba = rgba.copy()
+    cleaned_rgba[~_dilate_box_5x5(keep_global)] = 0
+    defringed = defringe_cutout_edge(Image.fromarray(cleaned_rgba, "RGBA"), trim_px=trim_px)
+    arr = np.array(defringed)
+    ys, xs = np.where(arr[..., 3] >= 25)
+    if not len(xs):
         raise ValueError(f"去紫边后无可见像素: {src_path}")
+    bbox = (int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1)
     return defringed, bbox
 
 
@@ -648,100 +396,38 @@ def extract_clean_cutout(
             flood_step_thresh=flood_step_thresh,
         )
         tight = defringed_full.crop(fixed_source_crop_box)
-        if normalize_square is not None:
-            canvas_size, target_span = normalize_square
-            w, h = tight.size
-            scale = target_span / max(1, max(w, h))
-            nw = max(1, int(round(w * scale)))
-            nh = max(1, int(round(h * scale)))
-            resized = tight.resize((nw, nh), Image.Resampling.LANCZOS)
-            out = Image.new("RGBA", (canvas_size, canvas_size), (0, 0, 0, 0))
-            out.paste(resized, ((canvas_size - nw) // 2, (canvas_size - nh) // 2))
-            return clamp_stray_alpha(out)
-        if target_max_side and max(tight.size) > target_max_side - pad * 2:
-            span = target_max_side - pad * 2
-            scale = span / max(tight.size)
-            nw = max(1, int(round(tight.width * scale)))
-            nh = max(1, int(round(tight.height * scale)))
-            tight = tight.resize((nw, nh), Image.Resampling.LANCZOS)
-        canvas = Image.new("RGBA", (tight.width + pad * 2, tight.height + pad * 2), (0, 0, 0, 0))
-        canvas.paste(tight, (pad, pad))
-        return clamp_stray_alpha(canvas)
-    raw_image = Image.open(src_path).convert("RGBA")
-    raw = raw_image if np is None else np.array(raw_image)
-    rgba, fg = extract_foreground_mask_and_clean(
-        raw,
-        clear_interior_magenta=clear_interior_magenta,
-        flood_start_thresh=flood_start_thresh,
-        flood_step_thresh=flood_step_thresh,
-    )
-    if np is None:
-        fg_image = Image.new("L", raw_image.size)
-        fg_image.putdata([255 if active else 0 for active in fg])
-        comps = connected_components(fg_image, min_area=min_area)
     else:
+        raw = np.array(Image.open(src_path).convert("RGBA"))
+        rgba, fg = extract_foreground_mask_and_clean(
+            raw,
+            clear_interior_magenta=clear_interior_magenta,
+            flood_start_thresh=flood_start_thresh,
+            flood_step_thresh=flood_step_thresh,
+        )
         comps = connected_components(fg, min_area=min_area)
-    if not comps:
-        raise ValueError(f"未检测到有效前景主体: {src_path}")
-    if keep_all_components:
-        x0 = min(c["bbox"][0] for c in comps)
-        y0 = min(c["bbox"][1] for c in comps)
-        x1 = max(c["bbox"][2] for c in comps)
-        y1 = max(c["bbox"][3] for c in comps)
-        if np is None:
-            keep_global = bytearray(raw_image.width * raw_image.height)
-        else:
+        if not comps:
+            raise ValueError(f"未检测到有效前景主体: {src_path}")
+        if keep_all_components:
+            x0 = min(c["bbox"][0] for c in comps)
+            y0 = min(c["bbox"][1] for c in comps)
+            x1 = max(c["bbox"][2] for c in comps)
+            y1 = max(c["bbox"][3] for c in comps)
             keep_global = np.zeros_like(fg)
-        for c in comps:
-            bx0, by0, bx1, by1 = c["bbox"]
-            if np is None:
-                mask, mask_width, _ = c["mask"]
-                for y in range(by1 - by0):
-                    for x in range(bx1 - bx0):
-                        if mask[y * mask_width + x]:
-                            keep_global[(by0 + y) * raw_image.width + bx0 + x] = 1
-            else:
+            for c in comps:
+                bx0, by0, bx1, by1 = c["bbox"]
                 keep_global[by0:by1, bx0:bx1] |= c["mask"]
-        cleaned_rgba = rgba.copy() if np is not None else list(rgba.getdata())
-        # 2px dilation around valid components
-        if np is None:
-            dil = bytearray(keep_global)
-            for y in range(raw_image.height):
-                for x in range(raw_image.width):
-                    if keep_global[y * raw_image.width + x]:
-                        for dy in range(-2, 3):
-                            for dx in range(-2, 3):
-                                nx, ny = x + dx, y + dy
-                                if 0 <= nx < raw_image.width and 0 <= ny < raw_image.height:
-                                    dil[ny * raw_image.width + nx] = 1
-            cleaned_image = Image.new("RGBA", raw_image.size)
-            cleaned_image.putdata([pixel if dil[i] else (0, 0, 0, 0) for i, pixel in enumerate(cleaned_rgba)])
-            cropped = cleaned_image.crop((x0, y0, x1, y1))
-        else:
-            dil = keep_global.copy()
-            h_g, w_g = dil.shape
-            for dy in (-2, -1, 0, 1, 2):
-                for dx in (-2, -1, 0, 1, 2):
-                    sy0, sy1 = max(0, -dy), min(h_g, h_g - dy)
-                    sx0, sx1 = max(0, -dx), min(w_g, w_g - dx)
-                    dy0, dx0 = max(0, dy), max(0, dx)
-                    dil[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] |= keep_global[sy0:sy1, sx0:sx1]
-            cleaned_rgba[~dil] = 0
+            cleaned_rgba = rgba.copy()
+            cleaned_rgba[~_dilate_box_5x5(keep_global)] = 0
             cropped = Image.fromarray(cleaned_rgba[y0:y1, x0:x1], "RGBA")
-    else:
-        comp = max(comps, key=lambda c: c["area"])
-        cropped = crop_component(rgba, comp, pad=4)
+        else:
+            cropped = crop_component(rgba, max(comps, key=lambda c: c["area"]), pad=4)
 
-    defringed = defringe_cutout_edge(cropped, trim_px=trim_px)
-    if np is None:
-        bbox = defringed.getchannel("A").point(lambda alpha: 255 if alpha >= 25 else 0).getbbox()
-    else:
+        defringed = defringe_cutout_edge(cropped, trim_px=trim_px)
         arr = np.array(defringed)
         ys, xs = np.where(arr[..., 3] >= 25)
-        bbox = (int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1) if len(xs) else None
-    if bbox is None:
-        raise ValueError(f"去紫边后无可见像素: {src_path}")
-    tight = defringed.crop(bbox)
+        if not len(xs):
+            raise ValueError(f"去紫边后无可见像素: {src_path}")
+        tight = defringed.crop((int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1))
 
     if normalize_square is not None:
         canvas_size, target_span = normalize_square
@@ -767,40 +453,13 @@ def extract_clean_cutout(
 
 
 def clamp_stray_alpha(im: Image.Image) -> Image.Image:
-    if np is None:
-        result = im.convert("RGBA").copy()
-        result.putdata([(0, 0, 0, 0) if pixel[3] <= 10 else pixel for pixel in result.getdata()])
-        return result
     arr = np.array(im.convert("RGBA"))
-    low = arr[..., 3] <= 10
-    arr[low] = 0
+    arr[arr[..., 3] <= 10] = 0
     return Image.fromarray(arr, "RGBA")
 
 
 def measure_alpha(im_or_path: Image.Image | Path) -> dict[str, Any]:
     im = Image.open(im_or_path).convert("RGBA") if isinstance(im_or_path, Path) else im_or_path.convert("RGBA")
-    if np is None:
-        width, height = im.size
-        pixels = list(im.getdata())
-        alpha = [pixel[3] for pixel in pixels]
-        corners = [alpha[0], alpha[width - 1], alpha[-width], alpha[-1]]
-        visible = [index for index, value in enumerate(alpha) if value >= 25]
-        bbox = [min(index % width for index in visible), min(index // width for index in visible), max(index % width for index in visible) + 1, max(index // width for index in visible) + 1] if visible else None
-        total = max(1, width * height)
-        transparent = sum(value == 0 for value in alpha)
-        opaque = sum(value >= 250 for value in alpha)
-        translucent = sum(25 <= value < 250 for value in alpha)
-        stray = sum(1 <= value <= 10 for value in alpha)
-        semi_bright = sum(11 <= pixel[3] < 220 and sum(pixel[:3]) > 660 for pixel in pixels)
-        return {
-            "image_size": [width, height], "corners": corners,
-            "visible_bbox_alpha_ge_25": bbox,
-            "transparent_ratio": round(transparent / total, 4),
-            "opaque_ratio": round(opaque / total, 4),
-            "translucent_ratio": round(translucent / total, 4),
-            "stray_1_10": stray, "semi_bright_pixels": semi_bright,
-            "is_cutout": all(value < 24 for value in corners) and transparent / total > 0.02 and bool(bbox),
-        }
     arr = np.array(im)
     h, w, _ = arr.shape
     a = arr[..., 3]
@@ -858,20 +517,16 @@ def render_three_backgrounds_jpg(
     for r_idx, (part_label, im) in enumerate(images):
         y0 = header_h + r_idx * row_h
         rgba = im.convert("RGBA")
-        # Crop to visible bbox with modest pad so detail is large and crisp
-        if np is None:
-            bbox = rgba.getchannel("A").point(lambda alpha: 255 if alpha >= 20 else 0).getbbox()
-        else:
-            arr = np.array(rgba)
-            ys, xs = np.where(arr[..., 3] >= 20)
-            bbox = (int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1) if len(xs) else None
-        if bbox:
+        arr = np.array(rgba)
+        ys, xs = np.where(arr[..., 3] >= 20)
+        if len(xs):
             pad = 10
-            box = (
-                max(0, bbox[0] - pad), max(0, bbox[1] - pad),
-                min(rgba.width, bbox[2] + pad), min(rgba.height, bbox[3] + pad),
-            )
-            rgba = rgba.crop(box)
+            rgba = rgba.crop((
+                max(0, int(xs.min()) - pad),
+                max(0, int(ys.min()) - pad),
+                min(rgba.width, int(xs.max()) + 1 + pad),
+                min(rgba.height, int(ys.max()) + 1 + pad),
+            ))
 
         avail_w, avail_h = col_w - 36, row_h - 52
         sc = min(avail_w / max(1, rgba.width), avail_h / max(1, rgba.height))
@@ -897,7 +552,6 @@ def render_three_backgrounds_jpg(
         if len(data) <= max_bytes:
             out_path.write_bytes(data)
             return {"path": str(out_path), "bytes": len(data), "quality": quality, "size": [sheet_w, sheet_h]}
-    # Downscale slightly if still over budget
     smaller = sheet.resize((int(sheet_w * 0.85), int(sheet_h * 0.85)), Image.Resampling.LANCZOS)
     buf = io.BytesIO()
     smaller.save(buf, format="JPEG", quality=72, optimize=True)
@@ -907,21 +561,29 @@ def render_three_backgrounds_jpg(
 
 
 def encode_lossless_webp(png_path: Path, webp_path: Path) -> dict[str, Any]:
-    """Encode PNG to exact lossless WebP and assert bit-identical RGBA reconstruction."""
+    """Encode PNG to exact lossless WebP via Pillow (`exact=True`) and assert bit-identical RGBA reconstruction."""
     webp_path.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(
-        ["cwebp", "-quiet", "-m", "4", "-metadata", "all", "-lossless", "-exact", "-q", "100", str(png_path), "-o", str(webp_path)],
-        check=True,
-        capture_output=True,
-        timeout=120,
-    )
-    with Image.open(png_path) as src_im, Image.open(webp_path) as dst_im:
-        w, h = src_im.size
-        src_bytes = src_im.convert("RGBA").tobytes()
-        dst_bytes = dst_im.convert("RGBA").tobytes()
-        alpha_min = src_im.convert("RGBA").getchannel("A").getextrema()[0]
-    if src_bytes != dst_bytes:
-        raise ValueError(f"WebP 无损编码 RGBA 字节不一致: {png_path}")
+    tmp_webp = webp_path.with_name(f".{webp_path.name}.tmp.{os.getpid()}.{uuid.uuid4().hex[:8]}")
+    try:
+        with Image.open(png_path) as src_im:
+            w, h = src_im.size
+            rgba = src_im.convert("RGBA")
+            src_bytes = rgba.tobytes()
+            alpha_min = rgba.getchannel("A").getextrema()[0]
+            save_kwargs: dict[str, Any] = {"format": "WEBP", "lossless": True, "exact": True, "quality": 100, "method": 4}
+            for meta_key in ("icc_profile", "exif", "xmp"):
+                if src_im.info.get(meta_key):
+                    save_kwargs[meta_key] = src_im.info[meta_key]
+            rgba.save(tmp_webp, **save_kwargs)
+        with Image.open(tmp_webp) as dst_im:
+            dst_bytes = dst_im.convert("RGBA").tobytes()
+        if src_bytes != dst_bytes:
+            raise ValueError(f"WebP 无损编码 RGBA 字节不一致: {png_path}")
+        with tmp_webp.open("rb") as fh:
+            os.fsync(fh.fileno())
+        os.replace(tmp_webp, webp_path)
+    finally:
+        tmp_webp.unlink(missing_ok=True)
     return {
         "codec": "webp_lossless",
         "rgba": "exact",
@@ -934,12 +596,32 @@ def encode_lossless_webp(png_path: Path, webp_path: Path) -> dict[str, Any]:
 
 
 def pack_atlas(parts: dict[str, Image.Image], max_width: int = 1400, padding: int = 12) -> tuple[Image.Image, dict[str, list[int]]]:
-    items = sorted(parts.items(), key=lambda kv: (-kv[1].height, kv[0]))
-    x = padding
-    y = padding
-    row_h = 0
+    """Pack RGBA sprite parts into a compact non-overlapping atlas using `rectpack` MaxRects (with shelf fallback)."""
     placements: dict[str, list[int]] = {}
-    used_w = 0
+    if _rectpack is not None and parts:
+        packer = _rectpack.newPacker(rotation=False)
+        for name, im in sorted(parts.items()):
+            packer.add_rect(im.width + padding, im.height + padding, rid=name)
+        max_h = sum(im.height + padding * 2 for im in parts.values()) + padding * 2
+        bin_w = max(max_width, max(im.width + padding * 2 for im in parts.values()))
+        packer.add_bin(bin_w - padding, max_h)
+        packer.pack()
+        rects = packer.rect_list()
+        if len(rects) == len(parts):
+            used_w, used_h = 0, 0
+            for _, rx, ry, rw, rh, rid in rects:
+                pw, ph = rw - padding, rh - padding
+                px, py = rx + padding, ry + padding
+                placements[str(rid)] = [px, py, pw, ph]
+                used_w = max(used_w, px + pw + padding)
+                used_h = max(used_h, py + ph + padding)
+            atlas = Image.new("RGBA", (max(512, used_w), max(64, used_h)), (0, 0, 0, 0))
+            for name, (px, py, _, _) in placements.items():
+                atlas.paste(parts[name], (px, py))
+            return clamp_stray_alpha(atlas), placements
+
+    items = sorted(parts.items(), key=lambda kv: (-kv[1].height, kv[0]))
+    x, y, row_h, used_w = padding, padding, 0, 0
     for name, im in items:
         if x + im.width + padding > max_width and x > padding:
             x = padding
@@ -949,9 +631,7 @@ def pack_atlas(parts: dict[str, Image.Image], max_width: int = 1400, padding: in
         x += im.width + padding
         row_h = max(row_h, im.height)
         used_w = max(used_w, x)
-    atlas_w = min(max_width, max(512, used_w))
-    atlas_h = y + row_h + padding
-    atlas = Image.new("RGBA", (atlas_w, atlas_h), (0, 0, 0, 0))
+    atlas = Image.new("RGBA", (min(max_width, max(512, used_w)), y + row_h + padding), (0, 0, 0, 0))
     for name, (px, py, _, _) in placements.items():
         atlas.paste(parts[name], (px, py))
     return clamp_stray_alpha(atlas), placements
@@ -1100,7 +780,6 @@ def render_puppet_assembly_check_jpg(
     return {"path": str(out_path), "bytes": len(data), "quality": 65}
 
 
-
 def evaluate_articulated_rig_pose(rig_doc: dict[str, Any], t_sec: float) -> dict[str, tuple[float, float, float, float]]:
     """Solve hierarchical `(world_x, world_y, world_rot_rad, world_scale)` for every node at `t_sec`."""
     nodes = {n["id"]: n for n in rig_doc["nodes"]}
@@ -1116,10 +795,7 @@ def evaluate_articulated_rig_pose(rig_doc: dict[str, Any], t_sec: float) -> dict
         amp = float(motion.get("amplitude", 0.18))
         phase = float(motion.get("phase", 0.0))
 
-        d_rot = 0.0
-        dx = 0.0
-        dy = 0.0
-        pulse_scale = 1.0
+        d_rot, dx, dy, pulse_scale = 0.0, 0.0, 0.0, 1.0
         if kind == "rotate_continuous":
             d_rot = t_sec * speed + phase
         elif kind in ("oscillate", "wave_tentacle", "flap_wing"):
@@ -1131,22 +807,18 @@ def evaluate_articulated_rig_pose(rig_doc: dict[str, Any], t_sec: float) -> dict
             d_rot = (0.5 - 0.5 * math.cos(u * math.pi)) * amp
         elif kind == "slide":
             u = 0.5 - 0.5 * math.cos(min(1.0, max(0.0, t_sec * speed)) * math.pi)
-            dx = float(motion.get("dx", 0.0)) * u
-            dy = float(motion.get("dy", 0.0)) * u
+            dx, dy = float(motion.get("dx", 0.0)) * u, float(motion.get("dy", 0.0)) * u
         elif kind == "oscillate_slide":
             wv = math.sin(t_sec * speed * 2.0 * math.pi + phase)
-            dx = float(motion.get("dx", 0.0)) * wv
-            dy = float(motion.get("dy", 0.0)) * wv
+            dx, dy = float(motion.get("dx", 0.0)) * wv, float(motion.get("dy", 0.0)) * wv
             if motion.get("amplitude"):
                 d_rot = wv * float(motion["amplitude"])
         elif kind == "pulse_scale":
             wv = math.sin(t_sec * speed * 2.0 * math.pi + phase)
             pulse_scale = max(0.55, 1.0 + wv * amp)
-            dx = float(motion.get("dx", 0.0)) * wv
-            dy = float(motion.get("dy", 0.0)) * wv
+            dx, dy = float(motion.get("dx", 0.0)) * wv, float(motion.get("dy", 0.0)) * wv
 
-        lx = float(node["x"]) + dx
-        ly = float(node["y"]) + dy
+        lx, ly = float(node["x"]) + dx, float(node["y"]) + dy
         lrot = float(node.get("restRot", 0.0)) + d_rot
         lscale = float(node.get("scale", 1.0)) * pulse_scale
 
@@ -1157,9 +829,7 @@ def evaluate_articulated_rig_pose(rig_doc: dict[str, Any], t_sec: float) -> dict
             rx = (lx - float(pnode["x"])) * pscale
             ry = (ly - float(pnode["y"])) * pscale
             c, s = math.cos(prot), math.sin(prot)
-            wx = px + rx * c - ry * s
-            wy = py + rx * s + ry * c
-            res = (wx, wy, prot + lrot, pscale * lscale)
+            res = (px + rx * c - ry * s, py + rx * s + ry * c, prot + lrot, pscale * lscale)
         else:
             res = (lx, ly, lrot, lscale)
         solved[nid] = res
@@ -1192,14 +862,12 @@ def compose_articulated_rig_pose_rgba(
             sub = sub.resize((max(1, int(round(pw * wscale))), max(1, int(round(ph * wscale)))), Image.Resampling.BICUBIC)
         pad = int(math.hypot(sub.width, sub.height)) + 8
         rot_canvas = Image.new("RGBA", (pad * 2, pad * 2), (0, 0, 0, 0))
-        paste_x = int(round(pad - sub.width * pvx))
-        paste_y = int(round(pad - sub.height * pvy))
-        rot_canvas.paste(sub, (paste_x, paste_y))
+        rot_canvas.paste(sub, (int(round(pad - sub.width * pvx)), int(round(pad - sub.height * pvy))))
         rotated = rot_canvas.rotate(-math.degrees(wrot), resample=Image.Resampling.BICUBIC, center=(pad, pad))
         tile.alpha_composite(rotated, (int(round(wx - pad)), int(round(wy - pad))))
     if draw_pivots:
         td = ImageDraw.Draw(tile)
-        for nid, (wx, wy, _, _) in pose.items():
+        for _, (wx, wy, _, _) in pose.items():
             td.ellipse([wx - 5, wy - 5, wx + 5, wy + 5], fill=(220, 48, 38, 235), outline=(255, 255, 255, 255), width=2)
     return tile
 
@@ -1248,12 +916,10 @@ def refresh_papercut_coverage(root: Path) -> dict[str, Any]:
             active_by_source[row["source_id"]] = row
 
     cov = json.loads(cov_path.read_text(encoding="utf-8"))
-    total = 0
-    covered = 0
+    total, covered = 0, 0
     by_group: dict[str, dict[str, int]] = {}
     for group_id, group in (cov.get("slot_matrix") or {}).items():
-        g_total = 0
-        g_cov = 0
+        g_total, g_cov = 0, 0
         for slot in group.get("slots", []):
             total += 1
             g_total += 1
@@ -1269,11 +935,7 @@ def refresh_papercut_coverage(root: Path) -> dict[str, Any]:
                 slot["status"] = "partial"
             else:
                 slot["status"] = "planned"
-        by_group[group_id] = {
-            "total_slots": g_total,
-            "covered_slots": g_cov,
-            "pending_slots": g_total - g_cov,
-        }
+        by_group[group_id] = {"total_slots": g_total, "covered_slots": g_cov, "pending_slots": g_total - g_cov}
     cov["summary"] = {
         "total_slots": total,
         "covered_slots": covered,
@@ -1286,7 +948,7 @@ def refresh_papercut_coverage(root: Path) -> dict[str, Any]:
 
 
 def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, defer_catalog_flush: bool = False) -> dict[str, Any]:
-    """Pack one `papercut_theatre` asset (single, bundle, or puppet_rig) directly into `root`."""
+    """Pack one `papercut_theatre` asset (`single`, `bundle`, `puppet_rig`, or `articulated_rig`) directly into `root`."""
     root = root.resolve()
     identifier = item["id"]
     if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", identifier):
@@ -1294,7 +956,7 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
     if any(tok in identifier.lower() for tok in ("dr_mie", "drmie")):
         raise ValueError(f"公私隔离红线：严禁将私有作者形象导入公共库 ({identifier})")
 
-    mode = item.get("mode", "single")  # "single" | "bundle" | "puppet_rig"
+    mode = item.get("mode", "single")
     kind = item.get("kind", "medical_cutout" if item.get("medical") else "transparent_subject")
     is_medical = bool(item.get("medical", kind == "medical_cutout"))
     discovery = dict(item["discovery"])
@@ -1328,12 +990,7 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
         master_pngs: list[tuple[Path, dict[str, Any]]] = []
 
         def add_file(rel_path: str, local_file: Path, role: str) -> dict[str, Any]:
-            desc = {
-                "path": rel_path,
-                "role": role,
-                "sha256": sha(local_file),
-                "bytes": local_file.stat().st_size,
-            }
+            desc = {"path": rel_path, "role": role, "sha256": sha(local_file), "bytes": local_file.stat().st_size}
             files_desc.append(desc)
             staged_files[rel_path] = local_file
             return desc
@@ -1350,12 +1007,7 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
             rel_webp = str(Path(rel_png).with_suffix(".webp"))
             webp_file = stage_dir / rel_webp
             enc_detail = encode_lossless_webp(png_file, webp_file)
-            encodings.append({
-                "path": rel_png,
-                "encoded_path": rel_webp,
-                "source_sha256": png_sha,
-                **enc_detail,
-            })
+            encodings.append({"path": rel_png, "encoded_path": rel_webp, "source_sha256": png_sha, **enc_detail})
             desc = add_file(rel_webp, webp_file, role)
             return desc, measure_alpha(im_clean)
 
@@ -1408,8 +1060,7 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
         elif mode == "bundle":
             parts_cfg = item["parts"]
             qa_pairs: list[tuple[str, Image.Image]] = []
-            primary_desc = None
-            primary_alpha = None
+            primary_desc, primary_alpha = None, None
             for idx, p_cfg in enumerate(parts_cfg):
                 pid = p_cfg["part_id"]
                 p_src = Path(p_cfg["source"])
@@ -1499,22 +1150,6 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
             render_puppet_assembly_check_jpg(atlas_im, rig_data, asm_file)
             add_file("samples/assembly-check.jpg", asm_file, "sample")
 
-            # Also render standard three-backgrounds.jpg using assembled Neutral Rest & Point poses + atlas
-            rest_tile = compose_puppet_pose_tile(
-                atlas_im,
-                rig_data,
-                {
-                    "label": "Rest",
-                    "head": rig_data["expressions"]["neutral"],
-                    "forearmNear": rig_data["forearmNearVariants"]["rest"],
-                    "armNearUpperRot": 0.04,
-                    "armNearForearmRot": -0.06,
-                },
-                tile_w=380,
-                tile_h=460,
-                bg_rgb=(252, 247, 234),
-            )
-            # Extract transparent assembled actor for clean 3-bg composite
             three_bg_file = stage_dir / "samples/three-backgrounds.jpg"
             render_three_backgrounds_jpg([(discovery.get("display_title", identifier), atlas_im)], three_bg_file, title=discovery.get("display_title", item["title"]))
             add_file("samples/three-backgrounds.jpg", three_bg_file, "sample")
@@ -1673,7 +1308,6 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
         else:
             raise ValueError(f"不支持的打包模式: {mode}")
 
-        # Evidence files: generation/pack receipt + optional usage.md (mandatory for medical_cutout)
         receipt_obj = {
             "schema": "papercut_pack_receipt/v1",
             "id": identifier,
@@ -1708,7 +1342,6 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
         if is_medical:
             debt.insert(0, "medical_review_pending")
 
-        # Build pre-delivery source identity hash for provenance traceability
         pre_body = {
             "id": identifier,
             "title": item["title"],
@@ -1766,7 +1399,6 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
         record = {**record_body, "revision": revision}
         exact_id = f"paper:{identifier}@{revision}"
 
-        # Materialize payload files & durable objects
         payload_prefix = Path("payloads/paper-theatre") / identifier / revision
         record_rel = Path("records/paper-theatre") / identifier / revision / "record.json"
         for png_file, png_desc in master_pngs:
@@ -1809,16 +1441,8 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
             "discovery": discovery,
             **({"asset_bundle": asset_bundle} if asset_bundle else {}),
             "provenance": {"source_type": record["source"]["kind"], "source_ref": record["source"]},
-            "delivery": {
-                "policy": POLICY,
-                "source_asset_id": source_asset_id,
-                "encoding_review": "lossless_verified",
-            },
-            "repository_storage": {
-                "kind": "content_addressed_object",
-                "policy": POLICY,
-                "source_asset_id": source_asset_id,
-            },
+            "delivery": {"policy": POLICY, "source_asset_id": source_asset_id, "encoding_review": "lossless_verified"},
+            "repository_storage": {"kind": "content_addressed_object", "policy": POLICY, "source_asset_id": source_asset_id},
             "series_ids": list(item.get("series_ids") or []),
             "canonical_series_id": item.get("canonical_series_id"),
         }
@@ -1836,7 +1460,6 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
                 "discovery": discovery,
             }
 
-        # Update catalog/assets.jsonl (supports keep_history=True to mark prior revisions superseded)
         from query_assets import all_catalog_rows, effective_row, load_curation
 
         keep_history = bool(item.get("keep_history", False))
@@ -1858,11 +1481,7 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
 
         curation = load_curation(root)
         if keep_history:
-            existing_rows = [
-                effective_row(r, curation)
-                for r in all_catalog_rows(root)
-                if r.get("id") != exact_id
-            ]
+            existing_rows = [effective_row(r, curation) for r in all_catalog_rows(root) if r.get("id") != exact_id]
         else:
             existing_rows = [r for r in all_catalog_rows(root) if r.get("source_id") != identifier]
         existing_rows.append(effective_row(catalog_row, curation))
@@ -1872,34 +1491,26 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
             encoding="utf-8",
         )
 
-        # Update collections/discovery.json
         disc_path = root / "collections/discovery.json"
         disc_cfg = json.loads(disc_path.read_text(encoding="utf-8")) if disc_path.is_file() else {"schema": "mac_asset_discovery/v1", "assets": {}}
         disc_cfg.setdefault("assets", {})[identifier] = discovery
         write(disc_path, disc_cfg)
 
-        # Update collections/character-scale.json for puppet rigs
         if mode == "puppet_rig" and human_scale is not None:
             scale_path = root / "collections/character-scale.json"
             if scale_path.is_file():
                 scale_cfg = json.loads(scale_path.read_text(encoding="utf-8"))
-                # Remove old revisions of same source_id
-                assets_map = {
-                    k: v for k, v in (scale_cfg.get("assets") or {}).items()
-                    if not k.startswith(f"paper:{identifier}@")
-                }
+                assets_map = {k: v for k, v in (scale_cfg.get("assets") or {}).items() if not k.startswith(f"paper:{identifier}@")}
                 assets_map[exact_id] = {**human_scale, "source_asset_id": exact_id}
                 scale_cfg["assets"] = assets_map
                 write(scale_path, scale_cfg)
 
-        # Update catalog/delivery-report.json
         report_path = root / "catalog/delivery-report.json"
         report = json.loads(report_path.read_text(encoding="utf-8")) if report_path.is_file() else {"policy": POLICY, "aliases": {}}
         report.setdefault("aliases", {})[source_asset_id] = exact_id
         report["registered_versions"] = len(existing_rows)
         write(report_path, report)
 
-        # Update intake receipt so `repository_media.reconcile()` sees this record as already materialized
         base_obj = repository_media.object_root(root)
         intake_path = base_obj / "libraries" / hashlib.sha256(str(root).encode()).hexdigest() / "intake.json"
         intake = json.loads(intake_path.read_text(encoding="utf-8")) if intake_path.is_file() else {"processed": {}}
@@ -1927,7 +1538,7 @@ def prepare_pair_joint_crops(items: list[dict[str, Any]], base_dir: Path) -> Non
         pg = it.get("pair_group_id") or (it.get("discovery") or {}).get("pair_group_id")
         if pg and it.get("mode", "single") == "single" and not it.get("fixed_source_crop_box"):
             by_pair.setdefault(str(pg), []).append(it)
-    for pg, members in by_pair.items():
+    for _, members in by_pair.items():
         if len(members) < 2:
             continue
         extracted: list[tuple[dict[str, Any], Image.Image, tuple[int, int, int, int]]] = []
@@ -2012,9 +1623,7 @@ def pack_batch(root: Path, spec_path: Path) -> dict[str, Any]:
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
     items = [dict(it) for it in spec.get("assets", [spec])]
     prepare_pair_joint_crops(items, spec_path.parent)
-    deferred = []
-    for item in items:
-        deferred.append(register_packed_asset(root, item, spec_path.parent, defer_catalog_flush=True))
+    deferred = [register_packed_asset(root, item, spec_path.parent, defer_catalog_flush=True) for item in items]
     cov_summary = flush_deferred_registrations(root, deferred)
     packed = [
         {

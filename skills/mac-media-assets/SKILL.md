@@ -15,7 +15,7 @@ MAC 默认自动依赖轻量目录包，OPL App Full 也携带小核心。查询
 
 按观看任务区分主焦点、支持组和背景；复杂核心需要解释近景或拆解，小尺寸只承载简单轮廓或已解释归档内容。总览、解释近景与简化版分别记录用途和精确版本关系，不能把缩小详细原件称为简化版；只将真实存在且审看的候选列为可用。人物与椅面、投影、手持物共同试装，并看手机宽预览和动作极值；当前覆盖边界见[覆盖与复用范围](../../docs/asset-coverage.md)。
 
-类别覆盖与可用范围见[覆盖评估](../../docs/asset-coverage.md)，登记快照可读 `catalog/sync-readback.json`，当前数量与精确版本以实时 `python3 tools/query_assets.py` 为准，实际可发现与可取用范围分别查询核对，不沿用说明中的旧总数。优先储备能跨主题独立操作的部件，不按成片截图或整场合图充数。库不完整时继续新创，不为补齐类别或复用率改变故事。
+类别覆盖与可用范围见[覆盖评估](../../docs/asset-coverage.md)，登记快照可读 `catalog/assets.jsonl`，当前数量与精确版本以实时 `python3 tools/query_assets.py` 为准，实际可发现与可取用范围分别查询核对，不沿用说明中的旧总数。优先储备能跨主题独立操作的部件，不按成片截图或整场合图充数。库不完整时继续新创，不为补齐类别或复用率改变故事。
 
 ```sh
 python3 tools/query_assets.py --query 垂体 --json
@@ -53,7 +53,7 @@ python3 tools/query_assets.py --kind audio --author-id <当前作者档案ID> --
 
 `query_assets.py --category 配乐 --query 探索 --json` 以中文别名发现情绪配乐；`--action 翻页 --story-role 记录随访` 按可执行动作与叙事用途筛选；`--collection door` 返回组合内精确原件。优先搜索名称、别名、标签与用途；需要追溯才启用 `--include-provenance`，避免来源文本污染物件搜索。标签欠项不限制标题发现，也不限制新创。
 
-装配与事件集合见 `collections/assemblies.json`、`event-kits.json`；声音见 `audio.json`。通过库根本地HTTP服务打开 `tools/preview-engine/index.html` 看可拖动时间轴的实际组合小样，`audio.html` 分别试听BGM/拟音、分轨和变体。复制组合使用MAC的 `use-collection`，保留精确成员、成功导入与欠项，不把多个物件烘焙成新合图。
+装配与事件集合见 `collections/assemblies.json`、`event-kits.json`；声音见 `audio.json`。通过库根本地HTTP服务打开 `tools/query_assets.py` 看可拖动时间轴的实际组合小样，`audio.html` 分别试听BGM/拟音、分轨和变体。复制组合使用MAC的 `use-collection`，保留精确成员、成功导入与欠项，不把多个物件烘焙成新合图。
 
 几何候选bounds不等于艺术通过，每个部件独立取bounds、接触点和遮挡职责。静态、组合、连续动作、医学、听感及当前镜头分别登记证据。医学外观与切面未经配准不能宣称剖开；音乐BPM与MIDI密度不替代完整试听。组合只提供动作下限，不固定构图、镜头、台词、时码或风格上限。
 
@@ -61,4 +61,4 @@ python3 tools/query_assets.py --kind audio --author-id <当前作者档案ID> --
 
 `collections/curation.json` 按精确 ID 覆盖目录和不可变原包的历史结论；查询返回有效 `review_boundary`。`needs_rebuild` / `superseded` 版本即使知道精确 ID 也不得取用。原包的 passed 不能绕过当前 pending/rejected。取用后回读 `external-source.json.effective_review_boundary`，当前镜头单独审查。
 
-准备文字不是审看证据。动作冻结缺少独立 v2 审看记录时只登记 pending；实际看过哪些原图、背景、时点或连续区间，就记录哪些范围。比例/透视/接触问题的已知修复与精确替代见[检查记录](../../docs/quality-audit-2026-11-01.md)。
+准备文字不是审看证据。动作冻结缺少独立 v2 审看记录时只登记 pending；实际看过哪些原图、背景、时点或连续区间，就记录哪些范围。比例/透视/接触问题的已知修复与精确替代见[检查记录](../../docs/governance-and-review.md)。

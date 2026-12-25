@@ -354,34 +354,16 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         self.assertTrue(c_ids)
         self.assertEqual(p_ids & c_ids, set())
 
-    def test_preview_engine_catalog_mjs_filters_styles_cleanly(self):
-        script = """
-        import { STYLE_OPTIONS, PACK_OPTIONS, filterRowsByStyle, matchesSystem, matchesPack } from './tools/preview-engine/catalog.mjs';
-        const sample = [
-          { id: 'paper:a@1', source_id: 'a', kind: 'transparent_subject', discovery: { style: ['papercut_theatre'], pack_tier: 'papercut-core', medical_systems: ['cardiovascular'] } },
-          { id: 'paper:b@1', source_id: 'b', kind: 'image', discovery: { style: ['paper_collage'] } },
-          { id: 'paper:c@1', source_id: 'c', kind: 'audio', discovery: { style: ['shared_audio'] } },
-        ];
-        const out = {
-          options: STYLE_OPTIONS.map(o => o.value),
-          packs: PACK_OPTIONS.map(o => o.value),
-          papercut: filterRowsByStyle(sample, 'papercut_theatre').map(r => r.source_id),
-          collage: filterRowsByStyle(sample, 'paper_collage').map(r => r.source_id),
-          all: filterRowsByStyle(sample, 'all').map(r => r.source_id),
-          system: matchesSystem(sample[0], 'cardiovascular'),
-          pack: matchesPack(sample[0], 'papercut-core'),
-        };
-        console.log(JSON.stringify(out));
-        """
-        res = subprocess.run(["node", "--input-type=module", "-e", script], cwd=ROOT, capture_output=True, text=True, check=True)
-        parsed = json.loads(res.stdout)
-        self.assertEqual(parsed["options"], ["all", "papercut_theatre", "paper_collage"])
-        self.assertEqual(parsed["packs"], ["all", "papercut-core", "papercut", "legacy-collage"])
-        self.assertEqual(parsed["papercut"], ["a"])
-        self.assertEqual(parsed["collage"], ["b"])
-        self.assertEqual(parsed["all"], ["a", "b", "c"])
-        self.assertTrue(parsed["system"])
-        self.assertTrue(parsed["pack"])
+    def test_oss_packer_and_filelock_primitives(self):
+        from media_store import locked
+        with tempfile.TemporaryDirectory() as td:
+            with locked(Path(td)):
+                self.assertTrue((Path(td) / ".lock").exists())
+        im1 = Image.new("RGBA", (80, 60), (20, 90, 75, 255))
+        im2 = Image.new("RGBA", (60, 90), (200, 80, 60, 255))
+        atlas, rects = packer.pack_atlas({"p1": im1, "p2": im2})
+        self.assertEqual(set(rects.keys()), {"p1", "p2"})
+        self.assertGreaterEqual(atlas.width, 60)
 
 
 class PapercutPackAndVerifyTests(unittest.TestCase):
@@ -399,7 +381,6 @@ class PapercutPackAndVerifyTests(unittest.TestCase):
         for folder in ("catalog", "collections", "contracts", "records", "payloads"):
             (self.repo / folder).mkdir()
         shutil.copy2(ROOT / "opl-package.json", self.repo / "opl-package.json")
-        shutil.copy2(ROOT / "opl-package.json", self.repo / "contracts/opl_capability_package_manifest.json")
         for name in ("plugin.json", ".codex-plugin/plugin.json", ".agents/plugins/marketplace.json"):
             dst = self.repo / name
             dst.parent.mkdir(parents=True, exist_ok=True)

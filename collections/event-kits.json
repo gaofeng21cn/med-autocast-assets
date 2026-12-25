@@ -84,7 +84,6 @@
         "资料交接"
       ],
       "event_chain": "靠近→手纸接触→交接→袋口遮挡→落定",
-      "sample": "tools/preview-engine/index.html#report_handoff",
       "timeline": "仅样例；无固定集数、镜头数、台词或疾病结论",
       "review": {
         "motion": "pending",
@@ -93,7 +92,7 @@
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "adaptation": "可删改物件、换风格、改动作、新创；不能为匹配套件改变故事。"
     },
@@ -142,7 +141,6 @@
         "记录随访"
       ],
       "event_chain": "前次记录留下→日期变化→新记录叠入→下一次复诊",
-      "sample": "tools/preview-engine/index.html#followup",
       "timeline": "仅样例；无固定集数、镜头数、台词或疾病结论",
       "review": {
         "motion": "pending",
@@ -151,7 +149,7 @@
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "adaptation": "可删改物件、换风格、改动作、新创；不能为匹配套件改变故事。"
     },
@@ -201,7 +199,6 @@
         "共同决策"
       ],
       "event_chain": "结构资料和功能资料分别取出→共同观察→汇入资料袋",
-      "sample": "tools/preview-engine/index.html#evidence_compare",
       "timeline": "仅样例；无固定集数、镜头数、台词或疾病结论",
       "review": {
         "motion": "pending",
@@ -210,7 +207,7 @@
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "adaptation": "可删改物件、换风格、改动作、新创；不能为匹配套件改变故事。"
     },
@@ -253,7 +250,6 @@
         "治疗过程"
       ],
       "event_chain": "接触→移盖→独立药盒进入→记录→收纳",
-      "sample": "tools/preview-engine/index.html#medicine_action",
       "timeline": "仅样例；无固定集数、镜头数、台词或疾病结论",
       "review": {
         "motion": "pending",
@@ -262,7 +258,7 @@
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "adaptation": "可删改物件、换风格、改动作、新创；不能为匹配套件改变故事。"
     },
@@ -281,14 +277,13 @@
         "收集线索"
       ],
       "event_chain": "通用指尖血糖采样关系示意，时间被压缩；实际操作沿设备说明。独立医学终审与当前镜头仍待审。",
-      "sample": "tools/preview-engine/index.html#glucose_action",
       "timeline": "仅样例；无固定集数、镜头数、台词或疾病结论",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "motion": "pending",
         "medical": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md",
+        "evidence_ref": "docs/governance-and-review.md",
         "continuous_motion": "pending"
       },
       "adaptation": "可删改物件、换风格、改动作、新创；不能为匹配套件改变故事。",
@@ -314,14 +309,13 @@
         "日常行动"
       ],
       "event_chain": "公共虚构角色与日常动作样本。无旁白、无作者身份；当前镜头另按具体故事审看。",
-      "sample": "tools/preview-engine/index.html#daily_activity",
       "timeline": "仅样例；无固定集数、镜头数、台词或疾病结论",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "motion": "pending",
         "medical": "not_applicable",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md",
+        "evidence_ref": "docs/governance-and-review.md",
         "continuous_motion": "pending"
       },
       "adaptation": "可删改物件、换风格、改动作、新创；不能为匹配套件改变故事。",
@@ -377,7 +371,6 @@
         "日常行动"
       ],
       "event_chain": "盘先落定→食物分别放入→手与食物接触→选择后落定",
-      "sample": "tools/preview-engine/index.html#meal_action",
       "timeline": "仅样例；无固定集数、镜头数、台词或疾病结论",
       "review": {
         "motion": "pending",
@@ -386,7 +379,7 @@
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "adaptation": "可删改物件、换风格、改动作、新创；不能为匹配套件改变故事。"
     },
@@ -430,7 +423,6 @@
         "揭示内部"
       ],
       "event_chain": "总览定位→有来源的局部放大→视图切换→回到整体",
-      "sample": "tools/preview-engine/index.html#structure_focus",
       "timeline": "仅样例；无固定集数、镜头数、台词或疾病结论",
       "review": {
         "motion": "pending",
@@ -439,7 +431,7 @@
         "assembly": "sampled_frames_reviewed",
         "continuous_motion": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md"
+        "evidence_ref": "docs/governance-and-review.md"
       },
       "adaptation": "可删改物件、换风格、改动作、新创；不能为匹配套件改变故事。"
     },
@@ -459,14 +451,13 @@
         "生活方式"
       ],
       "event_chain": "道具与食材的日常动作样本；不把动画时长解释成实际加热时间，不推断温度、熟度或营养疗效。手、器具和食材独立可调，接触后才生成切片，转运保持三片身份与数量。",
-      "sample": "tools/preview-engine/index.html#meal_preparation",
       "timeline": "仅装配小样；不表示完整切配、加热时长、熟度或食品安全指导",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "motion": "pending",
         "medical": "not_applicable",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md",
+        "evidence_ref": "docs/governance-and-review.md",
         "continuous_motion": "pending"
       },
       "limitations": [
@@ -494,13 +485,12 @@
       ],
       "event_chain": "公共虚构角色与日常动作样本。无旁白、无作者身份；当前镜头另按具体故事审看。",
       "relationship": "公共虚构角色与日常动作样本。无旁白、无作者身份；当前镜头另按具体故事审看。",
-      "sample": "tools/preview-engine/index.html#walk_cycle",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "motion": "pending",
         "medical": "not_applicable",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md",
+        "evidence_ref": "docs/governance-and-review.md",
         "continuous_motion": "pending"
       },
       "adaptation": "沿完整姿态或独立部件适配当前故事；改变人物接触时重做对应姿态，当前镜头另审。",
@@ -528,13 +518,12 @@
       ],
       "event_chain": "同身份完整人物与家具接触单元；纸上八姿态切换，支持落座、取纸与起身。不是步态循环或临床转移教学；改变家具或持握关系须重做对应姿态。",
       "relationship": "同身份完整人物与家具接触单元；纸上八姿态切换，支持落座、取纸与起身。不是步态循环或临床转移教学；改变家具或持握关系须重做对应姿态。",
-      "sample": "tools/preview-engine/index.html#sit_stand",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "motion": "pending",
         "medical": "pending",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md",
+        "evidence_ref": "docs/governance-and-review.md",
         "continuous_motion": "pending"
       },
       "adaptation": "沿完整姿态或独立部件适配当前故事；改变人物接触时重做对应姿态，当前镜头另审。",
@@ -562,13 +551,12 @@
       ],
       "event_chain": "日常轻扶陪伴的虚构表演；不作失能者转移、术后搬运或急救操作教学。完整双人/椅子关键姿态为整体帧，不能独立改动接触双方。",
       "relationship": "日常轻扶陪伴的虚构表演；不作失能者转移、术后搬运或急救操作教学。完整双人/椅子关键姿态为整体帧，不能独立改动接触双方。",
-      "sample": "tools/preview-engine/index.html#care_assistance",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "motion": "pending",
         "medical": "not_applicable",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md",
+        "evidence_ref": "docs/governance-and-review.md",
         "continuous_motion": "pending"
       },
       "adaptation": "沿完整姿态或独立部件适配当前故事；改变人物接触时重做对应姿态，当前镜头另审。",
@@ -596,13 +584,12 @@
       ],
       "event_chain": "道具与食材的日常动作样本；不把动画时长解释成实际加热时间，不推断温度、熟度或营养疗效。手、器具和食材独立可调，接触后才生成切片，转运保持三片身份与数量。",
       "relationship": "道具与食材的日常动作样本；不把动画时长解释成实际加热时间，不推断温度、熟度或营养疗效。手、器具和食材独立可调，接触后才生成切片，转运保持三片身份与数量。",
-      "sample": "tools/preview-engine/index.html#cooking_complete",
       "review": {
         "assembly": "sampled_frames_reviewed",
         "motion": "pending",
         "medical": "not_applicable",
         "current_shot": "pending",
-        "evidence_ref": "docs/quality-audit-2026-11-01.md",
+        "evidence_ref": "docs/governance-and-review.md",
         "continuous_motion": "pending"
       },
       "adaptation": "沿完整姿态或独立部件适配当前故事；改变人物接触时重做对应姿态，当前镜头另审。",

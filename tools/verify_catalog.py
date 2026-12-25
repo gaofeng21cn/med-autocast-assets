@@ -5,6 +5,10 @@ import argparse, hashlib, json
 from pathlib import Path
 from apply_character_anchors import canonical_revision
 from query_assets import load_curation, effective_row, available, seq
+try:
+    from jsonschema import Draft202012Validator
+except ImportError:
+    Draft202012Validator = None
 
 
 def digest(path: Path) -> str:
@@ -57,14 +61,14 @@ def main() -> int:
         or views[0].get("data_ref") != "mac.media.v1#review"
     ):
         package_errors.append("v2_contribution_not_package_bound")
-    owner_manifest = root / "contracts/opl_capability_package_manifest.json"
-    if owner_manifest.is_file():
-        owner_pkg = json.loads(owner_manifest.read_text(encoding="utf-8"))
-        if (
-            owner_pkg.get("identity", {}).get("id") != "mac-media-assets"
-            or owner_pkg.get("identity", {}).get("version") != package.get("identity", {}).get("version")
-        ):
-            package_errors.append("v2_owner_manifest_mismatch")
+    if (root / "contracts/opl_capability_package_manifest.json").exists():
+        package_errors.append("deprecated_duplicate_capability_manifest_present")
+    papercut_schema_p = root / "schemas/papercut-record.schema.json"
+    papercut_validator = None
+    if papercut_schema_p.is_file() and Draft202012Validator is not None:
+        s_doc = json.loads(papercut_schema_p.read_text(encoding="utf-8"))
+        Draft202012Validator.check_schema(s_doc)
+        papercut_validator = Draft202012Validator(s_doc)
     if (root / "app-contribution-adapter.json").exists():
         package_errors.append("deprecated_contribution_adapter_present")
     catalog = root / "catalog/assets.jsonl"
@@ -218,6 +222,9 @@ def main() -> int:
             if "papercut_theatre" not in row_styles or "paper_collage" in row_styles:
                 errors.append(f"papercut_row_style_invalid:{rid}")
             if record is not None:
+                if papercut_validator is not None:
+                    for verr in papercut_validator.iter_errors(record):
+                        errors.append(f"papercut_schema_invalid:{rid}:{verr.message}")
                 rec_styles = seq((record.get("discovery") or {}).get("style"))
                 if "papercut_theatre" not in rec_styles or "paper_collage" in rec_styles:
                     errors.append(f"papercut_record_style_invalid:{rid}")

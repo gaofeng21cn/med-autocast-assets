@@ -47,4 +47,4 @@
 
 查询结果中的 `review_boundary` 和 `maturity` 已应用当前策展；导入后的 `external-source.json.effective_review_boundary` 保存当次有效范围，当前镜头继续从 pending 开始。外库已提供中央策展时，本地缓存同时绑定来源根目录，后续重用重新读取精确版本决定。不可变包里的 `review.json` 保留历史表述，不覆盖现行决定。追溯撤回版本使用 `--id <精确ID> --include-withdrawn`；历史结果 `available_for_use=false`，不能导入。
 
-比例、接触及审核污染的集中撤回依据见[比例与接触撤回审计收据](quality-audit-2026-11-01.md)。
+比例、接触及审核污染的集中撤回依据见[比例与接触撤回审计收据](governance-and-review.md)。

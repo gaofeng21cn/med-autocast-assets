@@ -19,14 +19,10 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
-      - uses: actions/setup-node@v6
-        with:
-          node-version: '24'
       - name: Install media encoding tools
         run: sudo apt-get update && sudo apt-get install -y webp flac ffmpeg
-      - run: python3 -m pip install Pillow==12.3.0
+      - run: python3 -m pip install "Pillow>=11,<13" "jsonschema>=4.20,<5" "filelock>=3.13,<4" "numpy>=1.26,<3" "scipy>=1.11,<2" "rectpack>=0.2.2,<1"
       - run: python3 -m unittest discover -s tests -v
       - run: python3 tools/repository_media.py audit
       - run: python3 tools/verify_catalog.py --metadata-only
-      - run: node tools/check_motion_studies.mjs
       - run: python3 tools/materialize_package.py --check

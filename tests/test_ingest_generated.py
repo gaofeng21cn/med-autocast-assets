@@ -43,7 +43,7 @@ class IntakeTests(unittest.TestCase):
                 'id':'mac-media-assets','version':'1.0.0','intent':'extension',
                 'name':{'zh-CN':'测试','en-US':'Test'},'summary':{'zh-CN':'测试','en-US':'Test'},
                 'publisher':'test'}})
-            optimize_media.write(public/'contracts/opl_capability_package_manifest.json',
+            optimize_media.write(public/'opl-package.json',
                                  json.loads((public/'opl-package.json').read_text()))
             with patch.object(optimize_media, 'encode', side_effect=AssertionError('use must reuse encoding')):
                 used = prepare(public, rows[0]['id'], cache)

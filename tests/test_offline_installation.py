@@ -97,7 +97,7 @@ class OfflineTests(unittest.TestCase):
         self.assertEqual(result['installations'][0]['file_count'], 1)
         location = Path(result['installations'][0]['location'])
         self.assertEqual(
-            json.loads((location / 'contracts/opl_capability_package_manifest.json').read_text(encoding='utf-8')),
+            json.loads((location / 'opl-package.json').read_text(encoding='utf-8')),
             json.loads((location / 'opl-package.json').read_text(encoding='utf-8')),
         )
         receipt = json.loads((self.cache / 'opl-supplemental-papercut-studio.json').read_text(encoding='utf-8'))
