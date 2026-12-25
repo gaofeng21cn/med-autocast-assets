@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mac-media-assets",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Med Auto Cast reusable medical animation media and craft library (1,204 pure RGBA clinical specialty cutouts: 108 articulated rigs, 240 1:1 morph pairs, 605 specialty cutouts).",
   "author": {
     "name": "Med Auto Cast"
