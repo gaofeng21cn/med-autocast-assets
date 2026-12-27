@@ -46969,6 +46969,208 @@
       "medium": [
         "cutout"
       ]
+    },
+    "cantonese_teahouse_medbox_hero_v1": {
+      "category": "lifestyle",
+      "display_title": "广府早茶青花壶杯煲汤砂锅与七日分装药盒立体剪纸主视觉",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "primary_nutrition",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "粤语长辈健康讲古",
+        "早茶茶壶煲汤药盒",
+        "cantonese_teahouse_hero",
+        "cantonese_teahouse_medbox_hero_v1"
+      ],
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "medium": [
+        "cutout"
+      ],
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "checkup_cancer_screen_hero_v1": {
+      "category": "monitoring",
+      "display_title": "年度体检档案夹黄铜放大镜与肺肠防癌盾牌立体剪纸主视觉",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "oncology_screening",
+        "primary_nutrition"
+      ],
+      "aliases": [
+        "年度体检",
+        "体检报告",
+        "防癌早筛",
+        "肿瘤筛查",
+        "checkup_cancer_screen_hero_v1"
+      ],
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "medium": [
+        "cutout"
+      ],
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "family_medbox_vaccine_hero_v1": {
+      "category": "care",
+      "display_title": "胡桃木家庭常备药箱琥珀药瓶温湿度表与四季免疫盾立体剪纸主视觉",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "primary_nutrition",
+        "respiratory_allergy"
+      ],
+      "aliases": [
+        "家庭药箱",
+        "成人疫苗",
+        "家庭常备药",
+        "免疫防护",
+        "family_medbox_vaccine_hero_v1"
+      ],
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "medium": [
+        "cutout"
+      ],
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "home_first_aid_ent_hero_v1": {
+      "category": "care",
+      "display_title": "居家急救绷带包蓝色冰敷袋与眼耳护理水滴杯立体剪纸主视觉",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "ent_eye_dental",
+        "primary_nutrition"
+      ],
+      "aliases": [
+        "居家急救",
+        "眼耳鼻喉护理",
+        "冰敷绷带",
+        "家庭急救包",
+        "home_first_aid_ent_hero_v1"
+      ],
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "medium": [
+        "cutout"
+      ],
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "mens_prostate_vitality_hero_v1": {
+      "category": "care",
+      "display_title": "男性泌尿健康青玉护盾怀表沙漏与活力哑铃立体剪纸主视觉",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "renal_urology",
+        "endocrine_metabolic"
+      ],
+      "aliases": [
+        "男性泌尿健康",
+        "前列腺健康",
+        "睾酮活力",
+        "mens_prostate_vitality_hero_v1"
+      ],
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "medium": [
+        "cutout"
+      ],
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "youth_mind_glucose_hero_v1": {
+      "category": "monitoring",
+      "display_title": "暖光折纸灯笼晴日白云与平稳血糖波动圆章立体剪纸主视觉",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "neuro_sleep_mental",
+        "endocrine_metabolic",
+        "pediatrics"
+      ],
+      "aliases": [
+        "青少年心理健康",
+        "1型糖尿病家庭管理",
+        "血糖平稳",
+        "折纸灯笼",
+        "youth_mind_glucose_hero_v1"
+      ],
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "medium": [
+        "cutout"
+      ],
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "med_hero_ctdna_liquid_biopsy_v1": {
+      "category": "monitoring",
+      "display_title": "ctDNA液体活检DNA双螺旋与放大镜结肠黏膜",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "oncology_screening",
+        "gi_hepatobiliary"
+      ],
+      "aliases": [
+        "ctDNA",
+        "MRD",
+        "液体活检",
+        "结肠癌",
+        "DNA",
+        "辅助化疗",
+        "DYNAMIC",
+        "GALAXY",
+        "liquid_biopsy",
+        "med_hero_ctdna_liquid_biopsy_v1"
+      ],
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "medium": [
+        "cutout"
+      ],
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "med_hero_glycemic_legacy_microvasc_v1": {
+      "category": "mechanism",
+      "display_title": "早期控糖代谢记忆沙漏与微血管树",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "endocrine_metabolic",
+        "renal_urology"
+      ],
+      "aliases": [
+        "控糖",
+        "代谢记忆",
+        "UKPDS",
+        "血糖",
+        "CGM",
+        "HbA1c",
+        "微血管",
+        "diabetes",
+        "legacy_effect",
+        "glycemic",
+        "med_hero_glycemic_legacy_microvasc_v1"
+      ],
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "medium": [
+        "cutout"
+      ],
+      "style": [
+        "papercut_theatre"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"

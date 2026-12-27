@@ -1687,7 +1687,15 @@
     "paper:tinnitus_noise_60_60_cotton_swab_ban_ear_papercut_v21@6a735ad186a2c495667c": "paper:tinnitus_noise_60_60_cotton_swab_ban_ear_papercut_v21@cf5c07b15420c8da50ed",
     "paper:direct_687034f3d3a1de3c9021@3fe40215fa150c5f08d9": "paper:direct_687034f3d3a1de3c9021@3fe40215fa150c5f08d9",
     "paper:direct_e4c67e2c677ba7501c8d@52f2aa2d1f5da25b5e0b": "paper:direct_e4c67e2c677ba7501c8d@52f2aa2d1f5da25b5e0b",
-    "paper:direct_c8a92855d40861bfacda@1137e064611aaee982c4": "paper:direct_c8a92855d40861bfacda@1137e064611aaee982c4"
+    "paper:direct_c8a92855d40861bfacda@1137e064611aaee982c4": "paper:direct_c8a92855d40861bfacda@1137e064611aaee982c4",
+    "paper:cantonese_teahouse_medbox_hero_v1@200e662c0719d7ef7494": "paper:cantonese_teahouse_medbox_hero_v1@7fdb02a2386d848db01a",
+    "paper:checkup_cancer_screen_hero_v1@b57604469d6bd8c67ff2": "paper:checkup_cancer_screen_hero_v1@b5f68d5b1a24a0ce4600",
+    "paper:family_medbox_vaccine_hero_v1@0613a3c92cf26b7d8162": "paper:family_medbox_vaccine_hero_v1@5967c726e5bc1ce6f89a",
+    "paper:home_first_aid_ent_hero_v1@cc0e8c540eba55a87bf9": "paper:home_first_aid_ent_hero_v1@44e7660f256b8a8e3c47",
+    "paper:mens_prostate_vitality_hero_v1@cff2c46755957c6dc283": "paper:mens_prostate_vitality_hero_v1@715a1bb567d8d45c2f48",
+    "paper:youth_mind_glucose_hero_v1@1553070d240fa1c4b92d": "paper:youth_mind_glucose_hero_v1@a7bf7ee6c230b2af5e7f",
+    "paper:med_hero_ctdna_liquid_biopsy_v1@db1ff9a17d12ff7ded77": "paper:med_hero_ctdna_liquid_biopsy_v1@535fbc59942c6f1d66db",
+    "paper:med_hero_glycemic_legacy_microvasc_v1@f4980697469376dd34b2": "paper:med_hero_glycemic_legacy_microvasc_v1@2bc6b9d8c63cd99f23c0"
   },
-  "registered_versions": 1653
+  "registered_versions": 1661
 }

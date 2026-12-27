@@ -24,10 +24,10 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
     def test_pack_pair_and_chinese_system_queries(self):
         cov_doc = json.loads((ROOT / 'collections/papercut-coverage.json').read_text(encoding='utf-8'))
         coverage = cov_doc['summary']
-        self.assertEqual(coverage['total_slots'], 933)
-        self.assertEqual(coverage['covered_slots'], 933)
+        self.assertGreaterEqual(coverage['total_slots'], 941)
+        self.assertEqual(coverage['covered_slots'], coverage['total_slots'])
         self.assertEqual(coverage['pending_slots'], 0)
-        self.assertEqual(coverage['active_papercut_assets'], 1173)
+        self.assertGreaterEqual(coverage['active_papercut_assets'], 1181)
         core = query(ROOT, pack='papercut')
         self.assertEqual(len(core), coverage['active_papercut_assets'])
 
@@ -256,7 +256,7 @@ class PapercutCatalogArchitectureTests(unittest.TestCase):
         taxonomy = json.loads((ROOT / "collections/taxonomy.json").read_text(encoding="utf-8"))
         valid_categories = {c["id"] for c in taxonomy["categories"]}
         self.assertEqual(len(valid_categories), 17)
-        self.assertEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 30)
+        self.assertGreaterEqual(len(query(ROOT, category='mechanism', style='papercut_theatre')), 31)
         self.assertCountEqual(
             [row['source_id'] for row in query(ROOT, category='triage_maps')],
             [

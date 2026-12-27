@@ -15975,13 +15975,140 @@
           ]
         }
       ]
+    },
+    "reusable_hero_and_custom_atomics": {
+      "label": "可复用主视觉与扩展立体剪纸",
+      "category": "care",
+      "priority": "P1",
+      "slots": [
+        {
+          "id": "cantonese_teahouse_medbox_hero_v1",
+          "title": "广府早茶青花壶杯煲汤砂锅与七日分装药盒立体剪纸主视觉",
+          "priority": "P1",
+          "target_source_ids": [
+            "cantonese_teahouse_medbox_hero_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "cantonese_teahouse_medbox_hero_v1"
+          ],
+          "current_asset_ids": [
+            "paper:cantonese_teahouse_medbox_hero_v1@7fdb02a2386d848db01a"
+          ]
+        },
+        {
+          "id": "checkup_cancer_screen_hero_v1",
+          "title": "年度体检档案夹黄铜放大镜与肺肠防癌盾牌立体剪纸主视觉",
+          "priority": "P1",
+          "target_source_ids": [
+            "checkup_cancer_screen_hero_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "checkup_cancer_screen_hero_v1"
+          ],
+          "current_asset_ids": [
+            "paper:checkup_cancer_screen_hero_v1@b5f68d5b1a24a0ce4600"
+          ]
+        },
+        {
+          "id": "family_medbox_vaccine_hero_v1",
+          "title": "胡桃木家庭常备药箱琥珀药瓶温湿度表与四季免疫盾立体剪纸主视觉",
+          "priority": "P1",
+          "target_source_ids": [
+            "family_medbox_vaccine_hero_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "family_medbox_vaccine_hero_v1"
+          ],
+          "current_asset_ids": [
+            "paper:family_medbox_vaccine_hero_v1@5967c726e5bc1ce6f89a"
+          ]
+        },
+        {
+          "id": "home_first_aid_ent_hero_v1",
+          "title": "居家急救绷带包蓝色冰敷袋与眼耳护理水滴杯立体剪纸主视觉",
+          "priority": "P1",
+          "target_source_ids": [
+            "home_first_aid_ent_hero_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "home_first_aid_ent_hero_v1"
+          ],
+          "current_asset_ids": [
+            "paper:home_first_aid_ent_hero_v1@44e7660f256b8a8e3c47"
+          ]
+        },
+        {
+          "id": "med_hero_ctdna_liquid_biopsy_v1",
+          "title": "ctDNA液体活检DNA双螺旋与放大镜结肠黏膜",
+          "priority": "P1",
+          "target_source_ids": [
+            "med_hero_ctdna_liquid_biopsy_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "med_hero_ctdna_liquid_biopsy_v1"
+          ],
+          "current_asset_ids": [
+            "paper:med_hero_ctdna_liquid_biopsy_v1@535fbc59942c6f1d66db"
+          ]
+        },
+        {
+          "id": "med_hero_glycemic_legacy_microvasc_v1",
+          "title": "早期控糖代谢记忆沙漏与微血管树",
+          "priority": "P1",
+          "target_source_ids": [
+            "med_hero_glycemic_legacy_microvasc_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "med_hero_glycemic_legacy_microvasc_v1"
+          ],
+          "current_asset_ids": [
+            "paper:med_hero_glycemic_legacy_microvasc_v1@2bc6b9d8c63cd99f23c0"
+          ]
+        },
+        {
+          "id": "mens_prostate_vitality_hero_v1",
+          "title": "男性泌尿健康青玉护盾怀表沙漏与活力哑铃立体剪纸主视觉",
+          "priority": "P1",
+          "target_source_ids": [
+            "mens_prostate_vitality_hero_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "mens_prostate_vitality_hero_v1"
+          ],
+          "current_asset_ids": [
+            "paper:mens_prostate_vitality_hero_v1@715a1bb567d8d45c2f48"
+          ]
+        },
+        {
+          "id": "youth_mind_glucose_hero_v1",
+          "title": "暖光折纸灯笼晴日白云与平稳血糖波动圆章立体剪纸主视觉",
+          "priority": "P1",
+          "target_source_ids": [
+            "youth_mind_glucose_hero_v1"
+          ],
+          "status": "covered",
+          "current_source_ids": [
+            "youth_mind_glucose_hero_v1"
+          ],
+          "current_asset_ids": [
+            "paper:youth_mind_glucose_hero_v1@a7bf7ee6c230b2af5e7f"
+          ]
+        }
+      ]
     }
   },
   "summary": {
-    "total_slots": 933,
-    "covered_slots": 933,
+    "total_slots": 941,
+    "covered_slots": 941,
     "pending_slots": 0,
-    "active_papercut_assets": 1173,
+    "active_papercut_assets": 1181,
     "by_group": {
       "care_props": {
         "total_slots": 65,
@@ -16046,6 +16173,11 @@
       "clinical_subtopic_atomics_v21": {
         "total_slots": 83,
         "covered_slots": 83,
+        "pending_slots": 0
+      },
+      "reusable_hero_and_custom_atomics": {
+        "total_slots": 8,
+        "covered_slots": 8,
         "pending_slots": 0
       }
     }

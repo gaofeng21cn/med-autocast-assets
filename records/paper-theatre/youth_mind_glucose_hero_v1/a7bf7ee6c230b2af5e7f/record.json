@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "youth_mind_glucose_hero_v1",
+  "title": "暖光折纸灯笼晴日白云与平稳血糖波动圆章立体剪纸主视觉",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "neuro_sleep_mental",
+    "endocrine_metabolic",
+    "pediatrics",
+    "hero_cover"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "暖光折纸灯笼晴日白云与平稳血糖波动圆章立体剪纸主视觉",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "neuro_sleep_mental",
+      "endocrine_metabolic",
+      "pediatrics"
+    ],
+    "aliases": [
+      "青少年心理健康",
+      "1型糖尿病家庭管理",
+      "血糖平稳",
+      "折纸灯笼",
+      "youth_mind_glucose_hero_v1"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "medium": [
+      "cutout"
+    ],
+    "style": [
+      "papercut_theatre"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    16,
+    16,
+    746,
+    663
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      762,
+      679
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      746,
+      663
+    ],
+    "transparent_ratio": 0.3329,
+    "opaque_ratio": 0.6258,
+    "translucent_ratio": 0.0413,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 3996,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "youth_mind_glucose_hero_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      16,
+      16,
+      746,
+      663
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.96
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.04
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "95d64a22edef4c2ce78f91d4ea3d019ad721463f545a4db87a1110a7b16ffeb8",
+      "bytes": 390830
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "359ed2a03b18507304fb8cd287e1e74398fcc4dc0dfb45114e662a67a0311f44",
+      "bytes": 74454
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "00e049408f8e73c48d0716e839e0aeabeb54775bbd56713d479bb2cf2553c12d",
+      "bytes": 542
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "bea55ccfcc3b77a3b575a582e596cc7b23fa88005c0a7084721a67f3dc66b499",
+      "bytes": 505
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:youth_mind_glucose_hero_v1@1553070d240fa1c4b92d",
+    "source_record_sha256": "ed0a2fbabf0b53c878e749e30ba876ee90092c84eec18392923445a3236f1863",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "576b96c4ef71787b7f229345c969ca78fa8f94b0c733639bac529696d856c1e3",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 762,
+        "height": 679,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "a7bf7ee6c230b2af5e7f"
+}

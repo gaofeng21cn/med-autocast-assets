@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "home_first_aid_ent_hero_v1",
+  "title": "居家急救绷带包蓝色冰敷袋与眼耳护理水滴杯立体剪纸主视觉",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "ent_eye_dental",
+    "primary_nutrition",
+    "hero_cover"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "居家急救绷带包蓝色冰敷袋与眼耳护理水滴杯立体剪纸主视觉",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "ent_eye_dental",
+      "primary_nutrition"
+    ],
+    "aliases": [
+      "居家急救",
+      "眼耳鼻喉护理",
+      "冰敷绷带",
+      "家庭急救包",
+      "home_first_aid_ent_hero_v1"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "medium": [
+      "cutout"
+    ],
+    "style": [
+      "papercut_theatre"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    16,
+    16,
+    760,
+    722
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      776,
+      738
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      760,
+      722
+    ],
+    "transparent_ratio": 0.442,
+    "opaque_ratio": 0.5256,
+    "translucent_ratio": 0.0324,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 4261,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "home_first_aid_ent_hero_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      16,
+      16,
+      760,
+      722
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.96
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.04
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "955507cd3fd77281ea04beacb09da9e387f6265fcb8832a8bb8ab2601b8c7e2f",
+      "bytes": 356134
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "53cea62bbae32785ae8d0b7fde17daccd3293cb59b6b5a65b7060d0bb899b4a5",
+      "bytes": 64449
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "1f0c4902f7cd007b36fe4138d1aba5b4abfeb70d706de8b5362445185f27ca5f",
+      "bytes": 541
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "9400edb40d32dfcc9247856d619e2f5af62af0c3957a7063fc18f413c13a5d6b",
+      "bytes": 508
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:home_first_aid_ent_hero_v1@cc0e8c540eba55a87bf9",
+    "source_record_sha256": "e2dc12c6d83df715ee88f3ce45373c4f54005c0a32fac85b3d229d1cdc5bdb46",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "64adaf793372abc57e9831dc74b74f6d014e57ded09cac5f234a4c7adfb943fd",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 776,
+        "height": 738,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "44e7660f256b8a8e3c47"
+}

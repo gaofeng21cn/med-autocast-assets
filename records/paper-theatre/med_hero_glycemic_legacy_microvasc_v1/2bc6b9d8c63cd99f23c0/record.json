@@ -1,0 +1,176 @@
+{
+  "schema": "animation_element/v1",
+  "id": "med_hero_glycemic_legacy_microvasc_v1",
+  "title": "早期控糖代谢记忆沙漏与微血管树",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "mechanism",
+    "endocrine_metabolic",
+    "renal_urology",
+    "hero_cover"
+  ],
+  "discovery": {
+    "category": "mechanism",
+    "display_title": "早期控糖代谢记忆沙漏与微血管树",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "endocrine_metabolic",
+      "renal_urology"
+    ],
+    "aliases": [
+      "控糖",
+      "代谢记忆",
+      "UKPDS",
+      "血糖",
+      "CGM",
+      "HbA1c",
+      "微血管",
+      "diabetes",
+      "legacy_effect",
+      "glycemic",
+      "med_hero_glycemic_legacy_microvasc_v1"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "medium": [
+      "cutout"
+    ],
+    "style": [
+      "papercut_theatre"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    16,
+    16,
+    644,
+    804
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      660,
+      820
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      644,
+      804
+    ],
+    "transparent_ratio": 0.4428,
+    "opaque_ratio": 0.5381,
+    "translucent_ratio": 0.0174,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2633,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "med_hero_glycemic_legacy_microvasc_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      16,
+      16,
+      644,
+      804
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.96
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.04
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "3c74da08b42081ce68af677433d10e22e7697957ee22c6a087f01d65a05d6cf5",
+      "bytes": 436182
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "50bb01b4313eef33175750cf50c557c090ecfa8f9acb0d07cac678cd884120e5",
+      "bytes": 73551
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "103fc20e0b1464eab7121713e80389483d0a5c27d7608fefc40700ea217da142",
+      "bytes": 553
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "cc203ee85b5c38244470b0c454e8efa6f3119e56d0456d5ac870433d18a11a74",
+      "bytes": 472
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:med_hero_glycemic_legacy_microvasc_v1@f4980697469376dd34b2",
+    "source_record_sha256": "c45d3a3edfd60ca4e67fd64fa4e2c50529f40e716c3d3e1d1eb82d369d1564fe",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "3472867ddaf3ab8beee36a8c26a46eeeeb705a8f920dd2b8000f8f5f496e6bff",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 660,
+        "height": 820,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "2bc6b9d8c63cd99f23c0"
+}

@@ -1,0 +1,169 @@
+{
+  "schema": "animation_element/v1",
+  "id": "mens_prostate_vitality_hero_v1",
+  "title": "男性泌尿健康青玉护盾怀表沙漏与活力哑铃立体剪纸主视觉",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "renal_urology",
+    "endocrine_metabolic",
+    "hero_cover"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "男性泌尿健康青玉护盾怀表沙漏与活力哑铃立体剪纸主视觉",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "renal_urology",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "男性泌尿健康",
+      "前列腺健康",
+      "睾酮活力",
+      "mens_prostate_vitality_hero_v1"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "medium": [
+      "cutout"
+    ],
+    "style": [
+      "papercut_theatre"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    16,
+    16,
+    554,
+    592
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      570,
+      608
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      554,
+      592
+    ],
+    "transparent_ratio": 0.3303,
+    "opaque_ratio": 0.6285,
+    "translucent_ratio": 0.0413,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 1546,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "mens_prostate_vitality_hero_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      16,
+      16,
+      554,
+      592
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.96
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.04
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "7d592139fc761ffe037811b1ad99d61abd8d5d06afe2e807aac406c5df04ef3f",
+      "bytes": 273214
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "5d12bf46848815e951e521e37ba09cd6ecae4dfdc4f8dc8f042ed7a8e0f3744c",
+      "bytes": 72496
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "8c3dfae2356eaf5bd3b10ac3c6fb60da2e4acde465149446b38b1620af559e5e",
+      "bytes": 546
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "d7e89d177c3faf7c002005620e6efdae88bfcde6d3275877253145ca181b1988",
+      "bytes": 505
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:mens_prostate_vitality_hero_v1@cff2c46755957c6dc283",
+    "source_record_sha256": "2ebff139b4ebe441d10283ba3fd407532fffdefd1ac991e09c72eafc69830bf1",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "c37f5e657b2c8e70d18fff060e19c39188f056a4c48af6a057d976128c0925e7",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 570,
+        "height": 608,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "715a1bb567d8d45c2f48"
+}
