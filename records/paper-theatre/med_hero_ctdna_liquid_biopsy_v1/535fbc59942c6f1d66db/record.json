@@ -1,0 +1,175 @@
+{
+  "schema": "animation_element/v1",
+  "id": "med_hero_ctdna_liquid_biopsy_v1",
+  "title": "ctDNA液体活检DNA双螺旋与放大镜结肠黏膜",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "oncology_screening",
+    "gi_hepatobiliary",
+    "hero_cover"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "ctDNA液体活检DNA双螺旋与放大镜结肠黏膜",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "oncology_screening",
+      "gi_hepatobiliary"
+    ],
+    "aliases": [
+      "ctDNA",
+      "MRD",
+      "液体活检",
+      "结肠癌",
+      "DNA",
+      "辅助化疗",
+      "DYNAMIC",
+      "GALAXY",
+      "liquid_biopsy",
+      "med_hero_ctdna_liquid_biopsy_v1"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "medium": [
+      "cutout"
+    ],
+    "style": [
+      "papercut_theatre"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    16,
+    16,
+    696,
+    642
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      712,
+      658
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      696,
+      642
+    ],
+    "transparent_ratio": 0.5047,
+    "opaque_ratio": 0.4542,
+    "translucent_ratio": 0.0411,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2685,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "med_hero_ctdna_liquid_biopsy_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      16,
+      16,
+      696,
+      642
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.96
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.04
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "1332f6a360892c29bc2b92fe9098d3935320376e85db82b27720d5e8316043bd",
+      "bytes": 301404
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "7acfdbc184da6988e7f9da15902d76d20dc91891ccd82b9317dc0442edf5993f",
+      "bytes": 73797
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "3b76a2f837860fe8504dd8e6faedcf55bc68f13b45d6880b209a44a007e66929",
+      "bytes": 547
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "863630c1010afcac41bc831e7fe56c1daf72e0758694d9ed0483d13e64be08d3",
+      "bytes": 480
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:med_hero_ctdna_liquid_biopsy_v1@db1ff9a17d12ff7ded77",
+    "source_record_sha256": "3a8d6aee74391fc02443ee9a41877751a06d1ea1274af467f7222f56f9ac76f5",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "8fe8cb6cc4744a7fa1a27c803a44acf3c7c20a4049880f76225ba5dc85d5fbbc",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 712,
+        "height": 658,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "535fbc59942c6f1d66db"
+}

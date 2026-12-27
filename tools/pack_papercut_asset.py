@@ -916,14 +916,19 @@ def refresh_papercut_coverage(root: Path) -> dict[str, Any]:
             active_by_source[row["source_id"]] = row
 
     cov = json.loads(cov_path.read_text(encoding="utf-8"))
+    slot_matrix = cov.setdefault("slot_matrix", {})
     total, covered = 0, 0
     by_group: dict[str, dict[str, int]] = {}
-    for group_id, group in (cov.get("slot_matrix") or {}).items():
+    enrolled_sids: set[str] = set()
+    for group_id, group in slot_matrix.items():
+        if group_id == "reusable_hero_and_custom_atomics":
+            continue
         g_total, g_cov = 0, 0
         for slot in group.get("slots", []):
             total += 1
             g_total += 1
             expected_sids = slot.get("target_source_ids") or []
+            enrolled_sids.update(expected_sids)
             matched_sids = [sid for sid in expected_sids if sid in active_by_source]
             slot["current_source_ids"] = matched_sids
             slot["current_asset_ids"] = [active_by_source[sid]["id"] for sid in matched_sids]
@@ -936,6 +941,32 @@ def refresh_papercut_coverage(root: Path) -> dict[str, Any]:
             else:
                 slot["status"] = "planned"
         by_group[group_id] = {"total_slots": g_total, "covered_slots": g_cov, "pending_slots": g_total - g_cov}
+    unlisted = sorted(set(active_by_source) - enrolled_sids)
+    if unlisted:
+        custom_slots = []
+        for sid in unlisted:
+            row = active_by_source[sid]
+            custom_slots.append({
+                "id": sid,
+                "title": row.get("title") or sid,
+                "priority": "P1",
+                "target_source_ids": [sid],
+                "status": "covered",
+                "current_source_ids": [sid],
+                "current_asset_ids": [row["id"]],
+            })
+        slot_matrix["reusable_hero_and_custom_atomics"] = {
+            "label": "可复用主视觉与扩展立体剪纸",
+            "category": "care",
+            "priority": "P1",
+            "slots": custom_slots,
+        }
+        g_cnt = len(custom_slots)
+        total += g_cnt
+        covered += g_cnt
+        by_group["reusable_hero_and_custom_atomics"] = {"total_slots": g_cnt, "covered_slots": g_cnt, "pending_slots": 0}
+    else:
+        slot_matrix.pop("reusable_hero_and_custom_atomics", None)
     cov["summary"] = {
         "total_slots": total,
         "covered_slots": covered,

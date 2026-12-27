@@ -1,0 +1,170 @@
+{
+  "schema": "animation_element/v1",
+  "id": "family_medbox_vaccine_hero_v1",
+  "title": "胡桃木家庭常备药箱琥珀药瓶温湿度表与四季免疫盾立体剪纸主视觉",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "care",
+    "primary_nutrition",
+    "respiratory_allergy",
+    "hero_cover"
+  ],
+  "discovery": {
+    "category": "care",
+    "display_title": "胡桃木家庭常备药箱琥珀药瓶温湿度表与四季免疫盾立体剪纸主视觉",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "primary_nutrition",
+      "respiratory_allergy"
+    ],
+    "aliases": [
+      "家庭药箱",
+      "成人疫苗",
+      "家庭常备药",
+      "免疫防护",
+      "family_medbox_vaccine_hero_v1"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "medium": [
+      "cutout"
+    ],
+    "style": [
+      "papercut_theatre"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    16,
+    16,
+    640,
+    801
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      656,
+      817
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      640,
+      801
+    ],
+    "transparent_ratio": 0.3918,
+    "opaque_ratio": 0.5806,
+    "translucent_ratio": 0.0275,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 2364,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "family_medbox_vaccine_hero_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      16,
+      16,
+      640,
+      801
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.96
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.04
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "ec17792cefa97a41acad093ee0f54958f05eeb0f25ad3c27d9911da4740ca045",
+      "bytes": 331826
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "13b3e2cafa6024dff4248e2c9ee9cb0ba5511c9ac726e47d596da1edbdadbe86",
+      "bytes": 62869
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "68c492a42177aab9fc3ec9ed1b29d4e455214796bb1da711c02108b467a1cac9",
+      "bytes": 545
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "a47354bacf987b93e677dd38ea5a6fb9971657228ada4fbbeed7e3a1da0bfd6e",
+      "bytes": 517
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:family_medbox_vaccine_hero_v1@0613a3c92cf26b7d8162",
+    "source_record_sha256": "0eb47a8e7c6f7d00bd73a616e8471e869bb9c9298bde613066885f9df9f6c258",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "32cc3e5f7ca6ad051a6a7f29536cfed483d4ae52ba02d0d699e7bce70efe5a78",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 656,
+        "height": 817,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "5967c726e5bc1ce6f89a"
+}
