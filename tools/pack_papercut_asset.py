@@ -1373,6 +1373,25 @@ def register_packed_asset(root: Path, item: dict[str, Any], base_dir: Path, *, d
         if is_medical:
             debt.insert(0, "medical_review_pending")
 
+        if "cover_eligible" not in discovery:
+            from cover_eligibility import evaluate_metadata_cover_eligibility, inspect_cutout_cover_pixels
+
+            ce_ok, ce_reason = evaluate_metadata_cover_eligibility(
+                identifier,
+                kind=kind,
+                title=str(item.get("title") or ""),
+                discovery=discovery,
+                tags=list(item.get("tags") or []),
+                has_asset_bundle=bool(asset_bundle),
+            )
+            if ce_ok and entry_rel in staged_files:
+                px_ok, px_reason = inspect_cutout_cover_pixels(staged_files[entry_rel])
+                if not px_ok:
+                    ce_ok, ce_reason = False, px_reason
+            discovery["cover_eligible"] = bool(ce_ok)
+            if not ce_ok:
+                discovery["cover_ineligible_reason"] = ce_reason
+
         pre_body = {
             "id": identifier,
             "title": item["title"],
