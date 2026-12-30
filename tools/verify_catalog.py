@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse, hashlib, json
 from pathlib import Path
 from apply_character_anchors import canonical_revision
+from cover_eligibility import evaluate_metadata_cover_eligibility, inspect_cutout_cover_pixels
 from query_assets import load_curation, effective_row, available, seq
 try:
     from jsonschema import Draft202012Validator
@@ -177,6 +178,27 @@ def main() -> int:
             ):
                 errors.append(f"mixed_visual_styles:{rid}")
 
+        if is_avail:
+            eff_ce = eff_disc.get("cover_eligible")
+            row_ce = row_disc.get("cover_eligible")
+            if eff_ce is not None and not isinstance(eff_ce, bool):
+                errors.append(f"invalid_cover_eligible_type:{rid}:{eff_ce!r}")
+            if row_ce is not None and not isinstance(row_ce, bool):
+                errors.append(f"catalog_row_invalid_cover_eligible_type:{rid}:{row_ce!r}")
+            if row.get("source_id") in discovery_assets and row_ce != eff_ce:
+                errors.append(f"catalog_discovery_cover_eligible_mismatch:{rid}:{row_ce}!={eff_ce}")
+            if eff_ce is not False:
+                meta_ok, meta_reason = evaluate_metadata_cover_eligibility(
+                    str(row.get("source_id") or ""),
+                    kind=str(row.get("kind") or ""),
+                    title=str(row.get("title") or ""),
+                    discovery=eff_disc,
+                    tags=list(row.get("tags") or []),
+                    has_asset_bundle=bool(row.get("asset_bundle")),
+                )
+                if not meta_ok:
+                    errors.append(f"cover_eligible_metadata_violation:{rid}:{meta_reason}")
+
         is_papercut = (
             "papercut_theatre" in eff_styles
             or "papercut_theatre" in row_styles
@@ -338,6 +360,10 @@ def main() -> int:
             ):
                 if not _verify_image_alpha(path):
                     errors.append(f"papercut_unusable_alpha:{rid}:{item.get('path')}")
+                if eff_disc.get("cover_eligible") is not False:
+                    px_ok, px_reason = inspect_cutout_cover_pixels(path)
+                    if not px_ok:
+                        errors.append(f"cover_eligible_pixel_violation:{rid}:{px_reason}")
         for sid in row.get("series_ids", []):
             if sid not in series_ids:
                 errors.append(f"unknown_series:{sid}:{rid}")
