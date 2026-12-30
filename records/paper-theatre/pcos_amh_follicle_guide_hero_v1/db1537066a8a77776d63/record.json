@@ -1,0 +1,172 @@
+{
+  "schema": "animation_element/v1",
+  "id": "pcos_amh_follicle_guide_hero_v1",
+  "title": "多囊卵巢环状卵泡与血清检查档案立体剪纸主视觉",
+  "kind": "medical_cutout",
+  "entry": "files/payload.webp",
+  "tags": [
+    "papercut_theatre",
+    "monitoring",
+    "obgyn_breast",
+    "endocrine_metabolic",
+    "hero_cover"
+  ],
+  "discovery": {
+    "category": "monitoring",
+    "display_title": "多囊卵巢环状卵泡与血清检查档案立体剪纸主视觉",
+    "pack_tier": "papercut-specialty",
+    "medical_systems": [
+      "obgyn_breast",
+      "endocrine_metabolic"
+    ],
+    "aliases": [
+      "多囊卵巢",
+      "PCOS",
+      "AMH",
+      "抗缪勒管激素",
+      "青春期多囊指南",
+      "ovary_pcos_amh_hero",
+      "pcos_amh_follicle_guide_hero_v1"
+    ],
+    "asset_kind": "atomic_cutout",
+    "reuse_policy": "universal_atomic",
+    "medium": [
+      "cutout"
+    ],
+    "style": [
+      "papercut_theatre"
+    ]
+  },
+  "source": {
+    "kind": "imagegen",
+    "packer": "tools/pack_papercut_asset.py",
+    "evidence_receipt": "evidence/pack-receipt.json",
+    "sample_has_brand": false
+  },
+  "reuse_scope": {
+    "kind": "general"
+  },
+  "status": "reusable_candidate",
+  "content_bounds": [
+    16,
+    16,
+    778,
+    675
+  ],
+  "content_bounds_format": "pixel_xyxy_right_bottom_exclusive",
+  "alpha_measurement": {
+    "image_size": [
+      794,
+      691
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible_bbox_alpha_ge_25": [
+      16,
+      16,
+      778,
+      675
+    ],
+    "transparent_ratio": 0.3851,
+    "opaque_ratio": 0.6059,
+    "translucent_ratio": 0.009,
+    "stray_1_10": 0,
+    "semi_bright_pixels": 0,
+    "is_cutout": true
+  },
+  "medical_review": {
+    "status": "pending",
+    "usage_scope": "schematic_medical_diagram"
+  },
+  "review": {
+    "static_alpha": "checked_on_light_dark_color_composites",
+    "full_motion": "pending",
+    "current_shot": "pending"
+  },
+  "quality_debt": [
+    "medical_review_pending",
+    "current_shot_context_pending"
+  ],
+  "usage_notes": "",
+  "asset": {
+    "asset_id": "pcos_amh_follicle_guide_hero_v1",
+    "path": "files/payload.webp",
+    "visual_layer": "medical_diagram",
+    "medical": true,
+    "requires_alpha": true,
+    "must_not_imply": "医学示意剪纸图，不代表患者真实临床影像或个体化诊断。",
+    "content_bounds": [
+      16,
+      16,
+      778,
+      675
+    ],
+    "content_bounds_format": "pixel_xyxy_right_bottom_exclusive"
+  },
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.96
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.04
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "files/payload.webp",
+      "role": "payload",
+      "sha256": "30906f0bf0f50441b9abaf2e2b91297a61dfab141af86baa6981f9391b53adef",
+      "bytes": 400784
+    },
+    {
+      "path": "samples/three-backgrounds.jpg",
+      "role": "sample",
+      "sha256": "64b5c56cfc26546698ca8a77f099672e2bc0bca91fca164ca07cf74077efe86f",
+      "bytes": 84616
+    },
+    {
+      "path": "evidence/pack-receipt.json",
+      "role": "evidence",
+      "sha256": "fc3105bb21111410cb82c1508f05d3cddfed669ad56a1d3982db084dc89df8f9",
+      "bytes": 543
+    },
+    {
+      "path": "evidence/usage.md",
+      "role": "evidence",
+      "sha256": "171afcd5eb51629bc9dc6c86eff44bc02eebed9fd9b1737ae6ab9dcf1ee2a191",
+      "bytes": 493
+    }
+  ],
+  "delivery": {
+    "policy": "webp-exact-flac-verified-v2",
+    "source_asset_id": "paper:pcos_amh_follicle_guide_hero_v1@3ae9cfae0f2b433546b7",
+    "source_record_sha256": "c2cfb80e693a590647c6f750c225aca53a9d8fe6a171ba5a243fd084868a6c89",
+    "encodings": [
+      {
+        "path": "files/payload.png",
+        "encoded_path": "files/payload.webp",
+        "source_sha256": "38ebc8b45fcafd4edaefea2dd701204b707c00f1ef37526767debc580b4ed699",
+        "codec": "webp_lossless",
+        "rgba": "exact",
+        "alpha": "exact",
+        "color_metadata": "preserved",
+        "width": 794,
+        "height": 691,
+        "alpha_min": 0
+      }
+    ]
+  },
+  "revision": "db1537066a8a77776d63"
+}
