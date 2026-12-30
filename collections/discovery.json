@@ -27602,19 +27602,18 @@
     },
     "glp1_pen_delayed_gastric_retention_symbol_papercut_v1": {
       "category": "mechanism",
-      "display_title": "司美格鲁肽等GLP-1注射笔减慢幽门沙漏致胃潴留预警配清晨一口水续服降压药术前评估微件立体剪纸",
+      "display_title": "围术期慢病用药与胃排空延迟评估示意微件立体剪纸",
       "pack_tier": "papercut-specialty",
       "medical_systems": [
         "endocrine_metabolic",
         "gi_hepatobiliary"
       ],
       "aliases": [
-        "GLP-1减重针胃排空延迟预警微件",
-        "司美格鲁肽幽门缓流胃潴留符号",
-        "术前停用GLP-1与SGLT2评估卡",
-        "清晨一口水服降压药对比减重针潴留",
+        "围术期肠促胰素类药物胃排空延迟评估卡",
+        "术前幽门缓流胃潴留示意微件",
+        "术前慢病用药与胃排空风险评估卡",
         "围术期慢病用药与胃排空微件",
-        "打减重针术前饱胃风险图"
+        "术前饱胃风险示意"
       ],
       "style": [
         "papercut_theatre"
