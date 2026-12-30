@@ -47170,6 +47170,57 @@
       "style": [
         "papercut_theatre"
       ]
+    },
+    "pcos_amh_follicle_guide_hero_v1": {
+      "category": "monitoring",
+      "display_title": "多囊卵巢环状卵泡与血清检查档案立体剪纸主视觉",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "obgyn_breast",
+        "endocrine_metabolic"
+      ],
+      "aliases": [
+        "多囊卵巢",
+        "PCOS",
+        "AMH",
+        "抗缪勒管激素",
+        "青春期多囊指南",
+        "ovary_pcos_amh_hero",
+        "pcos_amh_follicle_guide_hero_v1"
+      ],
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "medium": [
+        "cutout"
+      ],
+      "style": [
+        "papercut_theatre"
+      ]
+    },
+    "incretin_washout_embryo_calendar_hero_v1": {
+      "category": "care",
+      "display_title": "围受孕期洗脱日历时间轴与健康早孕护盾立体剪纸主视觉",
+      "pack_tier": "papercut-specialty",
+      "medical_systems": [
+        "obgyn_breast",
+        "endocrine_metabolic"
+      ],
+      "aliases": [
+        "备孕洗脱",
+        "围受孕期",
+        "早孕暴露",
+        "妊娠代谢管理",
+        "preconception_washout_hero",
+        "incretin_washout_embryo_calendar_hero_v1"
+      ],
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "medium": [
+        "cutout"
+      ],
+      "style": [
+        "papercut_theatre"
+      ]
     }
   },
   "policy": "人工策展的发现层；不改原资产版本，不替代当前镜头审查，不限制新创。"

@@ -1695,7 +1695,9 @@
     "paper:mens_prostate_vitality_hero_v1@cff2c46755957c6dc283": "paper:mens_prostate_vitality_hero_v1@715a1bb567d8d45c2f48",
     "paper:youth_mind_glucose_hero_v1@1553070d240fa1c4b92d": "paper:youth_mind_glucose_hero_v1@a7bf7ee6c230b2af5e7f",
     "paper:med_hero_ctdna_liquid_biopsy_v1@db1ff9a17d12ff7ded77": "paper:med_hero_ctdna_liquid_biopsy_v1@535fbc59942c6f1d66db",
-    "paper:med_hero_glycemic_legacy_microvasc_v1@f4980697469376dd34b2": "paper:med_hero_glycemic_legacy_microvasc_v1@2bc6b9d8c63cd99f23c0"
+    "paper:med_hero_glycemic_legacy_microvasc_v1@f4980697469376dd34b2": "paper:med_hero_glycemic_legacy_microvasc_v1@2bc6b9d8c63cd99f23c0",
+    "paper:pcos_amh_follicle_guide_hero_v1@3ae9cfae0f2b433546b7": "paper:pcos_amh_follicle_guide_hero_v1@db1537066a8a77776d63",
+    "paper:incretin_washout_embryo_calendar_hero_v1@6ba55261ef5cf3620ab8": "paper:incretin_washout_embryo_calendar_hero_v1@920e1e284180268e9c26"
   },
-  "registered_versions": 1661
+  "registered_versions": 1663
 }
