@@ -1,12 +1,27 @@
 name: Verify assets and discovery
-on: [push, pull_request]
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
 permissions:
   contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
       - name: Fetch pinned media source metadata
         shell: bash
         run: |
@@ -16,12 +31,15 @@ jobs:
           legacy_ref="$(python3 -c 'import json; print(json.load(open("catalog/media-storage.json"))["repository_storage"]["legacy_git_ref"])')"
           [[ "$legacy_ref" =~ ^refs/tags/[A-Za-z0-9._/-]+$ ]]
           git fetch --no-tags origin "$legacy_ref:$legacy_ref"
-      - uses: actions/setup-python@v6
+
+      - uses: gaofeng21cn/opl-release/.github/actions/setup-python-uv@943fecae21a5fcce7ca5a0720b8f6ec28b8389d9
         with:
           python-version: '3.11'
+
       - name: Install media encoding tools
-        run: sudo apt-get update && sudo apt-get install -y webp flac ffmpeg
-      - run: python3 -m pip install "Pillow>=11,<13" "jsonschema>=4.20,<5" "filelock>=3.13,<4" "numpy>=1.26,<3" "scipy>=1.11,<2" "rectpack>=0.2.2,<1"
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends webp flac ffmpeg
+
+      - run: uv pip install --system "Pillow>=11,<13" "jsonschema>=4.20,<5" "filelock>=3.13,<4" "numpy>=1.26,<3" "scipy>=1.11,<2" "rectpack>=0.2.2,<1"
       - run: python3 -m unittest discover -s tests -v
       - run: python3 tools/repository_media.py audit
       - run: python3 tools/verify_catalog.py --metadata-only
