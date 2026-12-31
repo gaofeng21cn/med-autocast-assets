@@ -31,7 +31,7 @@ Med Auto Cast Assets 是面向医生、健康教育工作者和医学内容创�
 
 点击预览图打开对应的 MP4 样片。
 
-[覆盖与复用范围](docs/asset-coverage.md) · [了解动作包](docs/motion-studies.md) · [开始使用](#开始使用)
+[覆盖与复用范围](docs/asset-coverage.md) · [了解动作包](docs/asset-coverage.md) · [开始使用](#开始使用)
 
 ## 这里有什么
 
@@ -63,7 +63,7 @@ Med Auto Cast Assets 是面向医生、健康教育工作者和医学内容创�
 
 **先看原件，再放进作品。** 预览帮助你判断风格与表达是否合适；取用时保留来源和版本，并在当前镜头中复核人物比例、接触关系、动作、听感和医学表达。没有合适素材时，可以适配或新创。
 
-医学素材还可按医学系统、患者任务、主题与人群组合检索；可编辑代码组件提供独立代码与交互预览，医学和当前镜头审核保持待审。[查看医学过程组件](tools/preview-engine/processes.html)与[20类科普任务的覆盖及缺口](collections/medical-coverage.json)。
+医学素材还可按医学系统、患者任务、主题与人群组合检索；可编辑代码组件提供独立代码与交互预览，医学和当前镜头审核保持待审。[查看医学过程组件](collections/rigs.json)与[20类科普任务的覆盖及缺口](collections/medical-coverage.json)。
 
 源码默认构建轻量目录包，选中素材时再按精确版本获取媒体，并共享缓存；完整源码库保留原始字节。详见[轻量安装与离线使用](docs/media-storage.md)。
 
@@ -115,7 +115,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 ## 进一步了解
 
 - [文档索引](docs/README.md)：完整文档导航与日常维护验证入口。
-- [动作包说明](docs/motion-studies.md)：选择人物、医学结构和生活动作，了解取用方式与适用范围。
+- [动作包说明](docs/asset-coverage.md)：选择人物、医学结构和生活动作，了解取用方式与适用范围。
 - [覆盖与组合](docs/asset-coverage.md)：查看角色姿态、可重组组合和现有缺口。
 - [轻量安装与媒体缓存](docs/media-storage.md)：按需获取、主题预取、离线使用与体积管理。
 - [治理、初稿准备与审看](docs/governance-and-review.md)：检索、实看、代表镜头试装与审看分层边界。

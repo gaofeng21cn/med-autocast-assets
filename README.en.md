@@ -31,7 +31,7 @@ Let MAC find and import assets for your project, or download the source media fo
 
 Select a preview image to open its MP4 sample.
 
-[Coverage and scope](docs/asset-coverage.md) · [Explore motion packages](docs/motion-studies.md) · [Get started](#get-started)
+[Coverage and scope](docs/asset-coverage.md) · [Explore motion packages](docs/asset-coverage.md) · [Get started](#get-started)
 
 ## What's in the library
 
@@ -63,7 +63,7 @@ Default discovery organizes entries across the categories in `collections/taxono
 
 **Inspect the source before using it.** Previews help you judge style and suitability. Preserve provenance and version information when importing, then review proportions, contact, motion, sound, and medical meaning in your own shot. Adapt or create new material when the available assets do not fit.
 
-Medical discovery also supports systems, patient tasks, topics, and audiences. Editable code components include independent source code and interactive previews, while medical and current-shot review remain pending. See the [process components](tools/preview-engine/processes.html) and [coverage and gaps for 20 educational tasks](collections/medical-coverage.json).
+Medical discovery also supports systems, patient tasks, topics, and audiences. Editable code components include independent source code and interactive previews, while medical and current-shot review remain pending. See the [process components](collections/rigs.json) and [coverage and gaps for 20 educational tasks](collections/medical-coverage.json).
 
 Source builds now default to a small catalog package, with exact-version media fetched into a shared cache when selected. The complete source library retains the original bytes. See [lightweight installation and offline use](docs/media-storage.md).
 
@@ -109,7 +109,7 @@ Then open [motion samples](http://127.0.0.1:8000/tools/preview-engine/motion.htm
 The detailed guides below are currently in Chinese.
 
 - [Documentation index](docs/README.md): full guide index and verification workflow.
-- [Motion packages](docs/motion-studies.md): choose character, anatomy, and everyday actions, with import instructions and scope.
+- [Motion packages](docs/asset-coverage.md): choose character, anatomy, and everyday actions, with import instructions and scope.
 - [Coverage and assemblies](docs/asset-coverage.md): explore character poses, combinations, and remaining gaps.
 - [Lightweight installation and cache](docs/media-storage.md): on-demand fetch, topic prefetch, offline bundle, and storage layout.
 - [Governance, first-draft prep, and review](docs/governance-and-review.md): search, inspection, representative shots, and review tier boundaries.
