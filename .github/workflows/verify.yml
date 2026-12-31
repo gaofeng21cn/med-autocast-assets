@@ -39,8 +39,8 @@ jobs:
       - name: Install media encoding tools
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends webp flac ffmpeg
 
-      - run: uv pip install --system "Pillow>=11,<13" "jsonschema>=4.20,<5" "filelock>=3.13,<4" "numpy>=1.26,<3" "scipy>=1.11,<2" "rectpack>=0.2.2,<1"
-      - run: python3 -m unittest discover -s tests -v
+      - run: uv pip install --system pytest pytest-xdist "Pillow>=11,<13" "jsonschema>=4.20,<5" "filelock>=3.13,<4" "numpy>=1.26,<3" "scipy>=1.11,<2" "rectpack>=0.2.2,<1"
+      - run: python3 -m pytest -n auto --dist loadfile -q tests
       - run: python3 tools/repository_media.py audit
       - run: python3 tools/verify_catalog.py --metadata-only
       - run: python3 tools/materialize_package.py --check
