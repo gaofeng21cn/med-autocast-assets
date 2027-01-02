@@ -50,8 +50,9 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends webp flac ffmpeg
 
       - run: uv pip install --system pytest pytest-xdist "Pillow>=11,<13" "jsonschema>=4.20,<5" "filelock>=3.13,<4" "numpy>=1.26,<3" "scipy>=1.11,<2" "rectpack>=0.2.2,<1" "PyYAML>=6,<7"
-      - run: cmp -s tools/_vendor/asset_kit/tooling.py .ci-deps/opl-autocast/runtime/asset_kit/tooling.py
+      - run: python3 tools/_kit.py --verify-contract --upstream .ci-deps/opl-autocast/runtime
       - run: python3 -m pytest -n auto --dist loadfile -q tests
+      - run: env -u PYTHONPATH -u OPL_AUTOCAST_RUNTIME_DIR OPL_AUTOCAST_FORCE_VENDOR=1 python3 -m pytest -n auto --dist loadfile -q tests
       - run: python3 tools/repository_media.py audit
       - run: python3 tools/verify_catalog.py --metadata-only
       - run: python3 tools/materialize_package.py --check
