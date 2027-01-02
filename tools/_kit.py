@@ -1,13 +1,64 @@
-"""Bootstrap `asset_kit.tooling` from `PYTHONPATH`, `.ci-deps`, or sibling `opl-autocast`."""
+"""Bootstrap `asset_kit.tooling` with standalone fallback for isolated package installs."""
 from __future__ import annotations
 
-import json, sys
+import importlib.util
+import json
+import os
+import sys
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
-for _rt in (ROOT / ".ci-deps/opl-autocast/runtime", ROOT.parent / "opl-autocast/runtime"):
-    if _rt.is_dir() and str(_rt) not in sys.path: sys.path.insert(0, str(_rt))
+
+
+def _has_tooling(candidate: Path) -> bool:
+    try:
+        return (candidate / "asset_kit" / "tooling.py").is_file()
+    except OSError:
+        return False
+
+
+def _bootstrap_asset_kit_runtime(root: Path) -> None:
+    env_dir = os.environ.get("OPL_AUTOCAST_RUNTIME_DIR", "").strip()
+    if env_dir:
+        cand = Path(env_dir).expanduser()
+        if _has_tooling(cand):
+            cand_s = str(cand)
+            if cand_s not in sys.path:
+                sys.path.insert(0, cand_s)
+            return
+
+    try:
+        if importlib.util.find_spec("asset_kit.tooling") is not None:
+            return
+    except (ImportError, ModuleNotFoundError, ValueError):
+        pass
+
+    candidates: list[Path] = [
+        root / ".ci-deps" / "opl-autocast" / "runtime",
+        root.parent / "opl-autocast" / "runtime",
+    ]
+    packages_root = root.parent.parent
+    sibling = packages_root / "opl-autocast"
+    try:
+        if sibling.is_dir():
+            for child in sorted(sibling.iterdir(), reverse=True):
+                if child.is_dir():
+                    candidates.append(child / "runtime")
+            candidates.append(sibling / "runtime")
+    except OSError:
+        pass
+    candidates.append(root / "tools" / "_vendor")
+
+    for cand in candidates:
+        if _has_tooling(cand):
+            cand_s = str(cand)
+            if cand_s not in sys.path:
+                sys.path.insert(0, cand_s)
+            break
+
+
+_bootstrap_asset_kit_runtime(ROOT)
 
 from asset_kit.tooling import (  # noqa: E402,F401
     KIND_ALIASES, THREE_BG_MAX_BYTES, WITHDRAWN_STATUSES,
