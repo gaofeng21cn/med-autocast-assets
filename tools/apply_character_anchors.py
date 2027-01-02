@@ -2,172 +2,73 @@
 """Apply reviewed character anchors to immutable package records as new revisions."""
 from __future__ import annotations
 
-import argparse
-import copy
-import hashlib
-import json
+import argparse, copy, hashlib, json
 from pathlib import Path
+from _kit import ROOT, atomic_write_json, read_json, read_jsonl, sha256_file, write_jsonl
 
-ROOT = Path(__file__).resolve().parents[1]
-
-
-def digest(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
-def read(path: Path):
-    return json.loads(path.read_text(encoding="utf-8"))
+digest, read, write = sha256_file, read_json, atomic_write_json
 
 
 def canonical_revision(record: dict) -> str:
-    # Shared animation_element/v1 identity contract: metadata plus the exact
-    # ordered file descriptors; schema and revision are envelope fields.
-    body = {key: value for key, value in record.items() if key not in {"schema", "revision"}}
+    body = {k: v for k, v in record.items() if k not in {"schema", "revision"}}
     return hashlib.sha256(json.dumps(body, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:20]
 
 
-def write(path: Path, value) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = path.with_name("." + path.name + ".tmp")
-    temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    temporary.replace(path)
-
-
 def apply(root: Path = ROOT, check: bool = False) -> dict:
-    anchors = read(root / "collections/character-anchors.json").get("assets", {})
-    rows = [json.loads(line) for line in (root / "catalog/assets.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
-    changed = []
-    missing = []
-    current = {}
-    for source_id, registration in anchors.items():
-        candidates = [item for item in rows if item.get("source_id") == source_id]
-        if not candidates:
-            missing.append(source_id)
-            continue
-        # Revision hashes have no chronological order. Prefer the exact
-        # reviewed registration first; only create a revision when no indexed
-        # record already carries that registration.
-        matching = []
-        for candidate in candidates:
-            record = read(root / candidate["portable_record"])
-            recorded = record.get("registration") or (record.get("asset") or {}).get("registration") or {}
-            if recorded == registration and canonical_revision(record) == candidate["revision"]:
-                matching.append(candidate)
-        if matching:
-            current[source_id] = matching[-1]["id"]
-            continue
-        row = candidates[-1]
-        record_path = root / row["portable_record"]
-        record = read(record_path)
-        changed.append(source_id)
-        if check:
-            continue
-        payload_map = {}
-        for item in record["files"]:
-            mapped = next((payload for payload in row["payload"] if payload["path"].endswith("/" + item["path"])), None)
-            if not mapped:
-                raise ValueError(f"缺少旧载荷映射: {source_id}:{item['path']}")
+    anchors = read_json(root / "collections/character-anchors.json").get("assets", {})
+    rows = read_jsonl(root / "catalog/assets.jsonl"); changed, missing, current = [], [], {}
+    for sid, reg in anchors.items():
+        cands = [it for it in rows if it.get("source_id") == sid]
+        if not cands: missing.append(sid); continue
+        matching = [c for c in cands if ((rec := read_json(root / c["portable_record"])).get("registration") or (rec.get("asset") or {}).get("registration") or {}) == reg and canonical_revision(rec) == c["revision"]]
+        if matching: current[sid] = matching[-1]["id"]; continue
+        row = cands[-1]; record = read_json(root / row["portable_record"]); changed.append(sid)
+        if check: continue
+        pmap = {}
+        for it in record["files"]:
+            mapped = next((p for p in row["payload"] if p["path"].endswith("/" + it["path"])), None)
+            if not mapped: raise ValueError(f"缺少旧载荷映射: {sid}:{it['path']}")
             old = (root / mapped["path"]).resolve()
-            if not old.is_file() or digest(old) != item["sha256"]:
-                raise ValueError(f"旧载荷不可读或哈希不一致: {source_id}:{item['path']}")
-            payload_map[item["path"]] = old
-        updated = copy.deepcopy(record)
-        updated.pop("revision", None)
-        updated["registration"] = registration
-        if isinstance(updated.get("asset"), dict):
-            updated["asset"]["registration"] = registration
-        revision = canonical_revision(updated)
-        updated["revision"] = revision
-        destination = root / "records/paper-theatre" / source_id / revision
-        destination_payload = root / "payloads/paper-theatre" / source_id / revision
-        if destination.exists():
-            raise ValueError(f"目标版本已存在: {source_id}@{revision}")
-        destination.mkdir(parents=True)
-        mapped_paths = {}
-        for item in record["files"]:
-            old = payload_map[item["path"]]
-            new_record_path = destination / item["path"]
-            new_payload_path = destination_payload / item["path"]
-            new_record_path.parent.mkdir(parents=True, exist_ok=True)
-            new_payload_path.parent.mkdir(parents=True, exist_ok=True)
-            new_record_path.write_bytes(old.read_bytes())
-            new_payload_path.write_bytes(old.read_bytes())
-            mapped_paths[item["path"]] = new_payload_path.relative_to(root).as_posix()
-        record_file = destination / "record.json"
-        write(record_file, updated)
-        new_row = copy.deepcopy(row)
-        new_row.update(
-            id=f"paper:{source_id}@{revision}",
-            revision=revision,
-            portable_record=record_file.relative_to(root).as_posix(),
-            portable_record_sha256=digest(record_file),
-            content_bounds=updated.get("content_bounds"),
-            content_bounds_format=updated.get("content_bounds_format"),
-        )
-        if isinstance(new_row.get("provenance"), dict):
-            new_row["provenance"]["record_ref"] = record_file.relative_to(root).as_posix()
-        for payload in new_row["payload"]:
-            matched = next((item for item in record["files"] if payload["path"].endswith("/" + item["path"])), None)
-            if not matched:
-                raise ValueError(f"缺少载荷映射: {source_id}:{payload['path']}")
-            payload["path"] = mapped_paths[matched["path"]]
-        rows.append(new_row)
-        current[source_id] = new_row["id"]
-    if check:
-        return {"status": "passed" if not changed and not missing else "stale",
-                "changed": changed, "missing": missing, "current": current}
-    if not check:
-        # Retain malformed revisions for recovery, but never offer or import
-        # them as production candidates. Do not rewrite their original bytes.
-        curation_path = root / "collections/curation.json"
-        curation = read(curation_path)
-        for row in rows:
-            if row.get("source_id") not in anchors:
-                continue
-            record = read(root / row["portable_record"])
-            if canonical_revision(record) != row["revision"]:
-                assessment = {
-                    "status": "superseded",
-                    "reason": "旧锚点修订未按 animation_element/v1 载荷身份计算，无法精确导入；使用覆盖表中的修正版。",
-                    "replacement_id": current.get(row["source_id"]),
-                }
-                row["curation"] = assessment
-                curation["assets"][row["id"]] = assessment
-        write(curation_path, curation)
-    if not check:
-        (root / "catalog/assets.jsonl").write_text(
-            "".join(json.dumps(item, ensure_ascii=False, sort_keys=True) + "\n" for item in rows),
-            encoding="utf-8",
-        )
-        discovery_path = root / "collections/discovery.json"
-        discovery = read(discovery_path)
-        for item in rows:
-            if item["source_id"] in anchors and item.get("discovery"):
-                discovery["assets"][item["source_id"]] = item["discovery"]
-        write(discovery_path, discovery)
-    if not check:
-        coverage_path = root / "collections/character-coverage.json"
-        coverage = read(coverage_path)
-        by_id = {row["id"]: row["source_id"] for row in rows}
-        for role in coverage.get("roles", {}).values():
-            for pose, asset_id in role.get("current_assets", {}).items():
-                source_id = by_id.get(asset_id, asset_id)
-                if source_id in current:
-                    role["current_assets"][pose] = current[source_id]
-        write(coverage_path, coverage)
-    return {"status": "updated" if changed else "unchanged", "changed": changed,
-            "missing": missing, "current": current}
+            if not old.is_file() or sha256_file(old) != it["sha256"]: raise ValueError(f"旧载荷不可读或哈希不一致: {sid}:{it['path']}")
+            pmap[it["path"]] = old
+        upd = copy.deepcopy(record); upd.pop("revision", None); upd["registration"] = reg
+        if isinstance(upd.get("asset"), dict): upd["asset"]["registration"] = reg
+        rev = canonical_revision(upd); upd["revision"] = rev
+        dest, dpay = root / "records/paper-theatre" / sid / rev, root / "payloads/paper-theatre" / sid / rev
+        if dest.exists(): raise ValueError(f"目标版本已存在: {sid}@{rev}")
+        dest.mkdir(parents=True); mpaths = {}
+        for it in record["files"]:
+            data = pmap[it["path"]].read_bytes()
+            for base in (dest, dpay): (base / it["path"]).parent.mkdir(parents=True, exist_ok=True); (base / it["path"]).write_bytes(data)
+            mpaths[it["path"]] = (dpay / it["path"]).relative_to(root).as_posix()
+        rf = dest / "record.json"; atomic_write_json(rf, upd); nr = copy.deepcopy(row)
+        nr.update(id=f"paper:{sid}@{rev}", revision=rev, portable_record=rf.relative_to(root).as_posix(), portable_record_sha256=sha256_file(rf), content_bounds=upd.get("content_bounds"), content_bounds_format=upd.get("content_bounds_format"))
+        if isinstance(nr.get("provenance"), dict): nr["provenance"]["record_ref"] = nr["portable_record"]
+        for p in nr["payload"]:
+            m = next((it for it in record["files"] if p["path"].endswith("/" + it["path"])), None)
+            if not m: raise ValueError(f"缺少载荷映射: {sid}:{p['path']}")
+            p["path"] = mpaths[m["path"]]
+        rows.append(nr); current[sid] = nr["id"]
+    if check: return {"status": "passed" if not changed and not missing else "stale", "changed": changed, "missing": missing, "current": current}
+    cur_p = root / "collections/curation.json"; cur = read_json(cur_p)
+    for r in rows:
+        if r.get("source_id") in anchors and canonical_revision(read_json(root / r["portable_record"])) != r["revision"]:
+            r["curation"] = cur["assets"][r["id"]] = {"status": "superseded", "reason": "旧锚点修订未按 animation_element/v1 载荷身份计算，无法精确导入；使用覆盖表中的修正版。", "replacement_id": current.get(r["source_id"])}
+    atomic_write_json(cur_p, cur); write_jsonl(root / "catalog/assets.jsonl", rows)
+    dp = root / "collections/discovery.json"; dd = read_json(dp)
+    for r in rows:
+        if r["source_id"] in anchors and r.get("discovery"): dd["assets"][r["source_id"]] = r["discovery"]
+    atomic_write_json(dp, dd); cp = root / "collections/character-coverage.json"; cov = read_json(cp); by_id = {r["id"]: r["source_id"] for r in rows}
+    for role in cov.get("roles", {}).values():
+        for pose, aid in role.get("current_assets", {}).items():
+            if (sid := by_id.get(aid, aid)) in current: role["current_assets"][pose] = current[sid]
+    atomic_write_json(cp, cov)
+    return {"status": "updated" if changed else "unchanged", "changed": changed, "missing": missing, "current": current}
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--root", type=Path, default=ROOT)
-    parser.add_argument("--check", action="store_true")
-    args = parser.parse_args()
-    result = apply(args.root.resolve(), args.check)
-    print(json.dumps(result, ensure_ascii=False, indent=2))
-    return 0 if result["status"] in {"updated", "unchanged", "passed"} else 2
+    ap = argparse.ArgumentParser(); ap.add_argument("--root", type=Path, default=ROOT); ap.add_argument("--check", action="store_true"); a = ap.parse_args()
+    res = apply(a.root.resolve(), a.check); print(json.dumps(res, ensure_ascii=False, indent=2)); return 0 if res["status"] in {"updated", "unchanged", "passed"} else 2
 
 
-if __name__ == "__main__":
-    raise SystemExit(main())
+if __name__ == "__main__": raise SystemExit(main())
